@@ -96,5 +96,9 @@ dependencies {
     implementation(libs.play.services.location)
     implementation(libs.mapbox.maps.compose)
 
+    // Unit Testing
+    testImplementation(libs.junit)
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0")
+
     debugImplementation(libs.androidx.ui.tooling)
 }
