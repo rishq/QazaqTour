@@ -13,6 +13,7 @@ import com.qazaqtour.app.feature.advisor.AiTrailAdvisor
 import com.qazaqtour.app.feature.auth.AuthViewModel
 import com.qazaqtour.app.feature.catalog.CatalogViewModel
 import com.qazaqtour.app.feature.detail.TrailDetailViewModel
+import com.qazaqtour.app.feature.favorites.FavoritesViewModel
 import com.qazaqtour.app.feature.map.MapViewModel
 import com.qazaqtour.app.feature.profile.ProfileViewModel
 import com.qazaqtour.app.feature.tracker.TrackerViewModel
@@ -83,4 +84,5 @@ val appModule = module {
     viewModel { TrackerViewModel(get()) }
     viewModel { ProfileViewModel(get(), get(), get()) }
     viewModel { AiAdvisorViewModel(get(), get()) }
+    viewModel { FavoritesViewModel(get()) }
 }

@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.detail
 
+import android.content.Intent
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -19,6 +20,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.CloudDownload
 import androidx.compose.material.icons.filled.DownloadDone
 import androidx.compose.material.icons.filled.Map
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
@@ -29,15 +31,16 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -46,8 +49,12 @@ import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.Trail
 import com.qazaqtour.app.core.ui.components.DifficultyBadge
+import com.qazaqtour.app.core.ui.components.ElevationProfileChart
 import com.qazaqtour.app.core.ui.components.InfrastructureRow
 import com.qazaqtour.app.core.ui.components.LoadingView
+import com.qazaqtour.app.core.ui.components.TrailPhotoGallery
+import com.qazaqtour.app.core.ui.components.WeatherWidget
+import com.qazaqtour.app.core.ui.components.generateElevationProfile
 import com.qazaqtour.app.core.ui.state.UiState
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.SkyBlueAccent
@@ -111,6 +118,7 @@ fun TrailDetailScreen(
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsState()
+    val context = LocalContext.current
 
     Scaffold(
         modifier = modifier.fillMaxSize(),
@@ -224,6 +232,29 @@ fun TrailDetailScreen(
 
                     Spacer(modifier = Modifier.height(16.dp))
 
+                    // Elevation Profile
+                    val elevationProfile = generateElevationProfile(
+                        distanceKm = trail.distanceKm,
+                        startAltitude = 1800.0,
+                        elevationGainMeters = trail.elevationGainMeters
+                    )
+                    ElevationProfileChart(elevationPoints = elevationProfile)
+
+                    Spacer(modifier = Modifier.height(16.dp))
+
+                    // Weather
+                    WeatherWidget(
+                        elevationMeters = trail.elevationGainMeters + 1800,
+                        regionName = trail.region.displayName
+                    )
+
+                    Spacer(modifier = Modifier.height(16.dp))
+
+                    // Photo Gallery
+                    TrailPhotoGallery(trailName = trail.name)
+
+                    Spacer(modifier = Modifier.height(16.dp))
+
                     // Description
                     Text(
                         text = "Описание маршрута",
@@ -268,6 +299,47 @@ fun TrailDetailScreen(
                             )
                             Spacer(modifier = Modifier.size(6.dp))
                             Text(if (trail.isSavedOffline) "Сохранено" else "Скачать GPX")
+                        }
+                    }
+
+                    Spacer(modifier = Modifier.height(12.dp))
+
+                    OutlinedButton(
+                        onClick = {
+                            val shareText = buildString {
+                                append("🏔️ Маршрут QazaqTour: ${trail.name}\n")
+                                append("📍 Регион: ${trail.region.displayName}\n")
+                                append("📏 Дистанция: ${trail.distanceKm} км • +${trail.elevationGainMeters} м\n")
+                                append("📶 Связь: ${if (trail.infrastructure.hasCellSignal) "Есть" else "Нет (нужен офлайн GPX)"}")
+                            }
+                            val intent = Intent(Intent.ACTION_SEND).apply {
+                                type = "text/plain"
+                                putExtra(Intent.EXTRA_SUBJECT, trail.name)
+                                putExtra(Intent.EXTRA_TEXT, shareText)
+                            }
+                            context.startActivity(Intent.createChooser(intent, "Поделиться маршрутом"))
+                        },
+                        modifier = Modifier.fillMaxWidth().height(48.dp),
+                        shape = RoundedCornerShape(12.dp)
+                    ) {
+                        Icon(Icons.Default.Share, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Spacer(modifier = Modifier.size(6.dp))
+                        Text("Поделиться маршрутом")
+                    }
+
+                    if (state.exportSuccessMessage != null) {
+                        Spacer(modifier = Modifier.height(12.dp))
+                        Surface(
+                            color = Color(0xFFE8F5E9),
+                            shape = RoundedCornerShape(10.dp),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Text(
+                                text = state.exportSuccessMessage.orEmpty(),
+                                fontSize = 13.sp,
+                                color = MountainGreenPrimary,
+                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)
+                            )
                         }
                     }
                 }

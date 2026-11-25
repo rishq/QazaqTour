@@ -121,6 +121,12 @@ class CatalogViewModel(
     fun onDifficultySelected(diff: Difficulty?) {
         _selectedDifficulty.value = if (_selectedDifficulty.value == diff) null else diff
     }
+
+    fun retry() {
+        viewModelScope.launch {
+            trailRepository.seedDatabaseIfEmpty()
+        }
+    }
 }
 
 @Composable
@@ -219,7 +225,7 @@ fun CatalogScreen(
                     )
                 }
                 is UiState.Error -> {
-                    ErrorView(message = result.message, onRetry = { })
+                    ErrorView(message = result.message, onRetry = viewModel::retry)
                 }
                 is UiState.Success -> {
                     LazyColumn(

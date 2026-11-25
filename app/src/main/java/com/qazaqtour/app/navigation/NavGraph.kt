@@ -3,8 +3,8 @@ package com.qazaqtour.app.navigation
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountCircle
+import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Landscape
-import androidx.compose.material.icons.filled.LocationOn
 import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.Timeline
 import androidx.compose.material3.Icon
@@ -34,8 +34,11 @@ import com.qazaqtour.app.feature.catalog.CatalogScreen
 import com.qazaqtour.app.feature.catalog.CatalogViewModel
 import com.qazaqtour.app.feature.detail.TrailDetailScreen
 import com.qazaqtour.app.feature.detail.TrailDetailViewModel
+import com.qazaqtour.app.feature.favorites.FavoritesScreen
+import com.qazaqtour.app.feature.favorites.FavoritesViewModel
 import com.qazaqtour.app.feature.map.MapScreen
 import com.qazaqtour.app.feature.map.MapViewModel
+import com.qazaqtour.app.feature.onboarding.OnboardingScreen
 import com.qazaqtour.app.feature.profile.ProfileScreen
 import com.qazaqtour.app.feature.profile.ProfileViewModel
 import com.qazaqtour.app.feature.tracker.TrackerScreen
@@ -44,9 +47,14 @@ import org.koin.androidx.compose.koinViewModel
 import org.koin.core.parameter.parametersOf
 
 sealed class Screen(val route: String, val title: String, val icon: androidx.compose.ui.graphics.vector.ImageVector? = null) {
+    data object Onboarding : Screen("onboarding", "Добро пожаловать")
     data object Auth : Screen("auth", "Вход")
     data object Catalog : Screen("catalog", "Каталог", Icons.Default.Landscape)
-    data object Map : Screen("map", "Карта", Icons.Default.Map)
+    data object Favorites : Screen("favorites", "Сохраненные", Icons.Default.Bookmark)
+    data object Map : Screen("map?trailId={trailId}", "Карта", Icons.Default.Map) {
+        fun createRoute(trailId: String? = null): String =
+            if (trailId != null) "map?trailId=$trailId" else "map"
+    }
     data object Tracker : Screen("tracker", "Трекер", Icons.Default.Timeline)
     data object Profile : Screen("profile", "Профиль", Icons.Default.AccountCircle)
     data object Detail : Screen("detail/{trailId}", "Детали") {
@@ -56,6 +64,7 @@ sealed class Screen(val route: String, val title: String, val icon: androidx.com
 
 val BottomNavItems = listOf(
     Screen.Catalog,
+    Screen.Favorites,
     Screen.Map,
     Screen.Tracker,
     Screen.Profile
@@ -80,7 +89,8 @@ fun QazaqTourAppNavigation(
                         NavigationBarItem(
                             selected = selected,
                             onClick = {
-                                navController.navigate(item.route) {
+                                val targetRoute = if (item is Screen.Map) Screen.Map.createRoute() else item.route
+                                navController.navigate(targetRoute) {
                                     popUpTo(navController.graph.findStartDestination().id) {
                                         saveState = true
                                     }
@@ -101,6 +111,16 @@ fun QazaqTourAppNavigation(
             startDestination = Screen.Catalog.route,
             modifier = Modifier.padding(innerPadding)
         ) {
+            composable(Screen.Onboarding.route) {
+                OnboardingScreen(
+                    onFinish = {
+                        navController.navigate(Screen.Catalog.route) {
+                            popUpTo(Screen.Onboarding.route) { inclusive = true }
+                        }
+                    }
+                )
+            }
+
             composable(Screen.Auth.route) {
                 val authViewModel: AuthViewModel = koinViewModel()
                 AuthScreen(
@@ -124,8 +144,31 @@ fun QazaqTourAppNavigation(
                 )
             }
 
-            composable(Screen.Map.route) {
+            composable(Screen.Favorites.route) {
+                val favoritesViewModel: FavoritesViewModel = koinViewModel()
+                FavoritesScreen(
+                    viewModel = favoritesViewModel,
+                    onTrailClick = { trailId ->
+                        navController.navigate(Screen.Detail.createRoute(trailId))
+                    }
+                )
+            }
+
+            composable(
+                route = Screen.Map.route,
+                arguments = listOf(navArgument("trailId") {
+                    type = NavType.StringType
+                    nullable = true
+                    defaultValue = null
+                })
+            ) { backStackEntry ->
                 val mapViewModel: MapViewModel = koinViewModel()
+                val trailId = backStackEntry.arguments?.getString("trailId")
+                androidx.compose.runtime.LaunchedEffect(trailId) {
+                    if (trailId != null) {
+                        mapViewModel.selectTrail(trailId)
+                    }
+                }
                 MapScreen(viewModel = mapViewModel)
             }
 
@@ -153,8 +196,8 @@ fun QazaqTourAppNavigation(
                 TrailDetailScreen(
                     viewModel = detailViewModel,
                     onBackClick = { navController.popBackStack() },
-                    onOpenOnMap = {
-                        navController.navigate(Screen.Map.route)
+                    onOpenOnMap = { id ->
+                        navController.navigate(Screen.Map.createRoute(id))
                     }
                 )
             }

@@ -158,5 +158,85 @@
       "offlineReady": true
     },
     "isSavedOffline": false
+  },
+  {
+    "id": "trail_aksu_zhabagly",
+    "name": "Аксу-Жабаглы — Каньон Аксу",
+    "region": "EAST_KZ",
+    "difficulty": "HARD",
+    "distanceKm": 18.0,
+    "elevationGainMeters": 1200,
+    "durationMinutes": 540,
+    "description": "Маршрут через старейший заповедник Центральной Азии (1926 г.). Каньон Аксу с отвесными стенами до 500 метров — одно из самых впечатляющих ущелий Тянь-Шаня.",
+    "imageResName": "trail_aksu",
+    "gpxAssetPath": "gpx/aksu_zhabagly.gpx",
+    "infrastructure": {
+      "hasCellSignal": false,
+      "hasRestrooms": false,
+      "hasWaterSource": true,
+      "ecoFeeKzt": 1515,
+      "offlineReady": true
+    },
+    "isSavedOffline": false
+  },
+  {
+    "id": "trail_altyn_emel",
+    "name": "Алтын-Емель — Поющий Бархан",
+    "region": "ALMATY",
+    "difficulty": "EASY",
+    "distanceKm": 6.0,
+    "elevationGainMeters": 150,
+    "durationMinutes": 150,
+    "description": "Уникальный природный феномен — песчаная дюна длиной 1.5 км, издающая гул при сильном ветре. Нацпарк Алтын-Емель: лунные горы Актау и дикие куланы.",
+    "imageResName": "trail_altyn_emel",
+    "gpxAssetPath": "gpx/altyn_emel.gpx",
+    "infrastructure": {
+      "hasCellSignal": true,
+      "hasRestrooms": true,
+      "hasWaterSource": false,
+      "ecoFeeKzt": 942,
+      "offlineReady": true
+    },
+    "isSavedOffline": false
+  },
+  {
+    "id": "trail_turgen",
+    "name": "Тургеньское ущелье — Водопад Медвежий",
+    "region": "ALMATY",
+    "difficulty": "MODERATE",
+    "distanceKm": 11.5,
+    "elevationGainMeters": 680,
+    "durationMinutes": 300,
+    "description": "Живописное ущелье в 70 км от Алматы с каскадом водопадов. Медвежий водопад (30 м) — главная цель маршрута. По пути — реликтовые яблоневые леса и источники.",
+    "imageResName": "trail_turgen",
+    "gpxAssetPath": "gpx/turgen.gpx",
+    "infrastructure": {
+      "hasCellSignal": true,
+      "hasRestrooms": true,
+      "hasWaterSource": true,
+      "ecoFeeKzt": 743,
+      "offlineReady": true
+    },
+    "isSavedOffline": false
+  },
+  {
+    "id": "trail_kaindy",
+    "name": "Озеро Каинды — Затонувший лес",
+    "region": "KOLSAY",
+    "difficulty": "MODERATE",
+    "distanceKm": 8.0,
+    "elevationGainMeters": 450,
+    "durationMinutes": 240,
+    "description": "Горное озеро с торчащими из бирюзовой воды стволами тянь-шанских елей — результат землетрясения 1911 года. Находится рядом с Кольсайскими озерами.",
+    "imageResName": "trail_kaindy",
+    "gpxAssetPath": "gpx/kaindy.gpx",
+    "infrastructure": {
+      "hasCellSignal": false,
+      "hasRestrooms": false,
+      "hasWaterSource": true,
+      "ecoFeeKzt": 1061,
+      "offlineReady": true
+    },
+    "isSavedOffline": false
   }
 ]

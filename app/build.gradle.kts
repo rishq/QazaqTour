@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.ksp)
 }
 
 android {
@@ -21,7 +22,8 @@ android {
             useSupportLibrary = true
         }
 
-        buildConfigField("String", "GEMINI_API_KEY", "\"\"")
+        val geminiKey: String = project.findProperty("GEMINI_API_KEY")?.toString() ?: ""
+        buildConfigField("String", "GEMINI_API_KEY", "\"${geminiKey}\"")
     }
 
     buildTypes {
@@ -42,6 +44,10 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    ksp {
+        arg("room.schemaLocation", "${projectDir}/schemas")
     }
 
     kotlinOptions {
@@ -80,6 +86,11 @@ dependencies {
     // Room
     implementation(libs.room.runtime)
     implementation(libs.room.ktx)
+    ksp(libs.room.compiler)
+
+    // UI & Media
+    implementation(libs.coil.compose)
+    implementation(libs.androidx.splashscreen)
 
     // DataStore
     implementation(libs.androidx.datastore.preferences)
