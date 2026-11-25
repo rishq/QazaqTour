@@ -9,7 +9,7 @@ public final /* synthetic */ class pcu implements zhe {
     static {
         pcu pcuVar = new pcu();
         a = pcuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutingTakeMeThereRequestApiModel.Location", pcuVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutingTakeMeThereRequestApiModel.Location", pcuVar, 2);
         qjqVar.k("lat", false);
         qjqVar.k("lng", false);
         descriptor = qjqVar;

@@ -17,7 +17,7 @@ import androidx.activity.ComponentActivity;
 import androidx.camera.camera2.internal.compat.CameraAccessExceptionCompat;
 import androidx.camera.core.CameraUnavailableException;
 import androidx.work.impl.workers.ConstraintTrackingWorker;
-import com.alltrails.informativealertdialog.InformativeAlertDialogFragment;
+import com.qazaqtour.informativealertdialog.InformativeAlertDialogFragment;
 import com.google.firebase.perf.metrics.AppStartTrace;
 import com.google.firebase.perf.util.Timer;
 import com.mapbox.common.MovementInfo;

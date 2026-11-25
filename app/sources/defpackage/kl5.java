@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.mapviewcontrols.gallery.GalleryPagerFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.gallery.GalleryPagerFragment;
 import java.util.ArrayList;
 import java.util.ConcurrentModificationException;
 import java.util.Iterator;

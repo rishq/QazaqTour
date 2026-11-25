@@ -10,9 +10,9 @@ import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.oauth2.OAuth2Activity;
-import com.alltrails.outdoor.lens.ui.OutdoorLensActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.oauth2.OAuth2Activity;
+import com.qazaqtour.outdoor.lens.ui.OutdoorLensActivity;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import java.lang.reflect.AccessibleObject;
@@ -88,7 +88,7 @@ public final class vzd {
         ovbVar.getClass();
         int i = osw.a[ovbVar.ordinal()];
         if (i == 1) {
-            return kvb.AllTrailsSort;
+            return kvb.QazaqTourSort;
         }
         if (i == 2) {
             return kvb.MostPopular;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.rpc.response.SyncStatusResponse;
+import com.qazaqtour.model.rpc.response.SyncStatusResponse;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
@@ -51,7 +51,7 @@ public final class e9w {
             java.lang.Object r7 = r0.h
             vo6 r1 = defpackage.vo6.COROUTINE_SUSPENDED
             int r2 = r0.j
-            com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Behavioral r3 = r6.d
+            com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Behavioral r3 = r6.d
             r4 = 2
             r5 = 1
             if (r2 == 0) goto L37

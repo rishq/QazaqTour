@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
+import com.qazaqtour.model.filter.Filter;
 import java.util.ArrayList;
 import java.util.Map;
 import java.util.Set;

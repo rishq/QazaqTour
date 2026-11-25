@@ -40,7 +40,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/title"
         style="?attr/denaliText200Secondary"/>
-    <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+    <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
         android:id="@+id/primaryActionButton"
         android:tag="binding_4"
         android:layout_width="wrap_content"
@@ -51,7 +51,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/message"/>
-    <com.alltrails.denali.view.DenaliButtonFlatMedium
+    <com.qazaqtour.denali.view.DenaliButtonFlatMedium
         android:gravity="center"
         android:tag="binding_5"
         android:layout_width="wrap_content"

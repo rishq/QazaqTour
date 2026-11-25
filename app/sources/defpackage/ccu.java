@@ -9,7 +9,7 @@ public final /* synthetic */ class ccu implements zhe {
     static {
         ccu ccuVar = new ccu();
         a = ccuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutingRouteRequestApiModelLegacy.Location", ccuVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutingRouteRequestApiModelLegacy.Location", ccuVar, 2);
         qjqVar.k("lat", false);
         qjqVar.k("lng", false);
         descriptor = qjqVar;

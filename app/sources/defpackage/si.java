@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.os.Bundle;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.activityMap.ActivityMapActivity;
+import com.qazaqtour.qazaqtour.ui.activityMap.ActivityMapActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
@@ -62,7 +62,7 @@ public final /* synthetic */ class si implements Function2 {
                     Object objO0 = wceVar2.o0();
                     pk5 pk5Var = qk5.a;
                     if (zJ || objO0 == pk5Var) {
-                        z0 z0Var = new z0(1, activityMapActivity, ActivityMapActivity.class, "showMapOptionsFragment", "showMapOptionsFragment(Lcom/alltrails/flexmap/ui/FlexmapContract$EventEmitter$FlexMapEvent$OnShowMapOptionsEvent;)V", 0, (byte) 3);
+                        z0 z0Var = new z0(1, activityMapActivity, ActivityMapActivity.class, "showMapOptionsFragment", "showMapOptionsFragment(Lcom/qazaqtour/flexmap/ui/FlexmapContract$EventEmitter$FlexMapEvent$OnShowMapOptionsEvent;)V", 0, (byte) 3);
                         wceVar2.R0(z0Var);
                         objO0 = z0Var;
                     }

@@ -92,7 +92,7 @@ public final class cl4 extends bmk implements Drawable.Callback, bky {
     public float z1;
 
     public cl4(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet, com.alltrails.alltrails.R.attr.chipStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Chip_Action);
+        super(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.chipStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Chip_Action);
         this.B = -1.0f;
         this.D1 = new Paint(1);
         this.E1 = new Paint.FontMetrics();

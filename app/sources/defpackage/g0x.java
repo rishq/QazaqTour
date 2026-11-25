@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.passport.StampBookActivity;
+import com.qazaqtour.qazaqtour.ui.passport.StampBookActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function2;

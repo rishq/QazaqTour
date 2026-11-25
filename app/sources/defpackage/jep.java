@@ -9,7 +9,7 @@ public final /* synthetic */ class jep implements zhe {
     static {
         jep jepVar = new jep();
         a = jepVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.ParkIdentifier.Slug", jepVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.ParkIdentifier.Slug", jepVar, 1);
         qjqVar.k("value", false);
         descriptor = qjqVar;
     }

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

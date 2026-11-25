@@ -9,7 +9,7 @@ public final /* synthetic */ class kts implements zhe {
     static {
         kts ktsVar = new kts();
         a = ktsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountActive.PendingDiscountClaimed", ktsVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountActive.PendingDiscountClaimed", ktsVar, 4);
         qjqVar.k("memberId", false);
         qjqVar.k("currentSub", false);
         qjqVar.k("pendingDiscount", false);

@@ -11,7 +11,7 @@ public final /* synthetic */ class bja implements zhe {
     static {
         bja bjaVar = new bja();
         a = bjaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.retention.EndpointRecurlyRenewalClaim.Request", bjaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.retention.EndpointRecurlyRenewalClaim.Request", bjaVar, 2);
         qjqVar.k("groupName", false);
         qjqVar.k(CoreConstants.CONTEXT_SCOPE_VALUE, false);
         descriptor = qjqVar;

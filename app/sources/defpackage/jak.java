@@ -11,7 +11,7 @@ public final /* synthetic */ class jak implements zhe {
     static {
         jak jakVar = new jak();
         a = jakVar;
-        qjq qjqVar = new qjq("com.alltrails.navigator.sections.data.model.MapSectionsApiModel", jakVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.sections.data.model.MapSectionsApiModel", jakVar, 1);
         qjqVar.k("sections", false);
         descriptor = qjqVar;
     }

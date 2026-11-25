@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.coroutines.h;
 
@@ -10,7 +10,7 @@ public final class ast extends jal {
     public final m7j A;
     public final u5i B;
     public final v78 s;
-    public final IAllTrailsService t;
+    public final IQazaqTourService t;
     public final hm2 u;
     public final io6 v;
     public final ynt w;
@@ -18,8 +18,8 @@ public final class ast extends jal {
     public final nht y;
     public final b7j z;
 
-    public ast(v78 v78Var, IAllTrailsService iAllTrailsService, hm2 hm2Var, io6 io6Var, ynt yntVar, vnt vntVar, nht nhtVar, b7j b7jVar, m7j m7jVar, u5i u5iVar) {
-        iAllTrailsService.getClass();
+    public ast(v78 v78Var, IQazaqTourService iQazaqTourService, hm2 hm2Var, io6 io6Var, ynt yntVar, vnt vntVar, nht nhtVar, b7j b7jVar, m7j m7jVar, u5i u5iVar) {
+        iQazaqTourService.getClass();
         hm2Var.getClass();
         io6Var.getClass();
         yntVar.getClass();
@@ -29,7 +29,7 @@ public final class ast extends jal {
         m7jVar.getClass();
         u5iVar.getClass();
         this.s = v78Var;
-        this.t = iAllTrailsService;
+        this.t = iQazaqTourService;
         this.u = hm2Var;
         this.v = io6Var;
         this.w = yntVar;

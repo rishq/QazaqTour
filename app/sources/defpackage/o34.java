@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 import kotlin.Pair;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

@@ -2,11 +2,11 @@ package defpackage;
 
 import android.content.Context;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.content.ListId;
-import com.alltrails.alltrails.ui.contentlist.collablists.CollabListSnackbarConfig;
-import com.alltrails.alltrails.ui.contentlist.components.alertdialog.ListActionModalDialogConfig;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.content.ListId;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.CollabListSnackbarConfig;
+import com.qazaqtour.qazaqtour.ui.contentlist.components.alertdialog.ListActionModalDialogConfig;
+import com.qazaqtour.model.MapIdentifier;
 import com.bumptech.glide.a;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.Serializable;
@@ -86,10 +86,10 @@ public final class re6 extends bl20 implements zb6, mf7 {
     public final qvy x;
     public final us00 y;
     public final x93 y1;
-    public final com.alltrails.cmty.collab.lists.ui.a z;
+    public final com.qazaqtour.cmty.collab.lists.ui.a z;
     public final tnt z1;
 
-    public re6(hz0 hz0Var, g0r g0rVar, j4i j4iVar, s0o s0oVar, sg6 sg6Var, qzi qziVar, jpi jpiVar, n640 n640Var, a aVar, vyx vyxVar, lsj lsjVar, wku wkuVar, jw5 jw5Var, q0b q0bVar, gif gifVar, io6 io6Var, c06 c06Var, ky10 ky10Var, hy10 hy10Var, j3h j3hVar, d4w d4wVar, k3l k3lVar, io6 io6Var2, qvy qvyVar, us00 us00Var, com.alltrails.cmty.collab.lists.ui.a aVar2, wvh wvhVar, wvh wvhVar2, tuc tucVar, a64 a64Var, ybp ybpVar, s9 s9Var, i77 i77Var, g830 g830Var, ene eneVar, bf6 bf6Var, cd6 cd6Var, ydk ydkVar, ofy ofyVar, tfj tfjVar, bh10 bh10Var, ov9 ov9Var, tab tabVar, ov9 ov9Var2, zt9 zt9Var, pl40 pl40Var, f2w f2wVar) {
+    public re6(hz0 hz0Var, g0r g0rVar, j4i j4iVar, s0o s0oVar, sg6 sg6Var, qzi qziVar, jpi jpiVar, n640 n640Var, a aVar, vyx vyxVar, lsj lsjVar, wku wkuVar, jw5 jw5Var, q0b q0bVar, gif gifVar, io6 io6Var, c06 c06Var, ky10 ky10Var, hy10 hy10Var, j3h j3hVar, d4w d4wVar, k3l k3lVar, io6 io6Var2, qvy qvyVar, us00 us00Var, com.qazaqtour.cmty.collab.lists.ui.a aVar2, wvh wvhVar, wvh wvhVar2, tuc tucVar, a64 a64Var, ybp ybpVar, s9 s9Var, i77 i77Var, g830 g830Var, ene eneVar, bf6 bf6Var, cd6 cd6Var, ydk ydkVar, ofy ofyVar, tfj tfjVar, bh10 bh10Var, ov9 ov9Var, tab tabVar, ov9 ov9Var2, zt9 zt9Var, pl40 pl40Var, f2w f2wVar) {
         hz0Var.getClass();
         g0rVar.getClass();
         j4iVar.getClass();

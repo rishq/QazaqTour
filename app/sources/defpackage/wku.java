@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Parcel;
 import android.os.RemoteException;
-import com.alltrails.alltrails.ui.sharing.ShareActivity;
+import com.qazaqtour.qazaqtour.ui.sharing.ShareActivity;
 import com.userleap.internal.data.ReplayRequest;
 import java.util.Arrays;
 import java.util.List;

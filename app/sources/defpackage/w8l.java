@@ -1,12 +1,12 @@
 package defpackage;
 
 import android.app.Activity;
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
-import com.alltrails.alltrails.ui.navigator.NavigatorAction$ShowWaypointContent;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
-import com.alltrails.alltrails.ui.navigator.a;
-import com.alltrails.growth.plus.upsell.ui.modular.ModularUpsellFragment;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$ShowWaypointContent;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ModularUpsellFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Iterator;

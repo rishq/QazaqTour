@@ -9,7 +9,7 @@
         android:id="@+id/atLogo"
         android:layout_width="wrap_content"
         android:layout_height="@dimen/feed_cold_start_logo_height"
-        android:src="@drawable/alltrails_logo_color_24"
+        android:src="@drawable/qazaqtour_logo_color_24"
         android:importantForAccessibility="no"
         android:layout_marginStart="@dimen/feed_cold_start_logo_padding"
         android:layout_marginEnd="@dimen/space_8"

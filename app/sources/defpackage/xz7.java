@@ -1,13 +1,13 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.apiclient.ServiceUsersV4;
-import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.j;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.gallery.GalleryPagerFragment;
-import com.alltrails.alltrails.ui.photo.TrackDetailsPhotoFragment;
-import com.alltrails.alltrails.ui.photo.UserPhotoFragment;
-import com.alltrails.trails.gallery.ui.interop.TrailGalleryFragment;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.apiclient.ServiceUsersV4;
+import com.qazaqtour.qazaqtour.ui.map.layermenu.MapLayerMenuSheetFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.j;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.gallery.GalleryPagerFragment;
+import com.qazaqtour.qazaqtour.ui.photo.TrackDetailsPhotoFragment;
+import com.qazaqtour.qazaqtour.ui.photo.UserPhotoFragment;
+import com.qazaqtour.trails.gallery.ui.interop.TrailGalleryFragment;
 import dagger.android.support.a;
 import io.netty.handler.codec.http.HttpConstants;
 
@@ -237,11 +237,11 @@ public final class xz7 implements p61 {
                 userPhotoFragment.b = ((ko40) obj2).j();
                 userPhotoFragment.u = (z420) p28Var.j4.get();
                 userPhotoFragment.v = (ba20) p28Var.U3.get();
-                IAllTrailsService iAllTrailsService = (IAllTrailsService) p28Var.T3.get();
-                iAllTrailsService.getClass();
+                IQazaqTourService iQazaqTourService = (IQazaqTourService) p28Var.T3.get();
+                iQazaqTourService.getClass();
                 ServiceUsersV4 serviceUsersV4 = (ServiceUsersV4) p28Var.Z5.get();
                 serviceUsersV4.getClass();
-                userPhotoFragment.w = new vyi(iAllTrailsService, serviceUsersV4, p28Var.D2(), p28Var.f1(), (byte) 1);
+                userPhotoFragment.w = new vyi(iQazaqTourService, serviceUsersV4, p28Var.D2(), p28Var.f1(), (byte) 1);
                 userPhotoFragment.x = (hm2) p28Var.k3.get();
                 userPhotoFragment.y = (hz0) p28Var.T2.get();
                 pl1 pl1VarA5 = xfg.a(9);

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.debug.drawer.toolboxes.experiments.ExperimentType;
+import com.qazaqtour.debug.drawer.toolboxes.experiments.ExperimentType;
 import java.lang.annotation.Annotation;
 import java.util.ArrayList;
 import java.util.regex.Pattern;
@@ -48,9 +48,9 @@ public final /* synthetic */ class g4b implements Function0 {
             case 6:
                 ExperimentType[] experimentTypeArrValues = ExperimentType.values();
                 experimentTypeArrValues.getClass();
-                return new esa("com.alltrails.debug.drawer.toolboxes.experiments.ExperimentType", experimentTypeArrValues);
+                return new esa("com.qazaqtour.debug.drawer.toolboxes.experiments.ExperimentType", experimentTypeArrValues);
             case 7:
-                return new mgn("com.alltrails.debug.drawer.toolboxes.experiments.ExperimentsToolboxDestination.Root", s6b.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.debug.drawer.toolboxes.experiments.ExperimentsToolboxDestination.Root", s6b.INSTANCE, new Annotation[0]);
             case 8:
                 return Unit.a;
             case 9:
@@ -65,17 +65,17 @@ public final /* synthetic */ class g4b implements Function0 {
                 return Unit.a;
             case 14:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.ExploreNavigation", uosVar.b(vib.class), new ceh[]{uosVar.b(kib.class), uosVar.b(lib.class), uosVar.b(oib.class), uosVar.b(rib.class), uosVar.b(uib.class)}, new egh[]{new mgn("com.alltrails.infra.deeplink.navtypes.ExploreNavigation.Default", kib.INSTANCE, new Annotation[0]), new mgn("com.alltrails.infra.deeplink.navtypes.ExploreNavigation.Filters", lib.INSTANCE, new Annotation[0]), mib.a, pib.a, sib.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.ExploreNavigation", uosVar.b(vib.class), new ceh[]{uosVar.b(kib.class), uosVar.b(lib.class), uosVar.b(oib.class), uosVar.b(rib.class), uosVar.b(uib.class)}, new egh[]{new mgn("com.qazaqtour.infra.deeplink.navtypes.ExploreNavigation.Default", kib.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.infra.deeplink.navtypes.ExploreNavigation.Filters", lib.INSTANCE, new Annotation[0]), mib.a, pib.a, sib.a}, new Annotation[0]);
             case 15:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.ExploreNavigation.Default", kib.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.ExploreNavigation.Default", kib.INSTANCE, new Annotation[0]);
             case 16:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.ExploreNavigation.Filters", lib.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.ExploreNavigation.Filters", lib.INSTANCE, new Annotation[0]);
             case 17:
-                return new mgn("com.alltrails.feature.offline.explore.ui.ExploreOfflineDestination.Body", cjb.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.feature.offline.explore.ui.ExploreOfflineDestination.Body", cjb.INSTANCE, new Annotation[0]);
             case 18:
-                return new mgn("com.alltrails.feature.offline.explore.ui.ExploreOfflineDestination.Settings", ejb.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.feature.offline.explore.ui.ExploreOfflineDestination.Settings", ejb.INSTANCE, new Annotation[0]);
             case 19:
-                return new mgn("com.alltrails.feature.offline.explore.ui.ExploreOfflineDestination.SmartDownloads", fjb.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.feature.offline.explore.ui.ExploreOfflineDestination.SmartDownloads", fjb.INSTANCE, new Annotation[0]);
             case 20:
                 return Unit.a;
             case 21:

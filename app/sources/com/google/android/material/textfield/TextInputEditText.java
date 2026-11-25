@@ -11,7 +11,7 @@ import android.view.ViewParent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.isg;
 import defpackage.j740;
 import defpackage.nl1;

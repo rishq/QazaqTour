@@ -9,7 +9,7 @@ public final /* synthetic */ class sgz implements zhe {
     static {
         sgz sgzVar = new sgz();
         a = sgzVar;
-        qjq qjqVar = new qjq("com.alltrails.navigator.usecase.TrailBoundingBox", sgzVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.usecase.TrailBoundingBox", sgzVar, 4);
         qjqVar.k("northLatitude", false);
         qjqVar.k("southLatitude", false);
         qjqVar.k("eastLongitude", false);

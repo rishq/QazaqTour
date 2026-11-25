@@ -46,7 +46,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/spinnerContainer"/>
-    <com.alltrails.denali.view.DenaliButtonDefaultMedium
+    <com.qazaqtour.denali.view.DenaliButtonDefaultMedium
         android:id="@+id/ugcExtendedButtonSeeAll"
         android:visibility="gone"
         android:layout_width="wrap_content"

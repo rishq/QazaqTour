@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.view.View;
-import com.alltrails.alltrails.ui.util.behavior.TopSheetBehavior;
+import com.qazaqtour.qazaqtour.ui.util.behavior.TopSheetBehavior;
 import java.lang.ref.WeakReference;
 import java.util.WeakHashMap;
 

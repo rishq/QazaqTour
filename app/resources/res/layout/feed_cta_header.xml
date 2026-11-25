@@ -20,7 +20,7 @@
         android:maxLines="2"
         app:layout_constraintTop_toBottomOf="@+id/title"
         style="?attr/denaliHeading400"/>
-    <com.alltrails.denali.view.DenaliButtonDefaultSmall
+    <com.qazaqtour.denali.view.DenaliButtonDefaultSmall
         android:id="@+id/add_button_legacy"
         android:visibility="gone"
         android:layout_width="wrap_content"

@@ -11,7 +11,7 @@ public final class lig implements e710 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:42:0x00cf, code lost:
     
-        if ((r2 instanceof com.alltrails.invalid.localmunity.service.feed.models.a.e) != false) goto L43;
+        if ((r2 instanceof com.qazaqtour.invalid.localmunity.service.feed.models.a.e) != false) goto L43;
      */
     /* JADX WARN: Code restructure failed: missing block: B:9:0x0025, code lost:
     

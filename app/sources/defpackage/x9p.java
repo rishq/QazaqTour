@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.parks.downloads.worker.ParkDownloadContentWorker;
+import com.qazaqtour.infra.parks.downloads.worker.ParkDownloadContentWorker;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

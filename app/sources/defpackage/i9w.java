@@ -81,7 +81,7 @@ public final class i9w extends lwx implements Function2 {
             boolean r7 = r7 instanceof defpackage.b3r
             if (r7 == 0) goto L7c
             h64 r7 = r5.c
-            com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Behavioral r1 = com.alltrails.infra.plus.upsell.domain.UpsellTrigger.Behavioral.SecondPageView
+            com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Behavioral r1 = com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger.Behavioral.SecondPageView
             r6.h = r3
             s0o r3 = r7.a
             boolean r3 = r3.isConnected()

@@ -38,7 +38,7 @@
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/connectionsAppBarLayout"/>
         </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
-        <com.alltrails.snackbar.SnackbarView
+        <com.qazaqtour.snackbar.SnackbarView
             android:textSize="16sp"
             android:gravity="center"
             android:id="@+id/errorSnackbar"

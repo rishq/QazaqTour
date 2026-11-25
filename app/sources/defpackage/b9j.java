@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.res.TypedArray;
 import android.graphics.Color;
 import android.util.AttributeSet;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.ImageHolder;
 import com.mapbox.maps.MapboxMap;

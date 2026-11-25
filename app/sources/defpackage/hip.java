@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import android.view.View;
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import java.time.LocalDate;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

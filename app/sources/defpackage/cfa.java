@@ -11,7 +11,7 @@ public final /* synthetic */ class cfa implements zhe {
     static {
         cfa cfaVar = new cfa();
         a = cfaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.video.EndpointGetMapVideos.Response.MapVideo", cfaVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.video.EndpointGetMapVideos.Response.MapVideo", cfaVar, 3);
         qjqVar.k("id", false);
         qjqVar.k("mapId", false);
         qjqVar.k(ContentType.Video.TYPE, false);

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.settings.facebookconnection.FacebookConnectionFragment;
+import com.qazaqtour.qazaqtour.ui.settings.facebookconnection.FacebookConnectionFragment;
 import java.util.concurrent.TimeUnit;
 import kotlin.coroutines.Continuation;
 

@@ -97,7 +97,7 @@ public class SwitchCompat extends CompoundButton {
     public SwitchCompat(Context context, AttributeSet attributeSet) {
         Typeface typeface;
         int resourceId;
-        super(context, attributeSet, com.alltrails.alltrails.R.attr.switchStyle);
+        super(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.switchStyle);
         this.c = null;
         this.d = null;
         this.e = false;
@@ -114,9 +114,9 @@ public class SwitchCompat extends CompoundButton {
         this.J = textPaint;
         textPaint.density = getResources().getDisplayMetrics().density;
         int[] iArr = kwr.w;
-        c9j c9jVarQ = c9j.q(context, attributeSet, iArr, com.alltrails.alltrails.R.attr.switchStyle);
+        c9j c9jVarQ = c9j.q(context, attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.switchStyle);
         TypedArray typedArray = (TypedArray) c9jVarQ.d;
-        tj20.n(this, context, iArr, attributeSet, typedArray, com.alltrails.alltrails.R.attr.switchStyle, 0);
+        tj20.n(this, context, iArr, attributeSet, typedArray, com.qazaqtour.qazaqtour.R.attr.switchStyle, 0);
         Drawable drawableM = c9jVarQ.m(2);
         this.b = drawableM;
         if (drawableM != null) {
@@ -209,12 +209,12 @@ public class SwitchCompat extends CompoundButton {
             setTextOffInternal(this.r);
             typedArrayObtainStyledAttributes.recycle();
         }
-        new lm1(this).f(attributeSet, com.alltrails.alltrails.R.attr.switchStyle);
+        new lm1(this).f(attributeSet, com.qazaqtour.qazaqtour.R.attr.switchStyle);
         c9jVarQ.u();
         ViewConfiguration viewConfiguration = ViewConfiguration.get(context);
         this.v = viewConfiguration.getScaledTouchSlop();
         this.z = viewConfiguration.getScaledMinimumFlingVelocity();
-        getEmojiTextViewHelper().b(attributeSet, com.alltrails.alltrails.R.attr.switchStyle);
+        getEmojiTextViewHelper().b(attributeSet, com.qazaqtour.qazaqtour.R.attr.switchStyle);
         refreshDrawableState();
         setChecked(isChecked());
     }
@@ -892,20 +892,20 @@ public class SwitchCompat extends CompoundButton {
             if (Build.VERSION.SDK_INT >= 30) {
                 Object string = this.p;
                 if (string == null) {
-                    string = getResources().getString(com.alltrails.alltrails.R.string.abc_capital_on);
+                    string = getResources().getString(com.qazaqtour.qazaqtour.R.string.abc_capital_on);
                 }
                 Object obj = string;
                 WeakHashMap weakHashMap = tj20.a;
-                new hj20(com.alltrails.alltrails.R.id.tag_state_description, CharSequence.class, 64, 30, (byte) 2).a(this, obj);
+                new hj20(com.qazaqtour.qazaqtour.R.id.tag_state_description, CharSequence.class, 64, 30, (byte) 2).a(this, obj);
             }
         } else if (Build.VERSION.SDK_INT >= 30) {
             Object string2 = this.r;
             if (string2 == null) {
-                string2 = getResources().getString(com.alltrails.alltrails.R.string.abc_capital_off);
+                string2 = getResources().getString(com.qazaqtour.qazaqtour.R.string.abc_capital_off);
             }
             Object obj2 = string2;
             WeakHashMap weakHashMap2 = tj20.a;
-            new hj20(com.alltrails.alltrails.R.id.tag_state_description, CharSequence.class, 64, 30, (byte) 2).a(this, obj2);
+            new hj20(com.qazaqtour.qazaqtour.R.id.tag_state_description, CharSequence.class, 64, 30, (byte) 2).a(this, obj2);
         }
         if (getWindowToken() == null || !isLaidOut()) {
             ObjectAnimator objectAnimator = this.O;
@@ -987,10 +987,10 @@ public class SwitchCompat extends CompoundButton {
         }
         Object string = this.r;
         if (string == null) {
-            string = getResources().getString(com.alltrails.alltrails.R.string.abc_capital_off);
+            string = getResources().getString(com.qazaqtour.qazaqtour.R.string.abc_capital_off);
         }
         WeakHashMap weakHashMap = tj20.a;
-        new hj20(com.alltrails.alltrails.R.id.tag_state_description, CharSequence.class, 64, 30, (byte) 2).a(this, string);
+        new hj20(com.qazaqtour.qazaqtour.R.id.tag_state_description, CharSequence.class, 64, 30, (byte) 2).a(this, string);
     }
 
     public void setTextOn(CharSequence charSequence) {
@@ -1001,10 +1001,10 @@ public class SwitchCompat extends CompoundButton {
         }
         Object string = this.p;
         if (string == null) {
-            string = getResources().getString(com.alltrails.alltrails.R.string.abc_capital_on);
+            string = getResources().getString(com.qazaqtour.qazaqtour.R.string.abc_capital_on);
         }
         WeakHashMap weakHashMap = tj20.a;
-        new hj20(com.alltrails.alltrails.R.id.tag_state_description, CharSequence.class, 64, 30, (byte) 2).a(this, string);
+        new hj20(com.qazaqtour.qazaqtour.R.id.tag_state_description, CharSequence.class, 64, 30, (byte) 2).a(this, string);
     }
 
     public void setThumbDrawable(Drawable drawable) {

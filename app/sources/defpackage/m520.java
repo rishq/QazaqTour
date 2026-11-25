@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
@@ -25,15 +25,15 @@ public final class m520 extends efu {
         r1pVar.getClass();
         boolean z = r1pVar.a() == null;
         String str = (String) r1pVar.a();
-        IAllTrailsService iAllTrailsService = this.c.t;
+        IQazaqTourService iQazaqTourService = this.c.t;
         long j = this.b;
         if (str == null) {
-            ddw<k520> userReviewsFirstPage = iAllTrailsService.getUserReviewsFirstPage(j);
+            ddw<k520> userReviewsFirstPage = iQazaqTourService.getUserReviewsFirstPage(j);
             b7s b7sVar = new b7s(new fmt((byte) 2), (byte) 15);
             userReviewsFirstPage.getClass();
             gfwVarL = new tew(userReviewsFirstPage, b7sVar, (byte) 0).l(tvu.a);
         } else {
-            ddw<k520> userReviewsPaged = iAllTrailsService.getUserReviewsPaged(j, str);
+            ddw<k520> userReviewsPaged = iQazaqTourService.getUserReviewsPaged(j, str);
             b7s b7sVar2 = new b7s(new fmt((byte) 3), (byte) 16);
             userReviewsPaged.getClass();
             gfwVarL = new tew(userReviewsPaged, b7sVar2, (byte) 0).l(tvu.a);

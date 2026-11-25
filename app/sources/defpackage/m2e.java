@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.profile.photo.FullProfilePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.photo.FullProfilePhotoFragment;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
 

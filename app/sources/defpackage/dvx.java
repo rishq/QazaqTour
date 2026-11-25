@@ -9,7 +9,7 @@ public final /* synthetic */ class dvx implements zhe {
     static {
         dvx dvxVar = new dvx();
         a = dvxVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.SurfaceTypesApiModel.SurfaceTypeApiModel.AggregationApiModel", dvxVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.SurfaceTypesApiModel.SurfaceTypeApiModel.AggregationApiModel", dvxVar, 3);
         qjqVar.k("surfaceType", false);
         qjqVar.k("percentOfSurface", false);
         qjqVar.k("totalLength", false);

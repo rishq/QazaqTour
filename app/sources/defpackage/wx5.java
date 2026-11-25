@@ -5,11 +5,11 @@ import android.view.animation.Animation;
 import android.view.animation.AnimationUtils;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
-import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogConfig;
-import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogConfig;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
 import kotlin.jvm.internal.Intrinsics;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -57,7 +57,7 @@ public final class wx5 implements d610 {
             default:
                 CreateListFragment createListFragment = (CreateListFragment) fragment;
                 createListFragment.getClass();
-                new xh("CollabListActionModalDialogFragment", createListFragment, new kb((byte) 26), new ft4(1, CollabListActionModalDialogFragment.w, gt4.class, "newInstance", "newInstance(Lcom/alltrails/alltrails/ui/list/createactivity/collablists/actiondialog/CollabListActionModalDialogConfig;)Lcom/alltrails/alltrails/ui/list/createactivity/collablists/actiondialog/CollabListActionModalDialogFragment;", 0, (byte) 0), new et4(createListFragment, (byte) 0)).I((CollabListActionModalDialogConfig) obj);
+                new xh("CollabListActionModalDialogFragment", createListFragment, new kb((byte) 26), new ft4(1, CollabListActionModalDialogFragment.w, gt4.class, "newInstance", "newInstance(Lcom/qazaqtour/qazaqtour/ui/list/createactivity/collablists/actiondialog/CollabListActionModalDialogConfig;)Lcom/qazaqtour/qazaqtour/ui/list/createactivity/collablists/actiondialog/CollabListActionModalDialogFragment;", 0, (byte) 0), new et4(createListFragment, (byte) 0)).I((CollabListActionModalDialogConfig) obj);
                 return;
         }
     }

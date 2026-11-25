@@ -9,7 +9,7 @@ public final /* synthetic */ class pib implements zhe {
     static {
         pib pibVar = new pib();
         a = pibVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.ExploreNavigation.Map", pibVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.ExploreNavigation.Map", pibVar, 7);
         qjqVar.k("iamType", false);
         qjqVar.k("dynamicTooltip", false);
         qjqVar.k("activityUid", false);

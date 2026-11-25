@@ -10,7 +10,7 @@ import android.os.Bundle;
 import android.os.DeadObjectException;
 import android.text.TextUtils;
 import android.view.View;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.ads.internal.util.client.VersionInfoParcel;
 import com.google.android.gms.internal.ads.zzaud;
 import com.google.android.gms.internal.ads.zzbud;

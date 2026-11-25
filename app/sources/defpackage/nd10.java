@@ -13,7 +13,7 @@ public final class nd10 {
     public nd10(ofy ofyVar) {
         ofyVar.getClass();
         this.a = ofyVar;
-        e6x e6xVarO = al6.O(new r5k(y50.AllTrails, false));
+        e6x e6xVarO = al6.O(new r5k(y50.QazaqTour, false));
         this.b = e6xVarO;
         this.c = oo3.s(e6xVarO);
         this.d = new ArrayList();

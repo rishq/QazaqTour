@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.snapshots.SnapshotStateList;
-import com.alltrails.guides.ui.GuideScreenKey;
+import com.qazaqtour.guides.ui.GuideScreenKey;
 import com.mapbox.bindgen.Value;
 import com.mapbox.geojson.Point;
 import io.netty.handler.codec.http.HttpConstants;
@@ -100,7 +100,7 @@ public final /* synthetic */ class tx4 implements Function1 {
                 int i2 = 1;
                 Class<v8f> cls = v8f.class;
                 rud rudVar3 = new rud(i2, v8fVar, cls, "onSaveClick", "onSaveClick(J)V", i, (byte) 24);
-                rud rudVar4 = new rud(i2, v8fVar, cls, "onGalleryClick", "onGalleryClick(Lcom/alltrails/guides/domain/GuideTrail;)V", i, (byte) 25);
+                rud rudVar4 = new rud(i2, v8fVar, cls, "onGalleryClick", "onGalleryClick(Lcom/qazaqtour/guides/domain/GuideTrail;)V", i, (byte) 25);
                 byte b5 = 26;
                 rud rudVar5 = new rud(i2, v8fVar, cls, "onTrailDetailsClick", "onTrailDetailsClick(J)V", i, b5);
                 jv1 jv1Var = new jv1(2, v8fVar, cls, "onDownloadClicked", "onDownloadClicked(JJ)V", i, b5);

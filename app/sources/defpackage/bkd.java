@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.trail.flyovers.ui.FlyoverFragment;
+import com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.FlyoverFragment;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
 

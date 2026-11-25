@@ -11,7 +11,7 @@ public final /* synthetic */ class mrs implements zhe {
     static {
         mrs mrsVar = new mrs();
         a = mrsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiDiscountOffer.Android", mrsVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiDiscountOffer.Android", mrsVar, 2);
         qjqVar.k("offer", false);
         qjqVar.k("tier", true);
         descriptor = qjqVar;

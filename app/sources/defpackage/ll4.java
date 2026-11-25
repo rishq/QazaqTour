@@ -2,8 +2,8 @@ package defpackage;
 
 import android.view.View;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.BasePhotoUploadFragment;
-import com.alltrails.alltrails.ui.dialog.ChoosePhotoTypeDialog;
+import com.qazaqtour.qazaqtour.BasePhotoUploadFragment;
+import com.qazaqtour.qazaqtour.ui.dialog.ChoosePhotoTypeDialog;
 import io.embrace.android.embracesdk.internal.instrumentation.bytecode.OnClickBytecodeEntrypoint;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

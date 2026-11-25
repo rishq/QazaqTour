@@ -9,7 +9,7 @@ public final /* synthetic */ class lsl implements zhe {
     static {
         lsl lslVar = new lsl();
         a = lslVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Observations", lslVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Observations", lslVar, 1);
         qjqVar.k("child", false);
         descriptor = qjqVar;
     }

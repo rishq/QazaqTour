@@ -12,7 +12,7 @@ public final /* synthetic */ class ri10 implements zhe {
     static {
         ri10 ri10Var = new ri10();
         a = ri10Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.UpsellAlert.PurchaseError.UnableToUpgrade", ri10Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.PurchaseError.UnableToUpgrade", ri10Var, 5);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k(ContentType.Message.TYPE, false);
         qjqVar.k("primaryCta", false);

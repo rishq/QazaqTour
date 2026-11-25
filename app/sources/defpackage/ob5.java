@@ -9,7 +9,7 @@ public final /* synthetic */ class ob5 implements zhe {
     static {
         ob5 ob5Var = new ob5();
         a = ob5Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.CommunityTab.LocalFeed", ob5Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.CommunityTab.LocalFeed", ob5Var, 2);
         qjqVar.k("algoliaLocationId", false);
         qjqVar.k("showSearch", false);
         descriptor = qjqVar;

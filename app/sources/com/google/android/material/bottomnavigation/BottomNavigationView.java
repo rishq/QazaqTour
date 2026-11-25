@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.View;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.navigation.b;
 import defpackage.c9j;
 import defpackage.dh3;

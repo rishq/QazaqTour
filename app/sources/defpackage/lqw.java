@@ -5,13 +5,13 @@ import android.graphics.drawable.Drawable;
 import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.c;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.StartActivity;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
-import com.alltrails.alltrails.ui.explore.TrailDetailsActivity;
-import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
-import com.alltrails.alltrails.ui.user.reviews.ThirdPartyReviewsFragment;
-import com.alltrails.infra.map.data.offline.usecase.NoConnectionException;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.StartActivity;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.qazaqtour.ui.explore.TrailDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.TrailDetailsRecordingListFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.ThirdPartyReviewsFragment;
+import com.qazaqtour.infra.map.data.offline.usecase.NoConnectionException;
 import io.ktor.http.LinkHeader;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -133,17 +133,17 @@ public final /* synthetic */ class lqw implements Function1 {
                         int iHashCode = strC.hashCode();
                         if (iHashCode != -1784475510) {
                             if (iHashCode != 523472794) {
-                                if (iHashCode == 1114799355 && strC.equals("alltrails:activity")) {
+                                if (iHashCode == 1114799355 && strC.equals("qazaqtour:activity")) {
                                     of0Var2 = of0.Activity;
                                 } else {
                                     of0Var2 = of0.Unknown;
                                 }
-                            } else if (strC.equals("alltrails:trail")) {
+                            } else if (strC.equals("qazaqtour:trail")) {
                                 of0Var2 = of0.Trail;
                             } else {
                                 of0Var2 = of0.Unknown;
                             }
-                        } else if (strC.equals("alltrails:list")) {
+                        } else if (strC.equals("qazaqtour:list")) {
                             of0Var2 = of0.List;
                         } else {
                             of0Var2 = of0.Unknown;
@@ -166,13 +166,13 @@ public final /* synthetic */ class lqw implements Function1 {
                             int iHashCode2 = strC4.hashCode();
                             if (iHashCode2 != -1784475510) {
                                 if (iHashCode2 != 523472794) {
-                                    if (iHashCode2 == 1114799355 && strC4.equals("alltrails:activity")) {
+                                    if (iHashCode2 == 1114799355 && strC4.equals("qazaqtour:activity")) {
                                         prj.f((prj) sb60Var.d, new yrj(lValueOf2.longValue(), j), false, 6);
                                     }
-                                } else if (strC4.equals("alltrails:trail")) {
+                                } else if (strC4.equals("qazaqtour:trail")) {
                                     ygz.v((ygz) sb60Var.e, new y60(0L, lValueOf2.longValue(), new x60(null, null), 0L), null, 6);
                                 }
-                            } else if (strC4.equals("alltrails:list")) {
+                            } else if (strC4.equals("qazaqtour:list")) {
                                 ut3.l0(ln1.D0(ln1.R(((jpi) ((jjc) sb60Var.f)).m0(lValueOf2.longValue())), "FeedDeepLinkNavigator", null, null, new oq9((Object) sb60Var, (byte) 24), 6), (Fragment) sb60Var.c);
                             }
                         }
@@ -315,7 +315,7 @@ public final /* synthetic */ class lqw implements Function1 {
                 y20 y20Var = (y20) obj;
                 y20Var.getClass();
                 i1e i1eVar = ((yvz) obj2).e;
-                cpy cpyVarM = qri.M(y20Var, new ylx(1, i1eVar, i1e.class, "getPricingText", "getPricingText(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 21));
+                cpy cpyVarM = qri.M(y20Var, new ylx(1, i1eVar, i1e.class, "getPricingText", "getPricingText(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 21));
                 boolean z2 = y20Var instanceof x20;
                 if (z2 || (y20Var instanceof e20)) {
                     bpyVar = sz6.a(y20Var);

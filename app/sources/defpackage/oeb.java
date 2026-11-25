@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.UnitDistanceTypeAdapter;
+import com.qazaqtour.model.UnitDistanceTypeAdapter;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.reflect.TypeToken;

@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.a;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.a;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

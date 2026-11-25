@@ -9,7 +9,7 @@ public final /* synthetic */ class zv6 implements zhe {
     static {
         zv6 zv6Var = new zv6();
         a = zv6Var;
-        qjq qjqVar = new qjq("com.alltrails.report.conditions.data.network.CreatedGroundReportResponse", zv6Var, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.report.conditions.data.network.CreatedGroundReportResponse", zv6Var, 7);
         qjqVar.k("id", false);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);

@@ -9,7 +9,7 @@ public final /* synthetic */ class ikx implements zhe {
     static {
         ikx ikxVar = new ikx();
         a = ikxVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.SubscriptionInfo.SubscriptionStatus.Cancelled", ikxVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.SubscriptionInfo.SubscriptionStatus.Cancelled", ikxVar, 1);
         qjqVar.k("wasTrial", true);
         descriptor = qjqVar;
     }

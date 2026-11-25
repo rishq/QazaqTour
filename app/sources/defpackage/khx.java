@@ -9,9 +9,9 @@ import android.text.style.URLSpan;
 import android.view.View;
 import android.widget.TextView;
 import androidx.databinding.DataBinderMapperImpl;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
-import com.alltrails.infra.ui.utilities.SpannableExtensionsKt$handleUrlClicks$1$2;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.infra.ui.utilities.SpannableExtensionsKt$handleUrlClicks$1$2;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;
 

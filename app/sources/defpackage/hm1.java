@@ -10,7 +10,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.d;
 import androidx.recyclerview.widget.h;
 import androidx.work.impl.foreground.SystemForegroundService;
-import com.alltrails.alltrails.ui.util.behavior.TopSheetBehavior;
+import com.qazaqtour.qazaqtour.ui.util.behavior.TopSheetBehavior;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
 import java.util.ArrayList;
 import java.util.WeakHashMap;

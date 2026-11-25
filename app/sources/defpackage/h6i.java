@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import io.netty.handler.codec.http.HttpHeaders;
 import java.util.List;
 import java.util.Set;

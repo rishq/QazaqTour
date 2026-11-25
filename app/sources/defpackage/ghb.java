@@ -3,7 +3,7 @@ package defpackage;
 import android.content.res.Resources;
 import android.util.TypedValue;
 import android.view.View;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.WeakHashMap;
 import kotlin.Pair;
 

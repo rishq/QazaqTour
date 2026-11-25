@@ -2,8 +2,8 @@ package defpackage;
 
 import android.icu.text.DecimalFormat;
 import android.net.Uri;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.deeplink.navtypes.ResultEntryPoint;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.deeplink.navtypes.ResultEntryPoint;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.File;
 import java.text.SimpleDateFormat;

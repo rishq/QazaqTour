@@ -11,7 +11,7 @@ public final /* synthetic */ class t4c implements zhe {
     static {
         t4c t4cVar = new t4c();
         a = t4cVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.exports.model.ExportsApiResponse", t4cVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.exports.model.ExportsApiResponse", t4cVar, 3);
         qjqVar.k(ContentDisposition.Parameters.FileName, false);
         qjqVar.k("content_type", false);
         qjqVar.k("content", false);

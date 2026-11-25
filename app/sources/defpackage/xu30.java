@@ -2,7 +2,7 @@ package defpackage;
 
 import android.os.Binder;
 import android.util.Log;
-import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
+import com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService;
 import com.google.android.gms.common.data.DataHolder;
 import com.google.android.gms.wearable.internal.zzas;
 import com.google.android.gms.wearable.internal.zzbj;
@@ -17,10 +17,10 @@ import java.util.ArrayList;
 /* JADX INFO: loaded from: classes5.dex */
 public final class xu30 extends wy50 {
     public volatile int c = -1;
-    public final /* synthetic */ AllTrailsWearableListenerService d;
+    public final /* synthetic */ QazaqTourWearableListenerService d;
 
-    public /* synthetic */ xu30(AllTrailsWearableListenerService allTrailsWearableListenerService) {
-        this.d = allTrailsWearableListenerService;
+    public /* synthetic */ xu30(QazaqTourWearableListenerService qazaqtourWearableListenerService) {
+        this.d = qazaqtourWearableListenerService;
     }
 
     @Override // defpackage.ez50
@@ -93,11 +93,11 @@ public final class xu30 extends wy50 {
         }
         synchronized (this.d.g) {
             try {
-                AllTrailsWearableListenerService allTrailsWearableListenerService = this.d;
-                if (allTrailsWearableListenerService.h) {
+                QazaqTourWearableListenerService qazaqtourWearableListenerService = this.d;
+                if (qazaqtourWearableListenerService.h) {
                     return false;
                 }
-                allTrailsWearableListenerService.c.post(runnable);
+                qazaqtourWearableListenerService.c.post(runnable);
                 return true;
             } catch (Throwable th) {
                 throw th;

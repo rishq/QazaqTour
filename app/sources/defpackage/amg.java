@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.image.precache.ImagePreCacheWorker;
+import com.qazaqtour.infra.image.precache.ImagePreCacheWorker;
 import java.util.HashMap;
 import java.util.LinkedHashSet;
 import java.util.Set;

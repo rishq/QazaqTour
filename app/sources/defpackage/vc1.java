@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.parks.downloads.worker.ParkDownloadContentWorker;
+import com.qazaqtour.infra.parks.downloads.worker.ParkDownloadContentWorker;
 import java.io.Serializable;
 import java.util.List;
 import kotlin.Unit;

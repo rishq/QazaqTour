@@ -11,7 +11,7 @@ import android.util.Pair;
 import android.util.Property;
 import android.view.View;
 import android.view.ViewGroup;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import defpackage.c5q;
 import defpackage.gm6;

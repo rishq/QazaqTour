@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.parks.ParkActivityNavigationBehavior;
-import com.alltrails.alltrails.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivityNavigationBehavior;
+import com.qazaqtour.qazaqtour.ui.parks.b;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;
 import kotlin.coroutines.Continuation;
@@ -67,7 +67,7 @@ public final class amp extends lwx implements Function2 {
                 hzg.W(obj);
                 b bVar2 = this.i;
                 byte b = 1;
-                uq50.O(new ced(new d1o(new vz2((ycd[]) CollectionsKt.M0(iz4.j(ued.c(bVar2.z, new dmp(b, bVar2, continuation)), ued.c(bVar2.A, new dmp(objArr == true ? 1 : 0, bVar2, continuation)), ued.c(bVar2.B, new dmp((byte) 2, bVar2, continuation)), ued.c(bVar2.u, new emp(b, bVar2, continuation)), oo3.s(bVar2.r.c), ((zif) bVar2.q).a(ffe.b), j740.v(bVar2.t.u()))).toArray(new ycd[0]), (byte) 8), bVar2, (byte) 14), new mth(2, bVar2, b.class, "updateState", "updateState(Lcom/alltrails/parks/ui/ParkPageResult;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", 0, (byte) 17), (byte) 2), a930.G(bVar2));
+                uq50.O(new ced(new d1o(new vz2((ycd[]) CollectionsKt.M0(iz4.j(ued.c(bVar2.z, new dmp(b, bVar2, continuation)), ued.c(bVar2.A, new dmp(objArr == true ? 1 : 0, bVar2, continuation)), ued.c(bVar2.B, new dmp((byte) 2, bVar2, continuation)), ued.c(bVar2.u, new emp(b, bVar2, continuation)), oo3.s(bVar2.r.c), ((zif) bVar2.q).a(ffe.b), j740.v(bVar2.t.u()))).toArray(new ycd[0]), (byte) 8), bVar2, (byte) 14), new mth(2, bVar2, b.class, "updateState", "updateState(Lcom/qazaqtour/parks/ui/ParkPageResult;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", 0, (byte) 17), (byte) 2), a930.G(bVar2));
                 break;
         }
         return Unit.a;

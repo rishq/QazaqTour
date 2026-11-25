@@ -9,7 +9,7 @@ public final /* synthetic */ class ola implements zhe {
     static {
         ola olaVar = new ola();
         a = olaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Theme", olaVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Theme", olaVar, 7);
         qjqVar.k("backgroundColor", true);
         qjqVar.k("backgroundImage", true);
         qjqVar.k("cardColor", true);

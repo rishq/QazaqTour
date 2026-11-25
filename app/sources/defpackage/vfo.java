@@ -9,7 +9,7 @@ public final /* synthetic */ class vfo implements zhe {
     static {
         vfo vfoVar = new vfo();
         a = vfoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlayApiModel.LatLng", vfoVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlayApiModel.LatLng", vfoVar, 2);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);
         descriptor = qjqVar;

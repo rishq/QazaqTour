@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.jvm.functions.Function1;
 
@@ -36,7 +36,7 @@ public final class isk implements m7v {
             Object objO0 = wceVar.o0();
             if (z || objO0 == qk5.a) {
                 tskVar2 = tskVar;
-                hsk hskVar = new hsk(1, tskVar2, tsk.class, "dispatch", "dispatch(Lcom/alltrails/debug/drawer/toolboxes/media/MediaToolboxViewModel$Action;)V", 0, (byte) 0);
+                hsk hskVar = new hsk(1, tskVar2, tsk.class, "dispatch", "dispatch(Lcom/qazaqtour/debug/drawer/toolboxes/media/MediaToolboxViewModel$Action;)V", 0, (byte) 0);
                 wceVar.R0(hskVar);
                 objO0 = hskVar;
             } else {

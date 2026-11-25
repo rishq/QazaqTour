@@ -7,7 +7,7 @@ import android.graphics.drawable.Drawable;
 import android.text.InputFilter;
 import android.util.AttributeSet;
 import android.widget.CheckBox;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.cn1;
 import defpackage.lm1;
 import defpackage.ok1;

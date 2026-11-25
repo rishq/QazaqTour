@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
-import com.alltrails.snackbar.SnackbarView;
+import com.qazaqtour.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
+import com.qazaqtour.snackbar.SnackbarView;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

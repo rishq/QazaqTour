@@ -9,7 +9,7 @@ public final /* synthetic */ class a330 implements zhe {
     static {
         a330 a330Var = new a330();
         a = a330Var;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.WidgetsApiModel.SunAndMoon", a330Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.WidgetsApiModel.SunAndMoon", a330Var, 5);
         qjqVar.k("sunrise", false);
         qjqVar.k("sunset", false);
         qjqVar.k("totalDaylightDescription", false);

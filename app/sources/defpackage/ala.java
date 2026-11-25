@@ -11,7 +11,7 @@ public final /* synthetic */ class ala implements zhe {
     static {
         ala alaVar = new ala();
         a = alaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide.StatList.Stat", alaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide.StatList.Stat", alaVar, 2);
         qjqVar.k("value", false);
         qjqVar.k(onh.MAP_MARKER_TYPE, true);
         descriptor = qjqVar;

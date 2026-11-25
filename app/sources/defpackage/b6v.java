@@ -9,8 +9,8 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.h;
-import com.alltrails.alltrails.R;
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.model.filter.Filter;
 import io.ktor.http.ContentDisposition;
 import kotlin.jvm.internal.Intrinsics;
 

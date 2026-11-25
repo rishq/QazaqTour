@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.List;
 import java.util.WeakHashMap;
@@ -82,7 +82,7 @@ public final /* synthetic */ class htz implements y3e {
                     boolean zJ = wceVar2.j(uw00Var);
                     Object objO0 = wceVar2.o0();
                     if (zJ || objO0 == pk5Var) {
-                        objO0 = new nu00(1, uw00Var, uw00.class, "onMapPinClick", "onMapPinClick(Lcom/alltrails/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 4);
+                        objO0 = new nu00(1, uw00Var, uw00.class, "onMapPinClick", "onMapPinClick(Lcom/qazaqtour/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 4);
                         wceVar2.R0(objO0);
                     }
                     Function1 function2 = (Function1) ((dfh) objO0);
@@ -220,7 +220,7 @@ public final /* synthetic */ class htz implements y3e {
                         boolean zH2 = wceVar7.h(lf7Var);
                         Object objO5 = wceVar7.o0();
                         if (zH2 || objO5 == pk5Var) {
-                            objO5 = new f820(1, lf7Var, lf7.class, "onWaypointPageNavigationPillClick", "onWaypointPageNavigationPillClick(Lcom/alltrails/shared/ui/compose/components/paddle/PaddlePillDirection;)V", 0, (byte) 7);
+                            objO5 = new f820(1, lf7Var, lf7.class, "onWaypointPageNavigationPillClick", "onWaypointPageNavigationPillClick(Lcom/qazaqtour/shared/ui/compose/components/paddle/PaddlePillDirection;)V", 0, (byte) 7);
                             wceVar7.R0(objO5);
                         }
                         Function1 function5 = (Function1) ((dfh) objO5);

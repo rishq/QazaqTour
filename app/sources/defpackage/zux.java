@@ -9,7 +9,7 @@ public final /* synthetic */ class zux implements zhe {
     static {
         zux zuxVar = new zux();
         a = zuxVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.SurfaceTypesApiModel.SurfaceType", zuxVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.SurfaceTypesApiModel.SurfaceType", zuxVar, 3);
         qjqVar.k("identifier", false);
         qjqVar.k(onh.MAP_MARKER_TYPE, false);
         qjqVar.k("color", false);

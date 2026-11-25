@@ -8,8 +8,8 @@ import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliLinkPrimaryMedium;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliLinkPrimaryMedium;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 

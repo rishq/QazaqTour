@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.model.rpc.request.UpdateProfileRequest;
-import com.alltrails.model.rpc.response.BaseResponse;
-import com.alltrails.model.rpc.response.UserCollectionResponse;
+import com.qazaqtour.model.rpc.request.UpdateProfileRequest;
+import com.qazaqtour.model.rpc.response.BaseResponse;
+import com.qazaqtour.model.rpc.response.UserCollectionResponse;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.Collections;
 import java.util.Iterator;

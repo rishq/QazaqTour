@@ -9,8 +9,8 @@ import android.view.ViewParent;
 import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.user.stats.v2.UserStatsV2Fragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.user.stats.v2.UserStatsV2Fragment;
 import com.mapbox.bindgen.Value;
 import com.mapbox.geojson.Feature;
 import com.mapbox.geojson.Point;
@@ -2467,13 +2467,13 @@ public abstract class scj implements h4e {
             boolean z2 = iy5Var == iy5.Garmin && z;
             int i3 = na10.a[iy5Var.ordinal()];
             if (i3 == 1) {
-                ma10Var = z2 ? new ma10(R.string.garmin_settings_deprecated_title, R.string.garmin_settings_deprecated_description, R.string.garmin_settings_update_cta, R.drawable.garmin_alltrails) : new ma10(R.string.garmin_settings_disconnected_title, R.string.garmin_settings_disconnected_description, R.string.garmin_settings_connect_cta, R.drawable.garmin_alltrails);
+                ma10Var = z2 ? new ma10(R.string.garmin_settings_deprecated_title, R.string.garmin_settings_deprecated_description, R.string.garmin_settings_update_cta, R.drawable.garmin_qazaqtour) : new ma10(R.string.garmin_settings_disconnected_title, R.string.garmin_settings_disconnected_description, R.string.garmin_settings_connect_cta, R.drawable.garmin_qazaqtour);
             } else {
                 if (i3 != 2) {
                     k530.a();
                     return;
                 }
-                ma10Var = new ma10(R.string.coros_settings_disconnected_title, R.string.coros_settings_disconnected_description, R.string.coros_settings_connect_cta, R.drawable.coros_alltrails);
+                ma10Var = new ma10(R.string.coros_settings_disconnected_title, R.string.coros_settings_disconnected_description, R.string.coros_settings_connect_cta, R.drawable.coros_qazaqtour);
             }
             Function0 function2 = z ? function1 : function0;
             l7l l7lVar = l7l.b;

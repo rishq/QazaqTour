@@ -9,7 +9,7 @@ public final /* synthetic */ class mib implements zhe {
     static {
         mib mibVar = new mib();
         a = mibVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.ExploreNavigation.List", mibVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.ExploreNavigation.List", mibVar, 4);
         qjqVar.k("activityUid", false);
         qjqVar.k("featureUid", false);
         qjqVar.k("suitabilityUid", false);

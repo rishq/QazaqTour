@@ -3,7 +3,7 @@ package defpackage;
 import android.app.Notification;
 import android.content.Context;
 import androidx.core.graphics.drawable.IconCompat;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.lang.ref.WeakReference;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

@@ -9,7 +9,7 @@ public final /* synthetic */ class aew implements zhe {
     static {
         aew aewVar = new aew();
         a = aewVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.SingleCommunityFeedPostFragmentLaunchConfiguration.FromDeepLink", aewVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.SingleCommunityFeedPostFragmentLaunchConfiguration.FromDeepLink", aewVar, 1);
         qjqVar.k("deepLink", false);
         descriptor = qjqVar;
     }

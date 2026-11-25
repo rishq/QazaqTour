@@ -4,17 +4,17 @@ import android.content.Context;
 import android.view.View;
 import android.widget.FrameLayout;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
-import com.alltrails.alltrails.ui.homepage.b;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.alltrails.ui.map.RecordingTrailSubmitDialogFragment;
-import com.alltrails.alltrails.ui.record.liveshare.LiveShareSettingsFragment;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
+import com.qazaqtour.qazaqtour.ui.homepage.b;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.map.RecordingTrailSubmitDialogFragment;
+import com.qazaqtour.qazaqtour.ui.record.liveshare.LiveShareSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.TrailDetailsRecordingListFragment;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import com.braze.models.cards.BannerImageCard;
 import com.braze.models.cards.CaptionedImageCard;
 import com.braze.models.cards.ShortNewsCard;
@@ -187,7 +187,7 @@ public final /* synthetic */ class eu implements View.OnClickListener {
                             if (a8kVar == null || (list = (List) ((mgl) ftgVar.f).d()) == null) {
                                 return;
                             }
-                            com.alltrails.alltrails.ui.navigator.a aVar = ((dsm) ((ji3) u8kVar.g).c.c).h;
+                            com.qazaqtour.qazaqtour.ui.navigator.a aVar = ((dsm) ((ji3) u8kVar.g).c.c).h;
                             aVar.getClass();
                             aVar.L6(new ssm(list, a8kVar, aVar.p));
                             return;
@@ -224,7 +224,7 @@ public final /* synthetic */ class eu implements View.OnClickListener {
                         if (str == null) {
                             str = "";
                         }
-                        com.alltrails.alltrails.ui.navigator.a aVar2 = ((dsm) kvfVar.b).h;
+                        com.qazaqtour.qazaqtour.ui.navigator.a aVar2 = ((dsm) kvfVar.b).h;
                         aVar2.getClass();
                         aVar2.L6(new osm(pd00Var, str));
                         return;

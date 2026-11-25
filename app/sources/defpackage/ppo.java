@@ -11,7 +11,7 @@ public final /* synthetic */ class ppo implements zhe {
     static {
         ppo ppoVar = new ppo();
         a = ppoVar;
-        cmg cmgVar = new cmg("com.alltrails.overlays.data.model.OverlaysMetadataResponse", ppoVar);
+        cmg cmgVar = new cmg("com.qazaqtour.overlays.data.model.OverlaysMetadataResponse", ppoVar);
         cmgVar.k("items", false);
         descriptor = cmgVar;
     }

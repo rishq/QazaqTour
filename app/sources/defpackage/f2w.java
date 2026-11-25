@@ -21,7 +21,7 @@ import android.webkit.WebView;
 import androidx.constraintlayout.motion.widget.MotionLayout;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.ads.internal.client.zze;
 import com.google.android.gms.ads.internal.util.client.VersionInfoParcel;
 import com.google.android.gms.common.ConnectionResult;

@@ -1,11 +1,11 @@
 package defpackage;
 
 import android.text.TextUtils;
-import com.alltrails.alltrails.apiclient.EndpointUpdateMapMetadata;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.track.util.MapVerifier;
-import com.alltrails.model.rpc.response.MapPhotoCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.EndpointUpdateMapMetadata;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.track.util.MapVerifier;
+import com.qazaqtour.model.rpc.response.MapPhotoCollectionResponse;
 import com.mapbox.bindgen.Expected;
 import com.mapbox.common.TileRegionCallback;
 import com.mapbox.common.TileStore;
@@ -115,16 +115,16 @@ public final /* synthetic */ class n8k implements uin, ifw, TileRegionCallback {
                             }
                             yfl yflVarZ = x9j.z(ContentType.Image.TYPE, name, t6t.create(uskVarS, fileH));
                             hvpVar.e("Uploading map photo: local id " + a8kVar.getLocalId());
-                            IAllTrailsService iAllTrailsService = t8kVar.t;
+                            IQazaqTourService iQazaqTourService = t8kVar.t;
                             final boolean z3 = this.c;
                             if (z3) {
-                                qgnVarCreateMapPhoto = iAllTrailsService.createMapPhoto(jO, map2, yflVarZ, syx.a);
+                                qgnVarCreateMapPhoto = iQazaqTourService.createMapPhoto(jO, map2, yflVarZ, syx.a);
                                 map = map2;
                                 yflVar = yflVarZ;
                             } else {
                                 map = map2;
                                 yflVar = yflVarZ;
-                                qgnVarCreateMapPhoto = iAllTrailsService.createMapPhoto(jO, map, yflVar);
+                                qgnVarCreateMapPhoto = iQazaqTourService.createMapPhoto(jO, map, yflVar);
                             }
                             ehn ehnVarW = qgnVarCreateMapPhoto.E(tvu.b).w(tvu.c);
                             final boolean z4 = z;
@@ -286,8 +286,8 @@ public final /* synthetic */ class n8k implements uin, ifw, TileRegionCallback {
                     gn1.V(new lfk(sfkVar, b40Var, objArr == true ? 1 : 0, (byte) 3));
                 }
                 EndpointUpdateMapMetadata.MapUpdateRequest mapUpdateRequest = new EndpointUpdateMapMetadata.MapUpdateRequest(strP0, strP1, Long.valueOf(trailId), String.valueOf(rating), str, "deep", b40Var.getReviewComment(), b40Var.getObstacleUids(), b40Var.getRatingReasonUids(), b40Var.getTrailInfoUids(), b40Var.getDifficulty(), strA, l);
-                IAllTrailsService iAllTrailsService2 = sfkVar.u;
-                (this.c ? iAllTrailsService2.updateMapMetadata(b40Var.getRemoteId(), mapUpdateRequest, syx.a) : iAllTrailsService2.updateMapMetadata(b40Var.getRemoteId(), mapUpdateRequest)).E(tvu.b).w(tvu.c).b(new vnh(new moi(new ai((Object) sfkVar, (Object) hvpVar2, (Object) b40Var, (Object) ihnVar, (byte) 26), (byte) 19), new moi(new nw1(sfkVar, mapUpdateRequest, strA, ihnVar, hvpVar2, b40Var, (byte) 7), (byte) 20), cn1.e));
+                IQazaqTourService iQazaqTourService2 = sfkVar.u;
+                (this.c ? iQazaqTourService2.updateMapMetadata(b40Var.getRemoteId(), mapUpdateRequest, syx.a) : iQazaqTourService2.updateMapMetadata(b40Var.getRemoteId(), mapUpdateRequest)).E(tvu.b).w(tvu.c).b(new vnh(new moi(new ai((Object) sfkVar, (Object) hvpVar2, (Object) b40Var, (Object) ihnVar, (byte) 26), (byte) 19), new moi(new nw1(sfkVar, mapUpdateRequest, strA, ihnVar, hvpVar2, b40Var, (byte) 7), (byte) 20), cn1.e));
                 break;
         }
     }

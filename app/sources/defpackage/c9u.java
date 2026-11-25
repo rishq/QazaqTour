@@ -11,7 +11,7 @@ public final /* synthetic */ class c9u implements zhe {
     static {
         c9u c9uVar = new c9u();
         a = c9uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutingMapMatchRequestApiModel", c9uVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutingMapMatchRequestApiModel", c9uVar, 3);
         qjqVar.k("paths", false);
         qjqVar.k("routingMode", false);
         qjqVar.k("smartDraw", false);

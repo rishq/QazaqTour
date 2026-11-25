@@ -9,7 +9,7 @@ public final /* synthetic */ class brl implements zhe {
     static {
         brl brlVar = new brl();
         a = brlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Community", brlVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Community", brlVar, 2);
         qjqVar.k("selectedTab", false);
         qjqVar.k("fragment", false);
         descriptor = qjqVar;

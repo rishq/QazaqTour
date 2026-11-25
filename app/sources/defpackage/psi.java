@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.view.View;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.deeplink.navtypes.ResultEntryPoint;
-import com.alltrails.shared.premium.upsell.ui.embedded.g;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.deeplink.navtypes.ResultEntryPoint;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.g;
 import java.util.List;
 import java.util.WeakHashMap;
 import kotlin.Unit;
@@ -267,7 +267,7 @@ public final /* synthetic */ class psi implements Function2 {
                     boolean zJ = wceVar5.j(ipoVar);
                     Object objO4 = wceVar5.o0();
                     if (zJ || objO4 == pk5Var) {
-                        hsk hskVar = new hsk(1, ipoVar, ipo.class, "onOverlayEvent", "onOverlayEvent(Lcom/alltrails/overlays/ui/OverlayUiEvent;)V", 0, (byte) 26);
+                        hsk hskVar = new hsk(1, ipoVar, ipo.class, "onOverlayEvent", "onOverlayEvent(Lcom/qazaqtour/overlays/ui/OverlayUiEvent;)V", 0, (byte) 26);
                         wceVar5.R0(hskVar);
                         objO4 = hskVar;
                     }

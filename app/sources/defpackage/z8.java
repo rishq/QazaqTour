@@ -6,13 +6,13 @@ import android.location.Location;
 import android.os.Build;
 import androidx.fragment.app.y;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.FullscreenActivity;
-import com.alltrails.alltrails.ui.FullscreenActivity$Destination$CustomRouteFlyovers;
-import com.alltrails.alltrails.ui.trail.flyovers.ui.FlyoverArgs;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
+import com.qazaqtour.qazaqtour.ui.FullscreenActivity;
+import com.qazaqtour.qazaqtour.ui.FullscreenActivity$Destination$CustomRouteFlyovers;
+import com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.FlyoverArgs;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
 import java.io.Serializable;
 import java.net.URI;
 import java.util.ArrayList;
@@ -97,7 +97,7 @@ public final class z8 implements add {
             p0p p0pVarB0 = (p0p) obj;
             la5 la5Var = (la5) this.d;
             if (la5Var.n != null) {
-                p0pVarB0 = bti.b0(p0pVarB0, new y61(2, la5Var, la5.class, "applyFocusIfPending", "applyFocusIfPending(Lcom/alltrails/alltrails/community/reactions/model/comments/Comment;)Lcom/alltrails/alltrails/community/reactions/model/comments/Comment;", 4, (byte) 1));
+                p0pVarB0 = bti.b0(p0pVarB0, new y61(2, la5Var, la5.class, "applyFocusIfPending", "applyFocusIfPending(Lcom/qazaqtour/qazaqtour/community/reactions/model/comments/Comment;)Lcom/qazaqtour/qazaqtour/community/reactions/model/comments/Comment;", 4, (byte) 1));
             }
             ka5Var.i = 1;
             if (addVar.emit(p0pVarB0, ka5Var) == vo6Var) {

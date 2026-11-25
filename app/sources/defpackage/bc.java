@@ -5,7 +5,7 @@ import android.animation.AnimatorListenerAdapter;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.appcompat.widget.ActionBarOverlayLayout;
-import com.alltrails.seemoreview.ExpandableTextView;
+import com.qazaqtour.seemoreview.ExpandableTextView;
 import com.google.android.material.behavior.HideBottomViewOnScrollBehavior;
 import com.google.android.material.transformation.ExpandableTransformationBehavior;
 

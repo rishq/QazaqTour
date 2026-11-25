@@ -1,15 +1,15 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.alltrails.ui.gdpremailsignup.GdprEmailSignupFragment;
-import com.alltrails.alltrails.ui.guides.GuidesLandingPageActivity;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.alltrails.ui.settings.contacts.sync.ContactSettingsFragment;
-import com.alltrails.alltrails.ui.user.reviews.FirstPartyReviewsFragment;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.gdpremailsignup.GdprEmailSignupFragment;
+import com.qazaqtour.qazaqtour.ui.guides.GuidesLandingPageActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.settings.contacts.sync.ContactSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.FirstPartyReviewsFragment;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -691,7 +691,7 @@ public final class s36 extends lwx implements Function2 {
                     vie vieVar3 = rieVar.d;
                     List listJ3 = iz4.j(Double.valueOf(vieVar3.c), Double.valueOf(vieVar3.b));
                     vie vieVar4 = rieVar.c;
-                    n12 n12Var = new n12((String) this.k, (ArrayList) obj4, new m22(0L, a.c(iz4.j(listJ, listJ2, listJ3, iz4.j(Double.valueOf(vieVar4.c), Double.valueOf(vieVar4.b)), iz4.j(Double.valueOf(d2), Double.valueOf(d)))), njk.Zoom0to16, y50.AllTrails), 0);
+                    n12 n12Var = new n12((String) this.k, (ArrayList) obj4, new m22(0L, a.c(iz4.j(listJ, listJ2, listJ3, iz4.j(Double.valueOf(vieVar4.c), Double.valueOf(vieVar4.b)), iz4.j(Double.valueOf(d2), Double.valueOf(d)))), njk.Zoom0to16, y50.QazaqTour), 0);
                     this.i = true;
                     Object objK0 = ln1.K0((io6) euwVar.f, new b1w(euwVar, n12Var, null), this);
                     if (objK0 != obj5) {

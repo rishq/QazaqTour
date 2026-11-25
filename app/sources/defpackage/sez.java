@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
 import com.mapbox.geojson.Point;
 import kotlin.NoWhenBranchMatchedException;
 import kotlin.Unit;

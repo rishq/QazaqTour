@@ -14,7 +14,7 @@ import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.common.logger.LogPriority;
 import io.ktor.util.date.GMTDateParser;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -4061,7 +4061,7 @@ public abstract class syi {
                 }
                 objO0 = wceVar.o0();
                 if (z5 || objO0 == pk5Var) {
-                    ylx ylxVar3 = new ylx(1, hozVar, hoz.class, "onGranularitySelected", "onGranularitySelected(Lcom/alltrails/trails/ui/visitations/TrailVisitationsViewState$Granularity;)V", 0, (byte) 24);
+                    ylx ylxVar3 = new ylx(1, hozVar, hoz.class, "onGranularitySelected", "onGranularitySelected(Lcom/qazaqtour/trails/ui/visitations/TrailVisitationsViewState$Granularity;)V", 0, (byte) 24);
                     wceVar.R0(ylxVar3);
                     objO0 = ylxVar3;
                 }
@@ -4219,11 +4219,11 @@ public abstract class syi {
             }
             objO0 = wceVar.o0();
             if (z5) {
-                ylx ylxVar4 = new ylx(1, hozVar, hoz.class, "onGranularitySelected", "onGranularitySelected(Lcom/alltrails/trails/ui/visitations/TrailVisitationsViewState$Granularity;)V", 0, (byte) 24);
+                ylx ylxVar4 = new ylx(1, hozVar, hoz.class, "onGranularitySelected", "onGranularitySelected(Lcom/qazaqtour/trails/ui/visitations/TrailVisitationsViewState$Granularity;)V", 0, (byte) 24);
                 wceVar.R0(ylxVar4);
                 objO0 = ylxVar4;
             } else {
-                ylx ylxVar5 = new ylx(1, hozVar, hoz.class, "onGranularitySelected", "onGranularitySelected(Lcom/alltrails/trails/ui/visitations/TrailVisitationsViewState$Granularity;)V", 0, (byte) 24);
+                ylx ylxVar5 = new ylx(1, hozVar, hoz.class, "onGranularitySelected", "onGranularitySelected(Lcom/qazaqtour/trails/ui/visitations/TrailVisitationsViewState$Granularity;)V", 0, (byte) 24);
                 wceVar.R0(ylxVar5);
                 objO0 = ylxVar5;
             }

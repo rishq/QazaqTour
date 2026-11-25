@@ -13,15 +13,15 @@ import androidx.compose.runtime.snapshots.SnapshotStateList;
 import androidx.core.content.FileProvider;
 import androidx.fragment.app.q;
 import co.datadome.sdk.DataDomeWebView;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.ConfigInformationServiceRequestInterceptor;
-import com.alltrails.alltrails.apiclient.DeviceInformationServiceRequestInterceptor;
-import com.alltrails.alltrails.apiclient.EndpointUpdateMapMetadata;
-import com.alltrails.alltrails.apiclient.HttpClientName;
-import com.alltrails.alltrails.apiclient.NetworkUsageEventListener;
-import com.alltrails.alltrails.apiclient.SwitchApiEnvironmentInterceptor;
-import com.alltrails.alltrails.ui.sharing.BaseShareFragment;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.ConfigInformationServiceRequestInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.DeviceInformationServiceRequestInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.EndpointUpdateMapMetadata;
+import com.qazaqtour.qazaqtour.apiclient.HttpClientName;
+import com.qazaqtour.qazaqtour.apiclient.NetworkUsageEventListener;
+import com.qazaqtour.qazaqtour.apiclient.SwitchApiEnvironmentInterceptor;
+import com.qazaqtour.qazaqtour.ui.sharing.BaseShareFragment;
+import com.qazaqtour.model.MapIdentifier;
 import com.google.android.filament.View;
 import com.mapbox.geojson.Point;
 import java.io.File;
@@ -228,7 +228,7 @@ public final /* synthetic */ class nw1 implements Function1 {
                 baseShareFragment.l0();
                 if (file != null) {
                     try {
-                        elsVar.b = FileProvider.c(context, "com.alltrails.alltrails.provider", file);
+                        elsVar.b = FileProvider.c(context, "com.qazaqtour.qazaqtour.provider", file);
                     } catch (Exception e) {
                         y.b("BaseShareFragment", "Unable to build content uri for file", e);
                     }

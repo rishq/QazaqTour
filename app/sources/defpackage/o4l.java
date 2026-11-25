@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import java.util.List;
 import kotlin.collections.a;
 import kotlin.coroutines.Continuation;
@@ -131,7 +131,7 @@ public final class o4l extends io3 {
         vei veiVarB = a.b();
         gjk gjkVar = gjk.t;
         n4l n4lVar = new n4l(this, xk10Var, continuation, b);
-        hsk hskVar = new hsk(1, this.d, d1e.class, "invoke", "invoke(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 1);
+        hsk hskVar = new hsk(1, this.d, d1e.class, "invoke", "invoke(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 1);
         m4lVar2.h = y20Var2;
         m4lVar2.i = nnxVar;
         m4lVar2.j = null;

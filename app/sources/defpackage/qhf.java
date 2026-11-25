@@ -36,11 +36,11 @@ public final class qhf {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object a(com.alltrails.model.MapIdentifier r24, defpackage.yk6 r25) {
+    public final java.lang.Object a(com.qazaqtour.model.MapIdentifier r24, defpackage.yk6 r25) {
         /*
             Method dump skipped, instruction units count: 266
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.qhf.a(com.alltrails.model.MapIdentifier, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.qhf.a(com.qazaqtour.model.MapIdentifier, yk6):java.lang.Object");
     }
 }

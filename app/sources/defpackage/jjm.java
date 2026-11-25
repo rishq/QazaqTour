@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.LogbookEntryPoint;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

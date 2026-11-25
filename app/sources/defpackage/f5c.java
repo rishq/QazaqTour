@@ -5,7 +5,7 @@ import android.animation.AnimatorSet;
 import android.animation.PropertyValuesHolder;
 import android.text.TextUtils;
 import android.view.ViewGroup;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
 import java.util.WeakHashMap;
 

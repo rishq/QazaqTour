@@ -9,7 +9,7 @@ public final /* synthetic */ class s20 implements zhe {
     static {
         s20 s20Var = new s20();
         a = s20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.AllTrailsSubscription.StandardOffer", s20Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.QazaqTourSubscription.StandardOffer", s20Var, 2);
         qjqVar.k("productId", false);
         qjqVar.k("basePlan", false);
         descriptor = qjqVar;

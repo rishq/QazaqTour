@@ -361,12 +361,12 @@
     ],
     "sources": {
         "composite": {
-            "url": "mapbox://mapbox.mapbox-streets-v8,mapbox.mapbox-terrain-v2,alltrails.at_boundaries_production,alltrails.at_points_of_interest_production,alltrails.at_ways_production",
+            "url": "mapbox://mapbox.mapbox-streets-v8,mapbox.mapbox-terrain-v2,qazaqtour.at_boundaries_production,qazaqtour.at_points_of_interest_production,qazaqtour.at_ways_production",
             "type": "vector"
         }
     },
-    "sprite": "mapbox://sprites/alltrails/cmkmvm2rh009001qm99paatvy",
-    "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf",
+    "sprite": "mapbox://sprites/qazaqtour/cmkmvm2rh009001qm99paatvy",
+    "glyphs": "mapbox://fonts/qazaqtour/{fontstack}/{range}.pbf",
     "projection": {
         "name": "globe"
     },
@@ -3614,7 +3614,7 @@
                 "symbol-avoid-edges": true,
                 "symbol-spacing": 900,
                 "text-font": [
-                    "AllTrails Aeonik Medium",
+                    "QazaqTour Aeonik Medium",
                     "Arial Unicode MS Regular"
                 ],
                 "symbol-placement": "line",
@@ -8107,7 +8107,7 @@
     "created": "2026-10-14T17:13:14.277Z",
     "modified": "2026-10-14T17:13:34.201Z",
     "id": "cmkmvm2rh009001qm99paatvy",
-    "owner": "alltrails",
+    "owner": "qazaqtour",
     "visibility": "private",
     "protected": false,
     "draft": false

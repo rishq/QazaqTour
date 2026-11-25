@@ -9,6 +9,6 @@ public final class uc30 {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.feature.yearinreview.ui.model.YearInReviewNavKey", uosVar.b(ad30.class), new ceh[]{uosVar.b(xc30.class), uosVar.b(yc30.class), uosVar.b(zc30.class)}, new egh[]{vc30.a, new mgn("com.alltrails.feature.yearinreview.ui.model.YearInReviewNavKey.StoryCarousel", yc30.INSTANCE, new Annotation[0]), new mgn("com.alltrails.feature.yearinreview.ui.model.YearInReviewNavKey.StoryGrid", zc30.INSTANCE, new Annotation[0])}, new Annotation[0]);
+        return new v1v("com.qazaqtour.feature.yearinreview.ui.model.YearInReviewNavKey", uosVar.b(ad30.class), new ceh[]{uosVar.b(xc30.class), uosVar.b(yc30.class), uosVar.b(zc30.class)}, new egh[]{vc30.a, new mgn("com.qazaqtour.feature.yearinreview.ui.model.YearInReviewNavKey.StoryCarousel", yc30.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.feature.yearinreview.ui.model.YearInReviewNavKey.StoryGrid", zc30.INSTANCE, new Annotation[0])}, new Annotation[0]);
     }
 }

@@ -11,7 +11,7 @@ public final /* synthetic */ class uia implements zhe {
     static {
         uia uiaVar = new uia();
         a = uiaVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.service.EndpointRecommendedSuggestions.MetaApiModel", uiaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.service.EndpointRecommendedSuggestions.MetaApiModel", uiaVar, 2);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("kind", true);
         descriptor = qjqVar;

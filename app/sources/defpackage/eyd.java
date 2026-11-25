@@ -8,10 +8,10 @@ import android.widget.TextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.RecyclerView;
 import ch.qos.logback.core.util.FileSize;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliButtonDestructiveMedium;
-import com.alltrails.denali.view.DenaliButtonPrimaryMedium;
-import com.alltrails.privacylineitem.PrivacyLineItem;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliButtonDestructiveMedium;
+import com.qazaqtour.denali.view.DenaliButtonPrimaryMedium;
+import com.qazaqtour.privacylineitem.PrivacyLineItem;
 import com.google.android.material.textfield.TextInputEditText;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

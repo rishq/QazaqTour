@@ -59,7 +59,7 @@ public final class j2d extends lwx implements Function2 {
         L1d:
             defpackage.hzg.W(r10)
             f3h r10 = r3.q
-            com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Behavioral r1 = com.alltrails.infra.plus.upsell.domain.UpsellTrigger.Behavioral.PostNavCachedOfflineMap
+            com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Behavioral r1 = com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger.Behavioral.PostNavCachedOfflineMap
             r9.h = r5
             i3h r10 = (defpackage.i3h) r10
             java.lang.Object r10 = r10.a(r1, r9)

@@ -9,7 +9,7 @@ public final /* synthetic */ class aea implements zhe {
     static {
         aea aeaVar = new aea();
         a = aeaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.garmin.retrofit.EndpointGarminCourses.Request", aeaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.garmin.retrofit.EndpointGarminCourses.Request", aeaVar, 1);
         qjqVar.k("at_map_id", false);
         descriptor = qjqVar;
     }

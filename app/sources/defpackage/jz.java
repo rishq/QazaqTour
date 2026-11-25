@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.ComposeView;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
 import com.mapbox.maps.MapView;
 import com.mapbox.maps.Style;
 import io.netty.handler.codec.http.HttpConstants;
@@ -2041,7 +2041,7 @@ public final class jz extends lwx implements y3e {
                         long j = phpVar.a;
                         List coordinates = aVar.getCoordinates();
                         h010 h010Var = i010.Companion;
-                        m22 m22Var = new m22(j, coordinates, njk.Zoom0to16, y50.AllTrails);
+                        m22 m22Var = new m22(j, coordinates, njk.Zoom0to16, y50.QazaqTour);
                         hvp hvpVar = new hvp("StartParkMapboxTilesDownloadUseCase", "map tile download");
                         b4x b4xVar = n4xVar.c;
                         e2kVar = new e2k(p45.G(ued.c(new cgu(new dpu((Object) b4xVar, (Object) m22Var, (Continuation) (z12 ? 1 : 0), b6)), new w3x(null, b4xVar, m22Var)), b4xVar.g), n4xVar, phpVar, hvpVar, (byte) 2);

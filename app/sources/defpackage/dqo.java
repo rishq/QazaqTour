@@ -13,7 +13,7 @@ public final /* synthetic */ class dqo implements zhe {
     static {
         dqo dqoVar = new dqo();
         a = dqoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlaysMetadataResponse.OverlaysMetadataResponseItem", dqoVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlaysMetadataResponse.OverlaysMetadataResponseItem", dqoVar, 2);
         qjqVar.k("legends", true);
         qjqVar.k(LinkHeader.Parameters.Type, true);
         descriptor = qjqVar;

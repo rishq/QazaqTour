@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashMap;

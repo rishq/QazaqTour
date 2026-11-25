@@ -11,7 +11,7 @@ public final /* synthetic */ class fkx implements zhe {
     static {
         fkx fkxVar = new fkx();
         a = fkxVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.SubscriptionInfo.PricingInfo", fkxVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.SubscriptionInfo.PricingInfo", fkxVar, 6);
         qjqVar.k("renewalPrice", false);
         qjqVar.k(AppsFlyerProperties.CURRENCY_CODE, false);
         qjqVar.k("unitPrice", false);

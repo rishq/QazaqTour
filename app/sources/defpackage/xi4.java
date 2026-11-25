@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.graphics.Bitmap;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
 import com.mapbox.common.MapboxServices;
 import io.ktor.http.HttpMethod;
 import io.ktor.http.cio.internals.CharsKt;

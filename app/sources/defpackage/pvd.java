@@ -8,8 +8,8 @@ import android.widget.TextView;
 import androidx.constraintlayout.widget.Barrier;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.databinding.DataBinderMapperImpl;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliButtonPrimaryMedium;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliButtonPrimaryMedium;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 

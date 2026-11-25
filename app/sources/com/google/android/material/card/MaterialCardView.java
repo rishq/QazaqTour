@@ -37,7 +37,7 @@ import defpackage.v0;
 public class MaterialCardView extends CardView implements Checkable, uxv {
     public static final int[] l = {R.attr.state_checkable};
     public static final int[] m = {R.attr.state_checked};
-    public static final int[] n = {com.alltrails.alltrails.R.attr.state_dragged};
+    public static final int[] n = {com.qazaqtour.qazaqtour.R.attr.state_dragged};
     public final klk h;
     public final boolean i;
     public boolean j;
@@ -54,11 +54,11 @@ public class MaterialCardView extends CardView implements Checkable, uxv {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
     public MaterialCardView(Context context, AttributeSet attributeSet) {
-        super(j740.f0(context, attributeSet, com.alltrails.alltrails.R.attr.materialCardViewStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_CardView), attributeSet, com.alltrails.alltrails.R.attr.materialCardViewStyle);
+        super(j740.f0(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.materialCardViewStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_CardView), attributeSet, com.qazaqtour.qazaqtour.R.attr.materialCardViewStyle);
         this.j = false;
         this.k = false;
         this.i = true;
-        TypedArray typedArrayO = isg.O(getContext(), attributeSet, uvr.w, com.alltrails.alltrails.R.attr.materialCardViewStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_CardView, new int[0]);
+        TypedArray typedArrayO = isg.O(getContext(), attributeSet, uvr.w, com.qazaqtour.qazaqtour.R.attr.materialCardViewStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_CardView, new int[0]);
         klk klkVar = new klk(this, attributeSet);
         this.h = klkVar;
         ColorStateList cardBackgroundColor = super.getCardBackgroundColor();
@@ -84,7 +84,7 @@ public class MaterialCardView extends CardView implements Checkable, uxv {
         ColorStateList colorStateListA2 = j740.A(materialCardView.getContext(), typedArrayO, 7);
         klkVar.k = colorStateListA2;
         if (colorStateListA2 == null) {
-            klkVar.k = ColorStateList.valueOf(bb20.y0(materialCardView, com.alltrails.alltrails.R.attr.colorControlHighlight));
+            klkVar.k = ColorStateList.valueOf(bb20.y0(materialCardView, com.qazaqtour.qazaqtour.R.attr.colorControlHighlight));
         }
         ColorStateList colorStateListA3 = j740.A(materialCardView.getContext(), typedArrayO, 1);
         colorStateListA3 = colorStateListA3 == null ? ColorStateList.valueOf(0) : colorStateListA3;

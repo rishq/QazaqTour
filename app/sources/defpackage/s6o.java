@@ -3,9 +3,9 @@ package defpackage;
 import android.content.Context;
 import android.content.Intent;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListActivity;
-import com.alltrails.cmty.collab.lists.ui.ListLeaveArguments;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListActivity;
+import com.qazaqtour.cmty.collab.lists.ui.ListLeaveArguments;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */

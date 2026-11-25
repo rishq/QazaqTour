@@ -2,7 +2,7 @@ package defpackage;
 
 import androidx.compose.foundation.b;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import io.netty.handler.codec.http.HttpConstants;
@@ -135,7 +135,7 @@ public abstract class bgm {
                 tfgVar = tfgVar2;
                 pk5Var = pk5Var3;
                 function3 = function2;
-                hskVar = new hsk(1, t6mVar, t6m.class, "handleRecordingSettingClick", "handleRecordingSettingClick(Lcom/alltrails/navigator/ui/bottomsheet/state/RecordingSetting;)V", 0, (byte) 20);
+                hskVar = new hsk(1, t6mVar, t6m.class, "handleRecordingSettingClick", "handleRecordingSettingClick(Lcom/qazaqtour/navigator/ui/bottomsheet/state/RecordingSetting;)V", 0, (byte) 20);
                 wceVar2.R0(hskVar);
             } else {
                 hskVar = objO4;

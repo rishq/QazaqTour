@@ -11,7 +11,7 @@ public final /* synthetic */ class gw20 implements zhe {
     static {
         gw20 gw20Var = new gw20();
         a = gw20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaImpl", gw20Var, 12);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaImpl", gw20Var, 12);
         qjqVar.k("trackRecorderStatus", false);
         qjqVar.k(b40.PRESENTATION_TYPE_MAP, true);
         qjqVar.k("trail", true);

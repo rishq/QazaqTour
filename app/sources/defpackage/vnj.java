@@ -4,7 +4,7 @@ import android.view.ViewGroup;
 import android.widget.ImageView;
 import androidx.recyclerview.widget.c;
 import androidx.recyclerview.widget.h;
-import com.alltrails.magicimagepager.MagicImagePager;
+import com.qazaqtour.magicimagepager.MagicImagePager;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 

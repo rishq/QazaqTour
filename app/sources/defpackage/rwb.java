@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.model.filter.Filter;
 import com.google.gson.Gson;
 import java.util.ArrayList;
 import java.util.Iterator;

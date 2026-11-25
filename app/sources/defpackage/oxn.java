@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

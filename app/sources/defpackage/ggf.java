@@ -9,7 +9,7 @@ public final /* synthetic */ class ggf implements zhe {
     static {
         ggf ggfVar = new ggf();
         a = ggfVar;
-        qjq qjqVar = new qjq("com.alltrails.guides.data.landing.GuidesLocationParkApiModel.ParkGuideApiModel", ggfVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.guides.data.landing.GuidesLocationParkApiModel.ParkGuideApiModel", ggfVar, 6);
         qjqVar.k("ID", false);
         qjqVar.k("name", false);
         qjqVar.k("name_with_formatting", false);

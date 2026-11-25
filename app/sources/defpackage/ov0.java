@@ -20,7 +20,7 @@ jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v29 ov0
 public final class ov0 {
     Unknown("unknown"),
     PoiPage("POI page"),
-    AskAlltrails("ask alltrails"),
+    AskQazaqTour("ask qazaqtour"),
     CommunityFeed("community feed"),
     CommunityMyPosts("community my posts"),
     ExploreListView("explore list view"),

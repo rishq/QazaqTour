@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.recyclerview.widget.RecyclerView;
-import com.alltrails.magicimagepager.MagicImagePager;
+import com.qazaqtour.magicimagepager.MagicImagePager;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;
 

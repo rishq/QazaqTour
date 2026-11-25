@@ -16,7 +16,7 @@
             android:layout_height="match_parent"
             android:nestedScrollingEnabled="true"/>
     </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
-    <com.alltrails.snackbar.SnackbarView
+    <com.qazaqtour.snackbar.SnackbarView
         android:gravity="center"
         android:id="@+id/errorSnackbar"
         android:tag="binding_2"

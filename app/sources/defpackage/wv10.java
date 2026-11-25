@@ -3,9 +3,9 @@ package defpackage;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.a;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.alltrails.ui.user.profile.photo.FullProfilePhotoFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.photo.FullProfilePhotoFragment;
 import kotlin.Pair;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

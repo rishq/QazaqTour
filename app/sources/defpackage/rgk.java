@@ -49,7 +49,7 @@ public final class rgk {
         this.h = new LinkedHashMap();
         int i = 0;
         Class<rgk> cls = rgk.class;
-        this.i = new rb20(scnVar, new m79(1, this, cls, "getStateForKey", "getStateForKey(Lcom/alltrails/alltrails/worker/map/MapboxDownloadRegionKey;)Lcom/alltrails/alltrails/worker/map/DownloadState;", i, (byte) 2), new m9h(2, this, cls, "trackStateChangeAndEmit", "trackStateChangeAndEmit(Lcom/alltrails/alltrails/worker/map/MapboxDownloadRegionKey;Lcom/alltrails/alltrails/worker/map/DownloadState;)V", i, (byte) 1), ofyVar, atyVar, z);
+        this.i = new rb20(scnVar, new m79(1, this, cls, "getStateForKey", "getStateForKey(Lcom/qazaqtour/qazaqtour/worker/map/MapboxDownloadRegionKey;)Lcom/qazaqtour/qazaqtour/worker/map/DownloadState;", i, (byte) 2), new m9h(2, this, cls, "trackStateChangeAndEmit", "trackStateChangeAndEmit(Lcom/qazaqtour/qazaqtour/worker/map/MapboxDownloadRegionKey;Lcom/qazaqtour/qazaqtour/worker/map/DownloadState;)V", i, (byte) 1), ofyVar, atyVar, z);
     }
 
     public final void a(s0k s0kVar, njk njkVar, CoordinateContainer coordinateContainer, String str, float f) {

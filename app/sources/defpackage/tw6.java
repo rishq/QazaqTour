@@ -9,7 +9,7 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Parcelable;
 import android.provider.MediaStore;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.canhub.cropper.CropImageActivity;
 import java.util.ArrayList;
 import java.util.Iterator;

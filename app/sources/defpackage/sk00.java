@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.content.res.Resources;
 import android.net.Uri;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import kotlin.Unit;

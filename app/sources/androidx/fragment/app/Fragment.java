@@ -33,7 +33,7 @@ import androidx.fragment.app.strictmode.GetTargetFragmentUsageViolation;
 import androidx.fragment.app.strictmode.SetRetainInstanceUsageViolation;
 import androidx.fragment.app.strictmode.SetTargetFragmentUsageViolation;
 import androidx.fragment.app.strictmode.SetUserVisibleHintViolation;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.bq8;
 import defpackage.cjd;
 import defpackage.d2j;

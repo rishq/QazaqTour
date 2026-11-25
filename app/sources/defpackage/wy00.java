@@ -14,7 +14,7 @@ public final /* synthetic */ class wy00 implements zhe {
     static {
         wy00 wy00Var = new wy00();
         a = wy00Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.trip.assistant.data.model.TripPlannerTaskResponse.Completed.Success.Trail", wy00Var, 17);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.trip.assistant.data.model.TripPlannerTaskResponse.Completed.Success.Trail", wy00Var, 17);
         qjqVar.k("trail_id", true);
         qjqVar.k("name", true);
         qjqVar.k(RtspHeaders.Values.URL, true);

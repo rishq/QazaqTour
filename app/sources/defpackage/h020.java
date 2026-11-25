@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import kotlin.jvm.internal.Intrinsics;

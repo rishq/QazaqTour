@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.db.database.content.DatabaseContent;
+import com.qazaqtour.infra.db.database.content.DatabaseContent;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

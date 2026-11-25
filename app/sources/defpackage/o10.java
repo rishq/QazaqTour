@@ -9,7 +9,7 @@ public final /* synthetic */ class o10 implements zhe {
     static {
         o10 o10Var = new o10();
         a = o10Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.AllTrailsSubscription.BillingPeriod.Days", o10Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.QazaqTourSubscription.BillingPeriod.Days", o10Var, 1);
         qjqVar.k("value", false);
         descriptor = qjqVar;
     }

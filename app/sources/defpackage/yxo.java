@@ -32,7 +32,7 @@ public final /* synthetic */ class yxo implements d7o, i4e {
 
     @Override // defpackage.i4e
     public final b4e getFunctionDelegate() {
-        return new v4e(2, this.b, l85.class, "onSocialActionClicked", "onSocialActionClicked(Lcom/alltrails/connections/domain/model/UserConnection$Connection;Lcom/alltrails/alltrails/community/feedmodels/user/UserInfoSuffixUiModel$SocialAction;)V", 0);
+        return new v4e(2, this.b, l85.class, "onSocialActionClicked", "onSocialActionClicked(Lcom/qazaqtour/connections/domain/model/UserConnection$Connection;Lcom/qazaqtour/qazaqtour/community/feedmodels/user/UserInfoSuffixUiModel$SocialAction;)V", 0);
     }
 
     public final int hashCode() {

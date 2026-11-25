@@ -11,7 +11,7 @@ public final /* synthetic */ class tkp implements zhe {
     static {
         tkp tkpVar = new tkp();
         a = tkpVar;
-        qjq qjqVar = new qjq("com.alltrails.parks.passport.data.model.ParkStampApiResponse", tkpVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.parks.passport.data.model.ParkStampApiResponse", tkpVar, 1);
         qjqVar.k("stamps", false);
         descriptor = qjqVar;
     }

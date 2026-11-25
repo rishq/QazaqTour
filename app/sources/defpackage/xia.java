@@ -11,7 +11,7 @@ public final /* synthetic */ class xia implements zhe {
     static {
         xia xiaVar = new xia();
         a = xiaVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.service.EndpointRecommendedSuggestions.RecommendedSuggestionsResponseApiModel", xiaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.service.EndpointRecommendedSuggestions.RecommendedSuggestionsResponseApiModel", xiaVar, 2);
         qjqVar.k("results", true);
         qjqVar.k("meta", true);
         descriptor = qjqVar;

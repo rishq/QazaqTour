@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
-import com.alltrails.trails.data.legacy.EvacuateLegacyTrailsToContentDatabaseWorker;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.trails.data.legacy.EvacuateLegacyTrailsToContentDatabaseWorker;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.List;
 import kotlin.Unit;

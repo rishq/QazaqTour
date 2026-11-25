@@ -6,8 +6,8 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import androidx.recyclerview.widget.c;
 import androidx.recyclerview.widget.h;
-import com.alltrails.alltrails.R;
-import com.alltrails.seemoreview.ExpandableTextView;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.seemoreview.ExpandableTextView;
 import java.util.HashMap;
 import java.util.List;
 

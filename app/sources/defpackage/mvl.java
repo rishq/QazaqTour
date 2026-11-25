@@ -9,7 +9,7 @@ import android.widget.FrameLayout;
 import android.widget.TextView;
 import androidx.recyclerview.widget.c;
 import androidx.recyclerview.widget.h;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.internal.NavigationMenuItemView;
 import java.util.ArrayList;
 import java.util.WeakHashMap;

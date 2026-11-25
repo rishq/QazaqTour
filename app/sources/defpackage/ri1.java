@@ -1,13 +1,13 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.R;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaAlltrails;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Invalid;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Other;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
-import com.alltrails.greylock.infra.environment.a;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaQazaqTour;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Invalid;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Other;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.a;
 import java.util.List;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.text.c;
@@ -20,7 +20,7 @@ public final class ri1 {
     public static final e6x f;
     public static final g1s g;
     public static final qi1 h;
-    public static final /* synthetic */ dgh[] b = {new khl(ri1.class, "currentEnvironment", "getCurrentEnvironment()Lcom/alltrails/greylock/infra/environment/NetworkEnvironment;", 0)};
+    public static final /* synthetic */ dgh[] b = {new khl(ri1.class, "currentEnvironment", "getCurrentEnvironment()Lcom/qazaqtour/greylock/infra/environment/NetworkEnvironment;", 0)};
     public static final ri1 a = new ri1();
     public static List c = y9a.b;
 
@@ -75,7 +75,7 @@ public final class ri1 {
         a.Companion.getClass();
         a networkEnvironment$Other = NetworkEnvironment$Production.INSTANCE;
         if (!Intrinsics.f(str, networkEnvironment$Other.getApiHost())) {
-            networkEnvironment$Other = NetworkEnvironment$AlphaAlltrails.INSTANCE;
+            networkEnvironment$Other = NetworkEnvironment$AlphaQazaqTour.INSTANCE;
             if (!Intrinsics.f(str, networkEnvironment$Other.getApiHost())) {
                 networkEnvironment$Other = NetworkEnvironment$AlphaMostpaths.INSTANCE;
                 if (!Intrinsics.f(str, networkEnvironment$Other.getApiHost())) {

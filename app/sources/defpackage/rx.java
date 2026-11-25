@@ -146,7 +146,7 @@ public class rx {
 
     public void f(zb2 zb2Var) {
         nx nxVar = this.a;
-        nxVar.k = nxVar.a.getText(com.alltrails.alltrails.R.string.mapbox_attributionTelemetryNeutral);
+        nxVar.k = nxVar.a.getText(com.qazaqtour.qazaqtour.R.string.mapbox_attributionTelemetryNeutral);
         nxVar.l = zb2Var;
     }
 

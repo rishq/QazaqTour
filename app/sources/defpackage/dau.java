@@ -9,7 +9,7 @@ public final /* synthetic */ class dau implements zhe {
     static {
         dau dauVar = new dau();
         a = dauVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingMetadataResponseApiModel.Metadata.AverageTimeToComplete", dauVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingMetadataResponseApiModel.Metadata.AverageTimeToComplete", dauVar, 2);
         qjqVar.k("value", false);
         qjqVar.k("unit", false);
         descriptor = qjqVar;

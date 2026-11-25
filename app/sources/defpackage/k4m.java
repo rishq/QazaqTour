@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
 import java.text.DecimalFormat;
 import java.util.ArrayList;
 import java.util.List;
@@ -233,7 +233,7 @@ public final /* synthetic */ class k4m implements Function2 {
                     boolean zJ8 = wceVar5.j(aumVar);
                     Object objO8 = wceVar5.o0();
                     if (zJ8 || objO8 == pk5Var) {
-                        ijm ijmVar = new ijm(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 4);
+                        ijm ijmVar = new ijm(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 4);
                         wceVar5.R0(ijmVar);
                         objO8 = ijmVar;
                     }

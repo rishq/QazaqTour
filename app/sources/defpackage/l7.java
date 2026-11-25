@@ -7,7 +7,7 @@ import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.accessibility.AccessibilityNodeProvider;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.Collections;
 import java.util.List;
 import java.util.WeakHashMap;

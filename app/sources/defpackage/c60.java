@@ -6,7 +6,7 @@ public final class c60 {
     public final String a;
 
     public static String a(String str) {
-        return d6e.B("AlltrailsMapLayerUid(value=", str, ")");
+        return d6e.B("QazaqTourMapLayerUid(value=", str, ")");
     }
 
     public final boolean equals(Object obj) {

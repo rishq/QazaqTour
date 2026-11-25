@@ -2,7 +2,7 @@ package defpackage;
 
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.Arrays;
 import java.util.Iterator;
 import java.util.List;
@@ -116,8 +116,8 @@ public final class qie extends io3 {
                 Object obj = this.c;
                 if (!z2) {
                     Class<c1e> cls = c1e.class;
-                    rud rudVar = new rud(1, (c1e) obj, cls, "getPricingText", "getPricingText(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 16);
-                    rud rudVar2 = new rud(1, (c1e) obj, cls, "getTitle", "getTitle(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 17);
+                    rud rudVar = new rud(1, (c1e) obj, cls, "getPricingText", "getPricingText(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 16);
+                    rud rudVar2 = new rud(1, (c1e) obj, cls, "getTitle", "getTitle(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 17);
                     y20Var4.getClass();
                     y20.Companion.getClass();
                     nnx nnxVarC = b20.c(y20Var4.a());
@@ -128,7 +128,7 @@ public final class qie extends io3 {
                     }
                     return null;
                 }
-                rud rudVar3 = new rud(1, (c1e) obj, c1e.class, "getTitle", "getTitle(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 15);
+                rud rudVar3 = new rud(1, (c1e) obj, c1e.class, "getTitle", "getTitle(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 15);
                 List list2 = list;
                 Iterator it2 = list2.iterator();
                 do {
@@ -221,7 +221,7 @@ public final class qie extends io3 {
                     veiVarB.add(lm10Var);
                 }
                 if (z2) {
-                    veiVarB.add(gsv.s(24, y20Var4.a(), list, new rud(1, (c1e) obj, c1e.class, "getPricingText", "getPricingText(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 18)));
+                    veiVarB.add(gsv.s(24, y20Var4.a(), list, new rud(1, (c1e) obj, c1e.class, "getPricingText", "getPricingText(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 18)));
                 }
                 if (list.size() == 1) {
                     y20.Companion.getClass();

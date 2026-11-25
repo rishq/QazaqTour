@@ -11,7 +11,7 @@ public final /* synthetic */ class tfo implements zhe {
     static {
         tfo tfoVar = new tfo();
         a = tfoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlayApiModel", tfoVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlayApiModel", tfoVar, 6);
         qjqVar.k("points", false);
         qjqVar.k("relatedReviews", false);
         qjqVar.k("source", true);

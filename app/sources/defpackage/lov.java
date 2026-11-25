@@ -11,7 +11,7 @@ public final /* synthetic */ class lov implements zhe {
     static {
         lov lovVar = new lov();
         a = lovVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.ServiceCustomRoutesApiModelShared.Costings", lovVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.ServiceCustomRoutesApiModelShared.Costings", lovVar, 7);
         qjqVar.k("leastGain", true);
         qjqVar.k("mostScenic", true);
         qjqVar.k("makeShorter", true);

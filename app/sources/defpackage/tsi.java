@@ -11,7 +11,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.media3.ui.PlayerView;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.geojson.Point;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;

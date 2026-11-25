@@ -11,7 +11,7 @@ import kotlin.Pair;
 /* JADX INFO: loaded from: classes3.dex */
 public final class tdi implements Map, efh {
     public static final tdi c = new tdi();
-    public final /* synthetic */ Map b = rjk.b(new Pair("urn:alltrails:collaborator:remove", vw4.Remove));
+    public final /* synthetic */ Map b = rjk.b(new Pair("urn:qazaqtour:collaborator:remove", vw4.Remove));
 
     @Override // java.util.Map
     public final void clear() {

@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.feature.auth.domain.RestoreAuthBackupFailure;
+import com.qazaqtour.feature.auth.domain.RestoreAuthBackupFailure;
 import kotlin.NoWhenBranchMatchedException;
 import kotlin.Unit;
 

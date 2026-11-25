@@ -9,7 +9,7 @@ public final /* synthetic */ class tie implements zhe {
     static {
         tie tieVar = new tie();
         a = tieVar;
-        qjq qjqVar = new qjq("com.alltrails.base.units.geodetic.GeoCoordinate", tieVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.base.units.geodetic.GeoCoordinate", tieVar, 3);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);
         qjqVar.k("altitudeHAE", true);

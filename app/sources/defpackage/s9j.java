@@ -7,11 +7,11 @@ import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.work.impl.WorkDatabase_Impl;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.model.rpc.Error;
-import com.alltrails.model.rpc.ErrorCollection;
-import com.alltrails.model.rpc.response.BaseResponse;
-import com.alltrails.multiuseravatar.MultiUserAvatar;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.model.rpc.Error;
+import com.qazaqtour.model.rpc.ErrorCollection;
+import com.qazaqtour.model.rpc.response.BaseResponse;
+import com.qazaqtour.multiuseravatar.MultiUserAvatar;
 import io.ktor.http.LinkHeader;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -1526,7 +1526,7 @@ public abstract class s9j {
             }
             Object objO1 = wceVar.o0();
             if (z || objO1 == pk5Var) {
-                objO1 = new sfs(1, drsVar, drs.class, "onAction", "onAction(Lcom/alltrails/feature/subscription/mgmt/ui/reimanagement/ReiConnectAccountAction;)V", 0, (byte) 6);
+                objO1 = new sfs(1, drsVar, drs.class, "onAction", "onAction(Lcom/qazaqtour/feature/subscription/mgmt/ui/reimanagement/ReiConnectAccountAction;)V", 0, (byte) 6);
                 wceVar.R0(objO1);
             }
             i(hrsVar, (Function1) ((dfh) objO1), wceVar, 0);

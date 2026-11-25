@@ -11,7 +11,7 @@ public final /* synthetic */ class cu1 implements zhe {
     static {
         cu1 cu1Var = new cu1();
         a = cu1Var;
-        qjq qjqVar = new qjq("com.alltrails.landmark.lens.data.model.ArFinderLandmarkResponseApiModel", cu1Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.landmark.lens.data.model.ArFinderLandmarkResponseApiModel", cu1Var, 3);
         qjqVar.k("pois", false);
         qjqVar.k("pagination", false);
         qjqVar.k("boundingBox", false);

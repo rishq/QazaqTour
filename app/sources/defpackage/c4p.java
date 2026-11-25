@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
 import java.time.YearMonth;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

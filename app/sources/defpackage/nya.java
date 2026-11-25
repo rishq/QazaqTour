@@ -9,7 +9,7 @@ public final /* synthetic */ class nya implements zhe {
     static {
         nya nyaVar = new nya();
         a = nyaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.hike.together.data.model.EventResponse", nyaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.hike.together.data.model.EventResponse", nyaVar, 1);
         qjqVar.k("event", true);
         descriptor = qjqVar;
     }

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import kotlin.coroutines.h;
 import kotlin.jvm.internal.Intrinsics;
 

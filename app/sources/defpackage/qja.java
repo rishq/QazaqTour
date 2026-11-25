@@ -9,7 +9,7 @@ public final /* synthetic */ class qja implements zhe {
     static {
         qja qjaVar = new qja();
         a = qjaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActive.Response.Reel", qjaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActive.Response.Reel", qjaVar, 2);
         qjqVar.k("reelId", false);
         qjqVar.k("entryCard", false);
         descriptor = qjqVar;

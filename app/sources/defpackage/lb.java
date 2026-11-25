@@ -7,8 +7,8 @@ import android.view.ViewGroup;
 import android.widget.LinearLayout;
 import androidx.compose.foundation.b;
 import androidx.viewpager2.widget.ViewPager2;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliTabLayout;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliTabLayout;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
@@ -772,7 +772,7 @@ public final /* synthetic */ class lb implements y3e {
             boolean zJ4 = wceVar.j(v820Var);
             Object objO5 = wceVar.o0();
             if (zJ4 || objO5 == pk5Var) {
-                nu00 nu00Var4 = new nu00(1, v820Var, v820.class, "selectStat", "selectStat(Lcom/alltrails/stats/ui/progress/model/ProgressStat;)V", 0, (byte) 28);
+                nu00 nu00Var4 = new nu00(1, v820Var, v820.class, "selectStat", "selectStat(Lcom/qazaqtour/stats/ui/progress/model/ProgressStat;)V", 0, (byte) 28);
                 wceVar.R0(nu00Var4);
                 objO5 = nu00Var4;
             }
@@ -1267,7 +1267,7 @@ public final /* synthetic */ class lb implements y3e {
                     boolean zJ2 = wceVar10.j(aumVar);
                     Object objO9 = wceVar10.o0();
                     if (zJ2 || objO9 == pk5Var) {
-                        objO9 = new ijm(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 12);
+                        objO9 = new ijm(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 12);
                         wceVar10.R0(objO9);
                     }
                     Function1 function19 = (Function1) ((dfh) objO9);

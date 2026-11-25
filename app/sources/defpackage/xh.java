@@ -13,7 +13,7 @@ import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.lang.annotation.Annotation;
 import java.lang.reflect.InvocationTargetException;
 import java.util.ArrayList;

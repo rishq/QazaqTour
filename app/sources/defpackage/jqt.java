@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.text.TextUtils;
-import com.alltrails.model.rpc.Meta;
-import com.alltrails.model.rpc.response.SyncStatusResponse;
+import com.qazaqtour.model.rpc.Meta;
+import com.qazaqtour.model.rpc.response.SyncStatusResponse;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.Iterator;

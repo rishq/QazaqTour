@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.os.Handler;
 import android.os.HandlerThread;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.firebase.crashlytics.FirebaseCrashlytics;
 import java.util.Arrays;
 import java.util.List;
@@ -72,11 +72,11 @@ public final class olg implements qlg {
                         zEquals = "DEV".equals(context.getString(R.string.env));
                         break;
                     } catch (Exception e) {
-                        y.b("AllTrails", "Error getting crashlytics disabled", e);
+                        y.b("QazaqTour", "Error getting crashlytics disabled", e);
                         zEquals = false;
                     }
                     if (zEquals) {
-                        y.e("AllTrails", "Disabling crashlytics");
+                        y.e("QazaqTour", "Disabling crashlytics");
                         FirebaseCrashlytics.getInstance().setCrashlyticsCollectionEnabled(false);
                     } else {
                         FirebaseCrashlytics.getInstance().setCrashlyticsCollectionEnabled(true);

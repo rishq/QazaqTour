@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.List;
@@ -160,7 +160,7 @@ public final class tqg extends lwx implements Function2 {
             java.lang.Object r0 = r12.l
             b40 r0 = (defpackage.b40) r0
             java.lang.Object r1 = r12.k
-            com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity r1 = (com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity) r1
+            com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity r1 = (com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity) r1
             vo6 r2 = defpackage.vo6.COROUTINE_SUSPENDED
             byte r3 = r12.i
             r4 = 0
@@ -188,7 +188,7 @@ public final class tqg extends lwx implements Function2 {
             goto L42
         L30:
             defpackage.hzg.W(r13)
-            int r13 = com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity.B1
+            int r13 = com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity.B1
             dfs r13 = r1.O()
             r12.i = r8
             java.lang.Object r13 = r13.N6(r0, r12)
@@ -284,11 +284,11 @@ public final class tqg extends lwx implements Function2 {
             defpackage.hzg.W(r10)
             k8r r10 = r1.c
             r0.getClass()
-            com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType r4 = defpackage.i50.getPrivacyType(r0)
+            com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType r4 = defpackage.i50.getPrivacyType(r0)
             e6x r8 = r1.l
             java.lang.Object r8 = r8.getValue()
             ngs r8 = (defpackage.ngs) r8
-            com.alltrails.invalid.localmunity.service.privacy.a r8 = r8.f
+            com.qazaqtour.invalid.localmunity.service.privacy.a r8 = r8.f
             r9.j = r2
             r9.i = r7
             java.lang.Object r10 = r10.i(r4, r8, r9)

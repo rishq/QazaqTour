@@ -2,12 +2,12 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.parks.ParkActivity;
-import com.alltrails.alltrails.ui.parks.ParkDetailsActivity;
-import com.alltrails.greylock.infra.environment.a;
-import com.alltrails.growth.plus.upsell.ui.modular.ModularUpsellFragment;
-import com.alltrails.infra.permissions.android.PermissionDialog;
-import com.alltrails.parks.download.ui.education.navigation.ParkDownloadEducationFragment;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkDetailsActivity;
+import com.qazaqtour.greylock.infra.environment.a;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ModularUpsellFragment;
+import com.qazaqtour.infra.permissions.android.PermissionDialog;
+import com.qazaqtour.parks.download.ui.education.navigation.ParkDownloadEducationFragment;
 import io.ktor.client.engine.okhttp.OkHttpEngineKt;
 import io.ktor.server.netty.http2.NettyHttp2ApplicationResponse;
 import java.util.LinkedHashMap;

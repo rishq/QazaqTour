@@ -13,7 +13,7 @@ public final class xel {
 
             {
                 eghVar.getClass();
-                qjq qjqVar = new qjq("alltrails.kmp.model.polyline.MultiPolyline", this, 1);
+                qjq qjqVar = new qjq("qazaqtour.kmp.model.polyline.MultiPolyline", this, 1);
                 qjqVar.k("polylines", false);
                 this.descriptor = qjqVar;
                 this.a = eghVar;

@@ -19,7 +19,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.StaggeredGridLayoutManager;
 import androidx.recyclerview.widget.e;
 import androidx.recyclerview.widget.h;
-import com.alltrails.alltrails.ui.util.HackyViewPager;
+import com.qazaqtour.qazaqtour.ui.util.HackyViewPager;
 import com.google.android.gms.tasks.Task;
 import com.google.android.gms.tasks.Tasks;
 import com.google.android.material.timepicker.ClockFaceView;

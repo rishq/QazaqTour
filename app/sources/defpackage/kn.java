@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.foundation.b;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.util.ArrayList;

@@ -80,7 +80,7 @@
         android:paddingEnd="@dimen/space_16"
         android:elevation="6dp"
         app:layout_constraintBottom_toBottomOf="parent">
-        <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+        <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
             android:enabled="false"
             android:id="@+id/save_calorie_info_button"
             android:layout_width="match_parent"

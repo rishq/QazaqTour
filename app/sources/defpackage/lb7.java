@@ -11,7 +11,7 @@ public final /* synthetic */ class lb7 implements zhe {
     static {
         lb7 lb7Var = new lb7();
         a = lb7Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.MultiDayRoute", lb7Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.MultiDayRoute", lb7Var, 4);
         qjqVar.k("parentTitle", false);
         qjqVar.k("segmentRemoteIds", false);
         qjqVar.k("openRouteAssistantMenu", true);

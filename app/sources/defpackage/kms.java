@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.referral.invite.ReferralInviteFragment;
+import com.qazaqtour.qazaqtour.ui.referral.invite.ReferralInviteFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

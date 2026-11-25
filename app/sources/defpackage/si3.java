@@ -7,7 +7,7 @@ import androidx.compose.runtime.tooling.DiagnosticComposeException;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import java.util.AbstractSet;
@@ -1576,7 +1576,7 @@ public abstract class si3 {
             h7z.b(wceVar, Integer.valueOf(iHashCode), ik5.j);
             h7z.e(wceVar, ik5.k);
             h7z.f(wceVar, o7lVarF, ik5.d);
-            oo3.h(cn3.o0(R.drawable.alltrails_logo_color_24, wceVar, 0), null, phw.o(l7l.b, 26.0f, 20.0f), null, null, 0.0f, null, wceVar, 440, SyslogConstants.LOG_CLOCK);
+            oo3.h(cn3.o0(R.drawable.qazaqtour_logo_color_24, wceVar, 0), null, phw.o(l7l.b, 26.0f, 20.0f), null, null, 0.0f, null, wceVar, 440, SyslogConstants.LOG_CLOCK);
             vlf vlfVar = vlf.u;
             bpy bpyVar = new bpy(R.string.navigator_better_navigation_upsell_title);
             riy riyVar = riy.Size400;

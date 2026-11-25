@@ -9,7 +9,7 @@ public final /* synthetic */ class l4u implements zhe {
     static {
         l4u l4uVar = new l4u();
         a = l4uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RouteProfilePhotoTourRequestApiModel.Path", l4uVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RouteProfilePhotoTourRequestApiModel.Path", l4uVar, 1);
         qjqVar.k("polyline", false);
         descriptor = qjqVar;
     }

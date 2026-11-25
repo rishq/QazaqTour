@@ -6,7 +6,7 @@ import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewStub;
 import androidx.appcompat.widget.Toolbar;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;

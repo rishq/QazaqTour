@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.jvm.functions.Function1;
 
@@ -36,7 +36,7 @@ public final class pe20 implements m7v {
             }
             Object objO0 = wceVar.o0();
             if (z || objO0 == qk5.a) {
-                objO0 = new f820(1, xe20Var, xe20.class, "onAction", "onAction(Lcom/alltrails/debug/drawer/toolboxes/vendors/VendorsToolboxViewModel$Action;)V", 0, (byte) 1);
+                objO0 = new f820(1, xe20Var, xe20.class, "onAction", "onAction(Lcom/qazaqtour/debug/drawer/toolboxes/vendors/VendorsToolboxViewModel$Action;)V", 0, (byte) 1);
                 wceVar.R0(objO0);
             }
             q2j.b((Function1) ((dfh) objO0), wceVar, 0);

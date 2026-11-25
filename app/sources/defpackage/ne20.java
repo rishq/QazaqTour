@@ -12,7 +12,7 @@ import android.util.SparseArray;
 import android.util.SparseBooleanArray;
 import android.view.View;
 import androidx.work.impl.WorkDatabase_Impl;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.facebook.FacebookException;
 import com.facebook.login.LoginClient;
 import com.facebook.login.WebViewLoginMethodHandler;

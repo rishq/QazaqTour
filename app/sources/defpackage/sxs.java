@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import io.embrace.android.embracesdk.internal.api.delegate.UnityInternalInterfaceImpl;
 import java.io.File;
 import java.util.ArrayList;

@@ -15,9 +15,9 @@ public final class zlk extends AppCompatRadioButton {
     public boolean g;
 
     public zlk(Context context, AttributeSet attributeSet) {
-        super(j740.f0(context, attributeSet, com.alltrails.alltrails.R.attr.radioButtonStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_CompoundButton_RadioButton), attributeSet, 0);
+        super(j740.f0(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.radioButtonStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_CompoundButton_RadioButton), attributeSet, 0);
         Context context2 = getContext();
-        TypedArray typedArrayO = isg.O(context2, attributeSet, uvr.y, com.alltrails.alltrails.R.attr.radioButtonStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_CompoundButton_RadioButton, new int[0]);
+        TypedArray typedArrayO = isg.O(context2, attributeSet, uvr.y, com.qazaqtour.qazaqtour.R.attr.radioButtonStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_CompoundButton_RadioButton, new int[0]);
         if (typedArrayO.hasValue(0)) {
             setButtonTintList(j740.A(context2, typedArrayO, 0));
         }
@@ -30,9 +30,9 @@ public final class zlk extends AppCompatRadioButton {
         if (colorStateList != null) {
             return colorStateList;
         }
-        int iY0 = bb20.y0(this, com.alltrails.alltrails.R.attr.colorControlActivated);
-        int iY1 = bb20.y0(this, com.alltrails.alltrails.R.attr.colorOnSurface);
-        int iY2 = bb20.y0(this, com.alltrails.alltrails.R.attr.colorSurface);
+        int iY0 = bb20.y0(this, com.qazaqtour.qazaqtour.R.attr.colorControlActivated);
+        int iY1 = bb20.y0(this, com.qazaqtour.qazaqtour.R.attr.colorOnSurface);
+        int iY2 = bb20.y0(this, com.qazaqtour.qazaqtour.R.attr.colorSurface);
         ColorStateList colorStateList2 = new ColorStateList(h, new int[]{a930.L(iY2, 1.0f, iY0), a930.L(iY2, 0.54f, iY1), a930.L(iY2, 0.38f, iY1), a930.L(iY2, 0.38f, iY1)});
         this.f = colorStateList2;
         return colorStateList2;

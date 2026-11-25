@@ -6,7 +6,7 @@ import android.util.TypedValue;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewTreeObserver;
-import com.alltrails.alltrails.StartActivity;
+import com.qazaqtour.qazaqtour.StartActivity;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes.dex */
@@ -39,7 +39,7 @@ public final class dxw extends z930 {
         Resources.Theme theme = startActivity.getTheme();
         theme.getClass();
         TypedValue typedValue = new TypedValue();
-        if (theme.resolveAttribute(com.alltrails.alltrails.R.attr.postSplashScreenTheme, typedValue, true) && (i = typedValue.resourceId) != 0) {
+        if (theme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.postSplashScreenTheme, typedValue, true) && (i = typedValue.resourceId) != 0) {
             startActivity.setTheme(i);
         }
         ((ViewGroup) startActivity.getWindow().getDecorView()).setOnHierarchyChangeListener(this.f);

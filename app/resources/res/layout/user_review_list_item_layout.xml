@@ -28,7 +28,7 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"/>
     </androidx.cardview.widget.CardView>
-    <com.alltrails.denali.view.DenaliLinkPrimaryMedium
+    <com.qazaqtour.denali.view.DenaliLinkPrimaryMedium
         android:ellipsize="end"
         android:id="@+id/trailNameTextView"
         android:tag="binding_1"
@@ -86,7 +86,7 @@
         android:layout_height="wrap_content"
         app:barrierDirection="bottom"
         app:constraint_referenced_ids="ratingBar,timestampTextView"/>
-    <com.alltrails.tagcloud.TagCloud
+    <com.qazaqtour.tagcloud.TagCloud
         android:id="@+id/activityTags"
         android:tag="binding_3"
         android:layout_width="0dp"
@@ -110,7 +110,7 @@
         android:layout_marginTop="@dimen/space_16"
         app:layout_constraintTop_toBottomOf="@+id/default_comment_include"
         layout="@layout/include_review_comment_first_review"/>
-    <com.alltrails.denali.view.DenaliLinkPrimaryMedium
+    <com.qazaqtour.denali.view.DenaliLinkPrimaryMedium
         android:id="@+id/linkTextView"
         android:tag="binding_4"
         android:layout_width="0dp"

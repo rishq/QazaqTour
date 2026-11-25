@@ -9,7 +9,7 @@ public final /* synthetic */ class mn00 implements zhe {
     static {
         mn00 mn00Var = new mn00();
         a = mn00Var;
-        qjq qjqVar = new qjq("com.alltrails.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.Overview", mn00Var, 9);
+        qjq qjqVar = new qjq("com.qazaqtour.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.Overview", mn00Var, 9);
         qjqVar.k("iconCode", false);
         qjqVar.k("summary", false);
         qjqVar.k("backgroundTheme", true);

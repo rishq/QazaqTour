@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.navigator.ui.changeroute.ChangeRouteFragment;
+import com.qazaqtour.navigator.ui.changeroute.ChangeRouteFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

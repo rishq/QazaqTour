@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import java.util.Iterator;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

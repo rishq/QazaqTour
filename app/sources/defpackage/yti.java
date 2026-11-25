@@ -5,7 +5,7 @@ import android.app.NotificationChannel;
 import android.content.Context;
 import androidx.core.app.NotificationManagerCompat;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.time.Instant;
 import java.time.ZonedDateTime;
 import kotlin.Unit;

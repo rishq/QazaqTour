@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import android.net.ConnectivityManager;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.UUID;
 import kotlin.Unit;
 

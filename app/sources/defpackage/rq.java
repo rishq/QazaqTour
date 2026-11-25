@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
 import java.util.Map;
 import java.util.Set;
 import kotlin.Unit;

@@ -9,7 +9,7 @@ public final /* synthetic */ class bz00 implements zhe {
     static {
         bz00 bz00Var = new bz00();
         a = bz00Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.trip.assistant.data.model.TripPlannerTaskResponse.Running", bz00Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.trip.assistant.data.model.TripPlannerTaskResponse.Running", bz00Var, 1);
         qjqVar.k("task_id", false);
         descriptor = qjqVar;
     }

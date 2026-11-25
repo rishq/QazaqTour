@@ -1,10 +1,10 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.photo.TrailPhotoEditFragment;
-import com.alltrails.alltrails.ui.photo.UserPhotoFragment;
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditFragment;
-import com.alltrails.infra.map.data.offline.DatabaseOfflineTileCache;
+import com.qazaqtour.qazaqtour.ui.photo.TrailPhotoEditFragment;
+import com.qazaqtour.qazaqtour.ui.photo.UserPhotoFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditFragment;
+import com.qazaqtour.infra.map.data.offline.DatabaseOfflineTileCache;
 import java.util.List;
 import kotlin.jvm.internal.Intrinsics;
 

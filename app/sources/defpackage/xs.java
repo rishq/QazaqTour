@@ -11,7 +11,7 @@ public final /* synthetic */ class xs implements zhe {
     static {
         xs xsVar = new xs();
         a = xsVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.AddMapRouteResponseApiModel.Maps", xsVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.AddMapRouteResponseApiModel.Maps", xsVar, 1);
         qjqVar.k("routes", false);
         descriptor = qjqVar;
     }

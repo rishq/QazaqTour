@@ -41,11 +41,11 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.media3.common.a;
 import androidx.media3.exoplayer.mediacodec.MediaCodecUtil$DecoderQueryException;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.track.service.TrackRecorderService;
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
-import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.track.service.TrackRecorderService;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.LogbookEntryPoint;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import io.ktor.http.LinkHeader;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.utils.io.ByteChannelKt;
@@ -271,7 +271,7 @@ public abstract class j61 {
                 ?? r12 = i7 == 2048 ? 1 : r0;
                 Object objO7 = r8.o0();
                 if (r12 != 0 || objO7 == obj) {
-                    sxn sxnVar2 = new sxn(1, geoVar, geo.class, "onOutdoorLensSelected", "onOutdoorLensSelected(Lcom/alltrails/outdoor/lens/domain/navigation/destination/OutdoorLensDestination;)V", 0, (byte) 10);
+                    sxn sxnVar2 = new sxn(1, geoVar, geo.class, "onOutdoorLensSelected", "onOutdoorLensSelected(Lcom/qazaqtour/outdoor/lens/domain/navigation/destination/OutdoorLensDestination;)V", 0, (byte) 10);
                     r8.R0(sxnVar2);
                     objO7 = sxnVar2;
                 }
@@ -1449,7 +1449,7 @@ public abstract class j61 {
             pk5 pk5Var6 = pk5Var2;
             if (z5 || objO2 == pk5Var6) {
                 pk5Var3 = pk5Var6;
-                objO2 = new rud(1, s9eVar, s9e.class, "getHighlights", "getHighlights(Lcom/alltrails/gallery/ui/model/GallerySectionType$Pageable;)Lkotlinx/coroutines/flow/Flow;", 0, (byte) 7);
+                objO2 = new rud(1, s9eVar, s9e.class, "getHighlights", "getHighlights(Lcom/qazaqtour/gallery/ui/model/GallerySectionType$Pageable;)Lkotlinx/coroutines/flow/Flow;", 0, (byte) 7);
                 wceVar2.R0(objO2);
             } else {
                 pk5Var3 = pk5Var6;
@@ -1469,7 +1469,7 @@ public abstract class j61 {
                 if (zJ || objO3 == pk5Var3) {
                     zbeVar2 = zbeVar;
                     z = false;
-                    rudVar = new rud(1, zbeVar2, zbe.class, "onPlaybackEvent", "onPlaybackEvent(Lcom/alltrails/gallery/ui/tour/model/PlaybackEvent;)V", 0, (byte) 8);
+                    rudVar = new rud(1, zbeVar2, zbe.class, "onPlaybackEvent", "onPlaybackEvent(Lcom/qazaqtour/gallery/ui/tour/model/PlaybackEvent;)V", 0, (byte) 8);
                     wceVar2.R0(rudVar);
                 } else {
                     z = false;
@@ -1528,7 +1528,7 @@ public abstract class j61 {
             Object objO7 = wceVar2.o0();
             if (z6 || objO7 == pk5Var3) {
                 s9eVar2 = s9eVar;
-                objO7 = new rud(1, s9eVar2, s9e.class, "onGalleryUiEvent", "onGalleryUiEvent(Lcom/alltrails/gallery/ui/galleryevents/GalleryUiEvent;)V", 0, (byte) 10);
+                objO7 = new rud(1, s9eVar2, s9e.class, "onGalleryUiEvent", "onGalleryUiEvent(Lcom/qazaqtour/gallery/ui/galleryevents/GalleryUiEvent;)V", 0, (byte) 10);
                 wceVar2.R0(objO7);
             } else {
                 s9eVar2 = s9eVar;
@@ -1537,7 +1537,7 @@ public abstract class j61 {
             boolean z7 = (i2 == 4 || wceVar2.j(s9eVar2)) ? true : z;
             Object objO8 = wceVar2.o0();
             if (z7 || objO8 == pk5Var3) {
-                objO8 = new rud(1, s9eVar2, s9e.class, "onGalleryToolbarUiEvent", "onGalleryToolbarUiEvent(Lcom/alltrails/gallery/ui/toolbarevents/GalleryToolbarUiEvent;)V", 0, (byte) 11);
+                objO8 = new rud(1, s9eVar2, s9e.class, "onGalleryToolbarUiEvent", "onGalleryToolbarUiEvent(Lcom/qazaqtour/gallery/ui/toolbarevents/GalleryToolbarUiEvent;)V", 0, (byte) 11);
                 wceVar2.R0(objO8);
             }
             Function1 function9 = (Function1) ((dfh) objO8);
@@ -1560,7 +1560,7 @@ public abstract class j61 {
             boolean z10 = (i2 == 4 || wceVar2.j(s9eVar2)) ? true : z;
             Object objO11 = wceVar2.o0();
             if (z10 || objO11 == pk5Var3) {
-                objO11 = new rud(1, s9eVar2, s9e.class, "onAnalyticEvent", "onAnalyticEvent(Lcom/alltrails/gallery/ui/analytics/GalleryAnalyticUiEvent;)V", 0, (byte) 4);
+                objO11 = new rud(1, s9eVar2, s9e.class, "onAnalyticEvent", "onAnalyticEvent(Lcom/qazaqtour/gallery/ui/analytics/GalleryAnalyticUiEvent;)V", 0, (byte) 4);
                 wceVar2.R0(objO11);
             }
             Function1 function12 = (Function1) ((dfh) objO11);
@@ -4772,7 +4772,7 @@ public abstract class j61 {
                     objO5 = r9.o0();
                     if (r13 == 0 || objO5 == pk5Var4) {
                         ojlVar2 = ojlVar;
-                        ijm ijmVar = new ijm(1, emnVar6, emn.class, "onEvent", "onEvent(Lcom/alltrails/infra/permissions/android/mvi/MviPermissionEvent;)V", 0, (byte) 26);
+                        ijm ijmVar = new ijm(1, emnVar6, emn.class, "onEvent", "onEvent(Lcom/qazaqtour/infra/permissions/android/mvi/MviPermissionEvent;)V", 0, (byte) 26);
                         r9.R0(ijmVar);
                         objO5 = ijmVar;
                     } else {
@@ -4787,7 +4787,7 @@ public abstract class j61 {
                     Object objO12 = r9.o0();
                     if (r14 == 0 || objO12 == pk5Var4) {
                         function7 = function6;
-                        ijm ijmVar2 = new ijm(1, emnVar6, emn.class, "onPromptPermission", "onPromptPermission(Lcom/alltrails/infra/permissions/android/Permission;)V", 0, (byte) 27);
+                        ijm ijmVar2 = new ijm(1, emnVar6, emn.class, "onPromptPermission", "onPromptPermission(Lcom/qazaqtour/infra/permissions/android/Permission;)V", 0, (byte) 27);
                         r9.R0(ijmVar2);
                         obj13 = ijmVar2;
                     } else {
@@ -5348,12 +5348,12 @@ public abstract class j61 {
                 objO5 = r9.o0();
                 if (r13 == 0) {
                     ojlVar2 = ojlVar;
-                    ijm ijmVar4 = new ijm(1, emnVar6, emn.class, "onEvent", "onEvent(Lcom/alltrails/infra/permissions/android/mvi/MviPermissionEvent;)V", 0, (byte) 26);
+                    ijm ijmVar4 = new ijm(1, emnVar6, emn.class, "onEvent", "onEvent(Lcom/qazaqtour/infra/permissions/android/mvi/MviPermissionEvent;)V", 0, (byte) 26);
                     r9.R0(ijmVar4);
                     objO5 = ijmVar4;
                 } else {
                     ojlVar2 = ojlVar;
-                    ijm ijmVar5 = new ijm(1, emnVar6, emn.class, "onEvent", "onEvent(Lcom/alltrails/infra/permissions/android/mvi/MviPermissionEvent;)V", 0, (byte) 26);
+                    ijm ijmVar5 = new ijm(1, emnVar6, emn.class, "onEvent", "onEvent(Lcom/qazaqtour/infra/permissions/android/mvi/MviPermissionEvent;)V", 0, (byte) 26);
                     r9.R0(ijmVar5);
                     objO5 = ijmVar5;
                 }
@@ -5366,12 +5366,12 @@ public abstract class j61 {
                 Object objO112 = r9.o0();
                 if (r14 == 0) {
                     function7 = function6;
-                    ijm ijmVar6 = new ijm(1, emnVar6, emn.class, "onPromptPermission", "onPromptPermission(Lcom/alltrails/infra/permissions/android/Permission;)V", 0, (byte) 27);
+                    ijm ijmVar6 = new ijm(1, emnVar6, emn.class, "onPromptPermission", "onPromptPermission(Lcom/qazaqtour/infra/permissions/android/Permission;)V", 0, (byte) 27);
                     r9.R0(ijmVar6);
                     obj13 = ijmVar6;
                 } else {
                     function7 = function6;
-                    ijm ijmVar7 = new ijm(1, emnVar6, emn.class, "onPromptPermission", "onPromptPermission(Lcom/alltrails/infra/permissions/android/Permission;)V", 0, (byte) 27);
+                    ijm ijmVar7 = new ijm(1, emnVar6, emn.class, "onPromptPermission", "onPromptPermission(Lcom/qazaqtour/infra/permissions/android/Permission;)V", 0, (byte) 27);
                     r9.R0(ijmVar7);
                     obj13 = ijmVar7;
                 }

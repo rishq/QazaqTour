@@ -1,20 +1,20 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.apiclient.ServiceUsersV4;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.apiclient.ServiceUsersV4;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
 public final class vyi {
     public final /* synthetic */ byte a;
-    public final IAllTrailsService b;
+    public final IQazaqTourService b;
     public final ServiceUsersV4 c;
     public final wv d;
     public final skd e;
 
-    public /* synthetic */ vyi(IAllTrailsService iAllTrailsService, ServiceUsersV4 serviceUsersV4, wv wvVar, skd skdVar, byte b) {
+    public /* synthetic */ vyi(IQazaqTourService iQazaqTourService, ServiceUsersV4 serviceUsersV4, wv wvVar, skd skdVar, byte b) {
         this.a = b;
-        this.b = iAllTrailsService;
+        this.b = iQazaqTourService;
         this.c = serviceUsersV4;
         this.d = wvVar;
         this.e = skdVar;

@@ -11,7 +11,7 @@ public final /* synthetic */ class xja implements zhe {
     static {
         xja xjaVar = new xja();
         a = xjaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Footer", xjaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Footer", xjaVar, 1);
         qjqVar.k(ContentType.Text.TYPE, true);
         descriptor = qjqVar;
     }

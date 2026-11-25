@@ -9,7 +9,7 @@ public final /* synthetic */ class dh6 implements zhe {
     static {
         dh6 dh6Var = new dh6();
         a = dh6Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.ContentPageEventPropertiesDto", dh6Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.ContentPageEventPropertiesDto", dh6Var, 2);
         qjqVar.k("listType", true);
         qjqVar.k("pageSlug", true);
         descriptor = qjqVar;

@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.net.Uri;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

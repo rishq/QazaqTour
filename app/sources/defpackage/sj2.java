@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.net.Uri;
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
 import java.io.UnsupportedEncodingException;
 import java.net.URLEncoder;
 import kotlin.Unit;

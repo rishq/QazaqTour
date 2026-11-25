@@ -1,12 +1,12 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.e;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.f;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.g;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.h;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.i;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.j;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.e;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.f;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.g;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.h;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.i;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.j;
 import java.util.ArrayList;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;

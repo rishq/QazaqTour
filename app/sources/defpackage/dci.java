@@ -9,7 +9,7 @@ public final /* synthetic */ class dci implements zhe {
     static {
         dci dciVar = new dci();
         a = dciVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.domain.draft.LineSegmentDraft", dciVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.domain.draft.LineSegmentDraft", dciVar, 3);
         qjqVar.k("isFreeDraw", false);
         qjqVar.k("formatId", false);
         qjqVar.k("encodedPolyline", false);

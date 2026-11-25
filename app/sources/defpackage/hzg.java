@@ -10,7 +10,7 @@ import android.util.Log;
 import android.util.TypedValue;
 import android.view.animation.PathInterpolator;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.facebook.AccessToken;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.CameraState;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

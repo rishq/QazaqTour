@@ -416,7 +416,7 @@ public final class tcb implements add {
             java.lang.Object r3 = r9.next()
             r5 = r3
             p43 r5 = (defpackage.p43) r5
-            com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs r7 = r0.d
+            com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs r7 = r0.d
             boolean r7 = r7.b
             if (r7 == 0) goto L7d
             y50 r5 = r5.a

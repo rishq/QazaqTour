@@ -10,11 +10,11 @@ import android.os.Parcelable;
 import android.text.TextUtils;
 import android.util.Log;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
-import com.alltrails.infra.db.database.content.DatabaseContent;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
+import com.qazaqtour.infra.db.database.content.DatabaseContent;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import com.bumptech.glide.load.ImageHeaderParser$ImageType;
 import com.facebook.FacebookException;
 import com.facebook.login.GetTokenLoginMethodHandler;
@@ -1123,10 +1123,10 @@ public final class tuc implements ab20, uw3, jcg, khj, h46, u7w, dr1 {
         this.c = q0bVar;
     }
 
-    public tuc(IAllTrailsService iAllTrailsService, yct yctVar, q0b q0bVar) {
-        iAllTrailsService.getClass();
+    public tuc(IQazaqTourService iQazaqTourService, yct yctVar, q0b q0bVar) {
+        iQazaqTourService.getClass();
         yctVar.getClass();
-        this.b = iAllTrailsService;
+        this.b = iQazaqTourService;
         this.c = yctVar;
         this.d = q0bVar;
     }

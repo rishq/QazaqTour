@@ -26,7 +26,7 @@ public class um1 {
     }
 
     public pk1 b(Context context, AttributeSet attributeSet) {
-        return new pk1(context, attributeSet, com.alltrails.alltrails.R.attr.buttonStyle);
+        return new pk1(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.buttonStyle);
     }
 
     public AppCompatCheckBox c(Context context, AttributeSet attributeSet) {

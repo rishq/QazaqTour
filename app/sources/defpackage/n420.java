@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.profile.feed.UserProfileFeedFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.feed.UserProfileFeedFragment;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
 

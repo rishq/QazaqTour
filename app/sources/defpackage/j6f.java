@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.permissions.android.PermissionDialog;
+import com.qazaqtour.infra.permissions.android.PermissionDialog;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

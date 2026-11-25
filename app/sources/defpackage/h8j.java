@@ -9,7 +9,7 @@ public final /* synthetic */ class h8j implements zhe {
     static {
         h8j h8jVar = new h8j();
         a = h8jVar;
-        qjq qjqVar = new qjq("alltrails.kmp.model.location.Location", h8jVar, 3);
+        qjq qjqVar = new qjq("qazaqtour.kmp.model.location.Location", h8jVar, 3);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);
         qjqVar.k("elevation", false);

@@ -1,9 +1,9 @@
 package defpackage;
 
 import androidx.fragment.app.y;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.model.MapIdentifier;
-import com.alltrails.outdoor.lens.ui.OutdoorLensActivity;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.model.MapIdentifier;
+import com.qazaqtour.outdoor.lens.ui.OutdoorLensActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

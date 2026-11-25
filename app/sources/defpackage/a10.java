@@ -4,11 +4,11 @@ import android.os.Build;
 import android.view.View;
 import android.view.ViewParent;
 import android.view.Window;
-import com.alltrails.alltrails.StartActivity;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.StartActivity;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import kotlin.Unit;
@@ -178,8 +178,8 @@ public final class a10 extends lwx implements Function2 {
                 boolean z = this.i;
                 if (!z) {
                     hzg.W(obj);
-                    ss4 ss4Var = AllTrailsSettingsFragment.J1;
-                    j10 j10VarI0 = ((AllTrailsSettingsFragment) obj2).i0();
+                    ss4 ss4Var = QazaqTourSettingsFragment.J1;
+                    j10 j10VarI0 = ((QazaqTourSettingsFragment) obj2).i0();
                     boolean z2 = this.j;
                     this.i = true;
                     if (j10VarI0.c.M(z2, this) == vo6Var) {

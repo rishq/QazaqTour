@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
@@ -229,7 +229,7 @@ public final /* synthetic */ class hn6 implements Function1 {
                                 function0 = null;
                             }
                             gwhVar.d((5 & 1) != 0 ? null : "lists-tab-ctas", new bxe(b3), null, new gh5(z2, 1874281111, new ml(o7lVarC, bpyVar, z5, function0)));
-                            doj.Q(gwhVar, tfgVar2, q5fVar, null, new rud(1, k5fVar, k5f.class, "checkboxOf", "checkboxOf(Lcom/alltrails/infra/ui/compose/map/layer/menu/component/redesign/GridMenuItem;)Lcom/alltrails/infra/ui/compose/map/layer/menu/component/redesign/TileCheckbox;", 0, (byte) 20), 8);
+                            doj.Q(gwhVar, tfgVar2, q5fVar, null, new rud(1, k5fVar, k5f.class, "checkboxOf", "checkboxOf(Lcom/qazaqtour/infra/ui/compose/map/layer/menu/component/redesign/GridMenuItem;)Lcom/qazaqtour/infra/ui/compose/map/layer/menu/component/redesign/TileCheckbox;", 0, (byte) 20), 8);
                         } else {
                             obj2 = null;
                             if (m5fVar instanceof l5f) {

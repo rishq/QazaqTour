@@ -9,7 +9,7 @@ public final /* synthetic */ class ot8 implements zhe {
     static {
         ot8 ot8Var = new ot8();
         a = ot8Var;
-        cmg cmgVar = new cmg("com.alltrails.base.units.Degrees", ot8Var);
+        cmg cmgVar = new cmg("com.qazaqtour.base.units.Degrees", ot8Var);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

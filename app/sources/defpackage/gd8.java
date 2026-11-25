@@ -6,8 +6,8 @@ import android.graphics.drawable.Drawable;
 import android.view.textclassifier.TextClassification;
 import androidx.compose.runtime.snapshots.SnapshotStateList;
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.ui.navigator.GetDirectionsToTrailModalDialog;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.ui.navigator.GetDirectionsToTrailModalDialog;
 import io.ktor.client.plugins.cache.HttpCacheKt;
 import io.ktor.http.content.OutgoingContent;
 import io.netty.handler.codec.http.HttpConstants;
@@ -258,7 +258,7 @@ public final /* synthetic */ class gd8 implements Function1 {
                                 CharSequence charSequence = o0dVar.a.a;
                                 Boolean bool = (Boolean) sqwVar.get(Integer.valueOf(charSequence.hashCode()));
                                 boolean zBooleanValue = bool != null ? bool.booleanValue() : b11;
-                                adb adbVar = new adb(1, h0dVar, h0d.class, "onSelectedChange", "onSelectedChange(Lcom/alltrails/filters/ui/FilterCheckboxOption;)V", 0, (byte) 26);
+                                adb adbVar = new adb(1, h0dVar, h0d.class, "onSelectedChange", "onSelectedChange(Lcom/qazaqtour/filters/ui/FilterCheckboxOption;)V", 0, (byte) 26);
                                 p2a p2aVar = new p2a(sqwVar, r0dVar, (byte) 23);
                                 n0dVar = n0dVar2;
                                 m0i.e(m0iVar3, Integer.valueOf(charSequence.hashCode()), th, new gh5(true, 882887491, new uu1(o0dVar, (byte) 24)), 2);
@@ -273,7 +273,7 @@ public final /* synthetic */ class gd8 implements Function1 {
                                 n0dVar = n0dVar2;
                                 if (r0dVar instanceof p0d) {
                                     p0d p0dVar = (p0d) r0dVar;
-                                    adb adbVar2 = new adb(1, h0dVar, h0d.class, "onSelectedChange", "onSelectedChange(Lcom/alltrails/filters/ui/FilterCheckboxOption;)V", 0, (byte) 27);
+                                    adb adbVar2 = new adb(1, h0dVar, h0d.class, "onSelectedChange", "onSelectedChange(Lcom/qazaqtour/filters/ui/FilterCheckboxOption;)V", 0, (byte) 27);
                                     m0i.e(m0iVar3, Integer.valueOf(p0dVar.a.a.hashCode()), null, new gh5(true, -1112129455, new uu1(p0dVar, (byte) 25)), 2);
                                     for (syc sycVar2 : p0dVar.c) {
                                         m0i.e(m0iVar3, Integer.valueOf(sycVar2.a.a.hashCode()), null, new gh5(true, -720941218, new vr(sycVar2, adbVar2, (byte) 26)), 2);
@@ -541,7 +541,7 @@ public final /* synthetic */ class gd8 implements Function1 {
                 list5.getClass();
                 jpi jpiVar = ((nni) wniVar.n).a;
                 jpiVar.getClass();
-                Object objD = new qin(new vf3(new tr8(list5, z, jpiVar, new IAllTrailsService.IdArrayRequest((List<Long>) list5)), b10).E(jpiVar.z), new qni(new nwh((Object) wniVar, obj2, (byte) 11), b9), (byte) 1).I().d();
+                Object objD = new qin(new vf3(new tr8(list5, z, jpiVar, new IQazaqTourService.IdArrayRequest((List<Long>) list5)), b10).E(jpiVar.z), new qni(new nwh((Object) wniVar, obj2, (byte) 11), b9), (byte) 1).I().d();
                 objD.getClass();
                 ((ArrayList) obj4).addAll((Collection) objD);
                 return Unit.a;

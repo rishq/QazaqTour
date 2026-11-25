@@ -60,23 +60,23 @@ public final /* synthetic */ class u6 implements Function0 {
                 return Unit.a;
             case 18:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.AnalyticsPost", uosVar.b(qz0.class), new ceh[]{uosVar.b(pz0.class)}, new egh[]{nz0.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.AnalyticsPost", uosVar.b(qz0.class), new ceh[]{uosVar.b(pz0.class)}, new egh[]{nz0.a}, new Annotation[0]);
             case 19:
                 of0[] of0VarArrValues = of0.values();
                 of0VarArrValues.getClass();
-                return new esa("com.alltrails.alltrails.util.analytics.AnalyticsEnumerations.CommunityPostContentTypeValues", of0VarArrValues);
+                return new esa("com.qazaqtour.qazaqtour.util.analytics.AnalyticsEnumerations.CommunityPostContentTypeValues", of0VarArrValues);
             case 20:
                 qf0[] qf0VarArrValues = qf0.values();
                 qf0VarArrValues.getClass();
-                return new esa("com.alltrails.alltrails.util.analytics.AnalyticsEnumerations.CommunityPostTypeValues", qf0VarArrValues);
+                return new esa("com.qazaqtour.qazaqtour.util.analytics.AnalyticsEnumerations.CommunityPostTypeValues", qf0VarArrValues);
             case 21:
                 ol0[] ol0VarArrValues = ol0.values();
                 ol0VarArrValues.getClass();
-                return new esa("com.alltrails.alltrails.util.analytics.AnalyticsEnumerations.MapTypeValues", ol0VarArrValues);
+                return new esa("com.qazaqtour.qazaqtour.util.analytics.AnalyticsEnumerations.MapTypeValues", ol0VarArrValues);
             case 22:
                 af0[] af0VarArrValues = af0.values();
                 af0VarArrValues.getClass();
-                return new esa("com.alltrails.alltrails.util.analytics.AnalyticsEnumerations.CommunityFeedLocationValues", af0VarArrValues);
+                return new esa("com.qazaqtour.qazaqtour.util.analytics.AnalyticsEnumerations.CommunityFeedLocationValues", af0VarArrValues);
             case 23:
                 return Unit.a;
             case 24:
@@ -84,9 +84,9 @@ public final /* synthetic */ class u6 implements Function0 {
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:
                 return lj1.Companion.serializer();
             case ct10.CITYID_FIELD_NUMBER /* 26 */:
-                return nie.v("com.alltrails.infra.purchases.data.renewal.ApiRenewalOffer.Context", jj1.values(), new String[]{"explore_page", "for_you_page", "disabling_autorenew", "rei_annual_opt_in", "deep_link"}, new Annotation[][]{null, null, null, null, null});
+                return nie.v("com.qazaqtour.infra.purchases.data.renewal.ApiRenewalOffer.Context", jj1.values(), new String[]{"explore_page", "for_you_page", "disabling_autorenew", "rei_annual_opt_in", "deep_link"}, new Annotation[][]{null, null, null, null, null});
             case ct10.DISPLAYSPEED_FIELD_NUMBER /* 27 */:
-                return nie.v("com.alltrails.infra.purchases.data.renewal.ApiRenewalOffer.Name", lj1.values(), new String[]{"retention_30", "rei"}, new Annotation[][]{null, null});
+                return nie.v("com.qazaqtour.infra.purchases.data.renewal.ApiRenewalOffer.Name", lj1.values(), new String[]{"retention_30", "rei"}, new Annotation[][]{null, null});
             case ct10.MARKETINGLANGUAGE_FIELD_NUMBER /* 28 */:
                 return nie.v("io.embrace.android.embracesdk.internal.capture.metadata.AppEnvironment.Environment", xm1.values(), new String[]{"dev", "prod", "UNKNOWN"}, new Annotation[][]{null, null, null});
             default:

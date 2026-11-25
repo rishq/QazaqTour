@@ -15,7 +15,7 @@ import android.provider.Settings;
 import android.text.TextUtils;
 import android.webkit.WebView;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.navigator.listdetails.ListDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.listdetails.ListDetailsFragment;
 import com.appsflyer.AppsFlyerProperties;
 import com.google.android.gms.ads.internal.overlay.AdOverlayInfoParcel;
 import com.google.android.gms.ads.internal.util.client.VersionInfoParcel;

@@ -1,17 +1,17 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.ui.ads.InterstitialAdActivity;
-import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.b;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.c;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.d;
-import com.alltrails.infra.ui.compose.map.layer.menu.component.dialog.LayerMenuWifiOnlyDownloadDialog;
-import com.alltrails.model.MapIdentifier;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
-import com.alltrails.model.rpc.response.PhotoCollectionResponse;
-import com.alltrails.model.rpc.response.WaypointCollectionResponse;
+import com.qazaqtour.qazaqtour.ui.ads.InterstitialAdActivity;
+import com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.b;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.c;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.d;
+import com.qazaqtour.infra.ui.compose.map.layer.menu.component.dialog.LayerMenuWifiOnlyDownloadDialog;
+import com.qazaqtour.model.MapIdentifier;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.model.rpc.response.PhotoCollectionResponse;
+import com.qazaqtour.model.rpc.response.WaypointCollectionResponse;
 import com.mapbox.maps.CameraOptions;
 import io.ktor.client.plugins.HttpRequestLifecycleKt;
 import io.ktor.client.plugins.HttpRequestRetryKt;
@@ -151,10 +151,10 @@ public final /* synthetic */ class ojd implements Function1 {
                         y2rVarD4 = bk8VarC.a;
                     } else if (ws10Var2.i().b) {
                         y2r.Companion.getClass();
-                        y2rVarD4 = o2r.c("com.alltrails.peak.int", strA);
+                        y2rVarD4 = o2r.c("com.qazaqtour.peak.int", strA);
                     } else {
                         y2r.Companion.getClass();
-                        y2rVarD4 = o2r.d("com.alltrails.peak.int");
+                        y2rVarD4 = o2r.d("com.qazaqtour.peak.int");
                     }
                     ws10 ws10Var3 = s9Var.a.k;
                     ws10Var3.getClass();
@@ -190,10 +190,10 @@ public final /* synthetic */ class ojd implements Function1 {
                         y2rVarD3 = bk8VarC3.a;
                     } else if (ws10Var4.i().b) {
                         o2rVar3.getClass();
-                        y2rVarD3 = o2r.c("com.alltrails.peak.int", strA5);
+                        y2rVarD3 = o2r.c("com.qazaqtour.peak.int", strA5);
                     } else {
                         o2rVar3.getClass();
-                        y2rVarD3 = o2r.d("com.alltrails.peak.int");
+                        y2rVarD3 = o2r.d("com.qazaqtour.peak.int");
                     }
                     return new d3r(x2rVar, y2rVarD3);
                 }
@@ -223,10 +223,10 @@ public final /* synthetic */ class ojd implements Function1 {
                     y2rVarD2 = bk8VarC5.a;
                 } else if (ws10Var6.i().b) {
                     y2r.Companion.getClass();
-                    y2rVarD2 = o2r.c("com.alltrails.peak.int", strA8);
+                    y2rVarD2 = o2r.c("com.qazaqtour.peak.int", strA8);
                 } else {
                     y2r.Companion.getClass();
-                    y2rVarD2 = o2r.d("com.alltrails.peak.int");
+                    y2rVarD2 = o2r.d("com.qazaqtour.peak.int");
                 }
                 return new b3r(y2rVarD, y2rVarD2);
             case 10:

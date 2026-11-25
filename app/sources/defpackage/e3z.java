@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.ui.map.TrackingSaveTrailSelectionListFragment;
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.map.TrackingSaveTrailSelectionListFragment;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
 import java.lang.annotation.Annotation;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -20,7 +20,7 @@ public final /* synthetic */ class e3z implements Function0 {
     public final Object invoke() {
         switch (this.b) {
             case 0:
-                return new mgn("com.alltrails.debug.drawer.toolboxes.ToolboxDestination.VendorsToolboxDestination", f3z.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.debug.drawer.toolboxes.ToolboxDestination.VendorsToolboxDestination", f3z.INSTANCE, new Annotation[0]);
             case 1:
                 throw new IllegalStateException("Must provide TooltipTargetHandler instance via the TooltipViewModel");
             case 2:

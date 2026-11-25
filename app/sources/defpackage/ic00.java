@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.db.database.content.DatabaseContent;
+import com.qazaqtour.infra.db.database.content.DatabaseContent;
 import java.time.DayOfWeek;
 import java.time.Month;
 import java.util.ArrayList;

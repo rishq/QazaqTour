@@ -18,7 +18,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewpager2.widget.ViewPager2;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.bumptech.glide.integration.okhttp3.OkHttpGlideModule;
 import com.google.android.gms.common.internal.safeparcel.SafeParcelable;
 import com.google.android.gms.internal.ads.zzaz;

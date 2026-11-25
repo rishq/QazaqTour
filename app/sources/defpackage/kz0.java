@@ -3,8 +3,8 @@ package defpackage;
 import android.content.Context;
 import android.content.res.Resources;
 import android.net.ConnectivityManager;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.track.util.MapVerifier;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.track.util.MapVerifier;
 import java.util.ArrayList;
 import kotlin.coroutines.f;
 

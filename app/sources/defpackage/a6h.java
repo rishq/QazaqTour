@@ -2,9 +2,9 @@ package defpackage;
 
 import android.view.SurfaceView;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.growth.plus.upsell.ui.modular.ModularUpsellFragment;
+import com.qazaqtour.qazaqtour.ui.map.layermenu.MapLayerMenuSheetFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ModularUpsellFragment;
 import java.lang.annotation.Annotation;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Executable;

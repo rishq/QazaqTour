@@ -18,7 +18,7 @@ import android.widget.FrameLayout;
 import android.widget.ImageButton;
 import android.widget.ProgressBar;
 import android.widget.TextView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import io.netty.handler.codec.http.multipart.HttpPostBodyUtil;
 import java.util.ArrayList;

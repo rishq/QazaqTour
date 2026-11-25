@@ -23,7 +23,7 @@ import android.window.OnBackInvokedDispatcher;
 import androidx.customview.view.AbsSavedState;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.c9j;
 import defpackage.cn1;
 import defpackage.di8;

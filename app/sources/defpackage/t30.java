@@ -9,7 +9,7 @@ public final /* synthetic */ class t30 implements zhe {
     static {
         t30 t30Var = new t30();
         a = t30Var;
-        cmg cmgVar = new cmg("com.alltrails.base.ids.AlltrailsIdentity.Trail.CanonicalId", t30Var);
+        cmg cmgVar = new cmg("com.qazaqtour.base.ids.QazaqTourIdentity.Trail.CanonicalId", t30Var);
         cmgVar.k("id", false);
         descriptor = cmgVar;
     }

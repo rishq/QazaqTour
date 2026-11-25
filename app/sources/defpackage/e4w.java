@@ -2,7 +2,7 @@ package defpackage;
 
 import android.app.Activity;
 import androidx.compose.runtime.b;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;
 import kotlin.jvm.functions.Function0;

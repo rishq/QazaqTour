@@ -9,7 +9,7 @@ public final /* synthetic */ class wxp implements zhe {
     static {
         wxp wxpVar = new wxp();
         a = wxpVar;
-        qjq qjqVar = new qjq("com.alltrails.permits.data.model.PermitAvailabilityDateApiModel", wxpVar, 13);
+        qjq qjqVar = new qjq("com.qazaqtour.permits.data.model.PermitAvailabilityDateApiModel", wxpVar, 13);
         qjqVar.k("tripDate", true);
         qjqVar.k("seasonStartDate", true);
         qjqVar.k("seasonEndDate", true);

@@ -66,8 +66,8 @@ public abstract class rpl extends ViewGroup implements n0l {
             this.b = oq2Var;
             oq2Var.T(0);
             Context context2 = getContext();
-            int integer = getResources().getInteger(com.alltrails.alltrails.R.integer.material_motion_duration_long_1);
-            TypedValue typedValueV0 = bb20.v0(com.alltrails.alltrails.R.attr.motionDurationLong1, context2);
+            int integer = getResources().getInteger(com.qazaqtour.qazaqtour.R.integer.material_motion_duration_long_1);
+            TypedValue typedValueV0 = bb20.v0(com.qazaqtour.qazaqtour.R.attr.motionDurationLong1, context2);
             if (typedValueV0 != null && typedValueV0.type == 16) {
                 integer = typedValueV0.data;
             }
@@ -204,7 +204,7 @@ public abstract class rpl extends ViewGroup implements n0l {
             return null;
         }
         ColorStateList colorStateListV = szr.v(typedValue.resourceId, getContext());
-        if (!getContext().getTheme().resolveAttribute(com.alltrails.alltrails.R.attr.colorPrimary, typedValue, true)) {
+        if (!getContext().getTheme().resolveAttribute(com.qazaqtour.qazaqtour.R.attr.colorPrimary, typedValue, true)) {
             return null;
         }
         int i = typedValue.data;

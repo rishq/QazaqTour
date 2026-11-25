@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.navigator.NavigatorActivity;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

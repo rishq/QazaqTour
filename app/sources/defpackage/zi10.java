@@ -11,7 +11,7 @@ public final /* synthetic */ class zi10 implements zhe {
     static {
         zi10 zi10Var = new zi10();
         a = zi10Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.UpsellBannerContentDto", zi10Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.UpsellBannerContentDto", zi10Var, 4);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("subtitle", true);
         qjqVar.k("clickAction", true);

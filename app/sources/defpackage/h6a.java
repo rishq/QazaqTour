@@ -2,7 +2,7 @@ package defpackage;
 
 import android.app.Activity;
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import java.lang.ref.WeakReference;
 import java.util.List;
 import kotlin.Unit;

@@ -2,9 +2,9 @@ package defpackage;
 
 import android.os.Bundle;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.explore.TrailDetailsActivity;
-import com.alltrails.alltrails.ui.explore.b;
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.explore.TrailDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.explore.b;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

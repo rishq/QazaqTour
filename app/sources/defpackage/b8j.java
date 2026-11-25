@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.content.res.Configuration;
 import android.text.TextUtils;
-import com.alltrails.alltrails.app.AllTrailsApplication;
+import com.qazaqtour.qazaqtour.app.QazaqTourApplication;
 import java.util.Locale;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -22,8 +22,8 @@ public abstract class b8j {
     public static Context b(Context context) {
         context.getClass();
         Context applicationContext = context.getApplicationContext();
-        AllTrailsApplication allTrailsApplication = applicationContext instanceof AllTrailsApplication ? (AllTrailsApplication) applicationContext : null;
-        if (!(allTrailsApplication != null ? allTrailsApplication.d.d() : false) && !v7j.a()) {
+        QazaqTourApplication qazaqtourApplication = applicationContext instanceof QazaqTourApplication ? (QazaqTourApplication) applicationContext : null;
+        if (!(qazaqtourApplication != null ? qazaqtourApplication.d.d() : false) && !v7j.a()) {
             return context;
         }
         Locale locale = (Locale) a.getValue();

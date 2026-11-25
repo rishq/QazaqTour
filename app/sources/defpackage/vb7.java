@@ -9,7 +9,7 @@ public final /* synthetic */ class vb7 implements zhe {
     static {
         vb7 vb7Var = new vb7();
         a = vb7Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.VerifiedRouteSlug", vb7Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.VerifiedRouteSlug", vb7Var, 2);
         qjqVar.k("trailSlug", false);
         qjqVar.k("withRouteAssistantGtmModal", true);
         descriptor = qjqVar;

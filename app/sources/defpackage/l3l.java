@@ -9,7 +9,7 @@ public final /* synthetic */ class l3l implements zhe {
     static {
         l3l l3lVar = new l3l();
         a = l3lVar;
-        cmg cmgVar = new cmg("com.alltrails.base.units.Meters", l3lVar);
+        cmg cmgVar = new cmg("com.qazaqtour.base.units.Meters", l3lVar);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

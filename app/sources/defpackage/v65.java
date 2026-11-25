@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import kotlin.Unit;
 import kotlin.collections.a;
 import kotlin.jvm.functions.Function0;

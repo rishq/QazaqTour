@@ -2,10 +2,10 @@ package defpackage;
 
 import android.widget.ImageView;
 import com.airbnb.lottie.LottieAnimationView;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.denali.view.DenaliButtonDefaultMedium;
-import com.alltrails.denali.view.DenaliButtonDestructiveMedium;
-import com.alltrails.denali.view.DenaliButtonPrimaryMedium;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.denali.view.DenaliButtonDefaultMedium;
+import com.qazaqtour.denali.view.DenaliButtonDestructiveMedium;
+import com.qazaqtour.denali.view.DenaliButtonPrimaryMedium;
 import kotlin.Pair;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

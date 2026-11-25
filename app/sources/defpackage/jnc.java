@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
 import java.util.ArrayList;
 import java.util.List;
 

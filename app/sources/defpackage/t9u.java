@@ -9,7 +9,7 @@ public final /* synthetic */ class t9u implements zhe {
     static {
         t9u t9uVar = new t9u();
         a = t9uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutingMetadataRequestApiModel.Path", t9uVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutingMetadataRequestApiModel.Path", t9uVar, 1);
         qjqVar.k("polyline", false);
         descriptor = qjqVar;
     }

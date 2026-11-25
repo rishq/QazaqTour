@@ -12,7 +12,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.runtime.snapshots.SnapshotStateList;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -249,7 +249,7 @@ public abstract class gfj {
                 if (z7 || objO3 == pk5Var2) {
                     list = list2;
                     pquVar2 = pquVar;
-                    sfsVar = new sfs(1, pquVar2, pqu.class, "sortSelected", "sortSelected(Lcom/alltrails/feature/saved/tab/downloads/ui/DownloadsSortOrder;)V", 0, (byte) 29);
+                    sfsVar = new sfs(1, pquVar2, pqu.class, "sortSelected", "sortSelected(Lcom/qazaqtour/feature/saved/tab/downloads/ui/DownloadsSortOrder;)V", 0, (byte) 29);
                     wceVar2.R0(sfsVar);
                 } else {
                     list = list2;
@@ -338,7 +338,7 @@ public abstract class gfj {
                 uo9Var = uo9Var2;
                 i3 = i5;
                 pk5Var = pk5Var2;
-                esu esuVar = new esu(1, pquVar, pqu.class, "filterSelected", "filterSelected(Lcom/alltrails/feature/saved/tab/downloads/ui/DownloadsFilter;)V", 0, (byte) 0);
+                esu esuVar = new esu(1, pquVar, pqu.class, "filterSelected", "filterSelected(Lcom/qazaqtour/feature/saved/tab/downloads/ui/DownloadsFilter;)V", 0, (byte) 0);
                 wceVar2.R0(esuVar);
                 objO0 = esuVar;
             } else {
@@ -1252,7 +1252,7 @@ public abstract class gfj {
     }
 
     public static final String W(lex lexVar, ArrayList arrayList, ArrayList arrayList2) {
-        StringBuilder sbN = coi.n("=== AllTrails Mapbox style composition ===\n");
+        StringBuilder sbN = coi.n("=== QazaqTour Mapbox style composition ===\n");
         sbN.append(lexVar.b);
         sbN.append("\n\n-- Summary --\n");
         for (z4x z4xVar : lexVar.a.b) {

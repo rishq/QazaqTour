@@ -12,7 +12,7 @@ public final /* synthetic */ class i9u implements zhe {
     static {
         i9u i9uVar = new i9u();
         a = i9uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingMapMatchResponseApiModel", i9uVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingMapMatchResponseApiModel", i9uVar, 3);
         qjqVar.k("routes", false);
         qjqVar.k("alerts", true);
         qjqVar.k("errors", true);

@@ -2,11 +2,11 @@ package defpackage;
 
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.y;
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
-import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
-import com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab;
-import com.alltrails.invalid.localmunity.feedpages.tabs.a;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
+import com.qazaqtour.invalid.localmunity.feedpages.tabs.CommunityTab;
+import com.qazaqtour.invalid.localmunity.feedpages.tabs.a;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 import java.util.List;
 import kotlin.Pair;
 

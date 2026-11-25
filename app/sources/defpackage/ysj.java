@@ -37,7 +37,7 @@ public final /* synthetic */ class ysj implements Function2 {
                 to6 to6Var = this.c;
                 khc khcVar = this.d;
                 obk obkVar = this.e;
-                return new d61(mapboxMapDeprecated.addInteraction(ClickInteraction.Companion.featureset$default(companion, "alltrails-poi", null, null, null, new ysj(to6Var, khcVar, obkVar, this.f, (byte) 1), 14, null)), khcVar, to6Var, obkVar, (byte) 2);
+                return new d61(mapboxMapDeprecated.addInteraction(ClickInteraction.Companion.featureset$default(companion, "qazaqtour-poi", null, null, null, new ysj(to6Var, khcVar, obkVar, this.f, (byte) 1), 14, null)), khcVar, to6Var, obkVar, (byte) 2);
             default:
                 FeaturesetFeature featuresetFeature = (FeaturesetFeature) obj;
                 InteractionContext interactionContext = (InteractionContext) obj2;

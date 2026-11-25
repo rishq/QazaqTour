@@ -18,7 +18,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.input.pointer.PointerInputEventHandler;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.zxing.WriterException;
 import com.mapbox.bindgen.Value;
 import com.mapbox.geojson.Feature;

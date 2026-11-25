@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.CameraBoundsOptions;
 import com.mapbox.maps.ImageHolder;
 import com.mapbox.maps.MapView;

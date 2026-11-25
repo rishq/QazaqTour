@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
-import com.alltrails.model.rpc.response.UserListItemCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.model.rpc.response.UserListItemCollectionResponse;
 import io.ktor.sse.ServerSentEventKt;
 import java.util.ArrayList;
 import java.util.List;
@@ -118,16 +118,16 @@ public final /* synthetic */ class toi implements uin, pe5 {
             case 0:
                 ArrayList arrayList = new ArrayList();
                 for (int i = 1; i <= 25; i++) {
-                    IAllTrailsService iAllTrailsService = jpiVar.t;
+                    IQazaqTourService iQazaqTourService = jpiVar.t;
                     if (i == 1) {
                         try {
-                            userListItemCollectionResponse = (UserListItemCollectionResponse) iAllTrailsService.getListItems(j).d();
+                            userListItemCollectionResponse = (UserListItemCollectionResponse) iQazaqTourService.getListItems(j).d();
                         } catch (Exception e) {
                             ihnVar.b(e);
                             return;
                         }
                     } else {
-                        userListItemCollectionResponse = (UserListItemCollectionResponse) iAllTrailsService.getListItems(j, i).d();
+                        userListItemCollectionResponse = (UserListItemCollectionResponse) iQazaqTourService.getListItems(j, i).d();
                     }
                     if (!userListItemCollectionResponse.getUserListItems().isEmpty()) {
                         arrayList.addAll(userListItemCollectionResponse.getUserListItems());
@@ -202,9 +202,9 @@ public final /* synthetic */ class toi implements uin, pe5 {
             case 6:
                 hvp hvpVar3 = new hvp("ListWorker", "getListsForUser");
                 jpi jpiVar3 = this.c;
-                IAllTrailsService iAllTrailsService2 = jpiVar3.t;
+                IQazaqTourService iQazaqTourService2 = jpiVar3.t;
                 long j2 = this.d;
-                ehn ehnVarW = iAllTrailsService2.getListsForUser(j2).y(whnVar).E(jpiVar3.x).w(jpiVar3.y);
+                ehn ehnVarW = iQazaqTourService2.getListsForUser(j2).y(whnVar).E(jpiVar3.x).w(jpiVar3.y);
                 UserListCollectionResponse userListCollectionResponse = UserListCollectionResponse.NONE;
                 cn1.d0(userListCollectionResponse, "defaultItem is null");
                 cn1.k0(new shn(ehnVarW, qgn.u(userListCollectionResponse), b6), new pni(ihnVar, (byte) 4), null, new soi(hvpVar3, ihnVar, jpiVar3, j2), 2);

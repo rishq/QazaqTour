@@ -4,8 +4,8 @@ import android.os.Bundle;
 import androidx.fragment.app.a;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.cmty.collab.lists.ui.decisiondrawer.CollabListDecisionDrawerFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.cmty.collab.lists.ui.decisiondrawer.CollabListDecisionDrawerFragment;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */

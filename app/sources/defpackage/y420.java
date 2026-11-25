@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.EndpointUpdatePrivacyPolicy;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.apiclient.EndpointUpdatePrivacyPolicy;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -38,11 +38,11 @@ public final class y420 extends lwx implements Function2 {
         if (!z) {
             hzg.W(obj);
             z420 z420Var = this.i;
-            IAllTrailsService iAllTrailsService = z420Var.w;
+            IQazaqTourService iQazaqTourService = z420Var.w;
             long jP = z420Var.t.a.k.p();
             EndpointUpdatePrivacyPolicy.UpdatePrivacyPolicyRequest updatePrivacyPolicyRequest = new EndpointUpdatePrivacyPolicy.UpdatePrivacyPolicyRequest(new g420(null, null, new sh6(null, null, null, null, new isy(l7r.a(this.j)))), true);
             this.h = true;
-            obj = iAllTrailsService.updatePrivacyPolicy(jP, updatePrivacyPolicyRequest, this);
+            obj = iQazaqTourService.updatePrivacyPolicy(jP, updatePrivacyPolicyRequest, this);
             if (obj == vo6Var) {
                 return vo6Var;
             }

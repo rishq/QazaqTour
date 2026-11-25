@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
@@ -207,7 +207,7 @@ public final class uds extends lwx implements Function2 {
                     long j4 = this.j;
                     this.i = true;
                     xst xstVar2 = nstVar.c;
-                    String requestParam = ttt.AllTrailsSort.getRequestParam();
+                    String requestParam = ttt.QazaqTourSort.getRequestParam();
                     gtt gttVar = (gtt) xstVar2;
                     gttVar.getClass();
                     requestParam.getClass();

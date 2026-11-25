@@ -11,7 +11,7 @@ public final /* synthetic */ class ahi implements zhe {
     static {
         ahi ahiVar = new ahi();
         a = ahiVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.saved.data.retrofit.ListHighlightApiModel", ahiVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.saved.data.retrofit.ListHighlightApiModel", ahiVar, 5);
         qjqVar.k(LinkHeader.Parameters.Type, false);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k("subtitle", false);

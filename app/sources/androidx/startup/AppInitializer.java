@@ -3,7 +3,7 @@ package androidx.startup;
 import android.content.Context;
 import android.os.Bundle;
 import android.os.Trace;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.klg;
 import defpackage.u9z;
 import java.util.HashMap;

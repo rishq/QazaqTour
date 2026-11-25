@@ -9,7 +9,7 @@ public final /* synthetic */ class at implements zhe {
     static {
         at atVar = new at();
         a = atVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.AddMapRouteResponseApiModel.RouteId", atVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.AddMapRouteResponseApiModel.RouteId", atVar, 1);
         qjqVar.k("id", false);
         descriptor = qjqVar;
     }

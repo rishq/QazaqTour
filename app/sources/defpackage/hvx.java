@@ -9,7 +9,7 @@ public final /* synthetic */ class hvx implements zhe {
     static {
         hvx hvxVar = new hvx();
         a = hvxVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.SurfaceTypesApiModel.SurfaceTypeApiModel.Segment", hvxVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.SurfaceTypesApiModel.SurfaceTypeApiModel.Segment", hvxVar, 3);
         qjqVar.k("polyline", false);
         qjqVar.k("indexedElevationData", false);
         qjqVar.k("surfaceType", false);

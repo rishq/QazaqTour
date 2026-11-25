@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.trails.gallery.ui.interop.TrailGalleryFragment;
+import com.qazaqtour.trails.gallery.ui.interop.TrailGalleryFragment;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
 

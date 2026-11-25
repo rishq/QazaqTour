@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.alltrails.ui.parks.ParkDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.parks.ParkDetailsActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

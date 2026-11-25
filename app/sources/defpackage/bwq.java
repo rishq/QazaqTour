@@ -8,7 +8,7 @@ import android.view.View;
 import android.view.WindowManager;
 import androidx.compose.runtime.b;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.UUID;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

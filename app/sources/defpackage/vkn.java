@@ -9,7 +9,7 @@ public final /* synthetic */ class vkn implements zhe {
     static {
         vkn vknVar = new vkn();
         a = vknVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiResponse.Metadata", vknVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiResponse.Metadata", vknVar, 2);
         qjqVar.k("createdAtSecs", true);
         qjqVar.k("status", false);
         descriptor = qjqVar;

@@ -1,11 +1,11 @@
 package defpackage;
 
-import com.alltrails.model.filter.AroundPointFilter;
-import com.alltrails.model.filter.BoundingBoxFilter;
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.FilterKt;
-import com.alltrails.model.filter.LocationFilter;
-import com.alltrails.model.filter.RangeFilter;
+import com.qazaqtour.model.filter.AroundPointFilter;
+import com.qazaqtour.model.filter.BoundingBoxFilter;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.FilterKt;
+import com.qazaqtour.model.filter.LocationFilter;
+import com.qazaqtour.model.filter.RangeFilter;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

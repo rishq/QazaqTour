@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

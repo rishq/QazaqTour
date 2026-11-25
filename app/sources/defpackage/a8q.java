@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.ContentResolver;
 import android.net.Uri;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;

@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.content.Intent;
 import android.location.Location;
-import com.alltrails.alltrails.track.service.TrackRecorderService;
+import com.qazaqtour.qazaqtour.track.service.TrackRecorderService;
 import java.lang.ref.WeakReference;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

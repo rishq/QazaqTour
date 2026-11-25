@@ -9,10 +9,10 @@ import android.text.TextUtils;
 import android.util.Log;
 import android.view.View;
 import androidx.media3.common.PlaybackException;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab;
-import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.invalid.localmunity.feedpages.tabs.CommunityTab;
+import com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService;
 import com.braze.ui.inappmessage.DefaultInAppMessageViewWrapper;
 import com.facebook.login.GetTokenLoginMethodHandler;
 import com.facebook.login.LoginClient;
@@ -556,11 +556,11 @@ public final /* synthetic */ class e30 implements b5o, ifw, uin, d72, g5y, wk6, 
 
     @Override // defpackage.b5o
     public void p(Exception exc) {
-        AllTrailsWearableListenerService allTrailsWearableListenerService = (AllTrailsWearableListenerService) this.c;
+        QazaqTourWearableListenerService qazaqtourWearableListenerService = (QazaqTourWearableListenerService) this.c;
         zzbu zzbuVar = (zzbu) this.d;
-        int i = AllTrailsWearableListenerService.r;
+        int i = QazaqTourWearableListenerService.r;
         exc.getClass();
-        allTrailsWearableListenerService.q.remove(AllTrailsWearableListenerService.f(zzbuVar));
+        qazaqtourWearableListenerService.q.remove(QazaqTourWearableListenerService.f(zzbuVar));
         y.b("WearableListenerService", "Failed to receive wear bug report", exc);
     }
 

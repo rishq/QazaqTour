@@ -3,12 +3,12 @@ package defpackage;
 import android.app.Dialog;
 import android.content.Context;
 import android.view.Window;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
-import com.alltrails.alltrails.ui.contentlist.collablists.invite.InviteInformationModalDialog;
-import com.alltrails.alltrails.ui.map.util.mapcontrols.MapControlsFragment;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
-import com.alltrails.alltrails.ui.trail.flyovers.ui.b;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.invite.InviteInformationModalDialog;
+import com.qazaqtour.qazaqtour.ui.map.util.mapcontrols.MapControlsFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b;
 import com.google.android.material.timepicker.MaterialTimePicker;
 import io.ktor.http.auth.HttpAuthHeader;
 import io.netty.handler.codec.http.HttpConstants;
@@ -319,7 +319,7 @@ public final class q1d extends lwx implements Function2 {
                     }
                     break;
                 } catch (Exception e) {
-                    y.b("AllTrails", "Unable to update app version", e);
+                    y.b("QazaqTour", "Unable to update app version", e);
                 }
                 hm2 hm2Var2 = (hm2) wvhVar.get();
                 ws10 ws10Var = hm2Var2.k;

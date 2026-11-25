@@ -7,15 +7,15 @@ import android.os.Bundle;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
-import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
-import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsActivity;
-import com.alltrails.alltrails.ui.settings.contacts.remove.RemoveContactsFragment;
-import com.alltrails.alltrails.ui.settings.contacts.sync.ContactSettingsFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
+import com.qazaqtour.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.qazaqtour.invalid.localponent.ConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListFragment;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsActivity;
+import com.qazaqtour.qazaqtour.ui.settings.contacts.remove.RemoveContactsFragment;
+import com.qazaqtour.qazaqtour.ui.settings.contacts.sync.ContactSettingsFragment;
 import com.google.android.material.textfield.TextInputEditText;
 import kotlin.Pair;
 import kotlin.Unit;
@@ -129,7 +129,7 @@ public final class lw5 implements d610 {
                 qVarRequireActivity.getClass();
                 v2y v2yVar = gn.a;
                 qVarRequireActivity.getClass();
-                qVarRequireActivity.startActivityForResult(new Intent(qVarRequireActivity, (Class<?>) AllTrailsSettingsActivity.class), 901);
+                qVarRequireActivity.startActivityForResult(new Intent(qVarRequireActivity, (Class<?>) QazaqTourSettingsActivity.class), 901);
                 return;
         }
     }

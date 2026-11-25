@@ -74,7 +74,7 @@ public final class jn7 extends lwx implements Function2 {
                     bfl bflVar = (bfl) yq7Var.N.o.getValue();
                     tfg tfgVar = bflVar.c;
                     q0u q0uVar = bflVar.b;
-                    vi7 vi7Var = new vi7(1, yq7Var, yq7.class, "handleGetRouteError", "handleGetRouteError(Lcom/alltrails/byot/domain/model/GetRouteError;)V", 0, (byte) 12);
+                    vi7 vi7Var = new vi7(1, yq7Var, yq7.class, "handleGetRouteError", "handleGetRouteError(Lcom/qazaqtour/byot/domain/model/GetRouteError;)V", 0, (byte) 12);
                     this.i = true;
                     if (yq7Var.d.k(tfgVar, this.k, q0uVar, vi7Var, this) == vo6Var2) {
                         return vo6Var2;

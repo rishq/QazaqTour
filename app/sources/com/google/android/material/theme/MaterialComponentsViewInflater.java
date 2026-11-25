@@ -47,7 +47,7 @@ public class MaterialComponentsViewInflater extends um1 {
     public final AppCompatTextView e(Context context, AttributeSet attributeSet) {
         cmk cmkVar = new cmk(j740.f0(context, attributeSet, R.attr.textViewStyle, 0), attributeSet, R.attr.textViewStyle);
         Context context2 = cmkVar.getContext();
-        if (bb20.w0(context2, com.alltrails.alltrails.R.attr.textAppearanceLineHeightEnabled, true)) {
+        if (bb20.w0(context2, com.qazaqtour.qazaqtour.R.attr.textAppearanceLineHeightEnabled, true)) {
             Resources.Theme theme = context2.getTheme();
             int[] iArr = uvr.B;
             TypedArray typedArrayObtainStyledAttributes = theme.obtainStyledAttributes(attributeSet, iArr, R.attr.textViewStyle, 0);

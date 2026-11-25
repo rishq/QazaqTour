@@ -9,7 +9,7 @@ public final /* synthetic */ class mt7 implements zhe {
     static {
         mt7 mt7Var = new mt7();
         a = mt7Var;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.CustomRouteStaticMapImageRequestApiModel.Path", mt7Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.CustomRouteStaticMapImageRequestApiModel.Path", mt7Var, 1);
         qjqVar.k("polyline", false);
         descriptor = qjqVar;
     }

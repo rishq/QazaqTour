@@ -68,7 +68,7 @@ public final class mad {
         sb.append(this.a);
         sb.append(", textColor=");
         sb.append(this.b);
-        sb.append(", textFont=AllTrails Aeonik Medium, textSize=");
+        sb.append(", textFont=QazaqTour Aeonik Medium, textSize=");
         sb.append(this.c);
         sb.append(", textOffset=");
         sb.append(this.d);

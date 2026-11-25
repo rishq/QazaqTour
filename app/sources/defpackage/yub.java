@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import kotlin.Unit;
 import kotlin.collections.a;
@@ -434,7 +434,7 @@ public abstract class yub {
                         Object objO3 = wceVar6.o0();
                         pk5 pk5Var4 = qk5.a;
                         if (zJ || objO3 == pk5Var4) {
-                            ux4 ux4Var = new ux4(1, p8oVar2, p8o.class, "cardClicked", "cardClicked(Lcom/alltrails/infra/trails/model/AlltrailsTrail$Identity;Ljava/lang/Integer;Z)V", 0, (byte) 6);
+                            ux4 ux4Var = new ux4(1, p8oVar2, p8o.class, "cardClicked", "cardClicked(Lcom/qazaqtour/infra/trails/model/QazaqTourTrail$Identity;Ljava/lang/Integer;Z)V", 0, (byte) 6);
                             wceVar6.R0(ux4Var);
                             objO3 = ux4Var;
                         }
@@ -443,7 +443,7 @@ public abstract class yub {
                         boolean zJ2 = wceVar6.j(ygzVar2);
                         Object objO4 = wceVar6.o0();
                         if (zJ2 || objO4 == pk5Var4) {
-                            ux4 ux4Var2 = new ux4(1, ygzVar2, ygz.class, "favoriteIconClicked", "favoriteIconClicked(Lcom/alltrails/infra/trails/model/AlltrailsTrail$Identity;Ljava/lang/Integer;Z)V", 0, (byte) 7);
+                            ux4 ux4Var2 = new ux4(1, ygzVar2, ygz.class, "favoriteIconClicked", "favoriteIconClicked(Lcom/qazaqtour/infra/trails/model/QazaqTourTrail$Identity;Ljava/lang/Integer;Z)V", 0, (byte) 7);
                             wceVar6.R0(ux4Var2);
                             objO4 = ux4Var2;
                         }
@@ -451,7 +451,7 @@ public abstract class yub {
                         boolean zJ3 = wceVar6.j(ygzVar2);
                         Object objO5 = wceVar6.o0();
                         if (zJ3 || objO5 == pk5Var4) {
-                            ux4 ux4Var3 = new ux4(1, ygzVar2, ygz.class, "mapDownloadIconClicked", "mapDownloadIconClicked-pZ71gJ4(Lcom/alltrails/model/MapIdentifier;Ljava/lang/Integer;Lcom/alltrails/explore/search/domain/park/ParkCanonicalId;)V", 0, (byte) 8);
+                            ux4 ux4Var3 = new ux4(1, ygzVar2, ygz.class, "mapDownloadIconClicked", "mapDownloadIconClicked-pZ71gJ4(Lcom/qazaqtour/model/MapIdentifier;Ljava/lang/Integer;Lcom/qazaqtour/explore/search/domain/park/ParkCanonicalId;)V", 0, (byte) 8);
                             wceVar6.R0(ux4Var3);
                             objO5 = ux4Var3;
                         }

@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.sharing.BaseShareFragment;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.BaseShareFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;

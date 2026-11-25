@@ -9,7 +9,7 @@ public final /* synthetic */ class lzi implements zhe {
     static {
         lzi lziVar = new lzi();
         a = lziVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.LoadConfig.Lists", lziVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.Lists", lziVar, 4);
         qjqVar.k("isSelfUser", false);
         qjqVar.k("userRemoteId", false);
         qjqVar.k("isCurrentSelfUser", false);

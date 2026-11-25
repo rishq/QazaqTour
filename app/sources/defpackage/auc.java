@@ -13,7 +13,7 @@ public final /* synthetic */ class auc implements zhe {
     static {
         auc aucVar = new auc();
         a = aucVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.FetchTaggedPetsResponse.ProfilePhotoResponse", aucVar, 11);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.FetchTaggedPetsResponse.ProfilePhotoResponse", aucVar, 11);
         qjqVar.k("id", true);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("description", true);

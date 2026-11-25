@@ -521,13 +521,13 @@ public abstract class ln1 {
                         return null;
                     }
                     if (objG == null) {
-                        objG = resources.getString(com.alltrails.alltrails.R.string.indeterminate);
+                        objG = resources.getString(com.qazaqtour.qazaqtour.R.string.indeterminate);
                     }
                 } else if (putVar != null && putVar.a == 2 && objG == null) {
-                    objG = resources.getString(com.alltrails.alltrails.R.string.state_off);
+                    objG = resources.getString(com.qazaqtour.qazaqtour.R.string.state_off);
                 }
             } else if (putVar != null && putVar.a == 2 && objG == null) {
-                objG = resources.getString(com.alltrails.alltrails.R.string.state_on);
+                objG = resources.getString(com.qazaqtour.qazaqtour.R.string.state_on);
             }
         }
         Object objG4 = nhlVar.g(hiv.J);
@@ -538,7 +538,7 @@ public abstract class ln1 {
         if (bool != null) {
             boolean zBooleanValue = bool.booleanValue();
             if ((putVar == null || putVar.a != 4) && objG == null) {
-                objG = zBooleanValue ? resources.getString(com.alltrails.alltrails.R.string.selected) : resources.getString(com.alltrails.alltrails.R.string.not_selected);
+                objG = zBooleanValue ? resources.getString(com.qazaqtour.qazaqtour.R.string.selected) : resources.getString(com.qazaqtour.qazaqtour.R.string.not_selected);
             }
         }
         Object objG5 = nhlVar.g(hiv.c);
@@ -562,10 +562,10 @@ public abstract class ln1 {
                     } else {
                         iD = fFloatValue == 1.0f ? 100 : ixr.d(Math.round(fFloatValue * 100.0f), 1, 99);
                     }
-                    objG = resources.getString(com.alltrails.alltrails.R.string.template_percent, Integer.valueOf(iD));
+                    objG = resources.getString(com.qazaqtour.qazaqtour.R.string.template_percent, Integer.valueOf(iD));
                 }
             } else if (objG == null) {
-                objG = resources.getString(com.alltrails.alltrails.R.string.in_progress);
+                objG = resources.getString(com.qazaqtour.qazaqtour.R.string.in_progress);
             }
         }
         liv livVar = hiv.G;
@@ -589,7 +589,7 @@ public abstract class ln1 {
                     }
                     CharSequence charSequence = (CharSequence) objG8;
                     if (charSequence == null || charSequence.length() == 0) {
-                        string = resources.getString(com.alltrails.alltrails.R.string.state_empty);
+                        string = resources.getString(com.qazaqtour.qazaqtour.R.string.state_empty);
                     }
                 }
             }

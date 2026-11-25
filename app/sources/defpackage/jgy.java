@@ -11,7 +11,7 @@ public final /* synthetic */ class jgy implements zhe {
     static {
         jgy jgyVar = new jgy();
         a = jgyVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.TerrainApiModel.TerrainCondition", jgyVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.TerrainApiModel.TerrainCondition", jgyVar, 4);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k("description", false);
         qjqVar.k("currentTemperature", false);

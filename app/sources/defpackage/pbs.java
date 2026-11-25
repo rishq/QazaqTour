@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.alltrails.ui.recordingshare.RecordingShareFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.recordingshare.RecordingShareFragment;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Member;
 import java.util.Collection;

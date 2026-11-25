@@ -11,7 +11,7 @@ public final /* synthetic */ class eqj implements zhe {
     static {
         eqj eqjVar = new eqj();
         a = eqjVar;
-        qjq qjqVar = new qjq("com.alltrails.navigator.sections.data.model.MapBulkSectionsApiModel", eqjVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.sections.data.model.MapBulkSectionsApiModel", eqjVar, 1);
         qjqVar.k("results", false);
         descriptor = qjqVar;
     }

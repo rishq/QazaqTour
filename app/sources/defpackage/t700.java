@@ -2,8 +2,8 @@ package defpackage;
 
 import android.os.Build;
 import androidx.fragment.app.q;
-import com.alltrails.trails.gallery.ui.interop.AddTrailPhotoOfflineAlertDialog;
-import com.alltrails.trails.gallery.ui.interop.TrailGalleryFragment;
+import com.qazaqtour.trails.gallery.ui.interop.AddTrailPhotoOfflineAlertDialog;
+import com.qazaqtour.trails.gallery.ui.interop.TrailGalleryFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.internal.Intrinsics;

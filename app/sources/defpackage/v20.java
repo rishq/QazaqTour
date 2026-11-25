@@ -9,7 +9,7 @@ public final /* synthetic */ class v20 implements zhe {
     static {
         v20 v20Var = new v20();
         a = v20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.AllTrailsSubscription.TrialOffer", v20Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.QazaqTourSubscription.TrialOffer", v20Var, 4);
         qjqVar.k("productId", false);
         qjqVar.k("basePlan", false);
         qjqVar.k("trialPricingDetails", false);

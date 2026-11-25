@@ -11,7 +11,7 @@ public final /* synthetic */ class l4s implements zhe {
     static {
         l4s l4sVar = new l4s();
         a = l4sVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.RecentTrailsResponseApiModel.Meta", l4sVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.RecentTrailsResponseApiModel.Meta", l4sVar, 1);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         descriptor = qjqVar;
     }

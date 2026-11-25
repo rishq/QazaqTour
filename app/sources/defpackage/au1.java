@@ -2,8 +2,8 @@ package defpackage;
 
 import android.os.Handler;
 import android.os.Looper;
-import com.alltrails.alltrails.apiclient.BandwidthRetryPingImpl;
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.qazaqtour.apiclient.BandwidthRetryPingImpl;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
 import io.ktor.client.plugins.cache.storage.CacheStorage;
 import io.ktor.http.content.BlockingBridgeKt;
 import java.lang.annotation.Annotation;
@@ -39,13 +39,13 @@ public final /* synthetic */ class au1 implements Function0 {
             case 7:
                 return Unit.a;
             case 8:
-                return new mgn("com.alltrails.infra.auth.domain.AuthTrigger.AppOpen", bl2.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.auth.domain.AuthTrigger.AppOpen", bl2.INSTANCE, new Annotation[0]);
             case 9:
-                return new mgn("com.alltrails.infra.auth.domain.AuthTrigger.ForcedLogOut.ExpiredToken", hl2.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.auth.domain.AuthTrigger.ForcedLogOut.ExpiredToken", hl2.INSTANCE, new Annotation[0]);
             case 10:
-                return new mgn("com.alltrails.infra.auth.domain.AuthTrigger.LogOut", ml2.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.auth.domain.AuthTrigger.LogOut", ml2.INSTANCE, new Annotation[0]);
             case 11:
-                return new mgn("com.alltrails.infra.auth.domain.AuthTrigger.Unknown", nl2.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.auth.domain.AuthTrigger.Unknown", nl2.INSTANCE, new Annotation[0]);
             case 12:
                 return new wrw(uq50.b(1308617531));
             case 13:
@@ -53,7 +53,7 @@ public final /* synthetic */ class au1 implements Function0 {
             case 14:
                 zx2[] zx2VarArrValues = zx2.values();
                 zx2VarArrValues.getClass();
-                return new esa("com.alltrails.growth.plus.upsell.data.upsellcooloff.BackOnlineUpsellState", zx2VarArrValues);
+                return new esa("com.qazaqtour.growth.plus.upsell.data.upsellcooloff.BackOnlineUpsellState", zx2VarArrValues);
             case 15:
                 return BandwidthRetryPingImpl.client_delegate$lambda$0();
             case 16:
@@ -84,7 +84,7 @@ public final /* synthetic */ class au1 implements Function0 {
             case ct10.MARKETINGLANGUAGE_FIELD_NUMBER /* 28 */:
                 return new a52(gdx.a, (byte) 0);
             default:
-                return nie.v("com.alltrails.shared.challenges.data.responses.ChallengeMetadataApiResponse.Status", se4.values(), new String[]{"upcoming", "active", "ended"}, new Annotation[][]{null, null, null});
+                return nie.v("com.qazaqtour.shared.challenges.data.responses.ChallengeMetadataApiResponse.Status", se4.values(), new String[]{"upcoming", "active", "ended"}, new Annotation[][]{null, null, null});
         }
     }
 }

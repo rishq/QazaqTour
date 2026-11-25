@@ -33,7 +33,7 @@ public final class ety {
         List list = djk.a;
         String str = this.a;
         str.getClass();
-        if (StringsKt.m0(CoreConstants.DOT, str, str).equals("alltrails")) {
+        if (StringsKt.m0(CoreConstants.DOT, str, str).equals("qazaqtour")) {
             return d6e.B("https://console.mapbox.com/studio/tilesets/", str, "/");
         }
         return null;

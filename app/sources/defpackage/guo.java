@@ -9,7 +9,7 @@ public final /* synthetic */ class guo implements zhe {
     static {
         guo guoVar = new guo();
         a = guoVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.hike.together.data.model.PageInfoApiModel", guoVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.hike.together.data.model.PageInfoApiModel", guoVar, 2);
         qjqVar.k("hasNextPage", true);
         qjqVar.k("nextCursor", true);
         descriptor = qjqVar;

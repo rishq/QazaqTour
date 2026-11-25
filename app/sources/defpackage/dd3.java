@@ -8,7 +8,7 @@ import android.media.MediaCrypto;
 import android.media.MediaFormat;
 import android.media.MediaMuxer;
 import android.view.Surface;
-import com.alltrails.infra.ui.bitmap.video.BitmapVideoException;
+import com.qazaqtour.infra.ui.bitmap.video.BitmapVideoException;
 import java.io.File;
 import java.io.IOException;
 import java.nio.ByteBuffer;

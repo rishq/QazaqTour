@@ -16,11 +16,11 @@ import androidx.health.platform.client.request.UpsertDataRequest;
 import androidx.media3.common.a;
 import androidx.preference.Preference;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.EndpointUpdateReview;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
-import com.alltrails.model.rpc.response.BaseResponse;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.EndpointUpdateReview;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.model.rpc.response.BaseResponse;
 import com.google.android.gms.location.LocationRequest;
 import com.mapbox.bindgen.Expected;
 import com.mapbox.maps.QueriedRenderedFeature;
@@ -283,9 +283,9 @@ public final /* synthetic */ class qoi implements uin, b5o, QueryFeatureExtensio
                     String comment = fetVar.getComment();
                     i2l metadata = fetVar.getMetadata();
                     EndpointUpdateReview.ReviewRequest reviewRequest = new EndpointUpdateReview.ReviewRequest(rating, uid, comment, arrayList, metadata != null ? metadata.getCreatedAt() : null, arrayList2, arrayList3, Integer.valueOf(fetVar.getDifficulty()), fetVar.getDifficultyReasonUids());
-                    IAllTrailsService iAllTrailsService = astVar.t;
+                    IQazaqTourService iQazaqTourService = astVar.t;
                     wq10 user = fetVar.getUser();
-                    lbt lbtVar = (lbt) iAllTrailsService.updateReview(user != null ? user.getRemoteId() : 0L, fetVar.getRemoteId(), reviewRequest).d();
+                    lbt lbtVar = (lbt) iQazaqTourService.updateReview(user != null ? user.getRemoteId() : 0L, fetVar.getRemoteId(), reviewRequest).d();
                     kbt kbtVar = lbtVar.a;
                     if (kbtVar.b()) {
                         BaseResponse baseResponse = (BaseResponse) lbtVar.b;
@@ -626,7 +626,7 @@ public final /* synthetic */ class qoi implements uin, b5o, QueryFeatureExtensio
     public void r(Preference preference) {
         String str = (String) this.c;
         uzq uzqVar = (uzq) this.d;
-        y.a("AllTrailsSettingsFragment", str);
+        y.a("QazaqTourSettingsFragment", str);
         uzqVar.u().invoke();
     }
 

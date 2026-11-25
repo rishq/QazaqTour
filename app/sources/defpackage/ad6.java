@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 import com.google.android.material.appbar.AppBarLayout;
 import io.ktor.sse.ServerSentEventKt;
 

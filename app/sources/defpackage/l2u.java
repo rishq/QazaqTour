@@ -9,7 +9,7 @@ public final /* synthetic */ class l2u implements zhe {
     static {
         l2u l2uVar = new l2u();
         a = l2uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutePhotoTourResponseApiModel.UserResponseApiModel", l2uVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutePhotoTourResponseApiModel.UserResponseApiModel", l2uVar, 3);
         qjqVar.k("id", false);
         qjqVar.k("firstName", false);
         qjqVar.k("lastName", false);

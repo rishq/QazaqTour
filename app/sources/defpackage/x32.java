@@ -2,12 +2,12 @@ package defpackage;
 
 import android.content.Context;
 import android.widget.TextView;
-import com.alltrails.alltrails.apiclient.EndpointReorderLists;
-import com.alltrails.alltrails.apiclient.EndpointUpdateReview;
-import com.alltrails.infra.map.data.offline.DatabaseOfflineTileCache;
-import com.alltrails.model.rpc.ErrorCollection;
-import com.alltrails.model.rpc.response.BaseResponse;
-import com.alltrails.model.rpc.response.SyncStatusResponse;
+import com.qazaqtour.qazaqtour.apiclient.EndpointReorderLists;
+import com.qazaqtour.qazaqtour.apiclient.EndpointUpdateReview;
+import com.qazaqtour.infra.map.data.offline.DatabaseOfflineTileCache;
+import com.qazaqtour.model.rpc.ErrorCollection;
+import com.qazaqtour.model.rpc.response.BaseResponse;
+import com.qazaqtour.model.rpc.response.SyncStatusResponse;
 import io.ktor.utils.io.ByteReadChannelOperations_jvmKt;
 import io.netty.handler.codec.http.HttpConstants;
 import java.nio.ByteBuffer;

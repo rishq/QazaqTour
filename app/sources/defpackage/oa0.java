@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.List;
 import kotlin.Unit;

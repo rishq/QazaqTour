@@ -9,7 +9,7 @@ public final /* synthetic */ class oe10 implements zhe {
     static {
         oe10 oe10Var = new oe10();
         a = oe10Var;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.UpdateMapRouteRequestApiModel", oe10Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.UpdateMapRouteRequestApiModel", oe10Var, 2);
         qjqVar.k(xwt.TYPE, false);
         qjqVar.k("combine_segments", false);
         descriptor = qjqVar;

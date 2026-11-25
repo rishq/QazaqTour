@@ -11,7 +11,7 @@ public final /* synthetic */ class yfo implements zhe {
     static {
         yfo yfoVar = new yfo();
         a = yfoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlayApiModel.Point", yfoVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlayApiModel.Point", yfoVar, 4);
         qjqVar.k("latLng", false);
         qjqVar.k("distanceTo", false);
         qjqVar.k("widgets", false);

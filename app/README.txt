@@ -1,7 +1,7 @@
-Full decompiled source copy of: ../AllTrails.apk
+Full decompiled source copy of: ../QazaqTour.apk
 APK SHA-256: 7bdfc1b973a340b0a11168eff119658ad5b01caa037fc099125db8204fa48325
 
-Package:  com.alltrails.alltrails
+Package:  com.qazaqtour.qazaqtour
 Version:  26.11.30 (versionCode 60564)
 minSdk: 32   compileSdk/targetSdk: 36
 

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.shared.flexmap.android.models.FlexMapPadding$Dp;
+import com.qazaqtour.shared.flexmap.android.models.FlexMapPadding$Dp;
 import java.util.UUID;
 import kotlin.jvm.internal.Intrinsics;
 

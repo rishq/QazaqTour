@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
 import kotlin.NoWhenBranchMatchedException;
 import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.Intrinsics;

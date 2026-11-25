@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Unit;

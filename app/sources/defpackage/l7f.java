@@ -12,7 +12,7 @@ public final /* synthetic */ class l7f implements zhe {
     static {
         l7f l7fVar = new l7f();
         a = l7fVar;
-        qjq qjqVar = new qjq("com.alltrails.report.conditions.data.network.GroundReportsResponse", l7fVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.report.conditions.data.network.GroundReportsResponse", l7fVar, 2);
         qjqVar.k("groundReports", true);
         qjqVar.k("pageInfo", true);
         descriptor = qjqVar;

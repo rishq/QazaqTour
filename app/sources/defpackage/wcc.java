@@ -9,7 +9,7 @@ public final /* synthetic */ class wcc implements zhe {
     static {
         wcc wccVar = new wcc();
         a = wccVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.ResumeCancelledSub", wccVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.ResumeCancelledSub", wccVar, 1);
         qjqVar.k("tier", false);
         descriptor = qjqVar;
     }

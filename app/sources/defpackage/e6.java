@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;
 import java.lang.reflect.Type;
 import java.util.ArrayList;

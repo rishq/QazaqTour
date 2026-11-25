@@ -9,6 +9,6 @@ public final class jgx {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.feature.subscription.mgmt.ui.SubManagementRoute", uosVar.b(rgx.class), new ceh[]{uosVar.b(igx.class), uosVar.b(mgx.class), uosVar.b(pgx.class), uosVar.b(qgx.class)}, new egh[]{ggx.a, kgx.a, ngx.a, new mgn("com.alltrails.feature.subscription.mgmt.ui.SubManagementRoute.UpdateWebPayment", qgx.INSTANCE, new Annotation[0])}, new Annotation[0]);
+        return new v1v("com.qazaqtour.feature.subscription.mgmt.ui.SubManagementRoute", uosVar.b(rgx.class), new ceh[]{uosVar.b(igx.class), uosVar.b(mgx.class), uosVar.b(pgx.class), uosVar.b(qgx.class)}, new egh[]{ggx.a, kgx.a, ngx.a, new mgn("com.qazaqtour.feature.subscription.mgmt.ui.SubManagementRoute.UpdateWebPayment", qgx.INSTANCE, new Annotation[0])}, new Annotation[0]);
     }
 }

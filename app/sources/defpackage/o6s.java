@@ -4,7 +4,7 @@ import android.content.Context;
 import android.database.sqlite.SQLiteDatabase;
 import android.util.Log;
 import bo.p000app.m1;
-import com.alltrails.alltrails.StartActivity;
+import com.qazaqtour.qazaqtour.StartActivity;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
 import com.mapbox.maps.CameraChangedCoalesced;

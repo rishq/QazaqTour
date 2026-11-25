@@ -3,7 +3,7 @@ package defpackage;
 import android.content.res.Resources;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

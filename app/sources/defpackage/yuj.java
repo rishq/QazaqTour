@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
 import java.util.List;
 import kotlin.coroutines.Continuation;
 

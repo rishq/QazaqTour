@@ -27,6 +27,6 @@ public final class e60 {
     }
 
     public final String toString() {
-        return "AlltrailsParkWithDownload(park=" + this.a + ", download=" + this.b + ")";
+        return "QazaqTourParkWithDownload(park=" + this.a + ", download=" + this.b + ")";
     }
 }

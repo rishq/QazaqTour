@@ -9,7 +9,7 @@ public final /* synthetic */ class jg10 implements zhe {
     static {
         jg10 jg10Var = new jg10();
         a = jg10Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.exports.model.UploadApiResponse.MapsApiResponse", jg10Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.exports.model.UploadApiResponse.MapsApiResponse", jg10Var, 4);
         qjqVar.k("id", false);
         qjqVar.k("slug", false);
         qjqVar.k("name", false);

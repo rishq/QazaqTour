@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.net.ConnectivityManager;
-import com.alltrails.infra.map.data.offline.usecase.NoConnectionException;
+import com.qazaqtour.infra.map.data.offline.usecase.NoConnectionException;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

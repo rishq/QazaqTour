@@ -4,14 +4,14 @@ import android.app.Activity;
 import android.content.ComponentCallbacks2;
 import android.content.Context;
 import ch.qos.logback.core.joran.action.Action;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.ui.content.ListId;
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.alltrails.ui.navigator.listdetails.ListDetailsFragment;
-import com.alltrails.alltrails.ui.navigator.listselection.ListSelectionFragment;
-import com.alltrails.model.MapIdentifier;
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.ui.content.ListId;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.navigator.listdetails.ListDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.listselection.ListSelectionFragment;
+import com.qazaqtour.model.MapIdentifier;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
 import com.google.android.gms.location.LocationRequest;
 import com.google.android.gms.location.LocationSettingsStates;
 import java.util.ArrayList;
@@ -380,7 +380,7 @@ public final /* synthetic */ class nwh implements Function1 {
                     list5.getClass();
                     jpiVar4.getClass();
                     q0b q0bVar = jpiVar4.z;
-                    new vf3(new tr8(list5, (boolean) r14, jpiVar4, new IAllTrailsService.IdArrayRequest((List<Long>) list5)), b3).E(q0bVar).E(q0bVar).b(new vnh(new moi(new pni(ihnVar, b4), r14), new moi(new pni(ihnVar, b3), b4), new noi(ihnVar, (byte) 0)));
+                    new vf3(new tr8(list5, (boolean) r14, jpiVar4, new IQazaqTourService.IdArrayRequest((List<Long>) list5)), b3).E(q0bVar).E(q0bVar).b(new vnh(new moi(new pni(ihnVar, b4), r14), new moi(new pni(ihnVar, b3), b4), new noi(ihnVar, (byte) 0)));
                 } else {
                     ihnVar.a();
                 }

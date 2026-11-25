@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 

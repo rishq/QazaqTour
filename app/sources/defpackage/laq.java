@@ -9,7 +9,7 @@ public final /* synthetic */ class laq implements zhe {
     static {
         laq laqVar = new laq();
         a = laqVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.domain.photostory.nav.PhotoStoryKey", laqVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.domain.photostory.nav.PhotoStoryKey", laqVar, 3);
         qjqVar.k("slug", false);
         qjqVar.k("placeholder", true);
         qjqVar.k("source", true);

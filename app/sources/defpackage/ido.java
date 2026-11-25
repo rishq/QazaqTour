@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.outdoor.lens.ui.OutdoorLensActivity;
+import com.qazaqtour.outdoor.lens.ui.OutdoorLensActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

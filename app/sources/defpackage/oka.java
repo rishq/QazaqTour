@@ -9,7 +9,7 @@ public final /* synthetic */ class oka implements zhe {
     static {
         oka okaVar = new oka();
         a = okaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide.PhotoHero.Stat", okaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide.PhotoHero.Stat", okaVar, 2);
         qjqVar.k("value", false);
         qjqVar.k(onh.MAP_MARKER_TYPE, true);
         descriptor = qjqVar;

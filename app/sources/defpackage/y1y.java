@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.sync.task.SyncTaskWorker;
+import com.qazaqtour.qazaqtour.sync.task.SyncTaskWorker;
 import java.util.Collection;
 import java.util.HashMap;
 import java.util.Iterator;

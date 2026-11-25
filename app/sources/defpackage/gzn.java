@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.shared.premium.upsell.ui.embedded.NavigatorSelectRouteUpsell$Type;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.NavigatorSelectRouteUpsell$Type;
 import kotlin.collections.a;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

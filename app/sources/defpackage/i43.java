@@ -18,16 +18,16 @@ jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v20 i43
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
 public final class i43 {
-    AllTrails("alltrailsv2_vector"),
+    QazaqTour("qazaqtourv2_vector"),
     Satellite("satellite_vector"),
     Road("road_vector"),
     WorldParks("worldparks_vector"),
-    AllTrailsOfflineBase("alltrails_offline_base"),
+    QazaqTourOfflineBase("qazaqtour_offline_base"),
     OSM("osm_vector"),
     OCM("ocm_vector"),
     Topo("topo_vector"),
     WorldTopo("worldtopo_vector"),
-    AllTrailsLegacy("alltrailsv2"),
+    QazaqTourLegacy("qazaqtourv2"),
     SatelliteLegacy("satellite"),
     RoadLegacy("road"),
     WorldParksLegacy("worldparks"),
@@ -46,8 +46,8 @@ public final class i43 {
     public final String b;
 
     static {
-        i43 i43Var = AllTrails;
-        i43 i43Var2 = AllTrailsLegacy;
+        i43 i43Var = QazaqTour;
+        i43 i43Var2 = QazaqTourLegacy;
         i43 i43Var3 = SatelliteLegacy;
         i43 i43Var4 = RoadLegacy;
         i43 i43Var5 = WorldParksLegacy;
@@ -81,13 +81,13 @@ public final class i43 {
     public final i43 fromLegacyEquivalent() {
         switch (h43.a[ordinal()]) {
             case 1:
-                return AllTrails;
+                return QazaqTour;
             case 2:
                 return Satellite;
             case 3:
                 return Road;
             case 4:
-                return AllTrailsOfflineBase;
+                return QazaqTourOfflineBase;
             case 5:
                 return WorldParks;
             case 6:
@@ -99,7 +99,7 @@ public final class i43 {
             case 9:
                 return WorldTopo;
             case 10:
-                return AllTrails;
+                return QazaqTour;
             case 11:
                 return Satellite;
             case 12:
@@ -138,27 +138,27 @@ public final class i43 {
         return this == Satellite || this == SatelliteLegacy;
     }
 
-    public final y50 toAlltrailsMapLayer() {
+    public final y50 toQazaqTourMapLayer() {
         y50.Companion.getClass();
         String str = this.b;
         y50 y50VarB = k50.b(str);
         if (y50VarB != null) {
             return y50VarB;
         }
-        k530.l("No AlltrailsMapLayer found for layerUid: ".concat(str));
+        k530.l("No QazaqTourMapLayer found for layerUid: ".concat(str));
         return null;
     }
 
     public final i43 toLegacyEquivalent() {
         switch (h43.a[ordinal()]) {
             case 1:
-                return AllTrailsLegacy;
+                return QazaqTourLegacy;
             case 2:
                 return SatelliteLegacy;
             case 3:
                 return RoadLegacy;
             case 4:
-                return AllTrailsOfflineBase;
+                return QazaqTourOfflineBase;
             case 5:
                 return WorldParksLegacy;
             case 6:
@@ -170,7 +170,7 @@ public final class i43 {
             case 9:
                 return WorldTopoLegacy;
             case 10:
-                return AllTrailsLegacy;
+                return QazaqTourLegacy;
             case 11:
                 return SatelliteLegacy;
             case 12:

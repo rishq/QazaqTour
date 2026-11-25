@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.content.ListId;
+import com.qazaqtour.qazaqtour.ui.content.ListId;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

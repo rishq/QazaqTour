@@ -2,9 +2,9 @@ package defpackage;
 
 import android.os.HandlerThread;
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
-import com.alltrails.alltrails.ui.navigator.GetDirectionsToTrailModalDialog;
-import com.alltrails.alltrails.ui.user.reviews.FirstPartyReviewsFragment;
+import com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView;
+import com.qazaqtour.qazaqtour.ui.navigator.GetDirectionsToTrailModalDialog;
+import com.qazaqtour.qazaqtour.ui.user.reviews.FirstPartyReviewsFragment;
 import io.ktor.http.FileContentTypeKt;
 import java.lang.annotation.Annotation;
 import java.time.LocalTime;
@@ -50,7 +50,7 @@ public final /* synthetic */ class bwc implements Function0 {
                 int i2 = FlyoverAnimationView.l;
                 return Unit.a;
             case 7:
-                return new mgn("com.alltrails.shared.page.ui.domain.foryou.nav.ForYouRootKey", ksd.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.page.ui.domain.foryou.nav.ForYouRootKey", ksd.INSTANCE, new Annotation[0]);
             case 8:
                 return Unit.a;
             case 9:

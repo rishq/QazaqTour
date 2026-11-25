@@ -9,7 +9,7 @@ public final /* synthetic */ class swn implements zhe {
     static {
         swn swnVar = new swn();
         a = swnVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.ObservationsDestination.ReportIssue", swnVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.ObservationsDestination.ReportIssue", swnVar, 2);
         qjqVar.k("observationId", false);
         qjqVar.k("suggestionId", false);
         descriptor = qjqVar;

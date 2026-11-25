@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.InteractionContext;
 import com.mapbox.maps.interactions.FeaturesetFeature;

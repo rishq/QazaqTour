@@ -57,7 +57,7 @@ public class hnt extends bl20 implements a6x, skt, qnt {
         e6x e6xVarO = al6.O(aaaVar);
         this.q = e6xVarO;
         this.r = oo3.s(e6xVarO);
-        uq50.O(new ced(tr10Var.d, new y61(2, this, hnt.class, "updateFromStatusCache", "updateFromStatusCache(Lcom/alltrails/alltrails/community/data/cache/connections/UserConnectionsMap;)V", 4, (byte) 17), (byte) 2), a930.G(this));
+        uq50.O(new ced(tr10Var.d, new y61(2, this, hnt.class, "updateFromStatusCache", "updateFromStatusCache(Lcom/qazaqtour/qazaqtour/community/data/cache/connections/UserConnectionsMap;)V", 4, (byte) 17), (byte) 2), a930.G(this));
     }
 
     @Override // defpackage.qnt

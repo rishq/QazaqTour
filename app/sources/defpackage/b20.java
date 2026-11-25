@@ -36,10 +36,10 @@ public final class b20 {
 
     public static nnx d(String str) {
         str.getClass();
-        if (str.equals("com.alltrails.peak.int") || StringsKt.L(str, "peak", false)) {
+        if (str.equals("com.qazaqtour.peak.int") || StringsKt.L(str, "peak", false)) {
             return lnx.INSTANCE;
         }
-        if (str.equals("com.alltrails.plus.int") || StringsKt.L(str, "plus", false) || StringsKt.L(str, "pro", false)) {
+        if (str.equals("com.qazaqtour.plus.int") || StringsKt.L(str, "plus", false) || StringsKt.L(str, "pro", false)) {
             return mnx.INSTANCE;
         }
         return null;
@@ -47,6 +47,6 @@ public final class b20 {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.purchases.domain.subscription.AllTrailsSubscription", uosVar.b(y20.class), new ceh[]{uosVar.b(e20.class), uosVar.b(u20.class), uosVar.b(x20.class)}, new egh[]{c20.a, s20.a, v20.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.infra.purchases.domain.subscription.QazaqTourSubscription", uosVar.b(y20.class), new ceh[]{uosVar.b(e20.class), uosVar.b(u20.class), uosVar.b(x20.class)}, new egh[]{c20.a, s20.a, v20.a}, new Annotation[0]);
     }
 }

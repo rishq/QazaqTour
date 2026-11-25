@@ -35,11 +35,11 @@ public final class t43 {
     }
 
     public final String toString() {
-        return u.k("BaseMapStyleIds(alltrailsBase=", this.a, ", satellite=", this.b, ")");
+        return u.k("BaseMapStyleIds(qazaqtourBase=", this.a, ", satellite=", this.b, ")");
     }
 
     public t43() {
-        this.a = "alltrails/ck6ihzq4v0e801ipws9d40r9m";
-        this.b = "alltrails/cjp90np3z44xz2rofjvdakfbh";
+        this.a = "qazaqtour/ck6ihzq4v0e801ipws9d40r9m";
+        this.b = "qazaqtour/cjp90np3z44xz2rofjvdakfbh";
     }
 }

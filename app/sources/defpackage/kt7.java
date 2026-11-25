@@ -12,7 +12,7 @@ public final /* synthetic */ class kt7 implements zhe {
     static {
         kt7 kt7Var = new kt7();
         a = kt7Var;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.CustomRouteStaticMapImageRequestApiModel", kt7Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.CustomRouteStaticMapImageRequestApiModel", kt7Var, 2);
         qjqVar.k("paths", false);
         qjqVar.k(ContentDisposition.Parameters.Size, false);
         descriptor = qjqVar;

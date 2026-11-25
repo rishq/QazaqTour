@@ -20,7 +20,7 @@ import android.util.Log;
 import android.view.KeyEvent;
 import androidx.fragment.app.Fragment;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
 import com.facebook.Profile;
 import com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService;
 import com.google.android.gms.appset.AppSetIdClient;

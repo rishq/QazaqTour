@@ -11,7 +11,7 @@ public final /* synthetic */ class yyw implements zhe {
     static {
         yyw yywVar = new yyw();
         a = yywVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.SponsoredCtaDto", yywVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.SponsoredCtaDto", yywVar, 4);
         qjqVar.k("sponsorLogoImage", true);
         qjqVar.k("sponsorName", true);
         qjqVar.k(ContentType.Text.TYPE, true);

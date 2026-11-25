@@ -2,9 +2,9 @@ package defpackage;
 
 import android.graphics.PointF;
 import android.view.MenuItem;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

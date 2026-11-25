@@ -11,7 +11,7 @@ public final /* synthetic */ class ghi implements zhe {
     static {
         ghi ghiVar = new ghi();
         a = ghiVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.saved.data.retrofit.ListHighlightMetadataApiModel", ghiVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.saved.data.retrofit.ListHighlightMetadataApiModel", ghiVar, 1);
         qjqVar.k("trailIds", true);
         descriptor = qjqVar;
     }

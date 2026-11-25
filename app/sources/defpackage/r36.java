@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.alltrails.ui.content.ListId;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.qazaqtour.ui.content.ListId;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListFragment;
 import io.ktor.http.CookieKt;
 import io.ktor.http.CookieUtilsKt;
 import java.util.List;

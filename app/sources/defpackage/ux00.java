@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.observations.domain.navigation.UploadEntryPoint;
+import com.qazaqtour.observations.domain.navigation.UploadEntryPoint;
 import io.ktor.util.collections.ConcurrentSetKt;
 import java.lang.annotation.Annotation;
 import java.util.HashSet;
@@ -39,13 +39,13 @@ public final /* synthetic */ class ux00 implements Function0 {
             case 8:
                 return Unit.a;
             case 9:
-                return new mgn("com.alltrails.debug.drawer.toolboxes.uiSandbox.UiSandboxScreen.Destination.ByComposeNav.ComposeDialogSamples", u910.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.debug.drawer.toolboxes.uiSandbox.UiSandboxScreen.Destination.ByComposeNav.ComposeDialogSamples", u910.INSTANCE, new Annotation[0]);
             case 10:
-                return new mgn("com.alltrails.debug.drawer.toolboxes.uiSandbox.UiSandboxScreen.Destination.ByComposeNav.SizedImageScreen", v910.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.debug.drawer.toolboxes.uiSandbox.UiSandboxScreen.Destination.ByComposeNav.SizedImageScreen", v910.INSTANCE, new Annotation[0]);
             case 11:
-                return new mgn("com.alltrails.debug.drawer.toolboxes.uiSandbox.UiSandboxScreen.Destination.ByComposeNav.UiSandbox", w910.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.debug.drawer.toolboxes.uiSandbox.UiSandboxScreen.Destination.ByComposeNav.UiSandbox", w910.INSTANCE, new Annotation[0]);
             case 12:
-                return new mgn("com.alltrails.debug.drawer.toolboxes.uiSandbox.UiSandboxScreen.Destination.ByComposeNav.VideoSandbox", x910.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.debug.drawer.toolboxes.uiSandbox.UiSandboxScreen.Destination.ByComposeNav.VideoSandbox", x910.INSTANCE, new Annotation[0]);
             case 13:
                 return ConcurrentSetKt.ConcurrentSet();
             case 14:
@@ -65,19 +65,19 @@ public final /* synthetic */ class ux00 implements Function0 {
             case 21:
                 return Unit.a;
             case 22:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.UpsellAlert.BandwidthMessage", fi10.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.BandwidthMessage", fi10.INSTANCE, new Annotation[0]);
             case 23:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.UpsellAlert.LoadError", hi10.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.LoadError", hi10.INSTANCE, new Annotation[0]);
             case 24:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.UpsellAlert.LogoutNeeded", ii10.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.LogoutNeeded", ii10.INSTANCE, new Annotation[0]);
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.UpsellAlert.OfflineMessage", ji10.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.OfflineMessage", ji10.INSTANCE, new Annotation[0]);
             case ct10.CITYID_FIELD_NUMBER /* 26 */:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.UpsellAlert.ReminderAlreadyRequested", vi10.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.ReminderAlreadyRequested", vi10.INSTANCE, new Annotation[0]);
             case ct10.DISPLAYSPEED_FIELD_NUMBER /* 27 */:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.UpsellAlert.ReminderConfirmation", wi10.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.ReminderConfirmation", wi10.INSTANCE, new Annotation[0]);
             case ct10.MARKETINGLANGUAGE_FIELD_NUMBER /* 28 */:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.UpsellAlert.SatelliteMessage", xi10.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.SatelliteMessage", xi10.INSTANCE, new Annotation[0]);
             default:
                 return b.d(Boolean.FALSE, vlf.t);
         }

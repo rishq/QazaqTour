@@ -62,7 +62,7 @@ public final class n65 implements add {
                     jmc jmcVar = (jmc) pair.c;
                     o920 o920Var = new o920(z, y75Var.b, y75Var.c);
                     jmcVar.getClass();
-                    p0p p0pVarB0 = bti.b0(y75Var.a, new q65(r65Var, y75Var, jmcVar, o920Var, new ft4(1, r65Var.b, a64.class, "invoke", "invoke(Lcom/alltrails/model/AlltrailsMap;)Z", 0, (byte) 4), null, (byte) 0));
+                    p0p p0pVarB0 = bti.b0(y75Var.a, new q65(r65Var, y75Var, jmcVar, o920Var, new ft4(1, r65Var.b, a64.class, "invoke", "invoke(Lcom/qazaqtour/model/QazaqTourMap;)Z", 0, (byte) 4), null, (byte) 0));
                     m65Var2.i = 1;
                     if (addVar.emit(p0pVarB0, m65Var2) == vo6Var) {
                         return vo6Var;

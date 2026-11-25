@@ -1,11 +1,11 @@
 package defpackage;
 
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

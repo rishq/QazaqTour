@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.rpc.response.TileCacheAreaCollectionResponse;
+import com.qazaqtour.model.rpc.response.TileCacheAreaCollectionResponse;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

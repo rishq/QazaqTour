@@ -2,10 +2,10 @@ package defpackage;
 
 import android.content.Context;
 import android.view.ViewGroup;
-import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
-import com.alltrails.growth.plus.upsell.ui.modular.ModularUpsellFragment;
-import com.alltrails.onboarding.ui.welcome.PlusWelcomeActivity;
+import com.qazaqtour.qazaqtour.ui.map.layermenu.MapLayerMenuSheetFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ModularUpsellFragment;
+import com.qazaqtour.onboarding.ui.welcome.PlusWelcomeActivity;
 import com.mapbox.maps.MapboxMap;
 import java.util.ArrayList;
 import java.util.Iterator;

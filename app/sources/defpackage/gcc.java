@@ -11,7 +11,7 @@ public final /* synthetic */ class gcc implements zhe {
     static {
         gcc gccVar = new gcc();
         a = gccVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.ClaimedExpiringRetentionDiscount", gccVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.ClaimedExpiringRetentionDiscount", gccVar, 2);
         qjqVar.k("offer", false);
         qjqVar.k("renewalDate", false);
         descriptor = qjqVar;

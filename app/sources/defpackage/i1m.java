@@ -3,7 +3,7 @@ package defpackage;
 import android.view.ViewGroup;
 import android.view.ViewParent;
 import android.widget.FrameLayout;
-import com.alltrails.alltrails.ui.navigator.NavigatorActivity;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorActivity;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;

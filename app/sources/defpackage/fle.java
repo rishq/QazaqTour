@@ -6,7 +6,7 @@ import android.content.res.TypedArray;
 import android.os.Handler;
 import android.os.Looper;
 import android.util.AttributeSet;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.common.Cancelable;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.ClickInteraction;

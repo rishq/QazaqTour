@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.net.ConnectivityManager;
-import com.alltrails.alltrails.track.recorder.LiveShareNotificationService;
-import com.alltrails.alltrails.ui.photo.TrailPhotoEditActivity;
-import com.alltrails.alltrails.ui.user.CalorieInfoFragment;
+import com.qazaqtour.qazaqtour.track.recorder.LiveShareNotificationService;
+import com.qazaqtour.qazaqtour.ui.photo.TrailPhotoEditActivity;
+import com.qazaqtour.qazaqtour.ui.user.CalorieInfoFragment;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */

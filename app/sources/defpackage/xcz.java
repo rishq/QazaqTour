@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.track.util.SimpleRecorderContentUseCase;
+import com.qazaqtour.qazaqtour.track.util.SimpleRecorderContentUseCase;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

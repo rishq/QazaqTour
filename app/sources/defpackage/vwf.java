@@ -2,8 +2,8 @@ package defpackage;
 
 import androidx.fragment.app.a;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

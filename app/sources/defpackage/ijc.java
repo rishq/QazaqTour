@@ -9,7 +9,7 @@ import android.content.pm.ResolveInfo;
 import android.database.Cursor;
 import android.net.Uri;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;

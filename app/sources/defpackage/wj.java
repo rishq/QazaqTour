@@ -10,7 +10,7 @@ import android.provider.ContactsContract;
 import android.util.Pair;
 import androidx.activity.result.ActivityResult;
 import androidx.activity.result.IntentSenderRequest;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.gallery.GalleryPagerActivity;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.gallery.GalleryPagerActivity;
 import com.canhub.cropper.CropImage$ActivityResult;
 import com.canhub.cropper.CropImageActivity;
 import kotlin.Unit;

@@ -27,14 +27,14 @@
             ads:adSize="MEDIUM_RECTANGLE"
             ads:adUnitId="@string/ad_unit_trail_detail_medium_rectangle"/>
     </FrameLayout>
-    <com.alltrails.denali.view.DenaliButtonPrimarySmall
+    <com.qazaqtour.denali.view.DenaliButtonPrimarySmall
         android:layout_gravity="center"
         android:id="@+id/trail_detail_ad_pro_button"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="@dimen/space_16"
         android:text="@string/fragment_trail_detail_ads_pro_upsell"/>
-    <com.alltrails.denali.view.DenaliButtonAccentSmall
+    <com.qazaqtour.denali.view.DenaliButtonAccentSmall
         android:layout_gravity="center"
         android:id="@+id/trail_detail_ad_pro_button_accent"
         android:visibility="gone"

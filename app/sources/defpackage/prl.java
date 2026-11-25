@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import java.lang.annotation.Annotation;
 import java.util.Arrays;
 import java.util.List;
@@ -22,25 +22,25 @@ public final /* synthetic */ class prl implements Function0 {
             case 0:
                 return vib.Companion.serializer();
             case 1:
-                return new mgn("com.alltrails.infra.deeplink.NavigationEntry.ForYou", wrl.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.NavigationEntry.ForYou", wrl.INSTANCE, new Annotation[0]);
             case 2:
-                return new mgn("com.alltrails.infra.deeplink.NavigationEntry.GuideLanding", asl.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.NavigationEntry.GuideLanding", asl.INSTANCE, new Annotation[0]);
             case 3:
                 bi6[] bi6VarArrValues = bi6.values();
                 bi6VarArrValues.getClass();
-                return new esa("com.alltrails.infra.page.ui.navigation.ContentSource", bi6VarArrValues);
+                return new esa("com.qazaqtour.infra.page.ui.navigation.ContentSource", bi6VarArrValues);
             case 4:
                 bpg[] bpgVarArrValues = bpg.values();
                 bpgVarArrValues.getClass();
-                return new esa("com.alltrails.infra.page.ui.navigation.InspirationalContentLocation", bpgVarArrValues);
+                return new esa("com.qazaqtour.infra.page.ui.navigation.InspirationalContentLocation", bpgVarArrValues);
             case 5:
                 jsl[] jslVarArrValues = jsl.values();
                 jslVarArrValues.getClass();
-                return new esa("com.alltrails.infra.deeplink.NavigationEntry.Navigator.NavigatorActionType", jslVarArrValues);
+                return new esa("com.qazaqtour.infra.deeplink.NavigationEntry.Navigator.NavigatorActionType", jslVarArrValues);
             case 6:
                 mm0[] mm0VarArrValues = mm0.values();
                 mm0VarArrValues.getClass();
-                return new esa("com.alltrails.alltrails.util.analytics.AnalyticsEnumerations.NavigatorEntryPointValues", mm0VarArrValues);
+                return new esa("com.qazaqtour.qazaqtour.util.analytics.AnalyticsEnumerations.NavigatorEntryPointValues", mm0VarArrValues);
             case 7:
                 return ywn.Companion.serializer();
             case 8:
@@ -50,16 +50,16 @@ public final /* synthetic */ class prl implements Function0 {
             case 10:
                 jer[] jerVarArrValues = jer.values();
                 jerVarArrValues.getClass();
-                return new esa("com.alltrails.infra.deeplink.navtypes.ProfileTab", jerVarArrValues);
+                return new esa("com.qazaqtour.infra.deeplink.navtypes.ProfileTab", jerVarArrValues);
             case 11:
                 return zsl.Companion.serializer();
             case 12:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.NavigationEntry.Profile.ChildNavigationEntry", uosVar.b(zsl.class), new ceh[]{uosVar.b(ysl.class)}, new egh[]{wsl.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.NavigationEntry.Profile.ChildNavigationEntry", uosVar.b(zsl.class), new ceh[]{uosVar.b(ysl.class)}, new egh[]{wsl.a}, new Annotation[0]);
             case 13:
                 return tcs.Companion.serializer();
             case 14:
-                return new mgn("com.alltrails.infra.deeplink.NavigationEntry.Referral", ftl.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.NavigationEntry.Referral", ftl.INSTANCE, new Annotation[0]);
             case 15:
                 return qnl.Companion.serializer();
             case 16:
@@ -67,11 +67,11 @@ public final /* synthetic */ class prl implements Function0 {
             case 17:
                 ier[] ierVarArrValues = ier.values();
                 ierVarArrValues.getClass();
-                return new esa("com.alltrails.infra.deeplink.navtypes.ProfileSettingsOption", ierVarArrValues);
+                return new esa("com.qazaqtour.infra.deeplink.navtypes.ProfileSettingsOption", ierVarArrValues);
             case 18:
                 return dew.Companion.serializer();
             case 19:
-                return new mgn("com.alltrails.infra.deeplink.NavigationEntry.StampBook", ptl.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.NavigationEntry.StampBook", ptl.INSTANCE, new Annotation[0]);
             case 20:
                 return ulx.Companion.serializer();
             case 21:
@@ -84,11 +84,11 @@ public final /* synthetic */ class prl implements Function0 {
                 return xuqVar;
             case 23:
                 uos uosVar2 = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.NavigationEntry.TrailDetails.TrailIdentifier", uosVar2.b(cul.class), new ceh[]{uosVar2.b(ytl.class), uosVar2.b(bul.class)}, new egh[]{wtl.a, ztl.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.NavigationEntry.TrailDetails.TrailIdentifier", uosVar2.b(cul.class), new ceh[]{uosVar2.b(ytl.class), uosVar2.b(bul.class)}, new egh[]{wtl.a, ztl.a}, new Annotation[0]);
             case 24:
                 return ss10.Companion.serializer();
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:
-                return new mgn("com.alltrails.infra.deeplink.NavigationEntry.YearInReview", nul.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.NavigationEntry.YearInReview", nul.INSTANCE, new Annotation[0]);
             case ct10.CITYID_FIELD_NUMBER /* 26 */:
                 return Unit.a;
             case ct10.DISPLAYSPEED_FIELD_NUMBER /* 27 */:

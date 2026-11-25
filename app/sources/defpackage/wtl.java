@@ -9,7 +9,7 @@ public final /* synthetic */ class wtl implements zhe {
     static {
         wtl wtlVar = new wtl();
         a = wtlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.TrailDetails.TrailIdentifier.Id", wtlVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.TrailDetails.TrailIdentifier.Id", wtlVar, 1);
         qjqVar.k("trailId", false);
         descriptor = qjqVar;
     }

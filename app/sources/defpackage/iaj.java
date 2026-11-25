@@ -10,12 +10,12 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
 import ch.qos.logback.core.util.FileSize;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
-import com.alltrails.infra.parks.downloads.worker.ParkImagePreCacheWorker;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
-import com.alltrails.ui.alerts.domain.UiAlert$Parameters;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localponent.ConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
+import com.qazaqtour.infra.parks.downloads.worker.ParkImagePreCacheWorker;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.ui.alerts.domain.UiAlert$Parameters;
 import com.google.android.gms.internal.ads.zzanr;
 import com.mapbox.bindgen.Value;
 import io.ktor.sse.ServerSentEventKt;
@@ -489,7 +489,7 @@ public abstract class iaj {
             boolean zJ14 = wceVar3.j(nrtVar4);
             Object objO20 = wceVar3.o0();
             if (zJ14 || objO20 == obj11) {
-                objO20 = new sfs(1, nrtVar4, nrt.class, "onReviewEvent", "onReviewEvent(Lcom/alltrails/review/flow/ui/review/ReviewInputEvent;)V", 0, (byte) 15);
+                objO20 = new sfs(1, nrtVar4, nrt.class, "onReviewEvent", "onReviewEvent(Lcom/qazaqtour/review/flow/ui/review/ReviewInputEvent;)V", 0, (byte) 15);
                 wceVar3.R0(objO20);
             }
             dfh dfhVar2 = (dfh) objO20;
@@ -497,7 +497,7 @@ public abstract class iaj {
             Object objO21 = wceVar3.o0();
             if (zJ15 || objO21 == obj11) {
                 nrt nrtVar10 = nrtVar4;
-                objO21 = new sfs(1, nrtVar10, nrt.class, "onAnalyticsEvent", "onAnalyticsEvent(Lcom/alltrails/review/flow/ui/review/ReviewAnalyticsEvent;)V", 0, (byte) 16);
+                objO21 = new sfs(1, nrtVar10, nrt.class, "onAnalyticsEvent", "onAnalyticsEvent(Lcom/qazaqtour/review/flow/ui/review/ReviewAnalyticsEvent;)V", 0, (byte) 16);
                 nrtVar5 = nrtVar10;
                 wceVar3.R0(objO21);
             } else {
@@ -508,7 +508,7 @@ public abstract class iaj {
             Object objO22 = wceVar3.o0();
             if (zJ16 || objO22 == obj11) {
                 a8qVar5 = a8qVar4;
-                objO22 = new sfs(1, a8qVar5, a8q.class, "handlePhotoGalleryEvent", "handlePhotoGalleryEvent(Lcom/alltrails/review/flow/ui/photo/PhotoGalleryEvent;)V", 0, (byte) 17);
+                objO22 = new sfs(1, a8qVar5, a8q.class, "handlePhotoGalleryEvent", "handlePhotoGalleryEvent(Lcom/qazaqtour/review/flow/ui/photo/PhotoGalleryEvent;)V", 0, (byte) 17);
                 wceVar3.R0(objO22);
             } else {
                 a8qVar5 = a8qVar4;
@@ -2867,10 +2867,10 @@ public abstract class iaj {
 
     public static final r2r l0(nnx nnxVar) {
         if (Intrinsics.f(nnxVar, lnx.INSTANCE)) {
-            return o2r.b(y2r.Companion, "com.alltrails.peak.int", "rei-member-discount-37");
+            return o2r.b(y2r.Companion, "com.qazaqtour.peak.int", "rei-member-discount-37");
         }
         if (Intrinsics.f(nnxVar, mnx.INSTANCE)) {
-            return o2r.b(y2r.Companion, "com.alltrails.plus.int", "rei-member-discount-30");
+            return o2r.b(y2r.Companion, "com.qazaqtour.plus.int", "rei-member-discount-30");
         }
         k530.a();
         return null;

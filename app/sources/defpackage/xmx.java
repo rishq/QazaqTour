@@ -95,9 +95,9 @@ public final class xmx {
                 linkedHashMap3.put(entry2.getKey(), fctVar);
                 ect ectVar = gct.c;
             } else {
-                tfj.k(ofyVar.a(), "SubscriptionRepositoryImpl", rr4.j(entry2.getKey(), "Error fetching AllTrailsSubscription for "), null, null, null, 28);
+                tfj.k(ofyVar.a(), "SubscriptionRepositoryImpl", rr4.j(entry2.getKey(), "Error fetching QazaqTourSubscription for "), null, null, null, 28);
                 ect ectVar2 = gct.c;
-                fctVar = new fct(new Exception("Error fetching AllTrailsSubscription"));
+                fctVar = new fct(new Exception("Error fetching QazaqTourSubscription"));
             }
             linkedHashMap4.put(key, new gct(fctVar));
         }
@@ -154,7 +154,7 @@ public final class xmx {
             return y20Var;
         }
         ect ectVar2 = gct.c;
-        return new fct(new Exception("Error fetching AllTrailsSubscription"));
+        return new fct(new Exception("Error fetching QazaqTourSubscription"));
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */

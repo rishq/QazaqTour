@@ -54,10 +54,10 @@ public final /* synthetic */ class cte implements Function1 {
                 if (Intrinsics.f(sjxVar, pjx.b)) {
                     y2r.Companion.getClass();
                     if (nnxVar.equals(mnx.INSTANCE)) {
-                        return new r2r("com.alltrails.plus.int", "introprice", "");
+                        return new r2r("com.qazaqtour.plus.int", "introprice", "");
                     }
                     if (nnxVar.equals(lnx.INSTANCE)) {
-                        return new r2r("com.alltrails.peak.int", "introprice", "");
+                        return new r2r("com.qazaqtour.peak.int", "introprice", "");
                     }
                     k530.a();
                     return null;
@@ -72,10 +72,10 @@ public final /* synthetic */ class cte implements Function1 {
                 }
                 y2r.Companion.getClass();
                 if (nnxVar.equals(mnx.INSTANCE)) {
-                    return new u2r("com.alltrails.plus.int", new h20(uyeVar.a(nnxVar)).a);
+                    return new u2r("com.qazaqtour.plus.int", new h20(uyeVar.a(nnxVar)).a);
                 }
                 if (nnxVar.equals(lnx.INSTANCE)) {
-                    return new u2r("com.alltrails.peak.int", new h20(uyeVar.a(nnxVar)).a);
+                    return new u2r("com.qazaqtour.peak.int", new h20(uyeVar.a(nnxVar)).a);
                 }
                 k530.a();
                 return null;

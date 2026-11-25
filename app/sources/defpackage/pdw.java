@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.Context;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
-import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.qazaqtour.invalid.localponent.ConfirmationDialogFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;
@@ -27,7 +27,7 @@ public final /* synthetic */ class pdw implements i4e, Function1 {
 
     @Override // defpackage.i4e
     public final b4e getFunctionDelegate() {
-        return new v4e(1, this.b, SingleCommunityFeedPostFragment.class, "showDeleteConfirmationDialog", "showDeleteConfirmationDialog(Lcom/alltrails/alltrails/community/reactions/model/comments/Comment;)V", 0);
+        return new v4e(1, this.b, SingleCommunityFeedPostFragment.class, "showDeleteConfirmationDialog", "showDeleteConfirmationDialog(Lcom/qazaqtour/qazaqtour/community/reactions/model/comments/Comment;)V", 0);
     }
 
     public final int hashCode() {
@@ -47,7 +47,7 @@ public final /* synthetic */ class pdw implements i4e, Function1 {
         }
         Context contextRequireContext = singleCommunityFeedPostFragment.requireContext();
         contextRequireContext.getClass();
-        esu esuVar = new esu(1, singleCommunityFeedPostFragment.d0(), la5.class, "onDeleteConfirmed", "onDeleteConfirmed(Lcom/alltrails/alltrails/community/reactions/model/comments/Comment;)V", 0, (byte) 19);
+        esu esuVar = new esu(1, singleCommunityFeedPostFragment.d0(), la5.class, "onDeleteConfirmed", "onDeleteConfirmed(Lcom/qazaqtour/qazaqtour/community/reactions/model/comments/Comment;)V", 0, (byte) 19);
         ConfirmationDialogFragment confirmationDialogFragment = new ConfirmationDialogFragment();
         sh5.s(5, "KEY_CONFIRMATION_ACTION_CODE", 1000, confirmationDialogFragment);
         confirmationDialogFragment.g0(contextRequireContext.getString(R.string.delete_comment_dialog_title));

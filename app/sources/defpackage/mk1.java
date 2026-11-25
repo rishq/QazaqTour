@@ -266,7 +266,7 @@ public abstract class mk1 extends q implements qk1 {
                                 }
                             }
                             Configuration configurationU = il1.u(context, iC, x7jVarQ, configuration3, true);
-                            qj6Var = new qj6(context, com.alltrails.alltrails.R.style.Theme_AppCompat_Empty);
+                            qj6Var = new qj6(context, com.qazaqtour.qazaqtour.R.style.Theme_AppCompat_Empty);
                             qj6Var.a(configurationU);
                             try {
                                 if (context.getTheme() != null) {
@@ -388,7 +388,7 @@ public abstract class mk1 extends q implements qk1 {
                         }
                     }
                     Configuration configurationU2 = il1.u(context, iC, x7jVarQ, configuration3, true);
-                    qj6Var = new qj6(context, com.alltrails.alltrails.R.style.Theme_AppCompat_Empty);
+                    qj6Var = new qj6(context, com.qazaqtour.qazaqtour.R.style.Theme_AppCompat_Empty);
                     qj6Var.a(configurationU2);
                     if (context.getTheme() != null) {
                         p2j.N(qj6Var.getTheme());
@@ -509,7 +509,7 @@ public abstract class mk1 extends q implements qk1 {
                 }
             }
             Configuration configurationU3 = il1.u(context, iC, x7jVarQ, configuration3, true);
-            qj6Var = new qj6(context, com.alltrails.alltrails.R.style.Theme_AppCompat_Empty);
+            qj6Var = new qj6(context, com.qazaqtour.qazaqtour.R.style.Theme_AppCompat_Empty);
             qj6Var.a(configurationU3);
             if (context.getTheme() != null) {
                 p2j.N(qj6Var.getTheme());

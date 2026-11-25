@@ -11,7 +11,7 @@ public final /* synthetic */ class icu implements zhe {
     static {
         icu icuVar = new icu();
         a = icuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingRouteResponseApiModel.Paths", icuVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingRouteResponseApiModel.Paths", icuVar, 1);
         qjqVar.k("paths", false);
         descriptor = qjqVar;
     }

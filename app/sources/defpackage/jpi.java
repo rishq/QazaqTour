@@ -1,9 +1,9 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.MapIdentifier;
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.MapIdentifier;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.Serializable;
 import java.util.ArrayList;
@@ -21,7 +21,7 @@ public final class jpi extends jal implements jjc {
     public final s9 C;
     public final vyi D;
     public final v78 s;
-    public final IAllTrailsService t;
+    public final IQazaqTourService t;
     public final ti00 u;
     public final sfk v;
     public final hm2 w;
@@ -29,8 +29,8 @@ public final class jpi extends jal implements jjc {
     public final q0b y;
     public final q0b z;
 
-    public jpi(v78 v78Var, IAllTrailsService iAllTrailsService, ti00 ti00Var, sfk sfkVar, hm2 hm2Var, q0b q0bVar, q0b q0bVar2, q0b q0bVar3, io6 io6Var, tfj tfjVar, s9 s9Var, vyi vyiVar) {
-        iAllTrailsService.getClass();
+    public jpi(v78 v78Var, IQazaqTourService iQazaqTourService, ti00 ti00Var, sfk sfkVar, hm2 hm2Var, q0b q0bVar, q0b q0bVar2, q0b q0bVar3, io6 io6Var, tfj tfjVar, s9 s9Var, vyi vyiVar) {
+        iQazaqTourService.getClass();
         ti00Var.getClass();
         sfkVar.getClass();
         hm2Var.getClass();
@@ -38,7 +38,7 @@ public final class jpi extends jal implements jjc {
         tfjVar.getClass();
         s9Var.getClass();
         this.s = v78Var;
-        this.t = iAllTrailsService;
+        this.t = iQazaqTourService;
         this.u = ti00Var;
         this.v = sfkVar;
         this.w = hm2Var;
@@ -313,7 +313,7 @@ public final class jpi extends jal implements jjc {
     }
 
     public final qhn m0(long j) {
-        return new vf3(new z5e(j, this, new IAllTrailsService.IdArrayRequest(j)), (byte) 2).E(this.z);
+        return new vf3(new z5e(j, this, new IQazaqTourService.IdArrayRequest(j)), (byte) 2).E(this.z);
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */
@@ -325,7 +325,7 @@ public final class jpi extends jal implements jjc {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object n0(com.alltrails.invalid.localmunity.service.privacy.a r14, defpackage.yk6 r15) {
+    public final java.lang.Object n0(com.qazaqtour.invalid.localmunity.service.privacy.a r14, defpackage.yk6 r15) {
         /*
             r13 = this;
             boolean r0 = r15 instanceof defpackage.hpi
@@ -359,7 +359,7 @@ public final class jpi extends jal implements jjc {
             defpackage.k530.f(r13)
             return r5
         L32:
-            com.alltrails.invalid.localmunity.service.privacy.a r14 = r0.h
+            com.qazaqtour.invalid.localmunity.service.privacy.a r14 = r0.h
             defpackage.hzg.W(r15)
         L37:
             r10 = r14
@@ -420,7 +420,7 @@ public final class jpi extends jal implements jjc {
             kotlin.Unit r13 = kotlin.Unit.a
             return r13
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.jpi.n0(com.alltrails.invalid.localmunity.service.privacy.a, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.jpi.n0(com.qazaqtour.invalid.localmunity.service.privacy.a, yk6):java.lang.Object");
     }
 
     public final qhn o0(fy10 fy10Var) {

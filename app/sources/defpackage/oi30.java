@@ -16,7 +16,7 @@ import android.view.Window;
 import android.widget.FrameLayout;
 import android.widget.RelativeLayout;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.userleap.internal.ui.SprigNestedScrollView;
 import java.lang.ref.WeakReference;
 import kotlin.UninitializedPropertyAccessException;

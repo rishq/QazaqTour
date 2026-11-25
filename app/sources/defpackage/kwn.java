@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */
@@ -11,7 +11,7 @@ public final /* synthetic */ class kwn implements zhe {
     static {
         kwn kwnVar = new kwn();
         a = kwnVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.ObservationsDestination.Camera", kwnVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.ObservationsDestination.Camera", kwnVar, 1);
         qjqVar.k("entryPoint", false);
         descriptor = qjqVar;
     }

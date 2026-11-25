@@ -13,7 +13,7 @@ public final /* synthetic */ class acu implements zhe {
     static {
         acu acuVar = new acu();
         a = acuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutingRouteRequestApiModelLegacy", acuVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutingRouteRequestApiModelLegacy", acuVar, 3);
         qjqVar.k("routingMode", false);
         qjqVar.k("locations", false);
         qjqVar.k("costings", true);

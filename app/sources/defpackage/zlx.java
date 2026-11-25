@@ -6,7 +6,7 @@ import android.os.Build;
 import android.view.Window;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.feature.subscription.mgmt.ui.b;
+import com.qazaqtour.feature.subscription.mgmt.ui.b;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.functions.Function2;
@@ -87,7 +87,7 @@ public final class zlx {
             Object objO3 = wceVar2.o0();
             if (z || objO3 == pk5Var) {
                 eh4Var = eh4Var2;
-                esu esuVar = new esu(1, nmxVar, nmx.class, "onAction", "onAction(Lcom/alltrails/feature/subscription/mgmt/ui/SubscriptionManagementAction;)V", 0, (byte) 29);
+                esu esuVar = new esu(1, nmxVar, nmx.class, "onAction", "onAction(Lcom/qazaqtour/feature/subscription/mgmt/ui/SubscriptionManagementAction;)V", 0, (byte) 29);
                 wceVar2.R0(esuVar);
                 objO3 = esuVar;
             } else {

@@ -1,15 +1,15 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.BandwidthSamplingEventListener;
-import com.alltrails.alltrails.apiclient.CompositeEventListener;
-import com.alltrails.alltrails.apiclient.ConfigInformationServiceRequestInterceptor;
-import com.alltrails.alltrails.apiclient.DeviceInformationServiceRequestInterceptor;
-import com.alltrails.alltrails.apiclient.GlideResponseInterceptor;
-import com.alltrails.alltrails.apiclient.HttpClientName;
-import com.alltrails.alltrails.apiclient.NetworkLoggingInterceptor;
-import com.alltrails.alltrails.apiclient.NetworkUsageEventListener;
-import com.alltrails.alltrails.apiclient.RequestHeaderInterceptor;
-import com.alltrails.alltrails.apiclient.SwitchApiEnvironmentInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.BandwidthSamplingEventListener;
+import com.qazaqtour.qazaqtour.apiclient.CompositeEventListener;
+import com.qazaqtour.qazaqtour.apiclient.ConfigInformationServiceRequestInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.DeviceInformationServiceRequestInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.GlideResponseInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.HttpClientName;
+import com.qazaqtour.qazaqtour.apiclient.NetworkLoggingInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.NetworkUsageEventListener;
+import com.qazaqtour.qazaqtour.apiclient.RequestHeaderInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.SwitchApiEnvironmentInterceptor;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Set;

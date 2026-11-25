@@ -11,7 +11,7 @@ import android.util.DisplayMetrics;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import io.netty.handler.codec.http.HttpConstants;
@@ -2272,7 +2272,7 @@ public abstract class uf30 {
                 i3 = i5;
                 r10 = 0;
                 pk5Var = pk5Var4;
-                xef xefVar = new xef(1, imiVar, imi.class, "onCustomRouteUpsellResult", "onCustomRouteUpsellResult(Lcom/alltrails/shared/premium/upsell/ui/UpsellResult;)V", 0, (byte) 26);
+                xef xefVar = new xef(1, imiVar, imi.class, "onCustomRouteUpsellResult", "onCustomRouteUpsellResult(Lcom/qazaqtour/shared/premium/upsell/ui/UpsellResult;)V", 0, (byte) 26);
                 r11.R0(xefVar);
                 objO3 = xefVar;
             } else {

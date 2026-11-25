@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
 import kotlin.Unit;
 import kotlin.collections.a;
 import kotlin.coroutines.Continuation;

@@ -15,7 +15,7 @@
             android:layout_height="4dp"
             android:layout_marginTop="@dimen/space_8"
             android:src="@drawable/drag_handle"/>
-        <com.alltrails.progresstrackerwidget.ProgressTrackerCompose
+        <com.qazaqtour.progresstrackerwidget.ProgressTrackerCompose
             android:id="@+id/saveFlowProgressTracker"
             android:tag="binding_1"
             android:layout_width="match_parent"
@@ -32,7 +32,7 @@
             android:layout_height="wrap_content"
             android:layout_margin="@dimen/space_16"
             style="?attr/denaliButtonPrimaryMedium"/>
-        <com.alltrails.denali.view.DenaliButtonFlatMedium
+        <com.qazaqtour.denali.view.DenaliButtonFlatMedium
             android:tag="binding_3"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

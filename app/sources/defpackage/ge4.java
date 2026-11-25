@@ -11,7 +11,7 @@ public final /* synthetic */ class ge4 implements zhe {
     static {
         ge4 ge4Var = new ge4();
         a = ge4Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.challenges.data.responses.ChallengeMetadataApiResponse", ge4Var, 12);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.challenges.data.responses.ChallengeMetadataApiResponse", ge4Var, 12);
         qjqVar.k("id", false);
         qjqVar.k("uid", false);
         qjqVar.k(LinkHeader.Parameters.Title, false);

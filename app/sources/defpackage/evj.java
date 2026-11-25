@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
 import kotlin.Pair;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

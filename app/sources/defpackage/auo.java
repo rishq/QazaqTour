@@ -9,7 +9,7 @@ public final /* synthetic */ class auo implements zhe {
     static {
         auo auoVar = new auo();
         a = auoVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.PageInfo", auoVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.PageInfo", auoVar, 5);
         qjqVar.k("itemCount", true);
         qjqVar.k("totalItemCount", true);
         qjqVar.k("hasNextPage", true);

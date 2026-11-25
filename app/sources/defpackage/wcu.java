@@ -9,7 +9,7 @@ public final /* synthetic */ class wcu implements zhe {
     static {
         wcu wcuVar = new wcu();
         a = wcuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingTakeMeThereResponseApiModel.Metadata.AverageTimeToComplete", wcuVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingTakeMeThereResponseApiModel.Metadata.AverageTimeToComplete", wcuVar, 2);
         qjqVar.k("value", false);
         qjqVar.k("unit", false);
         descriptor = qjqVar;

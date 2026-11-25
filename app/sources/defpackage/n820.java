@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.Iterator;
 import kotlin.Pair;

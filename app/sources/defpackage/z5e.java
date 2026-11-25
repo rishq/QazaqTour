@@ -3,10 +3,10 @@ package defpackage;
 import android.content.ContentValues;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.request.EmailValidationRequest;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.request.EmailValidationRequest;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
 import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -24,7 +24,7 @@ public final /* synthetic */ class z5e implements uw3, uin, ifw, rfu, pe5 {
     public final /* synthetic */ Object d;
     public final /* synthetic */ Object e;
 
-    public /* synthetic */ z5e(long j, jpi jpiVar, IAllTrailsService.IdArrayRequest idArrayRequest) {
+    public /* synthetic */ z5e(long j, jpi jpiVar, IQazaqTourService.IdArrayRequest idArrayRequest) {
         this.b = (byte) 3;
         this.c = j;
         this.d = jpiVar;
@@ -162,7 +162,7 @@ public final /* synthetic */ class z5e implements uw3, uin, ifw, rfu, pe5 {
                 Locale locale = Locale.getDefault();
                 long j2 = this.c;
                 hvp hvpVar = new hvp("ListWorker", String.format(locale, "retrieveListByRemoteId - %d", Arrays.copyOf(new Object[]{Long.valueOf(j2)}, 1)));
-                qin qinVar = new qin(jpiVar.t.getLists((IAllTrailsService.IdArrayRequest) obj).E(jpiVar.x).w(jpiVar.y), new api(new bz0(j2, (Object) hvpVar, (byte) 11), (byte) 6), (byte) 2);
+                qin qinVar = new qin(jpiVar.t.getLists((IQazaqTourService.IdArrayRequest) obj).E(jpiVar.x).w(jpiVar.y), new api(new bz0(j2, (Object) hvpVar, (byte) 11), (byte) 6), (byte) 2);
                 UserListCollectionResponse userListCollectionResponse = UserListCollectionResponse.NONE;
                 cn1.d0(userListCollectionResponse, "defaultItem is null");
                 cn1.k0(new shn(qinVar, qgn.u(userListCollectionResponse), b2), new pni(ihnVar, (byte) 8), null, new soi(hvpVar, jpiVar, ihnVar, j2), 2);

@@ -9,7 +9,7 @@ public final /* synthetic */ class ab7 implements zhe {
     static {
         ab7 ab7Var = new ab7();
         a = ab7Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.ActivityRoute", ab7Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.ActivityRoute", ab7Var, 2);
         qjqVar.k("mapLocalId", false);
         qjqVar.k("mapRemoteId", false);
         descriptor = qjqVar;

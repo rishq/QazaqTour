@@ -9,7 +9,7 @@ public final /* synthetic */ class zq10 implements zhe {
     static {
         zq10 zq10Var = new zq10();
         a = zq10Var;
-        cmg cmgVar = new cmg("com.alltrails.infra.auth.alltrails.data.UserAuth.IdentityServiceAuthToken", zq10Var);
+        cmg cmgVar = new cmg("com.qazaqtour.infra.auth.qazaqtour.data.UserAuth.IdentityServiceAuthToken", zq10Var);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

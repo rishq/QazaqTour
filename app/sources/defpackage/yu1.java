@@ -2,10 +2,10 @@ package defpackage;
 
 import android.graphics.Bitmap;
 import android.graphics.drawable.Drawable;
-import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
-import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
-import com.alltrails.ar.finder.ui.ArFinderPermissionFragment;
-import com.alltrails.infra.map.area.download.AreaDownloadWorker;
+import com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity;
+import com.qazaqtour.qazaqtour.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
+import com.qazaqtour.ar.finder.ui.ArFinderPermissionFragment;
+import com.qazaqtour.infra.map.area.download.AreaDownloadWorker;
 import com.google.android.gms.auth.blockstore.DeleteBytesRequest;
 import com.google.android.gms.common.Feature;
 import com.google.android.gms.tasks.Task;
@@ -436,7 +436,7 @@ public final class yu1 extends lwx implements Function2 {
                     throw th;
                 }
                 final Long l = x600Var.a;
-                throw new IllegalStateException(l) { // from class: com.alltrails.infra.map.area.download.AreaDownloadOfTrailsUseCase$AreaTrailDownloadException
+                throw new IllegalStateException(l) { // from class: com.qazaqtour.infra.map.area.download.AreaDownloadOfTrailsUseCase$AreaTrailDownloadException
                     public final Long b;
 
                     {
@@ -626,7 +626,7 @@ public final class yu1 extends lwx implements Function2 {
                         ect ectVar = gct.c;
                         tfj.b(ofyVar2.a(), "AuthBackupRepository", "Deleting user authentication backup...", null, 12);
                         new ArrayList();
-                        List listC = a.c("alltrails_user_backup_data");
+                        List listC = a.c("qazaqtour_user_backup_data");
                         cn1.y(listC, "Keys cannot be set to null");
                         DeleteBytesRequest deleteBytesRequest = new DeleteBytesRequest(listC, false);
                         wq30 wq30Var = xf2Var.a;

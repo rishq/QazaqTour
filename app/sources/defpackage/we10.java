@@ -9,7 +9,7 @@ public final /* synthetic */ class we10 implements zhe {
     static {
         we10 we10Var = new we10();
         a = we10Var;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.UpdateMapRouteRequestApiModel.Polyline", we10Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.UpdateMapRouteRequestApiModel.Polyline", we10Var, 2);
         qjqVar.k("elevationData", false);
         qjqVar.k("pointsData", false);
         descriptor = qjqVar;

@@ -12,7 +12,7 @@ import android.webkit.WebView;
 import android.widget.ProgressBar;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import co.datadome.sdk.internal.SDKTestingMode;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.dgh;
 import defpackage.g7;
 import defpackage.gz3;

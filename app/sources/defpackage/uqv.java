@@ -12,7 +12,7 @@ public final /* synthetic */ class uqv implements zhe {
     static {
         uqv uqvVar = new uqv();
         a = uqvVar;
-        qjq qjqVar = new qjq("com.alltrails.alltrails.util.telemetry.export.sessionData.SessionDataExport.SessionDataSession.SessionDataEvent", uqvVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.qazaqtour.util.telemetry.export.sessionData.SessionDataExport.SessionDataSession.SessionDataEvent", uqvVar, 7);
         qjqVar.k("timestamp", false);
         qjqVar.k(ContentType.Message.TYPE, false);
         qjqVar.k("metadata", true);

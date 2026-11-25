@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.trails.data.legacy.EvacuateLegacyTrailsToContentDatabaseWorker;
+import com.qazaqtour.trails.data.legacy.EvacuateLegacyTrailsToContentDatabaseWorker;
 import com.mapbox.common.HttpServiceFactory;
 import com.mapbox.common.MapboxOptions;
 import java.util.HashMap;

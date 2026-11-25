@@ -5,41 +5,41 @@ import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
-import com.alltrails.invalid.localmunity.page.CommunityActivity;
-import com.alltrails.alltrails.ui.explore.TrailDetailsActivity;
-import com.alltrails.alltrails.ui.explore.a;
-import com.alltrails.alltrails.ui.explore.b;
-import com.alltrails.alltrails.ui.foryou.ForYouActivity;
-import com.alltrails.alltrails.ui.guides.GuideActivity;
-import com.alltrails.alltrails.ui.guides.GuidesLandingPageActivity;
-import com.alltrails.alltrails.ui.hiketogether.HikeTogetherEventActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.navigator.NavigatorAction$EnsureRecordingOnLanding;
-import com.alltrails.alltrails.ui.navigator.NavigatorAction$FromDeepLink;
-import com.alltrails.alltrails.ui.navigator.NavigatorAction$PauseOnLanding;
-import com.alltrails.alltrails.ui.navigator.NavigatorAction$ShowAudioAlertsUpsellOnLanding;
-import com.alltrails.alltrails.ui.navigator.NavigatorAction$ShowRouteDirectionsUpsellOnLanding;
-import com.alltrails.alltrails.ui.navigator.NavigatorAction$StartOnLanding;
-import com.alltrails.alltrails.ui.navigator.NavigatorActivity;
-import com.alltrails.alltrails.ui.observations.ObservationsActivity;
-import com.alltrails.alltrails.ui.parks.ParkActivity;
-import com.alltrails.alltrails.ui.passport.StampBookActivity;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.referral.ReferralActivity;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsActivity;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
-import com.alltrails.alltrails.ui.user.editprofile.EditProfileActivity;
-import com.alltrails.alltrails.ui.user.profile.ProfileActivity;
-import com.alltrails.alltrails.ui.user.stats.v2.UserStatsV2Activity;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
-import com.alltrails.crop.recording.ui.CropRecordingActivity;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
-import com.alltrails.feature.subscription.mgmt.ui.SubscriptionManagementActivity;
-import com.alltrails.feature.trip.assistant.ui.TripAssistantActivity;
-import com.alltrails.feature.yearinreview.ui.YearInReviewActivity;
-import com.alltrails.inspiration.content.ui.InspirationalContentActivity;
+import com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
+import com.qazaqtour.invalid.localmunity.page.CommunityActivity;
+import com.qazaqtour.qazaqtour.ui.explore.TrailDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.explore.a;
+import com.qazaqtour.qazaqtour.ui.explore.b;
+import com.qazaqtour.qazaqtour.ui.foryou.ForYouActivity;
+import com.qazaqtour.qazaqtour.ui.guides.GuideActivity;
+import com.qazaqtour.qazaqtour.ui.guides.GuidesLandingPageActivity;
+import com.qazaqtour.qazaqtour.ui.hiketogether.HikeTogetherEventActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$EnsureRecordingOnLanding;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$FromDeepLink;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$PauseOnLanding;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$ShowAudioAlertsUpsellOnLanding;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$ShowRouteDirectionsUpsellOnLanding;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$StartOnLanding;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorActivity;
+import com.qazaqtour.qazaqtour.ui.observations.ObservationsActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.passport.StampBookActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.referral.ReferralActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsActivity;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.user.editprofile.EditProfileActivity;
+import com.qazaqtour.qazaqtour.ui.user.profile.ProfileActivity;
+import com.qazaqtour.qazaqtour.ui.user.stats.v2.UserStatsV2Activity;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.crop.recording.ui.CropRecordingActivity;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.feature.subscription.mgmt.ui.SubscriptionManagementActivity;
+import com.qazaqtour.feature.trip.assistant.ui.TripAssistantActivity;
+import com.qazaqtour.feature.yearinreview.ui.YearInReviewActivity;
+import com.qazaqtour.inspiration.content.ui.InspirationalContentActivity;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;
 
@@ -121,9 +121,9 @@ public final class sol {
                 intentA.putExtra("ProfileActivity.Key.UserDetailDeepLink", ot10Var.ordinal());
                 nn1.C(intentA, u8hVar, btlVar);
             } else if (oulVar instanceof ltl) {
-                int i4 = AllTrailsSettingsActivity.t;
+                int i4 = QazaqTourSettingsActivity.t;
                 u8hVar.getClass();
-                intentA = new Intent(context, (Class<?>) AllTrailsSettingsActivity.class);
+                intentA = new Intent(context, (Class<?>) QazaqTourSettingsActivity.class);
                 nn1.C(intentA, u8hVar, (ltl) oulVar);
             } else if (oulVar instanceof mul) {
                 int i5 = UserStatsV2Activity.q;
@@ -186,10 +186,10 @@ public final class sol {
                         if (mepVar != null) {
                             if (mepVar instanceof iep) {
                                 int i13 = ParkActivity.L;
-                                intentA = com.alltrails.alltrails.ui.parks.a.a(context, ((iep) mepVar).a, null, null, 12);
+                                intentA = com.qazaqtour.qazaqtour.ui.parks.a.a(context, ((iep) mepVar).a, null, null, 12);
                             } else if (mepVar instanceof lep) {
                                 int i14 = ParkActivity.L;
-                                intentA = com.alltrails.alltrails.ui.parks.a.b(context, ((lep) mepVar).a);
+                                intentA = com.qazaqtour.qazaqtour.ui.parks.a.b(context, ((lep) mepVar).a);
                             }
                         }
                         k530.a();

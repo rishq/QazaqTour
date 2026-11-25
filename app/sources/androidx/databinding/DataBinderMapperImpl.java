@@ -4,6 +4,6 @@ package androidx.databinding;
 /* JADX INFO: loaded from: classes.dex */
 public class DataBinderMapperImpl extends MergedDataBinderMapper {
     public DataBinderMapperImpl() {
-        e(new com.alltrails.DataBinderMapperImpl());
+        e(new com.qazaqtour.DataBinderMapperImpl());
     }
 }

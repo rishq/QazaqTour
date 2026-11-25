@@ -25,7 +25,7 @@ public final class b0r extends h {
         sparseArray.put(R.id.title, textView);
         sparseArray.put(R.id.summary, view.findViewById(R.id.summary));
         sparseArray.put(R.id.icon, view.findViewById(R.id.icon));
-        sparseArray.put(com.alltrails.alltrails.R.id.icon_frame, view.findViewById(com.alltrails.alltrails.R.id.icon_frame));
+        sparseArray.put(com.qazaqtour.qazaqtour.R.id.icon_frame, view.findViewById(com.qazaqtour.qazaqtour.R.id.icon_frame));
         sparseArray.put(R.id.icon_frame, view.findViewById(R.id.icon_frame));
         this.a = view.getBackground();
         if (textView != null) {

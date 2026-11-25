@@ -5,9 +5,9 @@ import android.view.View;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.infra.permissions.android.PermissionPrePromptDialog;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.infra.permissions.android.PermissionPrePromptDialog;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.snackbar.Snackbar$SnackbarLayout;
 
@@ -33,7 +33,7 @@ public final class jv10 extends p2e {
                 UserDetailsFragment userDetailsFragment = (UserDetailsFragment) fragment;
                 userDetailsFragment.getClass();
                 lu10 lu10Var = new lu10(userDetailsFragment, (byte) 7);
-                new xh("PermissionPrePromptDialog", userDetailsFragment, new gsn((byte) 29), new sxn(1, PermissionPrePromptDialog.u, xwp.class, "newInstance", "newInstance(Lcom/alltrails/alltrails/permissions/RationaleDialogContent$PrePromptContent;)Lcom/alltrails/infra/permissions/android/PermissionPrePromptDialog;", 0, (byte) 28), new dep(lu10Var, (byte) 1)).I(new uyr(R.string.permission_prompt_allow_camera_title, R.string.permission_prompt_allow_camera_description, R.drawable.illustration_denali_binoculars, R.string.permission_prompt_allow_camera_cta, R.string.permission_prompt_allow_camera_not_now_cta));
+                new xh("PermissionPrePromptDialog", userDetailsFragment, new gsn((byte) 29), new sxn(1, PermissionPrePromptDialog.u, xwp.class, "newInstance", "newInstance(Lcom/qazaqtour/qazaqtour/permissions/RationaleDialogContent$PrePromptContent;)Lcom/qazaqtour/infra/permissions/android/PermissionPrePromptDialog;", 0, (byte) 28), new dep(lu10Var, (byte) 1)).I(new uyr(R.string.permission_prompt_allow_camera_title, R.string.permission_prompt_allow_camera_description, R.drawable.illustration_denali_binoculars, R.string.permission_prompt_allow_camera_cta, R.string.permission_prompt_allow_camera_not_now_cta));
                 break;
             case 1:
                 UserDetailsFragment userDetailsFragment2 = (UserDetailsFragment) fragment;

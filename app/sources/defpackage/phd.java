@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.FullscreenActivity$Destination$CustomRouteFlyovers;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
+import com.qazaqtour.qazaqtour.ui.FullscreenActivity$Destination$CustomRouteFlyovers;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
 import com.mapbox.geojson.Geometry;
 import com.mapbox.geojson.MultiPolygon;
 import com.mapbox.geojson.Polygon;

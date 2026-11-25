@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.track.util.NoRouteLoaded;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.track.util.NoRouteLoaded;
+import com.qazaqtour.model.MapIdentifier;
 import io.netty.handler.codec.http.HttpConstants;
 import java.time.ZoneId;
 import java.util.ArrayList;
@@ -583,7 +583,7 @@ public final class k1g extends lwx implements y3e {
                 boolean z14 = this.i;
                 if (!z14) {
                     hzg.W(obj);
-                    ycd ycdVar = ((Boolean) obj27).booleanValue() ? ((com.alltrails.alltrails.ui.navigator.a) obj2).I1.e : w9a.b;
+                    ycd ycdVar = ((Boolean) obj27).booleanValue() ? ((com.qazaqtour.qazaqtour.ui.navigator.a) obj2).I1.e : w9a.b;
                     this.j = null;
                     this.k = null;
                     this.i = true;

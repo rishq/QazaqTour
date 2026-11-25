@@ -9,7 +9,7 @@ public final /* synthetic */ class tha implements zhe {
     static {
         tha thaVar = new tha();
         a = thaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.video.EndpointPostVideoDirectUpload.Request", thaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.video.EndpointPostVideoDirectUpload.Request", thaVar, 1);
         qjqVar.k("resource_type", false);
         descriptor = qjqVar;
     }

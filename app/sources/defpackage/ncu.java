@@ -11,7 +11,7 @@ public final /* synthetic */ class ncu implements zhe {
     static {
         ncu ncuVar = new ncu();
         a = ncuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutingTakeMeThereRequestApiModel", ncuVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutingTakeMeThereRequestApiModel", ncuVar, 5);
         qjqVar.k("routingMode", false);
         qjqVar.k("locations", false);
         qjqVar.k("atMapId", true);

@@ -9,7 +9,7 @@ public final /* synthetic */ class gln implements zhe {
     static {
         gln glnVar = new gln();
         a = glnVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiResponse.Taxonomy", glnVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiResponse.Taxonomy", glnVar, 2);
         qjqVar.k("family", true);
         qjqVar.k("genus", true);
         descriptor = qjqVar;

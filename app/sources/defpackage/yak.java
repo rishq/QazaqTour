@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
 import java.io.Serializable;
 import kotlin.coroutines.Continuation;
 

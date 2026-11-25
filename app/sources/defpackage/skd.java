@@ -11,9 +11,9 @@ import androidx.camera.core.ImageCaptureException;
 import androidx.camera.core.internal.compat.quirk.IncorrectJpegMetadataQuirk;
 import androidx.camera.core.internal.compat.quirk.LowMemoryQuirk;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.response.UserCollectionResponse;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.response.UserCollectionResponse;
 import com.google.firebase.crashlytics.FirebaseCrashlytics;
 import com.mapbox.maps.ExtensionUtils;
 import com.mapbox.maps.Image;
@@ -1085,7 +1085,7 @@ public class skd {
                 hzg.W(objO);
                 tfj.h(ofyVar.a(), "LoadUserUuidByRemoteId", "Fetching UUID from network", null, null, luv.b(pfj.a), 12);
                 ect ectVar = gct.c;
-                qhn qhnVarE = ((IAllTrailsService) this.b).getUser(j2).E((q0b) this.d);
+                qhn qhnVarE = ((IQazaqTourService) this.b).getUser(j2).E((q0b) this.d);
                 t1jVar.h = j2;
                 t1jVar.k = 1;
                 objO = p45.o(qhnVarE, k6l.FIRST, t1jVar);
@@ -2465,10 +2465,10 @@ public class skd {
         this.e = oxe.GetTrailCanonicalMapFromTrailCanonicalId;
     }
 
-    public skd(IAllTrailsService iAllTrailsService, ofy ofyVar, q0b q0bVar) {
+    public skd(IQazaqTourService iQazaqTourService, ofy ofyVar, q0b q0bVar) {
         this.a = (byte) 23;
         ofyVar.getClass();
-        this.b = iAllTrailsService;
+        this.b = iQazaqTourService;
         this.c = ofyVar;
         this.d = q0bVar;
         this.e = new ConcurrentHashMap();

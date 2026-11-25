@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.Iterator;
 import java.util.List;
 import kotlin.jvm.internal.Intrinsics;
@@ -118,16 +118,16 @@ public final class hup implements cj10 {
             u20Var = (u20) y20Var3;
             m10Var = u20Var.b;
             if (Intrinsics.f(b20.c(u20Var.a), lnx.INSTANCE)) {
-                sxn sxnVar = new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 25);
+                sxn sxnVar = new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 25);
                 y20Var3.getClass();
                 sm10Var = new sm10(qri.M(y20Var3, sxnVar));
             } else if (i == 0) {
-                sm10Var = new sm10(qri.M(y20Var3, new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 24)));
+                sm10Var = new sm10(qri.M(y20Var3, new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 24)));
             } else {
                 sm10Var = new sm10(new voy(R.string.mod_upsell_default_pricing_standard_offer_with_credit, new apy(m10Var.b.c), new apy(mri.H(m10Var))));
             }
         } else {
-            sxn sxnVar2 = new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 25);
+            sxn sxnVar2 = new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 25);
             y20Var3.getClass();
             sm10Var = new sm10(qri.M(y20Var3, sxnVar2));
         }
@@ -176,16 +176,16 @@ public final class hup implements cj10 {
                 u20Var = (u20) y20Var3;
                 m10Var = u20Var.b;
                 if (Intrinsics.f(b20.c(u20Var.a), lnx.INSTANCE)) {
-                    sxn sxnVar3 = new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 25);
+                    sxn sxnVar3 = new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 25);
                     y20Var3.getClass();
                     sm10Var = new sm10(qri.M(y20Var3, sxnVar3));
                 } else if (i == 0) {
-                    sm10Var = new sm10(qri.M(y20Var3, new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 24)));
+                    sm10Var = new sm10(qri.M(y20Var3, new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 24)));
                 } else {
                     sm10Var = new sm10(new voy(R.string.mod_upsell_default_pricing_standard_offer_with_credit, new apy(m10Var.b.c), new apy(mri.H(m10Var))));
                 }
             } else {
-                sxn sxnVar4 = new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 25);
+                sxn sxnVar4 = new sxn(1, this.c, j1e.class, "invoke", "invoke(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 25);
                 y20Var3.getClass();
                 sm10Var = new sm10(qri.M(y20Var3, sxnVar4));
             }

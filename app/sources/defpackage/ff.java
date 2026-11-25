@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.compose.foundation.b;
-import com.alltrails.alltrails.R;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;

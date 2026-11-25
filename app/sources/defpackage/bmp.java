@@ -1,10 +1,10 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.parks.b;
-import com.alltrails.parks.ui.deeplink.android.ParkScreenDeepLink;
-import com.alltrails.parks.ui.deeplink.android.ParkScreenDeepLink$ParkDownloadError$GeneralErrorSnackbar;
-import com.alltrails.parks.ui.deeplink.android.ParkScreenDeepLink$ParkDownloadError$OutOfDeviceStorageDialog;
-import com.alltrails.parks.ui.deeplink.android.ParkScreenDeepLink$ParkDownloadError$OutOfTileStorageDialog;
+import com.qazaqtour.qazaqtour.ui.parks.b;
+import com.qazaqtour.parks.ui.deeplink.android.ParkScreenDeepLink;
+import com.qazaqtour.parks.ui.deeplink.android.ParkScreenDeepLink$ParkDownloadError$GeneralErrorSnackbar;
+import com.qazaqtour.parks.ui.deeplink.android.ParkScreenDeepLink$ParkDownloadError$OutOfDeviceStorageDialog;
+import com.qazaqtour.parks.ui.deeplink.android.ParkScreenDeepLink$ParkDownloadError$OutOfTileStorageDialog;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

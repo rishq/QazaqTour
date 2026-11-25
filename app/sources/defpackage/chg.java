@@ -13,7 +13,7 @@ import android.view.DisplayCutout;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -2679,7 +2679,7 @@ public final class chg implements jj3, x300, si9, bfq, tl6, nfy, p620, nup, tgu,
                     if (!z8 || objO12 == obj) {
                         wce wceVar5 = wceVar4;
                         tkiVar4 = tkiVar3;
-                        xefVar = new xef(1, tkiVar4, tki.class, "onMapPinClick", "onMapPinClick(Lcom/alltrails/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 25);
+                        xefVar = new xef(1, tkiVar4, tki.class, "onMapPinClick", "onMapPinClick(Lcom/qazaqtour/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 25);
                         wceVar5.R0(xefVar);
                         wceVar2 = wceVar5;
                     } else {
@@ -2821,13 +2821,13 @@ public final class chg implements jj3, x300, si9, bfq, tl6, nfy, p620, nup, tgu,
                 if (z8) {
                     wce wceVar7 = wceVar4;
                     tkiVar4 = tkiVar3;
-                    xefVar = new xef(1, tkiVar4, tki.class, "onMapPinClick", "onMapPinClick(Lcom/alltrails/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 25);
+                    xefVar = new xef(1, tkiVar4, tki.class, "onMapPinClick", "onMapPinClick(Lcom/qazaqtour/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 25);
                     wceVar7.R0(xefVar);
                     wceVar2 = wceVar7;
                 } else {
                     wce wceVar8 = wceVar4;
                     tkiVar4 = tkiVar3;
-                    xefVar = new xef(1, tkiVar4, tki.class, "onMapPinClick", "onMapPinClick(Lcom/alltrails/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 25);
+                    xefVar = new xef(1, tkiVar4, tki.class, "onMapPinClick", "onMapPinClick(Lcom/qazaqtour/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 25);
                     wceVar8.R0(xefVar);
                     wceVar2 = wceVar8;
                 }
@@ -3160,13 +3160,13 @@ public final class chg implements jj3, x300, si9, bfq, tl6, nfy, p620, nup, tgu,
             if (z8) {
                 wce wceVar10 = wceVar4;
                 tkiVar4 = tkiVar3;
-                xefVar = new xef(1, tkiVar4, tki.class, "onMapPinClick", "onMapPinClick(Lcom/alltrails/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 25);
+                xefVar = new xef(1, tkiVar4, tki.class, "onMapPinClick", "onMapPinClick(Lcom/qazaqtour/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 25);
                 wceVar10.R0(xefVar);
                 wceVar2 = wceVar10;
             } else {
                 wce wceVar11 = wceVar4;
                 tkiVar4 = tkiVar3;
-                xefVar = new xef(1, tkiVar4, tki.class, "onMapPinClick", "onMapPinClick(Lcom/alltrails/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 25);
+                xefVar = new xef(1, tkiVar4, tki.class, "onMapPinClick", "onMapPinClick(Lcom/qazaqtour/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 25);
                 wceVar11.R0(xefVar);
                 wceVar2 = wceVar11;
             }

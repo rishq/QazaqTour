@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.net.Uri;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 

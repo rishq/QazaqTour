@@ -12,6 +12,6 @@ public final class jk1 {
     }
 
     public final String toString() {
-        return "AppBuildConfig(flavor=production, buildType=release, versionName=26.11.30, versionCode=60564, applicationId=com.alltrails.alltrails, gitHash=7eae5d80)";
+        return "AppBuildConfig(flavor=production, buildType=release, versionName=26.11.30, versionCode=60564, applicationId=com.qazaqtour.qazaqtour, gitHash=7eae5d80)";
     }
 }

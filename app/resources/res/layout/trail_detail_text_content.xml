@@ -4,7 +4,7 @@
     android:tag="@string/resizeableContentTag"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
-    <com.alltrails.seemoreview.ExpandableTextView
+    <com.qazaqtour.seemoreview.ExpandableTextView
         android:id="@+id/textContentSeeMore"
         android:paddingTop="@dimen/space_24"
         android:layout_width="match_parent"

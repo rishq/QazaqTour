@@ -11,7 +11,7 @@ public final /* synthetic */ class pia implements zhe {
     static {
         pia piaVar = new pia();
         a = piaVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.service.EndpointQuerySuggestions.SuggestionApiModel", piaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.service.EndpointQuerySuggestions.SuggestionApiModel", piaVar, 1);
         qjqVar.k(ContentType.Text.TYPE, false);
         descriptor = qjqVar;
     }

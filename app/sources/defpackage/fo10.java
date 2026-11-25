@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.parks.download.ui.education.navigation.ParkDownloadEducationFragment;
+import com.qazaqtour.parks.download.ui.education.navigation.ParkDownloadEducationFragment;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
 

@@ -2,8 +2,8 @@ package defpackage;
 
 import android.app.Activity;
 import android.content.Intent;
-import com.alltrails.alltrails.ui.sharing.ShareActivity;
-import com.alltrails.inspiration.content.ui.InspirationalContentActivity;
+import com.qazaqtour.qazaqtour.ui.sharing.ShareActivity;
+import com.qazaqtour.inspiration.content.ui.InspirationalContentActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.Iterator;
 import java.util.LinkedHashMap;

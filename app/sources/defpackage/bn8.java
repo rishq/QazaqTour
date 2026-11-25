@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.util.DisplayMetrics;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
 import com.mapbox.maps.MapView;
 import java.util.concurrent.CancellationException;
 import kotlin.Unit;

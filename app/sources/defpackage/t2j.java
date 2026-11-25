@@ -10,8 +10,8 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.fragment.app.Fragment;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.recordingshare.RecordingShareActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.recordingshare.RecordingShareActivity;
 import com.mapbox.geojson.Point;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -1626,7 +1626,7 @@ public abstract class t2j {
         y50Var.getClass();
         switch (opj.a[y50Var.ordinal()]) {
             case 1:
-                return al0.Alltrailsv2;
+                return al0.QazaqTourv2;
             case 2:
                 return al0.Satellite;
             case 3:

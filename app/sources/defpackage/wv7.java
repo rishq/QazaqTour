@@ -16,10 +16,10 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.media3.common.ParserException;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab;
-import com.alltrails.invalid.localmunity.page.CommunityActivity;
-import com.alltrails.alltrails.ui.util.behavior.a;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feedpages.tabs.CommunityTab;
+import com.qazaqtour.invalid.localmunity.page.CommunityActivity;
+import com.qazaqtour.qazaqtour.ui.util.behavior.a;
 import com.mapbox.maps.extension.compose.annotation.IconImage;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -1115,14 +1115,14 @@ public abstract class wv7 {
             boolean z5 = i6 == 32 || wceVar.j(o6vVar2);
             Object objO4 = wceVar.o0();
             if (z5 || objO4 == pk5Var) {
-                objO4 = new jv1(2, o6vVar2, o6v.class, "onSuggestionItemClick", "onSuggestionItemClick(ILcom/alltrails/shared/search/domain/android/SearchViewItem$Suggestion;)V", 0, (byte) 16);
+                objO4 = new jv1(2, o6vVar2, o6v.class, "onSuggestionItemClick", "onSuggestionItemClick(ILcom/qazaqtour/shared/search/domain/android/SearchViewItem$Suggestion;)V", 0, (byte) 16);
                 wceVar.R0(objO4);
             }
             Function2 function6 = (Function2) ((dfh) objO4);
             boolean z6 = i6 == 32 || wceVar.j(o6vVar2);
             Object objO5 = wceVar.o0();
             if (z6 || objO5 == pk5Var) {
-                objO5 = new q31(3, o6vVar2, o6v.class, "onGuideCardListItemClick", "onGuideCardListItemClick(Lcom/alltrails/guides/ui/shared/cardlistitem/GuideCardListItemViewState;II)V", 0, (byte) 3);
+                objO5 = new q31(3, o6vVar2, o6v.class, "onGuideCardListItemClick", "onGuideCardListItemClick(Lcom/qazaqtour/guides/ui/shared/cardlistitem/GuideCardListItemViewState;II)V", 0, (byte) 3);
                 wceVar.R0(objO5);
             }
             yi7 yi7Var = new yi7((y3e) ((dfh) objO5), (byte) 0);

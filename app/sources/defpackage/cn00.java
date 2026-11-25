@@ -11,7 +11,7 @@ public final /* synthetic */ class cn00 implements zhe {
     static {
         cn00 cn00Var = new cn00();
         a = cn00Var;
-        qjq qjqVar = new qjq("com.alltrails.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel", cn00Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel", cn00Var, 5);
         qjqVar.k("trailId", false);
         qjqVar.k("secondsFromUtc", false);
         qjqVar.k("dailySummaries", false);

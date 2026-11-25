@@ -34,7 +34,7 @@ public final class tr10 {
         Continuation continuation = null;
         g1s g1sVarU = oo3.U(new nfd(gv6Var, this.e, new nti(3, continuation, b)), this.b, i5w.a, Boolean.FALSE);
         this.f = g1sVarU;
-        uq50.O(new ced(ued.c(g1sVarU, new kwj(continuation, this, b)), new fh5(2, this, tr10.class, "update", "update(Lcom/alltrails/alltrails/community/service/connections/ConnectionUpdate;)V", 4, (byte) 1), (byte) 2), this.b);
+        uq50.O(new ced(ued.c(g1sVarU, new kwj(continuation, this, b)), new fh5(2, this, tr10.class, "update", "update(Lcom/qazaqtour/qazaqtour/community/service/connections/ConnectionUpdate;)V", 4, (byte) 1), (byte) 2), this.b);
         uq50.O(new ced(g1sVarU, new ra0((Object) this, continuation, (byte) 16), (byte) 2), this.b);
     }
 

@@ -11,7 +11,7 @@ public final /* synthetic */ class erv implements zhe {
     static {
         erv ervVar = new erv();
         a = ervVar;
-        qjq qjqVar = new qjq("com.alltrails.alltrails.util.telemetry.export.sessionData.SessionDataExport.SessionDataSourceInformation", ervVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.qazaqtour.util.telemetry.export.sessionData.SessionDataExport.SessionDataSourceInformation", ervVar, 3);
         qjqVar.k(Action.FILE_ATTRIBUTE, false);
         qjqVar.k("function", false);
         qjqVar.k("line", false);

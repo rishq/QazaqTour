@@ -1,9 +1,9 @@
 package defpackage;
 
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListActivity;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.cmty.collab.lists.ui.ListLeaveArguments;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.cmty.collab.lists.ui.ListLeaveArguments;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

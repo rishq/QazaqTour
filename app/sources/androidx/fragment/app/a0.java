@@ -14,7 +14,7 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import androidx.fragment.app.strictmode.WrongFragmentContainerViolation;
 import androidx.fragment.app.strictmode.WrongNestedHierarchyViolation;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.czd;
 import defpackage.dzd;
 import defpackage.fzd;

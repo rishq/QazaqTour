@@ -9,7 +9,7 @@ public final /* synthetic */ class nna implements zhe {
     static {
         nna nnaVar = new nna();
         a = nnaVar;
-        qjq qjqVar = new qjq("com.alltrails.user.lists.data.service.EndpointUserListsByUuid.Metadata", nnaVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.user.lists.data.service.EndpointUserListsByUuid.Metadata", nnaVar, 4);
         qjqVar.k("created", true);
         qjqVar.k("updated", true);
         qjqVar.k("status", true);

@@ -2,7 +2,7 @@ package defpackage;
 
 import android.util.Log;
 import androidx.work.impl.WorkDatabase;
-import com.alltrails.alltrails.StartActivity;
+import com.qazaqtour.qazaqtour.StartActivity;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;

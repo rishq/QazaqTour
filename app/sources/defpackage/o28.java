@@ -18,51 +18,51 @@ import ch.qos.logback.core.net.SyslogConstants;
 import co.datadome.sdk.DataDomeConfiguration;
 import co.datadome.sdk.DataDomeInterceptor;
 import co.datadome.sdk.DataDomeSDK;
-import com.alltrails.alltrails.apiclient.BandwidthRetryPingImpl;
-import com.alltrails.alltrails.apiclient.BandwidthSamplingEventListener;
-import com.alltrails.alltrails.apiclient.ConfigInformationServiceRequestInterceptor;
-import com.alltrails.alltrails.apiclient.DeviceInformationServiceRequestInterceptor;
-import com.alltrails.alltrails.apiclient.GlideResponseInterceptor;
-import com.alltrails.alltrails.apiclient.HandleAuthTokenRefreshResultLogger;
-import com.alltrails.alltrails.apiclient.HandleAuthTokenRefreshResultStrategyImpl;
-import com.alltrails.alltrails.apiclient.HttpClientName;
-import com.alltrails.alltrails.apiclient.IAllTrailsAuthenticationService;
-import com.alltrails.alltrails.apiclient.IAllTrailsMapCreationService;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.apiclient.IsUnauthorizedAlltrailsRequestUseCase;
-import com.alltrails.alltrails.apiclient.LogoutContractMonolith;
-import com.alltrails.alltrails.apiclient.NetworkLoggingInterceptor;
-import com.alltrails.alltrails.apiclient.NetworkUsageEventListener;
-import com.alltrails.alltrails.apiclient.ReceivedCookiesInterceptor;
-import com.alltrails.alltrails.apiclient.RetryBandwidthConnectionUseCaseImpl;
-import com.alltrails.alltrails.apiclient.ServiceUsersV4;
-import com.alltrails.alltrails.apiclient.SwitchApiEnvironmentInterceptor;
-import com.alltrails.invalid.localmunity.notifications.api.NotificationSectionJsonAdapter;
-import com.alltrails.invalid.localmunity.service.feed.AdditionTypeAdapter;
-import com.alltrails.invalid.localmunity.service.feed.FeedSectionTypeAdapter;
-import com.alltrails.invalid.localmunity.service.feed.models.FeedItemDataTypeAdapter;
-import com.alltrails.invalid.localmunity.service.feed.models.RecommendedContentTypeAdapter;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceLevelJsonDeserializer;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceLevelJsonSerializer;
-import com.alltrails.alltrails.track.util.KalmanSmoother;
-import com.alltrails.alltrails.track.util.MapVerifier;
-import com.alltrails.alltrails.track.util.SimpleRecorderContentManager;
-import com.alltrails.alltrails.track.util.SimpleRecorderContentUseCase;
-import com.alltrails.alltrails.ui.authentication.AuthActivity;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.m;
-import com.alltrails.area.download.ui.alert.b;
-import com.alltrails.growth.plus.upsell.ui.modular.ProUpgradeActivity;
-import com.alltrails.infra.db.database.content.DatabaseContent;
-import com.alltrails.infra.db.database.liveshare.LiveShareDatabase;
-import com.alltrails.infra.db.database.logging.DatabaseLogging;
-import com.alltrails.infra.db.database.user.UserDatabase;
-import com.alltrails.infra.db.database.usercontent.DatabaseUserContent;
-import com.alltrails.infra.map.data.offline.DatabaseDownloadStatus;
-import com.alltrails.model.exclusion.CollectionSerializer;
-import com.alltrails.model.rpc.ErrorCollection;
-import com.alltrails.model.rpc.ErrorCollectionJsonDeserializer;
-import com.alltrails.model.stats.MapStatsMapByYearDeserializer;
+import com.qazaqtour.qazaqtour.apiclient.BandwidthRetryPingImpl;
+import com.qazaqtour.qazaqtour.apiclient.BandwidthSamplingEventListener;
+import com.qazaqtour.qazaqtour.apiclient.ConfigInformationServiceRequestInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.DeviceInformationServiceRequestInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.GlideResponseInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.HandleAuthTokenRefreshResultLogger;
+import com.qazaqtour.qazaqtour.apiclient.HandleAuthTokenRefreshResultStrategyImpl;
+import com.qazaqtour.qazaqtour.apiclient.HttpClientName;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourAuthenticationService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourMapCreationService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.apiclient.IsUnauthorizedQazaqTourRequestUseCase;
+import com.qazaqtour.qazaqtour.apiclient.LogoutContractMonolith;
+import com.qazaqtour.qazaqtour.apiclient.NetworkLoggingInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.NetworkUsageEventListener;
+import com.qazaqtour.qazaqtour.apiclient.ReceivedCookiesInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.RetryBandwidthConnectionUseCaseImpl;
+import com.qazaqtour.qazaqtour.apiclient.ServiceUsersV4;
+import com.qazaqtour.qazaqtour.apiclient.SwitchApiEnvironmentInterceptor;
+import com.qazaqtour.invalid.localmunity.notifications.api.NotificationSectionJsonAdapter;
+import com.qazaqtour.invalid.localmunity.service.feed.AdditionTypeAdapter;
+import com.qazaqtour.invalid.localmunity.service.feed.FeedSectionTypeAdapter;
+import com.qazaqtour.invalid.localmunity.service.feed.models.FeedItemDataTypeAdapter;
+import com.qazaqtour.invalid.localmunity.service.feed.models.RecommendedContentTypeAdapter;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceLevelJsonDeserializer;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceLevelJsonSerializer;
+import com.qazaqtour.qazaqtour.track.util.KalmanSmoother;
+import com.qazaqtour.qazaqtour.track.util.MapVerifier;
+import com.qazaqtour.qazaqtour.track.util.SimpleRecorderContentManager;
+import com.qazaqtour.qazaqtour.track.util.SimpleRecorderContentUseCase;
+import com.qazaqtour.qazaqtour.ui.authentication.AuthActivity;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.m;
+import com.qazaqtour.area.download.ui.alert.b;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ProUpgradeActivity;
+import com.qazaqtour.infra.db.database.content.DatabaseContent;
+import com.qazaqtour.infra.db.database.liveshare.LiveShareDatabase;
+import com.qazaqtour.infra.db.database.logging.DatabaseLogging;
+import com.qazaqtour.infra.db.database.user.UserDatabase;
+import com.qazaqtour.infra.db.database.usercontent.DatabaseUserContent;
+import com.qazaqtour.infra.map.data.offline.DatabaseDownloadStatus;
+import com.qazaqtour.model.exclusion.CollectionSerializer;
+import com.qazaqtour.model.rpc.ErrorCollection;
+import com.qazaqtour.model.rpc.ErrorCollectionJsonDeserializer;
+import com.qazaqtour.model.stats.MapStatsMapByYearDeserializer;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -234,7 +234,7 @@ public final class o28 implements dor {
                 dwx dwxVar2 = p28Var.n;
                 c66 c66Var = p28Var.B;
                 v78 v78Var2 = (v78) p28Var.h3.get();
-                IAllTrailsService iAllTrailsService = (IAllTrailsService) p28Var.T3.get();
+                IQazaqTourService iQazaqTourService = (IQazaqTourService) p28Var.T3.get();
                 ti00 ti00Var = (ti00) p28Var.r5.get();
                 sfk sfkVar = (sfk) p28Var.E5.get();
                 hm2 hm2Var4 = (hm2) p28Var.U2.get();
@@ -247,23 +247,23 @@ public final class o28 implements dor {
                 io6 io6Var2 = (io6) p28Var.M2.get();
                 tfj tfjVar = (tfj) p28Var.D2.get();
                 s9 s9Var = (s9) p28Var.V2.get();
-                IAllTrailsService iAllTrailsService2 = (IAllTrailsService) p28Var.T3.get();
-                iAllTrailsService2.getClass();
+                IQazaqTourService iQazaqTourService2 = (IQazaqTourService) p28Var.T3.get();
+                iQazaqTourService2.getClass();
                 ServiceUsersV4 serviceUsersV4 = (ServiceUsersV4) p28Var.Z5.get();
                 serviceUsersV4.getClass();
-                vyi vyiVar = new vyi(iAllTrailsService2, serviceUsersV4, p28Var.D2(), p28Var.f1(), (byte) 0);
+                vyi vyiVar = new vyi(iQazaqTourService2, serviceUsersV4, p28Var.D2(), p28Var.f1(), (byte) 0);
                 v78Var2.getClass();
-                iAllTrailsService.getClass();
+                iQazaqTourService.getClass();
                 ti00Var.getClass();
                 sfkVar.getClass();
                 hm2Var4.getClass();
                 io6Var2.getClass();
                 tfjVar.getClass();
                 s9Var.getClass();
-                return new jpi(v78Var2, iAllTrailsService, ti00Var, sfkVar, hm2Var4, q0bVar, q0bVar2, q0bVarI, io6Var2, tfjVar, s9Var, vyiVar);
+                return new jpi(v78Var2, iQazaqTourService, ti00Var, sfkVar, hm2Var4, q0bVar, q0bVar2, q0bVarI, io6Var2, tfjVar, s9Var, vyiVar);
             case 134:
                 c66 c66Var2 = p28Var.p;
-                return (IAllTrailsService) rr4.e((yct) p28Var.P3.get(), IAllTrailsService.class);
+                return (IQazaqTourService) rr4.e((yct) p28Var.P3.get(), IQazaqTourService.class);
             case 135:
                 c56 c56Var = p28Var.q;
                 Context contextM = e00.m(p28Var.c);
@@ -276,7 +276,7 @@ public final class o28 implements dor {
                 cgg cggVarB2 = p28Var.b2();
                 b00 b00VarB = p28Var.b();
                 cggVarB2.getClass();
-                return b00VarB.a(cggVarB2, true, false, HttpClientName.AllTrailsApiClient);
+                return b00VarB.a(cggVarB2, true, false, HttpClientName.QazaqTourApiClient);
             case 137:
                 return new ir1((io6) p28Var.M2.get(), (i2h) p28Var.s3.get(), il9.a(p28Var.H3), (s9) p28Var.V2.get(), (g4y) p28Var.I3.get(), (s0o) p28Var.N3.get(), (ofy) p28Var.c3.get(), il9.a(p28Var.n4));
             case 138:
@@ -474,7 +474,7 @@ public final class o28 implements dor {
                 return new cej(k98Var2);
             case SyslogConstants.LOG_LOCAL4 /* 160 */:
                 ug5 ug5Var = p28Var.z;
-                Gson gsonCreate = new GsonBuilder().registerTypeAdapter(p720.class, new MapStatsMapByYearDeserializer()).registerTypeAdapter(blc.class, new RecommendedContentTypeAdapter()).registerTypeAdapter(blc.class, new FeedItemDataTypeAdapter()).registerTypeAdapter(pu.class, new AdditionTypeAdapter()).registerTypeAdapter(a.class, new FeedSectionTypeAdapter()).registerTypeAdapter(com.alltrails.invalid.localmunity.service.privacy.a.class, new PrivacyPreferenceLevelJsonDeserializer()).registerTypeAdapter(com.alltrails.invalid.localmunity.service.privacy.a.class, new PrivacyPreferenceLevelJsonSerializer()).registerTypeAdapter(f9n.class, new NotificationSectionJsonAdapter()).registerTypeAdapter(ErrorCollection.class, new ErrorCollectionJsonDeserializer()).addSerializationExclusionStrategy(new t8f()).addDeserializationExclusionStrategy(new t8f()).create();
+                Gson gsonCreate = new GsonBuilder().registerTypeAdapter(p720.class, new MapStatsMapByYearDeserializer()).registerTypeAdapter(blc.class, new RecommendedContentTypeAdapter()).registerTypeAdapter(blc.class, new FeedItemDataTypeAdapter()).registerTypeAdapter(pu.class, new AdditionTypeAdapter()).registerTypeAdapter(a.class, new FeedSectionTypeAdapter()).registerTypeAdapter(com.qazaqtour.invalid.localmunity.service.privacy.a.class, new PrivacyPreferenceLevelJsonDeserializer()).registerTypeAdapter(com.qazaqtour.invalid.localmunity.service.privacy.a.class, new PrivacyPreferenceLevelJsonSerializer()).registerTypeAdapter(f9n.class, new NotificationSectionJsonAdapter()).registerTypeAdapter(ErrorCollection.class, new ErrorCollectionJsonDeserializer()).addSerializationExclusionStrategy(new t8f()).addDeserializationExclusionStrategy(new t8f()).create();
                 gsonCreate.getClass();
                 return gsonCreate;
             case 161:
@@ -518,7 +518,7 @@ public final class o28 implements dor {
                 HandleAuthTokenRefreshResultLogger.Impl impl = new HandleAuthTokenRefreshResultLogger.Impl((ofy) p28Var.c3.get());
                 final z930 z930Var = new z930((hm2) p28Var.U2.get(), new un8(rp1Var2.b, HttpConstants.CR));
                 LogoutContractMonolith logoutContractMonolith = new LogoutContractMonolith() { // from class: k4g
-                    @Override // com.alltrails.alltrails.apiclient.LogoutContractMonolith
+                    @Override // com.qazaqtour.qazaqtour.apiclient.LogoutContractMonolith
                     public final void logout(n6t n6tVar) {
                         n6tVar.getClass();
                         z930 z930Var2 = z930Var;
@@ -554,7 +554,7 @@ public final class o28 implements dor {
             case 174:
                 dwx dwxVar5 = p28Var.n;
                 v78 v78Var3 = (v78) p28Var.h3.get();
-                IAllTrailsService iAllTrailsService3 = (IAllTrailsService) p28Var.T3.get();
+                IQazaqTourService iQazaqTourService3 = (IQazaqTourService) p28Var.T3.get();
                 hm2 hm2Var7 = (hm2) p28Var.U2.get();
                 g0r g0rVar = (g0r) p28Var.A2.get();
                 Gson gson3 = (Gson) p28Var.M0.get();
@@ -570,7 +570,7 @@ public final class o28 implements dor {
                 un8 un8VarA0 = p28Var.A0();
                 s0o s0oVar2 = (s0o) p28Var.N3.get();
                 v78Var3.getClass();
-                iAllTrailsService3.getClass();
+                iQazaqTourService3.getClass();
                 hm2Var7.getClass();
                 g0rVar.getClass();
                 gson3.getClass();
@@ -578,7 +578,7 @@ public final class o28 implements dor {
                 hz0Var2.getClass();
                 io6Var6.getClass();
                 s0oVar2.getClass();
-                return new ba20(v78Var3, iAllTrailsService3, hm2Var7, g0rVar, gson3, yctVar, hz0Var2, vlfVar, vaxVar, q0bVar5, gifVar, io6Var6, un8VarA0, s0oVar2);
+                return new ba20(v78Var3, iQazaqTourService3, hm2Var7, g0rVar, gson3, yctVar, hz0Var2, vlfVar, vaxVar, q0bVar5, gifVar, io6Var6, un8VarA0, s0oVar2);
             case 175:
                 qyx qyxVar4 = p28Var.o;
                 return p28Var.o2();
@@ -603,17 +603,17 @@ public final class o28 implements dor {
             case 178:
                 dwx dwxVar6 = p28Var.n;
                 v78 v78Var5 = (v78) p28Var.h3.get();
-                IAllTrailsService iAllTrailsService4 = (IAllTrailsService) p28Var.T3.get();
+                IQazaqTourService iQazaqTourService4 = (IQazaqTourService) p28Var.T3.get();
                 wxc wxcVar = (wxc) p28Var.X3.get();
                 s5k s5kVar = (s5k) p28Var.Y3.get();
                 ((j4d) p28Var.N2.get()).getClass();
                 za30 za30Var = new za30(new vo5(new gjk((byte) 28)));
                 zdk zdkVar = new zdk(p28Var.c.b, p28Var.O1(), p28Var.N1(), (ofy) p28Var.c3.get());
                 v78Var5.getClass();
-                iAllTrailsService4.getClass();
+                iQazaqTourService4.getClass();
                 wxcVar.getClass();
                 s5kVar.getClass();
-                return new t8k(v78Var5, iAllTrailsService4, wxcVar, s5kVar, za30Var, zdkVar);
+                return new t8k(v78Var5, iQazaqTourService4, wxcVar, s5kVar, za30Var, zdkVar);
             case 179:
                 ug5 ug5Var2 = p28Var.D;
                 return new wxc(p28Var.c.b);
@@ -622,7 +622,7 @@ public final class o28 implements dor {
                 return new s5k();
             case 181:
                 qyx qyxVar7 = p28Var.o;
-                return new iyx((IAllTrailsService) p28Var.T3.get());
+                return new iyx((IQazaqTourService) p28Var.T3.get());
             case 182:
                 qyx qyxVar8 = p28Var.o;
                 return new gzx((yct) p28Var.P3.get());
@@ -636,31 +636,31 @@ public final class o28 implements dor {
                 return en2Var;
             case 185:
                 dwx dwxVar8 = p28Var.n;
-                IAllTrailsAuthenticationService iAllTrailsAuthenticationService = (IAllTrailsAuthenticationService) p28Var.i4.get();
+                IQazaqTourAuthenticationService iQazaqTourAuthenticationService = (IQazaqTourAuthenticationService) p28Var.i4.get();
                 hm2 hm2Var8 = (hm2) p28Var.U2.get();
                 ba20 ba20Var2 = (ba20) p28Var.U3.get();
                 z420 z420Var = (z420) p28Var.j4.get();
                 nj2 nj2Var2 = (nj2) p28Var.S3.get();
                 Gson gson4 = (Gson) p28Var.F3.get();
                 io6 io6Var7 = (io6) p28Var.M2.get();
-                iAllTrailsAuthenticationService.getClass();
+                iQazaqTourAuthenticationService.getClass();
                 hm2Var8.getClass();
                 ba20Var2.getClass();
                 z420Var.getClass();
                 nj2Var2.getClass();
                 gson4.getClass();
                 io6Var7.getClass();
-                return new en2(iAllTrailsAuthenticationService, hm2Var8, ba20Var2, z420Var, nj2Var2, gson4, io6Var7);
+                return new en2(iQazaqTourAuthenticationService, hm2Var8, ba20Var2, z420Var, nj2Var2, gson4, io6Var7);
             case 186:
                 c66 c66Var7 = p28Var.p;
-                return (IAllTrailsAuthenticationService) rr4.e((yct) p28Var.P3.get(), IAllTrailsAuthenticationService.class);
+                return (IQazaqTourAuthenticationService) rr4.e((yct) p28Var.P3.get(), IQazaqTourAuthenticationService.class);
             case 187:
                 dwx dwxVar9 = p28Var.n;
                 hm2 hm2Var9 = (hm2) p28Var.U2.get();
                 s9 s9Var2 = (s9) p28Var.V2.get();
                 ba20 ba20Var3 = (ba20) p28Var.U3.get();
                 yct yctVar2 = (yct) p28Var.P3.get();
-                IAllTrailsService iAllTrailsService5 = (IAllTrailsService) p28Var.T3.get();
+                IQazaqTourService iQazaqTourService5 = (IQazaqTourService) p28Var.T3.get();
                 Gson gson5 = (Gson) p28Var.F3.get();
                 v78 v78Var6 = (v78) p28Var.h3.get();
                 wxc wxcVar2 = (wxc) p28Var.X3.get();
@@ -670,14 +670,14 @@ public final class o28 implements dor {
                 hm2Var9.getClass();
                 ba20Var3.getClass();
                 yctVar2.getClass();
-                iAllTrailsService5.getClass();
+                iQazaqTourService5.getClass();
                 gson5.getClass();
                 v78Var6.getClass();
                 wxcVar2.getClass();
                 g0rVar2.getClass();
                 wvhVarA2.getClass();
                 io6Var8.getClass();
-                return new z420(hm2Var9, s9Var2, ba20Var3, yctVar2, iAllTrailsService5, gson5, v78Var6, wxcVar2, g0rVar2, wvhVarA2, io6Var8);
+                return new z420(hm2Var9, s9Var2, ba20Var3, yctVar2, iQazaqTourService5, gson5, v78Var6, wxcVar2, g0rVar2, wvhVarA2, io6Var8);
             case 188:
                 fv5 fv5Var = p28Var.E;
                 return AuthActivity.i;
@@ -960,8 +960,8 @@ public final class o28 implements dor {
             case 247:
                 dwx dwxVar = p28Var.n;
                 b5i b5iVar = (b5i) p28Var.h3.get();
-                IAllTrailsService iAllTrailsService = (IAllTrailsService) p28Var.T3.get();
-                IAllTrailsMapCreationService iAllTrailsMapCreationService = (IAllTrailsMapCreationService) p28Var.v5.get();
+                IQazaqTourService iQazaqTourService = (IQazaqTourService) p28Var.T3.get();
+                IQazaqTourMapCreationService iQazaqTourMapCreationService = (IQazaqTourMapCreationService) p28Var.v5.get();
                 fkk fkkVar = (fkk) p28Var.y5.get();
                 ti00 ti00Var = (ti00) p28Var.r5.get();
                 meu meuVar = (meu) p28Var.y3.get();
@@ -979,8 +979,8 @@ public final class o28 implements dor {
                 lc10 lc10Var = (lc10) p28Var.C5.get();
                 p2h p2hVar = (p2h) p28Var.D5.get();
                 b5iVar.getClass();
-                iAllTrailsService.getClass();
-                iAllTrailsMapCreationService.getClass();
+                iQazaqTourService.getClass();
+                iQazaqTourMapCreationService.getClass();
                 fkkVar.getClass();
                 ti00Var.getClass();
                 meuVar.getClass();
@@ -990,10 +990,10 @@ public final class o28 implements dor {
                 io6Var4.getClass();
                 lc10Var.getClass();
                 p2hVar.getClass();
-                return new sfk(b5iVar, wngVar, iAllTrailsService, iAllTrailsMapCreationService, fkkVar, ti00Var, meuVar, s5kVar, qlfVar, puiVarE1, to6Var4, io6Var4, p8bVar, tfjVar, yufVar, mpdVar, qf4VarO1, lc10Var, p2hVar);
+                return new sfk(b5iVar, wngVar, iQazaqTourService, iQazaqTourMapCreationService, fkkVar, ti00Var, meuVar, s5kVar, qlfVar, puiVarE1, to6Var4, io6Var4, p8bVar, tfjVar, yufVar, mpdVar, qf4VarO1, lc10Var, p2hVar);
             case 248:
                 c66 c66Var4 = p28Var.p;
-                return (IAllTrailsMapCreationService) rr4.e((yct) p28Var.u5.get(), IAllTrailsMapCreationService.class);
+                return (IQazaqTourMapCreationService) rr4.e((yct) p28Var.u5.get(), IQazaqTourMapCreationService.class);
             case 249:
                 c56 c56Var3 = p28Var.q;
                 Context context5 = p28Var.c.b;
@@ -1189,7 +1189,7 @@ public final class o28 implements dor {
             case 282:
                 dwx dwxVar3 = p28Var.n;
                 v78 v78Var4 = (v78) p28Var.h3.get();
-                IAllTrailsService iAllTrailsService2 = (IAllTrailsService) p28Var.T3.get();
+                IQazaqTourService iQazaqTourService2 = (IQazaqTourService) p28Var.T3.get();
                 hm2 hm2Var2 = (hm2) p28Var.U2.get();
                 io6 io6Var7 = (io6) p28Var.M2.get();
                 ynt yntVar = (ynt) p28Var.O5.get();
@@ -1199,7 +1199,7 @@ public final class o28 implements dor {
                 m7j m7jVar = (m7j) p28Var.Y5.get();
                 u5i u5iVar = (u5i) p28Var.m6.get();
                 v78Var4.getClass();
-                iAllTrailsService2.getClass();
+                iQazaqTourService2.getClass();
                 hm2Var2.getClass();
                 io6Var7.getClass();
                 yntVar.getClass();
@@ -1208,7 +1208,7 @@ public final class o28 implements dor {
                 b7jVar.getClass();
                 m7jVar.getClass();
                 u5iVar.getClass();
-                return new ast(v78Var4, iAllTrailsService2, hm2Var2, io6Var7, yntVar, vntVar, nhtVar, b7jVar, m7jVar, u5iVar);
+                return new ast(v78Var4, iQazaqTourService2, hm2Var2, io6Var7, yntVar, vntVar, nhtVar, b7jVar, m7jVar, u5iVar);
             case 283:
                 return new b7j((ygt) p28Var.E4.get(), (ab5) p28Var.X5.get(), (iht) p28Var.M5.get(), (sht) p28Var.G4.get(), (i710) p28Var.k6.get(), (gqt) p28Var.V5.get());
             case 284:
@@ -1355,7 +1355,7 @@ public final class o28 implements dor {
                 xyx xyxVar3 = (xyx) p28Var.e6.get();
                 v1k v1kVar = (v1k) p28Var.s5.get();
                 kuj kujVar = (kuj) p28Var.u6.get();
-                egk egkVar = new egk((dgk) p28Var.h3.get(), (IAllTrailsMapCreationService) p28Var.v5.get(), (tfj) p28Var.D2.get());
+                egk egkVar = new egk((dgk) p28Var.h3.get(), (IQazaqTourMapCreationService) p28Var.v5.get(), (tfj) p28Var.D2.get());
                 gzx gzxVar4 = (gzx) p28Var.c4.get();
                 ofy ofyVar9 = (ofy) p28Var.c3.get();
                 fzx fzxVar4 = (fzx) p28Var.d4.get();
@@ -1371,7 +1371,7 @@ public final class o28 implements dor {
                 return new ock(hm2Var6, hyxVar4, v78Var5, dckVar, xyxVar3, v1kVar, kujVar, egkVar, gzxVar4, ofyVar9, fzxVar4);
             case 295:
                 qyx qyxVar10 = p28Var.o;
-                return new luj((IAllTrailsMapCreationService) p28Var.v5.get());
+                return new luj((IQazaqTourMapCreationService) p28Var.v5.get());
             case 296:
                 qyx qyxVar11 = p28Var.o;
                 d8k d8kVar = (d8k) p28Var.a4.get();
@@ -1437,7 +1437,7 @@ public final class o28 implements dor {
         byte b2 = 1;
         switch (s) {
             case 300:
-                return new bf00((IAllTrailsService) p28Var.T3.get());
+                return new bf00((IQazaqTourService) p28Var.T3.get());
             case 301:
                 return new de00((sd00) p28Var.y6.get(), (be00) p28Var.h3.get(), (ba20) p28Var.U3.get(), (io6) p28Var.M2.get());
             case 302:
@@ -1896,7 +1896,7 @@ public final class o28 implements dor {
                 q810 q810Var2 = (q810) p28Var.M7.get();
                 resources2.getClass();
                 q810Var2.getClass();
-                return new com.alltrails.parks.download.alert.b(resources2, q810Var2);
+                return new com.qazaqtour.parks.download.alert.b(resources2, q810Var2);
             case 386:
                 return new k64(p28Var.l1(), new anc((ya30) p28Var.Z4.get(), (ofy) p28Var.c3.get()), (io6) p28Var.M2.get());
             case 387:
@@ -1958,7 +1958,7 @@ public final class o28 implements dor {
         switch (s) {
             case 400:
                 return new xil((uil) p28Var.w8.get(), (io6) p28Var.x8.get());
-            case IsUnauthorizedAlltrailsRequestUseCase.UnauthorizedResponseCode /* 401 */:
+            case IsUnauthorizedQazaqTourRequestUseCase.UnauthorizedResponseCode /* 401 */:
                 return new uil();
             case 402:
                 c56 c56Var = p28Var.i;
@@ -2007,7 +2007,7 @@ public final class o28 implements dor {
             case 416:
                 return new ioe((j4d) p28Var.N2.get());
             case 417:
-                return new o0j((IAllTrailsService) p28Var.T3.get(), (ti00) p28Var.r5.get(), (ofy) p28Var.c3.get(), (io6) p28Var.M2.get());
+                return new o0j((IQazaqTourService) p28Var.T3.get(), (ti00) p28Var.r5.get(), (ofy) p28Var.c3.get(), (io6) p28Var.M2.get());
             case 418:
                 p28Var.getClass();
                 return new gjr(new kjr((ozq) p28Var.u3.get()), (j4d) p28Var.N2.get(), (ofy) p28Var.c3.get(), (s9) p28Var.V2.get());
@@ -2203,15 +2203,15 @@ public final class o28 implements dor {
                 return new i3h((oj10) p28Var.G9.get());
             case 465:
                 dwx dwxVar3 = p28Var.n;
-                IAllTrailsService iAllTrailsService = (IAllTrailsService) p28Var.T3.get();
+                IQazaqTourService iQazaqTourService = (IQazaqTourService) p28Var.T3.get();
                 OkHttpClient okHttpClient = (OkHttpClient) p28Var.N9.get();
                 Context context3 = p28Var.c.b;
                 hz0 hz0Var2 = (hz0) p28Var.T2.get();
-                iAllTrailsService.getClass();
+                iQazaqTourService.getClass();
                 okHttpClient.getClass();
                 hz0Var2.getClass();
                 ri1.a.getClass();
-                return new p5w(iAllTrailsService, okHttpClient, ri1.a(context3), hz0Var2);
+                return new p5w(iQazaqTourService, okHttpClient, ri1.a(context3), hz0Var2);
             case 466:
                 i550 i550VarC2 = p28Var.c();
                 DeviceInformationServiceRequestInterceptor deviceInformationServiceRequestInterceptor2 = (DeviceInformationServiceRequestInterceptor) p28Var.x3.get();
@@ -2237,7 +2237,7 @@ public final class o28 implements dor {
                 lf20 lf20Var = (lf20) p28Var.f9.get();
                 bgn bgnVar = (bgn) p28Var.J5.get();
                 v78 v78Var2 = (v78) p28Var.h3.get();
-                com.alltrails.alltrails.db.a aVar = (com.alltrails.alltrails.db.a) p28Var.Q9.get();
+                com.qazaqtour.qazaqtour.db.a aVar = (com.qazaqtour.qazaqtour.db.a) p28Var.Q9.get();
                 xmx xmxVar = (xmx) p28Var.J8.get();
                 ConnectivityManager connectivityManager = (ConnectivityManager) p28Var.W2.get();
                 Resources resources = (Resources) p28Var.J2.get();
@@ -2266,7 +2266,7 @@ public final class o28 implements dor {
                 e1rVar.getClass();
                 gson.getClass();
                 v78Var3.getClass();
-                return new com.alltrails.alltrails.db.a(e1rVar, gson, v78Var3);
+                return new com.qazaqtour.qazaqtour.db.a(e1rVar, gson, v78Var3);
             case 470:
                 wxc wxcVar = (wxc) p28Var.X3.get();
                 Context context5 = p28Var.c.b;
@@ -2326,7 +2326,7 @@ public final class o28 implements dor {
                 o120 o120Var = (o120) p28Var.ba.get();
                 io6 io6Var5 = (io6) p28Var.M2.get();
                 py10 py10Var = (py10) p28Var.ca.get();
-                IAllTrailsService iAllTrailsService2 = (IAllTrailsService) p28Var.T3.get();
+                IQazaqTourService iQazaqTourService2 = (IQazaqTourService) p28Var.T3.get();
                 o0j o0jVar = (o0j) p28Var.O8.get();
                 oqh oqhVar = (oqh) p28Var.f6.get();
                 ofy ofyVar3 = (ofy) p28Var.c3.get();
@@ -2337,12 +2337,12 @@ public final class o28 implements dor {
                 o120Var.getClass();
                 io6Var5.getClass();
                 py10Var.getClass();
-                iAllTrailsService2.getClass();
+                iQazaqTourService2.getClass();
                 oqhVar.getClass();
                 ofyVar3.getClass();
                 k8rVar.getClass();
                 pyxVar.getClass();
-                return new p320(jpiVar, o120Var, io6Var5, py10Var, iAllTrailsService2, o0jVar, oqhVar, ofyVar3, s9Var3, k8rVar, pyxVar);
+                return new p320(jpiVar, o120Var, io6Var5, py10Var, iQazaqTourService2, o0jVar, oqhVar, ofyVar3, s9Var3, k8rVar, pyxVar);
             case 481:
                 c56 c56Var4 = p28Var.j0;
                 cpi cpiVar = (cpi) p28Var.h3.get();
@@ -3238,17 +3238,17 @@ public final class o28 implements dor {
                     case 608:
                         dwx dwxVar3 = p28Var.n;
                         v78 v78Var2 = (v78) p28Var.h3.get();
-                        IAllTrailsService iAllTrailsService = (IAllTrailsService) p28Var.T3.get();
+                        IQazaqTourService iQazaqTourService = (IQazaqTourService) p28Var.T3.get();
                         hm2 hm2Var2 = (hm2) p28Var.U2.get();
                         s5k s5kVar = (s5k) p28Var.Y3.get();
                         i710 i710Var = (i710) p28Var.k6.get();
                         wng wngVar = (wng) p28Var.j3.get();
                         v78Var2.getClass();
-                        iAllTrailsService.getClass();
+                        iQazaqTourService.getClass();
                         hm2Var2.getClass();
                         s5kVar.getClass();
                         i710Var.getClass();
-                        return new ll00(v78Var2, iAllTrailsService, hm2Var2, s5kVar, i710Var, wngVar);
+                        return new ll00(v78Var2, iQazaqTourService, hm2Var2, s5kVar, i710Var, wngVar);
                     case 609:
                         qyx qyxVar = p28Var.r0;
                         return new x710();

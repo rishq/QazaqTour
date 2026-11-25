@@ -11,7 +11,7 @@ public final /* synthetic */ class e2n implements zhe {
     static {
         e2n e2nVar = new e2n();
         a = e2nVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.NigelFailureApiModel", e2nVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.NigelFailureApiModel", e2nVar, 2);
         qjqVar.k("name", false);
         qjqVar.k(ContentType.Message.TYPE, false);
         descriptor = qjqVar;

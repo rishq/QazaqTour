@@ -1,10 +1,10 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
-import com.alltrails.landmarklens.pngtoglb.CreateDemGlbNativeUseCase;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.landmarklens.pngtoglb.CreateDemGlbNativeUseCase;
 import io.ktor.http.Cookie;
 import io.ktor.http.CookieDateParser;
 import java.lang.annotation.Annotation;
@@ -80,7 +80,7 @@ public final /* synthetic */ class nj5 implements Function0 {
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:
                 return t27.Companion.serializer();
             case ct10.CITYID_FIELD_NUMBER /* 26 */:
-                return nie.v("com.alltrails.infra.purchases.data.subscription.CurrentSubscriptionResponseApiModel.PeriodLengthUnit", t27.values(), new String[]{"year", "month", "lifetime"}, new Annotation[][]{null, null, null});
+                return nie.v("com.qazaqtour.infra.purchases.data.subscription.CurrentSubscriptionResponseApiModel.PeriodLengthUnit", t27.values(), new String[]{"year", "month", "lifetime"}, new Annotation[][]{null, null, null});
             case ct10.DISPLAYSPEED_FIELD_NUMBER /* 27 */:
                 return t27.Companion.serializer();
             case ct10.MARKETINGLANGUAGE_FIELD_NUMBER /* 28 */:

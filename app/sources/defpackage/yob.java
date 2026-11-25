@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.location.Location;
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.model.filter.Filter;
 import com.google.gson.annotations.SerializedName;
 import io.ktor.utils.io.ByteChannelKt;
 import java.util.List;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import kotlin.jvm.internal.Intrinsics;
 

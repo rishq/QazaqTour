@@ -12,8 +12,8 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.input.pointer.PointerInputEventHandler;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.guides.GuidesLandingPageActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.guides.GuidesLandingPageActivity;
 import com.mapbox.maps.Style;
 import com.mapbox.maps.StyleObjectInfo;
 import io.ktor.utils.io.ByteChannelKt;
@@ -138,7 +138,7 @@ public abstract class pjf {
                 break;
             }
             next = it.next();
-        } while (!Intrinsics.f(((StyleObjectInfo) next).getId(), "osm-alltrails-lines-private"));
+        } while (!Intrinsics.f(((StyleObjectInfo) next).getId(), "osm-qazaqtour-lines-private"));
         StyleObjectInfo styleObjectInfo = (StyleObjectInfo) next;
         if (styleObjectInfo == null) {
             Iterator<T> it2 = style.getStyleLayers().iterator();
@@ -148,7 +148,7 @@ public abstract class pjf {
                     break;
                 }
                 next2 = it2.next();
-            } while (!Intrinsics.f(((StyleObjectInfo) next2).getId(), "osm-alltrails-lines-PRIVATE"));
+            } while (!Intrinsics.f(((StyleObjectInfo) next2).getId(), "osm-qazaqtour-lines-PRIVATE"));
             styleObjectInfo = (StyleObjectInfo) next2;
             if (styleObjectInfo == null) {
                 Iterator<T> it3 = style.getStyleLayers().iterator();
@@ -1764,7 +1764,7 @@ public abstract class pjf {
                                     boolean zH11 = wceVar3.h(lf7Var2);
                                     Object objO11 = wceVar3.o0();
                                     if (zH11 || objO11 == pk5Var) {
-                                        vi7 vi7Var = new vi7(1, lf7Var2, lf7.class, "onActivitySelect", "onActivitySelect(Lcom/alltrails/byot/ui/model/CustomRouteActivityTypeViewState;)V", 0, (byte) 4);
+                                        vi7 vi7Var = new vi7(1, lf7Var2, lf7.class, "onActivitySelect", "onActivitySelect(Lcom/qazaqtour/byot/ui/model/CustomRouteActivityTypeViewState;)V", 0, (byte) 4);
                                         wceVar3.R0(vi7Var);
                                         objO11 = vi7Var;
                                     }

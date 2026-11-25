@@ -3,13 +3,13 @@ package defpackage;
 import android.app.Activity;
 import android.graphics.Point;
 import android.view.View;
-import com.alltrails.alltrails.ui.trail.MapAlreadyDownloadedDialog;
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
-import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.infra.video.upload.android.worker.VideoUploadWorker;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.ui.trail.MapAlreadyDownloadedDialog;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.TrailDetailsRecordingListFragment;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.video.upload.android.worker.VideoUploadWorker;
+import com.qazaqtour.model.MapIdentifier;
 import com.mapbox.maps.MapboxMap;
 import io.netty.handler.codec.http.HttpConstants;
 import java.time.Month;
@@ -398,7 +398,7 @@ public final class lhy extends lwx implements Function2 {
                 if (((Collection) objA).isEmpty()) {
                     TrailDetailsFragment.S0(trailDetailsFragment, null, mapIdentifier, null, 5);
                 } else {
-                    new ftg("MapAlreadyDownloadedDialog", trailDetailsFragment, new hpg((byte) 29), new eej(0, MapAlreadyDownloadedDialog.s, roj.class, "newInstance", "newInstance()Lcom/alltrails/alltrails/ui/trail/MapAlreadyDownloadedDialog;", 0, (byte) 1), new r3j((byte) 12)).q();
+                    new ftg("MapAlreadyDownloadedDialog", trailDetailsFragment, new hpg((byte) 29), new eej(0, MapAlreadyDownloadedDialog.s, roj.class, "newInstance", "newInstance()Lcom/qazaqtour/qazaqtour/ui/trail/MapAlreadyDownloadedDialog;", 0, (byte) 1), new r3j((byte) 12)).q();
                 }
                 return Unit.a;
             case 6:

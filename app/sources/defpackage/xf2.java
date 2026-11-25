@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.feature.auth.domain.RestoreAuthBackupFailure;
+import com.qazaqtour.feature.auth.domain.RestoreAuthBackupFailure;
 import com.google.android.gms.auth.blockstore.RetrieveBytesRequest;
 import com.google.android.gms.auth.blockstore.RetrieveBytesResponse;
 import com.google.android.gms.common.Feature;
@@ -173,7 +173,7 @@ public final class xf2 implements rf2 {
                 hzg.W(objK);
                 ect ectVar = gct.c;
                 new ArrayList();
-                List listC = a.c("alltrails_user_backup_data");
+                List listC = a.c("qazaqtour_user_backup_data");
                 cn1.y(listC, "Keys cannot be set to null");
                 RetrieveBytesRequest retrieveBytesRequest = new RetrieveBytesRequest(listC, false);
                 wq30 wq30Var = this.a;
@@ -200,9 +200,9 @@ public final class xf2 implements rf2 {
                 xf2Var = uf2Var.h;
                 hzg.W(objK);
             }
-            RetrieveBytesResponse.BlockstoreData blockstoreData = (RetrieveBytesResponse.BlockstoreData) Collections.unmodifiableMap(((RetrieveBytesResponse) objK).d).get("alltrails_user_backup_data");
+            RetrieveBytesResponse.BlockstoreData blockstoreData = (RetrieveBytesResponse.BlockstoreData) Collections.unmodifiableMap(((RetrieveBytesResponse) objK).d).get("qazaqtour_user_backup_data");
             if (blockstoreData == null || (bArr = blockstoreData.b) == null) {
-                throw new IllegalStateException("No backup data found for key: alltrails_user_backup_data");
+                throw new IllegalStateException("No backup data found for key: qazaqtour_user_backup_data");
             }
             tfj.i(xf2Var.b.a(), "AuthBackupRepository", "Decoding backup data [" + bArr.length + " bytes]...", null, 12);
             fctVar = (iz2) xf2Var.h.b(iz2.Companion.serializer(), new String(bArr, Charsets.UTF_8));

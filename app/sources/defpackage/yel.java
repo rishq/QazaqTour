@@ -17,7 +17,7 @@ public final class yel<T extends f8j> implements List<wtq<T>>, gfh {
     public final List b;
 
     static {
-        qjq qjqVar = new qjq("alltrails.kmp.model.polyline.MultiPolyline", null, 1);
+        qjq qjqVar = new qjq("qazaqtour.kmp.model.polyline.MultiPolyline", null, 1);
         qjqVar.k("polylines", false);
         c = qjqVar;
     }

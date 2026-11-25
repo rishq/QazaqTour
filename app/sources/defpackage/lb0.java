@@ -9,6 +9,6 @@ public final class lb0 {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.experiment.experiments.payload.upsell.AmplitudePayloadComponent", uosVar.b(sb0.class), new ceh[]{uosVar.b(rb0.class)}, new egh[]{mb0.a}, new Annotation[]{new kb0((byte) 0)});
+        return new v1v("com.qazaqtour.infra.experiment.experiments.payload.upsell.AmplitudePayloadComponent", uosVar.b(sb0.class), new ceh[]{uosVar.b(rb0.class)}, new egh[]{mb0.a}, new Annotation[]{new kb0((byte) 0)});
     }
 }

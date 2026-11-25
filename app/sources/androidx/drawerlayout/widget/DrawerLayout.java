@@ -81,7 +81,7 @@ public class DrawerLayout extends ViewGroup {
     }
 
     public DrawerLayout(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet, com.alltrails.alltrails.R.attr.drawerLayoutStyle);
+        super(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.drawerLayoutStyle);
         new us9((byte) 0);
         this.d = -1728053248;
         this.f = new Paint();
@@ -128,12 +128,12 @@ public class DrawerLayout extends ViewGroup {
                 throw th;
             }
         }
-        TypedArray typedArrayObtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, gwr.a, com.alltrails.alltrails.R.attr.drawerLayoutStyle, 0);
+        TypedArray typedArrayObtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, gwr.a, com.qazaqtour.qazaqtour.R.attr.drawerLayoutStyle, 0);
         try {
             if (typedArrayObtainStyledAttributes2.hasValue(0)) {
                 this.b = typedArrayObtainStyledAttributes2.getDimension(0, 0.0f);
             } else {
-                this.b = getResources().getDimension(com.alltrails.alltrails.R.dimen.def_drawer_elevation);
+                this.b = getResources().getDimension(com.qazaqtour.qazaqtour.R.dimen.def_drawer_elevation);
             }
             typedArrayObtainStyledAttributes2.recycle();
             this.y = new ArrayList();

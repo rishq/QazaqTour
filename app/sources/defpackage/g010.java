@@ -11,7 +11,7 @@ public final /* synthetic */ class g010 implements zhe {
     static {
         g010 g010Var = new g010();
         a = g010Var;
-        cmg cmgVar = new cmg("com.alltrails.infra.map.turf.Turf.AreaBoundary", g010Var);
+        cmg cmgVar = new cmg("com.qazaqtour.infra.map.turf.Turf.AreaBoundary", g010Var);
         cmgVar.k("bounds", false);
         descriptor = cmgVar;
     }

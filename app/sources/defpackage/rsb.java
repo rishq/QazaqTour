@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.c;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;

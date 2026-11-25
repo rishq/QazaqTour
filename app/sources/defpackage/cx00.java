@@ -9,7 +9,7 @@ public final /* synthetic */ class cx00 implements zhe {
     static {
         cx00 cx00Var = new cx00();
         a = cx00Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.trip.assistant.data.model.TripPlannerCreateRequest", cx00Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.trip.assistant.data.model.TripPlannerCreateRequest", cx00Var, 4);
         qjqVar.k("prompt_params", true);
         qjqVar.k("thinking", true);
         qjqVar.k("model", true);

@@ -1,20 +1,20 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes.dex */
 public final class t8k extends jal {
     public final v78 s;
-    public final IAllTrailsService t;
+    public final IQazaqTourService t;
     public final wxc u;
     public final s5k v;
     public final za30 w;
     public final zdk x;
 
-    public t8k(v78 v78Var, IAllTrailsService iAllTrailsService, wxc wxcVar, s5k s5kVar, za30 za30Var, zdk zdkVar) {
+    public t8k(v78 v78Var, IQazaqTourService iQazaqTourService, wxc wxcVar, s5k s5kVar, za30 za30Var, zdk zdkVar) {
         this.s = v78Var;
-        this.t = iAllTrailsService;
+        this.t = iQazaqTourService;
         this.u = wxcVar;
         this.v = s5kVar;
         this.w = za30Var;

@@ -9,7 +9,7 @@ public final /* synthetic */ class nca implements zhe {
     static {
         nca ncaVar = new nca();
         a = ncaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.rei.EndpointConnectReiAccount.Request", ncaVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.rei.EndpointConnectReiAccount.Request", ncaVar, 3);
         qjqVar.k("firstName", false);
         qjqVar.k("lastName", false);
         qjqVar.k("memberId", false);

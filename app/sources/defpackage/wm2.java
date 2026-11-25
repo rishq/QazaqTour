@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.model.rpc.ErrorCollection;
-import com.alltrails.model.rpc.response.ProfilePhotoCollectionResponse;
+import com.qazaqtour.model.rpc.ErrorCollection;
+import com.qazaqtour.model.rpc.response.ProfilePhotoCollectionResponse;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

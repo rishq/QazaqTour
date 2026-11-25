@@ -1,10 +1,10 @@
 package defpackage;
 
 import android.os.Parcelable;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
 import java.util.Iterator;
 import java.util.List;
 import kotlin.Unit;

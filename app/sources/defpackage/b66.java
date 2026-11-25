@@ -76,7 +76,7 @@ public final class b66 {
     public final String toString() {
         StringBuilder sb = new StringBuilder("ConnectionsViewState(connectionsIntegrations=");
         sb.append(this.a);
-        sb.append(", friendsOnAllTrailsResult=");
+        sb.append(", friendsOnQazaqTourResult=");
         sb.append(this.b);
         sb.append(", requestsResult=");
         sb.append(this.c);

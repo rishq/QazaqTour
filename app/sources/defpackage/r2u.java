@@ -9,7 +9,7 @@ public final /* synthetic */ class r2u implements zhe {
     static {
         r2u r2uVar = new r2u();
         a = r2uVar;
-        qjq qjqVar = new qjq("com.alltrails.custom.route.details.data.model.response.RoutePhotosCarouselResponseApiModel.MetadataResponseApiModel", r2uVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.custom.route.details.data.model.response.RoutePhotosCarouselResponseApiModel.MetadataResponseApiModel", r2uVar, 1);
         qjqVar.k("itemCount", false);
         descriptor = qjqVar;
     }

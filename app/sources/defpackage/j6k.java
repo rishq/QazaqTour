@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

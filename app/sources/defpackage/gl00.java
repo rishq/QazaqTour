@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.feature.trip.assistant.ui.TripAssistantActivity;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.feature.trip.assistant.ui.TripAssistantActivity;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
 import io.ktor.http.URLBuilder;
 import io.ktor.http.URLBuilderKt;
 import io.ktor.http.URLUtilsKt;

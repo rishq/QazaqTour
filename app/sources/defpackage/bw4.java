@@ -1,9 +1,9 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.cmty.collab.lists.ui.ListLeaveArguments;
-import com.alltrails.cmty.collab.lists.ui.b;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig;
+import com.qazaqtour.cmty.collab.lists.ui.ListLeaveArguments;
+import com.qazaqtour.cmty.collab.lists.ui.b;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig;
 import kotlin.collections.CollectionsKt;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;

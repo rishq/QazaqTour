@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.LogbookEntryPoint;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.List;

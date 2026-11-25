@@ -3,7 +3,7 @@ package com.google.android.material.timepicker;
 import android.content.res.Resources;
 import android.os.Parcelable;
 import android.text.TextUtils;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.chip.Chip;
 import defpackage.jr4;
 import defpackage.juy;

@@ -11,7 +11,7 @@ public final /* synthetic */ class wag implements zhe {
     static {
         wag wagVar = new wag();
         a = wagVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.image.precache.ImageCacheData", wagVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.image.precache.ImageCacheData", wagVar, 2);
         qjqVar.k(RtspHeaders.Values.URL, false);
         qjqVar.k("cacheKey", true);
         descriptor = qjqVar;

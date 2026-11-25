@@ -7,13 +7,13 @@ import android.os.Bundle;
 import android.text.TextUtils;
 import androidx.appcompat.widget.Toolbar;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
-import com.alltrails.ui.alerts.compose.UiAlertDialogFragment;
-import com.alltrails.ui.alerts.compose.UiAlertSnackbarDialogFragment;
-import com.alltrails.ui.alerts.domain.UiAlert$Parameters;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
+import com.qazaqtour.ui.alerts.compose.UiAlertDialogFragment;
+import com.qazaqtour.ui.alerts.compose.UiAlertSnackbarDialogFragment;
+import com.qazaqtour.ui.alerts.domain.UiAlert$Parameters;
 import com.mapbox.common.OfflineSwitch;
 import com.mapbox.common.TileStore;
 import com.mapbox.maps.MapboxMap;
@@ -34,7 +34,7 @@ public final /* synthetic */ class aaj extends v4e implements Function1 {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public aaj(MapShareFragment mapShareFragment, byte b) {
-        super(1, mapShareFragment, MapShareFragment.class, "handleMap", "handleMap(Lcom/alltrails/model/AlltrailsMap;)V", 0);
+        super(1, mapShareFragment, MapShareFragment.class, "handleMap", "handleMap(Lcom/qazaqtour/model/QazaqTourMap;)V", 0);
         this.b = b;
         switch (b) {
             case 23:
@@ -44,7 +44,7 @@ public final /* synthetic */ class aaj extends v4e implements Function1 {
                 super(1, mapShareFragment, MapShareFragment.class, "handleStaticMapError", "handleStaticMapError(Ljava/lang/Throwable;)V", 0);
                 break;
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:
-                super(1, mapShareFragment, MapShareFragment.class, "handleShareableLink", "handleShareableLink(Lcom/alltrails/model/ShareableLink;)V", 0);
+                super(1, mapShareFragment, MapShareFragment.class, "handleShareableLink", "handleShareableLink(Lcom/qazaqtour/model/ShareableLink;)V", 0);
                 break;
             case ct10.CITYID_FIELD_NUMBER /* 26 */:
                 super(1, mapShareFragment, MapShareFragment.class, "handleShareableLinkError", "handleShareableLinkError(Ljava/lang/Throwable;)V", 0);
@@ -429,11 +429,11 @@ public final /* synthetic */ class aaj extends v4e implements Function1 {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public aaj(byte b) {
-        super(1, UiAlertDialogFragment.t, g810.class, "newInstance", "newInstance(Lcom/alltrails/ui/alerts/domain/UiAlert$Dialog;)Lcom/alltrails/ui/alerts/compose/UiAlertDialogFragment;", 0);
+        super(1, UiAlertDialogFragment.t, g810.class, "newInstance", "newInstance(Lcom/qazaqtour/ui/alerts/domain/UiAlert$Dialog;)Lcom/qazaqtour/ui/alerts/compose/UiAlertDialogFragment;", 0);
         this.b = b;
         switch (b) {
             case 4:
-                super(1, UiAlertSnackbarDialogFragment.y, u810.class, "newInstance", "newInstance(Lcom/alltrails/ui/alerts/domain/UiAlert$Snackbar;)Lcom/alltrails/ui/alerts/compose/UiAlertSnackbarDialogFragment;", 0);
+                super(1, UiAlertSnackbarDialogFragment.y, u810.class, "newInstance", "newInstance(Lcom/qazaqtour/ui/alerts/domain/UiAlert$Snackbar;)Lcom/qazaqtour/ui/alerts/compose/UiAlertSnackbarDialogFragment;", 0);
                 break;
             default:
                 break;

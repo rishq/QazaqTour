@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
+import com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView;
 import com.google.android.gms.measurement.internal.zzbe;
 import com.google.android.gms.measurement.internal.zzbf;
 import kotlin.jvm.functions.Function0;

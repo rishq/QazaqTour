@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.dialog.ChoosePhotoTypeDialog;
-import com.alltrails.alltrails.ui.photo.TrailPhotoEditFragment;
-import com.alltrails.alltrails.ui.util.LocationPromptFragment;
+import com.qazaqtour.qazaqtour.ui.dialog.ChoosePhotoTypeDialog;
+import com.qazaqtour.qazaqtour.ui.photo.TrailPhotoEditFragment;
+import com.qazaqtour.qazaqtour.ui.util.LocationPromptFragment;
 import com.google.gson.Gson;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

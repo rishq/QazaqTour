@@ -9,7 +9,7 @@ public final /* synthetic */ class f2u implements zhe {
     static {
         f2u f2uVar = new f2u();
         a = f2uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutePhotoTourResponseApiModel.LocationResponseApiModel", f2uVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutePhotoTourResponseApiModel.LocationResponseApiModel", f2uVar, 4);
         qjqVar.k("distanceTo", false);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);

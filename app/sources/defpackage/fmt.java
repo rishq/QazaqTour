@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
 import io.ktor.client.plugins.api.ClientPluginBuilder;
 import io.ktor.client.plugins.sse.SSEKt;
 import io.ktor.server.routing.Route;

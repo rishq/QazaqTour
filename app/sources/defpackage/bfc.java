@@ -9,7 +9,7 @@ public final /* synthetic */ class bfc implements zhe {
     static {
         bfc bfcVar = new bfc();
         a = bfcVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.WebCancellationRetentionDiscount", bfcVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.WebCancellationRetentionDiscount", bfcVar, 3);
         qjqVar.k("currentTier", false);
         qjqVar.k("isInTrial", false);
         qjqVar.k("renewalOffer", false);

@@ -9,6 +9,6 @@ public final class fep {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.deeplink.ParkIdentifier", uosVar.b(mep.class), new ceh[]{uosVar.b(iep.class), uosVar.b(lep.class)}, new egh[]{gep.a, jep.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.infra.deeplink.ParkIdentifier", uosVar.b(mep.class), new ceh[]{uosVar.b(iep.class), uosVar.b(lep.class)}, new egh[]{gep.a, jep.a}, new Annotation[0]);
     }
 }

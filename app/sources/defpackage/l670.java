@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.dialog.ErrorDialog;
-import com.alltrails.alltrails.ui.guides.GuideActivity;
+import com.qazaqtour.qazaqtour.ui.dialog.ErrorDialog;
+import com.qazaqtour.qazaqtour.ui.guides.GuideActivity;
 import java.util.concurrent.CopyOnWriteArrayList;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

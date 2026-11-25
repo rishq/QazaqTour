@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.res.Resources;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.MapboxLogger;
 import com.mapbox.maps.Style;
 

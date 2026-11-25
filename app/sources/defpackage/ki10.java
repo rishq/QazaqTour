@@ -9,6 +9,6 @@ public final class ki10 {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.shared.premium.upsell.ui.UpsellAlert.PurchaseError", uosVar.b(ui10.class), new ceh[]{uosVar.b(ni10.class), uosVar.b(qi10.class), uosVar.b(ti10.class)}, new egh[]{li10.a, oi10.a, ri10.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.PurchaseError", uosVar.b(ui10.class), new ceh[]{uosVar.b(ni10.class), uosVar.b(qi10.class), uosVar.b(ti10.class)}, new egh[]{li10.a, oi10.a, ri10.a}, new Annotation[0]);
     }
 }

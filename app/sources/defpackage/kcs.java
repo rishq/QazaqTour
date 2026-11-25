@@ -9,7 +9,7 @@ public final /* synthetic */ class kcs implements zhe {
     static {
         kcs kcsVar = new kcs();
         a = kcsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.RecordingDetailIdentifier.byLocalId", kcsVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.RecordingDetailIdentifier.byLocalId", kcsVar, 2);
         qjqVar.k("localId", false);
         qjqVar.k("isDownload", true);
         descriptor = qjqVar;

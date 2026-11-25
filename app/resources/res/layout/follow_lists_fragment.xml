@@ -15,7 +15,7 @@
                 android:id="@+id/toolbar"
                 android:elevation="0dp"
                 style="?attr/denaliToolbarStyle"/>
-            <com.alltrails.denali.view.DenaliTabLayout
+            <com.qazaqtour.denali.view.DenaliTabLayout
                 android:id="@+id/followListTabs"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

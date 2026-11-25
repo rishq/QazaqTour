@@ -12,7 +12,7 @@ public final /* synthetic */ class ty00 implements zhe {
     static {
         ty00 ty00Var = new ty00();
         a = ty00Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.trip.assistant.data.model.TripPlannerTaskResponse.Completed.Success.Result", ty00Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.trip.assistant.data.model.TripPlannerTaskResponse.Completed.Success.Result", ty00Var, 5);
         qjqVar.k("trip_name", true);
         qjqVar.k("location", true);
         qjqVar.k("summary", true);

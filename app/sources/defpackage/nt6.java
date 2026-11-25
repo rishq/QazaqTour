@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.graphics.drawable.Drawable;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListFragment;
 import com.google.android.material.textfield.TextInputLayout;
 import kotlin.Pair;
 import kotlin.Unit;

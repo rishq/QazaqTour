@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.track.service.TrackRecorderService;
+import com.qazaqtour.qazaqtour.track.service.TrackRecorderService;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

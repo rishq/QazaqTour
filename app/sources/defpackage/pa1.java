@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.navigator.a;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Collection;

@@ -11,7 +11,7 @@ public final /* synthetic */ class p2r implements zhe {
     static {
         p2r p2rVar = new p2r();
         a = p2rVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.PremiumOffer.Special.Discount", p2rVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.PremiumOffer.Special.Discount", p2rVar, 3);
         qjqVar.k("productId", false);
         qjqVar.k("offerId", false);
         qjqVar.k("campaignId", true);

@@ -2,7 +2,7 @@ package defpackage;
 
 import android.os.SystemClock;
 import ch.qos.logback.classic.Level;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.Set;
 import kotlin.Unit;
@@ -63,10 +63,10 @@ public final class jiu {
   0x0167: PHI (r3v16 int) = (r3v14 int), (r3v22 int), (r3v22 int) binds: [B:51:0x0169, B:47:0x0161, B:48:0x0163] A[DONT_GENERATE, DONT_INLINE]
   0x0167: PHI (r4v6 diu) = (r4v3 diu), (r4v9 diu), (r4v9 diu) binds: [B:51:0x0169, B:47:0x0161, B:48:0x0163] A[DONT_GENERATE, DONT_INLINE]
   0x0167: PHI (r6v10 long) = (r6v8 long), (r6v12 long), (r6v12 long) binds: [B:51:0x0169, B:47:0x0161, B:48:0x0163] A[DONT_GENERATE, DONT_INLINE]
-  0x0167: PHI (r9v12 com.alltrails.cmty.saving.ui.SaveToListItem) = 
-  (r9v9 com.alltrails.cmty.saving.ui.SaveToListItem)
-  (r9v20 com.alltrails.cmty.saving.ui.SaveToListItem)
-  (r9v20 com.alltrails.cmty.saving.ui.SaveToListItem)
+  0x0167: PHI (r9v12 com.qazaqtour.cmty.saving.ui.SaveToListItem) = 
+  (r9v9 com.qazaqtour.cmty.saving.ui.SaveToListItem)
+  (r9v20 com.qazaqtour.cmty.saving.ui.SaveToListItem)
+  (r9v20 com.qazaqtour.cmty.saving.ui.SaveToListItem)
  binds: [B:51:0x0169, B:47:0x0161, B:48:0x0163] A[DONT_GENERATE, DONT_INLINE]
   0x0167: PHI (r10v10 to6) = (r10v8 to6), (r10v12 to6), (r10v12 to6) binds: [B:51:0x0169, B:47:0x0161, B:48:0x0163] A[DONT_GENERATE, DONT_INLINE]
   0x0167: PHI (r12v5 java.util.Set) = (r12v2 java.util.Set), (r12v14 java.util.Set), (r12v14 java.util.Set) binds: [B:51:0x0169, B:47:0x0161, B:48:0x0163] A[DONT_GENERATE, DONT_INLINE]

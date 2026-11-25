@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.Intent;
 import android.net.Uri;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
-import com.alltrails.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
-import com.alltrails.shared.custom.route.gallery.ui.a;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
+import com.qazaqtour.shared.custom.route.gallery.ui.a;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;
@@ -86,7 +86,7 @@ public final /* synthetic */ class c77 implements Function1 {
                         }
                         ln1.f0(a930.G(dl20Var2), null, null, new qs00(dl20Var2, o97Var, continuation, b2), 3);
                     } else {
-                        tfj.k(ka7VarV2.u.a(), "CustomRouteDetailsViewModel", "AlltrailsTrailMapDomain is null while handle tour upsell upgraded result in CRD!", null, null, null, 28);
+                        tfj.k(ka7VarV2.u.a(), "CustomRouteDetailsViewModel", "QazaqTourTrailMapDomain is null while handle tour upsell upgraded result in CRD!", null, null, null, 28);
                     }
                 }
                 return Unit.a;

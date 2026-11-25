@@ -11,26 +11,26 @@ import android.graphics.RectF;
 import android.os.Bundle;
 import androidx.fragment.app.a;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.authentication.AuthActivity;
-import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogConfig;
-import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogFragment;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
-import com.alltrails.model.filter.BoundingBoxFilter;
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.FilterKt;
-import com.alltrails.model.filter.LocationFilter;
-import com.alltrails.model.rpc.response.BaseResponse;
+import com.qazaqtour.qazaqtour.ui.authentication.AuthActivity;
+import com.qazaqtour.qazaqtour.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogConfig;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.map.layermenu.MapLayerMenuSheetFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogFragment;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.model.filter.BoundingBoxFilter;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.FilterKt;
+import com.qazaqtour.model.filter.LocationFilter;
+import com.qazaqtour.model.rpc.response.BaseResponse;
 import com.mapbox.geojson.Feature;
 import com.mapbox.geojson.FeatureCollection;
 import com.mapbox.geojson.gson.GeometryGeoJson;
@@ -66,7 +66,7 @@ public final class or extends lwx implements Function2 {
             case 0:
                 return new or((ks) obj2, continuation, (byte) 0);
             case 1:
-                return new or((AllTrailsSettingsFragment) obj2, continuation, (byte) 1);
+                return new or((QazaqTourSettingsFragment) obj2, continuation, (byte) 1);
             case 2:
                 return new or((xo1) obj2, continuation, (byte) 2);
             case 3:
@@ -199,7 +199,7 @@ public final class or extends lwx implements Function2 {
 
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX WARN: Type inference failed for: r4v30 */
-    /* JADX WARN: Type inference failed for: r4v31, types: [com.alltrails.alltrails.ui.homepage.HomepageState$InputMode] */
+    /* JADX WARN: Type inference failed for: r4v31, types: [com.qazaqtour.qazaqtour.ui.homepage.HomepageState$InputMode] */
     /* JADX WARN: Type inference failed for: r4v38 */
     /* JADX WARN: Type inference failed for: r9v18 */
     /* JADX WARN: Type inference failed for: r9v19 */
@@ -242,14 +242,14 @@ public final class or extends lwx implements Function2 {
             case 1:
                 vo6 vo6Var2 = vo6.COROUTINE_SUSPENDED;
                 hzg.W(obj);
-                AllTrailsSettingsFragment allTrailsSettingsFragment = (AllTrailsSettingsFragment) this.i;
-                if (allTrailsSettingsFragment.C1 == null) {
+                QazaqTourSettingsFragment qazaqtourSettingsFragment = (QazaqTourSettingsFragment) this.i;
+                if (qazaqtourSettingsFragment.C1 == null) {
                     Intrinsics.l("showMapOptionsBottomSheetForSelectionOnly");
                     throw null;
                 }
-                y parentFragmentManager = allTrailsSettingsFragment.getParentFragmentManager();
+                y parentFragmentManager = qazaqtourSettingsFragment.getParentFragmentManager();
                 parentFragmentManager.getClass();
-                jp8 jp8Var = allTrailsSettingsFragment.B1;
+                jp8 jp8Var = qazaqtourSettingsFragment.B1;
                 if (jp8Var == null) {
                     Intrinsics.l("defaultMapTypePreference");
                     throw null;
@@ -376,7 +376,7 @@ public final class or extends lwx implements Function2 {
                     Intrinsics.l("analyticsLogger");
                     throw null;
                 }
-                me0 me0VarA = com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.a.a(collabListActionModalDialogFragment.g0());
+                me0 me0VarA = com.qazaqtour.qazaqtour.ui.list.createactivity.collablists.actiondialog.a.a(collabListActionModalDialogFragment.g0());
                 String strValueOf = String.valueOf(collabListActionModalDialogFragment.g0().getB());
                 CollabListActionModalDialogConfig collabListActionModalDialogConfigG0 = collabListActionModalDialogFragment.g0();
                 collabListActionModalDialogConfigG0.getClass();

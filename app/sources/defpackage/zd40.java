@@ -7,8 +7,8 @@ import android.content.Intent;
 import android.net.Uri;
 import androidx.core.app.NotificationManagerCompat;
 import androidx.core.content.FileProvider;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService;
 import com.google.android.gms.wearable.Channel;
 import com.google.android.gms.wearable.internal.zzbu;
 import java.io.File;
@@ -35,7 +35,7 @@ public final class zd40 implements dh4 {
         Object next;
         cn1.y(channel, "channel must not be null");
         zzbu zzbuVar = (zzbu) channel;
-        AllTrailsWearableListenerService allTrailsWearableListenerService = (AllTrailsWearableListenerService) this.b.b;
+        QazaqTourWearableListenerService qazaqtourWearableListenerService = (QazaqTourWearableListenerService) this.b.b;
         yv20 yv20Var = zv20.Companion;
         String str = zzbuVar.d;
         yv20Var.getClass();
@@ -52,7 +52,7 @@ public final class zd40 implements dh4 {
             zv20Var = zv20.Unknown;
         }
         if (f30.a[zv20Var.ordinal()] == 1) {
-            nu50 nu50Var = allTrailsWearableListenerService.o;
+            nu50 nu50Var = qazaqtourWearableListenerService.o;
             if (nu50Var == null) {
                 Intrinsics.l("shareWearBugReport");
                 throw null;
@@ -60,13 +60,13 @@ public final class zd40 implements dh4 {
             File file = new File(nu50Var.b.getFilesDir(), "logs");
             file.mkdirs();
             File file2 = new File(file, d6e.j(System.currentTimeMillis(), "wear-bugreport-", ".zip"));
-            allTrailsWearableListenerService.q.put(AllTrailsWearableListenerService.f(zzbuVar), file2);
-            te40 te40Var = (te40) allTrailsWearableListenerService.p.getValue();
+            qazaqtourWearableListenerService.q.put(QazaqTourWearableListenerService.f(zzbuVar), file2);
+            te40 te40Var = (te40) qazaqtourWearableListenerService.p.getValue();
             Uri uriFromFile = Uri.fromFile(file2);
             n1f n1fVarAsGoogleApiClient = te40Var.asGoogleApiClient();
             cn1.y(n1fVarAsGoogleApiClient, "client is null");
             cn1.y(uriFromFile, "uri is null");
-            jq6.r0(((jn30) n1fVarAsGoogleApiClient).b.doRead(new jj40(zzbuVar, n1fVarAsGoogleApiClient, uriFromFile)), new w5u((byte) 11)).addOnFailureListener(new e30((Object) allTrailsWearableListenerService, (Object) zzbuVar, (byte) 0));
+            jq6.r0(((jn30) n1fVarAsGoogleApiClient).b.doRead(new jj40(zzbuVar, n1fVarAsGoogleApiClient, uriFromFile)), new w5u((byte) 11)).addOnFailureListener(new e30((Object) qazaqtourWearableListenerService, (Object) zzbuVar, (byte) 0));
         }
     }
 
@@ -79,11 +79,11 @@ public final class zd40 implements dh4 {
     public final void e(Channel channel) {
         cn1.y(channel, "channel must not be null");
         zzbu zzbuVar = (zzbu) channel;
-        AllTrailsWearableListenerService allTrailsWearableListenerService = (AllTrailsWearableListenerService) this.b.b;
-        File file = (File) allTrailsWearableListenerService.q.remove(AllTrailsWearableListenerService.f(zzbuVar));
+        QazaqTourWearableListenerService qazaqtourWearableListenerService = (QazaqTourWearableListenerService) this.b.b;
+        File file = (File) qazaqtourWearableListenerService.q.remove(QazaqTourWearableListenerService.f(zzbuVar));
         if (file != null) {
             y.e("WearableListenerService", "Received wear bug report: " + file.getName());
-            nu50 nu50Var = allTrailsWearableListenerService.o;
+            nu50 nu50Var = qazaqtourWearableListenerService.o;
             if (nu50Var == null) {
                 Intrinsics.l("shareWearBugReport");
                 throw null;
@@ -106,7 +106,7 @@ public final class zd40 implements dh4 {
             w7nVar.b = context.getString(R.string.wear_bug_report_notification_title);
             notificationManagerCompatFrom.createNotificationChannel(w7nVar);
             d8n d8nVar = new d8n(context, "wear_bug_report");
-            d8nVar.G.icon = R.drawable.alltrails_notification_icon;
+            d8nVar.G.icon = R.drawable.qazaqtour_notification_icon;
             d8nVar.e = d8n.e(context.getString(R.string.wear_bug_report_notification_title));
             d8nVar.f = d8n.e(context.getString(R.string.wear_bug_report_notification_text));
             d8nVar.h = activity;
@@ -121,7 +121,7 @@ public final class zd40 implements dh4 {
                 ect ectVar2 = gct.c;
             }
         }
-        n1f n1fVarAsGoogleApiClient = ((te40) allTrailsWearableListenerService.p.getValue()).asGoogleApiClient();
+        n1f n1fVarAsGoogleApiClient = ((te40) qazaqtourWearableListenerService.p.getValue()).asGoogleApiClient();
         jq6.r0(((jn30) n1fVarAsGoogleApiClient).b.doRead(new vg40(zzbuVar, n1fVarAsGoogleApiClient)), new w5u((byte) 11));
     }
 

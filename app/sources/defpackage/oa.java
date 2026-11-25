@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Iterator;

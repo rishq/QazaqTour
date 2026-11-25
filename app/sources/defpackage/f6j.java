@@ -12,7 +12,7 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.bindgen.Value;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -855,7 +855,7 @@ public abstract class f6j {
                 } else {
                     sudVar = new sud();
                 }
-                cdx cdxVar = new cdx(a.c("AllTrails Aeonik Medium"));
+                cdx cdxVar = new cdx(a.c("QazaqTour Aeonik Medium"));
                 d = madVar.c;
                 if (d != null) {
                     dDoubleValue = d.doubleValue();
@@ -915,7 +915,7 @@ public abstract class f6j {
             sudVar = new sud((Value) y4cVar3.c());
         }
         sudVar2 = sudVar;
-        cdx cdxVar2 = new cdx(a.c("AllTrails Aeonik Medium"));
+        cdx cdxVar2 = new cdx(a.c("QazaqTour Aeonik Medium"));
         d = madVar.c;
         if (d != null) {
             dDoubleValue = d.doubleValue();

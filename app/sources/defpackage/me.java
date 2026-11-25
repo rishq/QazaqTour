@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
 import io.ktor.http.content.OutgoingContent;
 import io.ktor.server.engine.BaseApplicationResponse;
 import java.util.LinkedHashMap;

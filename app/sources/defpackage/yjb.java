@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
+import com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

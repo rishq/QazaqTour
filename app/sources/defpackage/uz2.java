@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.model.MapIdentifier;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.List;

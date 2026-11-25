@@ -13,7 +13,7 @@ public final /* synthetic */ class qwo implements zhe {
     static {
         qwo qwoVar = new qwo();
         a = qwoVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.PageUiMetaDto", qwoVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.PageUiMetaDto", qwoVar, 2);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("activeExperiments", true);
         descriptor = qjqVar;

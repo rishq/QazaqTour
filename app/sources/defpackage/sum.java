@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.res.Resources;
 import android.os.HandlerThread;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.geojson.Feature;
 import com.mapbox.geojson.FeatureCollection;
 import com.mapbox.geojson.Geometry;

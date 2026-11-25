@@ -11,7 +11,7 @@ public final /* synthetic */ class g8q implements zhe {
     static {
         g8q g8qVar = new g8q();
         a = g8qVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.PhotoHighlightItemDto", g8qVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.PhotoHighlightItemDto", g8qVar, 7);
         qjqVar.k("slug", true);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("subtitle", true);

@@ -5,7 +5,7 @@ import android.content.Intent;
 import android.location.Location;
 import android.net.Uri;
 import android.util.Base64;
-import com.alltrails.alltrails.ui.user.profile.ProfileActivity;
+import com.qazaqtour.qazaqtour.ui.user.profile.ProfileActivity;
 import com.mapbox.maps.CustomLayerHost;
 import com.mapbox.maps.CustomLayerRenderParameters;
 import java.io.ByteArrayInputStream;

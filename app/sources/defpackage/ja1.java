@@ -6,7 +6,7 @@ import android.content.res.Resources;
 import android.graphics.drawable.Drawable;
 import android.view.View;
 import android.widget.FrameLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.CameraOptions;
 import com.mapbox.maps.MapboxMap;
 import io.netty.handler.codec.http.HttpConstants;

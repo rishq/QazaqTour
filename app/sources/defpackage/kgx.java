@@ -9,7 +9,7 @@ public final /* synthetic */ class kgx implements zhe {
     static {
         kgx kgxVar = new kgx();
         a = kgxVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.subscription.mgmt.ui.SubManagementRoute.FeatureBenefits", kgxVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.subscription.mgmt.ui.SubManagementRoute.FeatureBenefits", kgxVar, 1);
         qjqVar.k("state", false);
         descriptor = qjqVar;
     }

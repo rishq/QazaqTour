@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function2;
@@ -12,12 +12,12 @@ import kotlin.jvm.functions.Function2;
 /* JADX INFO: loaded from: classes3.dex */
 public final /* synthetic */ class p00 implements Function2 {
     public final /* synthetic */ byte b;
-    public final /* synthetic */ AllTrailsSettingsFragment c;
+    public final /* synthetic */ QazaqTourSettingsFragment c;
     public final /* synthetic */ j00 d;
 
-    public /* synthetic */ p00(AllTrailsSettingsFragment allTrailsSettingsFragment, j00 j00Var, byte b) {
+    public /* synthetic */ p00(QazaqTourSettingsFragment qazaqtourSettingsFragment, j00 j00Var, byte b) {
         this.b = b;
-        this.c = allTrailsSettingsFragment;
+        this.c = qazaqtourSettingsFragment;
         this.d = j00Var;
     }
 
@@ -30,7 +30,7 @@ public final /* synthetic */ class p00 implements Function2 {
             case 0:
                 rk5 rk5Var = (rk5) obj;
                 int iIntValue = ((Integer) obj2).intValue();
-                ss4 ss4Var = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var = QazaqTourSettingsFragment.J1;
                 wce wceVar = (wce) rk5Var;
                 if (wceVar.t0(iIntValue & 1, (iIntValue & 3) != 2)) {
                     b39.a(sao.z((Context) wceVar.n(AndroidCompositionLocals_androidKt.b)), false, null, szr.K(-1795721117, wceVar, new p00(this.c, j00Var, b2)), wceVar, 3072, 6);
@@ -41,17 +41,17 @@ public final /* synthetic */ class p00 implements Function2 {
             default:
                 rk5 rk5Var2 = (rk5) obj;
                 int iIntValue2 = ((Integer) obj2).intValue();
-                ss4 ss4Var2 = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var2 = QazaqTourSettingsFragment.J1;
                 wce wceVar2 = (wce) rk5Var2;
                 if (wceVar2.t0(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
                     e3o e3oVar = e3o.u;
                     bpy bpyVar = new bpy(R.string.chatbot_data_load_failure);
-                    AllTrailsSettingsFragment allTrailsSettingsFragment = this.c;
-                    boolean zJ = wceVar2.j(allTrailsSettingsFragment);
+                    QazaqTourSettingsFragment qazaqtourSettingsFragment = this.c;
+                    boolean zJ = wceVar2.j(qazaqtourSettingsFragment);
                     Object objO0 = wceVar2.o0();
                     pk5 pk5Var = qk5.a;
                     if (zJ || objO0 == pk5Var) {
-                        ha haVar = new ha(0, allTrailsSettingsFragment, AllTrailsSettingsFragment.class, "dismissToast", "dismissToast()V", 0, (byte) 8);
+                        ha haVar = new ha(0, qazaqtourSettingsFragment, QazaqTourSettingsFragment.class, "dismissToast", "dismissToast()V", 0, (byte) 8);
                         wceVar2.R0(haVar);
                         objO0 = haVar;
                     }

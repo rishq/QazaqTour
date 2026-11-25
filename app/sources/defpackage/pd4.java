@@ -3,7 +3,7 @@ package defpackage;
 import android.view.KeyEvent;
 import android.widget.ProgressBar;
 import co.datadome.sdk.ChallengeActivity;
-import com.alltrails.alltrails.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
 import kotlin.jvm.internal.Intrinsics;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

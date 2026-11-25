@@ -3,8 +3,8 @@ package defpackage;
 import android.content.Context;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 

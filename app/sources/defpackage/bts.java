@@ -11,7 +11,7 @@ public final /* synthetic */ class bts implements zhe {
     static {
         bts btsVar = new bts();
         a = btsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiMembershipState.FreeUser", btsVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiMembershipState.FreeUser", btsVar, 2);
         qjqVar.k("memberId", false);
         qjqVar.k("offers", false);
         descriptor = qjqVar;

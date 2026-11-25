@@ -8,7 +8,7 @@ import android.util.AttributeSet;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
 import ch.qos.logback.core.joran.action.Action;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.avr;
 import defpackage.i1f;
 import defpackage.koy;

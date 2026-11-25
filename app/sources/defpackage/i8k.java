@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.rpc.response.BaseResponse;
+import com.qazaqtour.model.rpc.response.BaseResponse;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.NoSuchElementException;

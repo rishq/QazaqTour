@@ -92,12 +92,12 @@
             "tileSize": 256
         },
         "composite": {
-            "url": "mapbox://mapbox.mapbox-streets-v8,alltrails.park-centerpoints-alpha",
+            "url": "mapbox://mapbox.mapbox-streets-v8,qazaqtour.park-centerpoints-alpha",
             "type": "vector"
         }
     },
-    "sprite": "mapbox://sprites/alltrails/cjp90np3z44xz2rofjvdakfbh",
-    "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf",
+    "sprite": "mapbox://sprites/qazaqtour/cjp90np3z44xz2rofjvdakfbh",
+    "glyphs": "mapbox://fonts/qazaqtour/{fontstack}/{range}.pbf",
     "layers": [
         {
             "id": "background",
@@ -14548,7 +14548,7 @@
             "minzoom": 3,
             "layout": {
                 "text-font": [
-                    "AllTrails Aeonik Medium",
+                    "QazaqTour Aeonik Medium",
                     "Arial Unicode MS Regular"
                 ],
                 "visibility": "none"
@@ -15164,7 +15164,7 @@
     "created": "2026-03-13T21:09:33.827Z",
     "modified": "2026-03-13T21:13:04.078Z",
     "id": "cjp90np3z44xz2rofjvdakfbh",
-    "owner": "alltrails",
+    "owner": "qazaqtour",
     "visibility": "private",
     "protected": false,
     "draft": true

@@ -9,7 +9,7 @@ import androidx.activity.result.ActivityResult;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import java.util.List;
@@ -2993,7 +2993,7 @@ public abstract class sao {
             boolean z2 = i3 == 4 || wceVar2.j(f47Var);
             Object objO2 = wceVar2.o0();
             if (z2 || objO2 == pk5Var) {
-                objO2 = new ft4(1, f47Var, f47.class, "onAction", "onAction(Lcom/alltrails/debug/drawer/toolboxes/currentuser/CurrentUserToolboxViewModel$Action;)V", 0, (byte) 18);
+                objO2 = new ft4(1, f47Var, f47.class, "onAction", "onAction(Lcom/qazaqtour/debug/drawer/toolboxes/currentuser/CurrentUserToolboxViewModel$Action;)V", 0, (byte) 18);
                 wceVar2.R0(objO2);
             }
             wceVar = wceVar2;

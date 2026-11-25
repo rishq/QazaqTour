@@ -2,12 +2,12 @@ package defpackage;
 
 import android.content.Context;
 import android.location.Location;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.model.MapIdentifier;
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.model.MapIdentifier;
+import com.qazaqtour.model.filter.Filter;
 import com.appsflyer.AdRevenueScheme;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;

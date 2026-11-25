@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.viewpager2.widget.ViewPager2;
-import com.alltrails.guides.ui.a;
+import com.qazaqtour.guides.ui.a;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

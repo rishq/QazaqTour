@@ -9,7 +9,7 @@ public final /* synthetic */ class hb0 implements zhe {
     static {
         hb0 hb0Var = new hb0();
         a = hb0Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.experiment.experiments.payload.lowbandwidth.AmplitudeLowBandwidthPayload", hb0Var, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.experiment.experiments.payload.lowbandwidth.AmplitudeLowBandwidthPayload", hb0Var, 6);
         qjqVar.k("enter_low_kbps", false);
         qjqVar.k("exit_low_kbps", false);
         qjqVar.k("enter_forced_offline_kbps", false);

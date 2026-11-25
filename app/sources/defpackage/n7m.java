@@ -3,8 +3,8 @@ package defpackage;
 import android.content.Context;
 import android.os.Bundle;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
-import com.alltrails.alltrails.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
@@ -153,7 +153,7 @@ public final /* synthetic */ class n7m implements Function0 {
                     throw null;
                 }
                 aum aumVarT0 = navigatorComposeFragment2.t0();
-                hsk hskVar = new hsk(1, navigatorComposeFragment2, NavigatorComposeFragment.class, "handleDeviceConnectionMessage", "handleDeviceConnectionMessage(Lcom/alltrails/navigator/statecontainer/DeviceIntegrationMessage;)V", 0, (byte) 10);
+                hsk hskVar = new hsk(1, navigatorComposeFragment2, NavigatorComposeFragment.class, "handleDeviceConnectionMessage", "handleDeviceConnectionMessage(Lcom/qazaqtour/navigator/statecontainer/DeviceIntegrationMessage;)V", 0, (byte) 10);
                 ofy telemetry = navigatorComposeFragment2.getTelemetry();
                 w4u w4uVar = navigatorComposeFragment2.R1;
                 if (w4uVar != null) {

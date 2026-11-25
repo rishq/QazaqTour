@@ -9,9 +9,9 @@ import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
-import com.alltrails.shared.premium.upsell.ui.embedded.c;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.c;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import io.netty.handler.codec.http.HttpConstants;
@@ -248,13 +248,13 @@ public final class ss4 implements rct, yqw, tl6, nfy, p620, nup {
         }
     }
 
-    public static AllTrailsSettingsFragment M(hvv hvvVar) {
+    public static QazaqTourSettingsFragment M(hvv hvvVar) {
         hvvVar.getClass();
-        AllTrailsSettingsFragment allTrailsSettingsFragment = new AllTrailsSettingsFragment();
+        QazaqTourSettingsFragment qazaqtourSettingsFragment = new QazaqTourSettingsFragment();
         Bundle bundle = new Bundle(1);
-        bundle.putInt("AllTrailsSettingsFragment_Destination", hvvVar.ordinal());
-        allTrailsSettingsFragment.setArguments(bundle);
-        return allTrailsSettingsFragment;
+        bundle.putInt("QazaqTourSettingsFragment_Destination", hvvVar.ordinal());
+        qazaqtourSettingsFragment.setArguments(bundle);
+        return qazaqtourSettingsFragment;
     }
 
     public static final boolean u(n410 n410Var, cut cutVar) {
@@ -1677,7 +1677,7 @@ public final class ss4 implements rct, yqw, tl6, nfy, p620, nup {
                     throw yjx.p(wceVar, 1737014832, false);
                 }
                 wceVar.F0(1737020371);
-                com.alltrails.shared.premium.upsell.ui.embedded.a.a.a(((alb) dlbVar).a, wceVar, 432);
+                com.qazaqtour.shared.premium.upsell.ui.embedded.a.a.a(((alb) dlbVar).a, wceVar, 432);
                 wceVar.w(false);
             }
             o7lVar = l7l.b;

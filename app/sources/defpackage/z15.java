@@ -4,7 +4,7 @@ import android.animation.ValueAnimator;
 import android.text.TextPaint;
 import android.text.style.ClickableSpan;
 import android.view.View;
-import com.alltrails.seemoreview.ExpandableTextView;
+import com.qazaqtour.seemoreview.ExpandableTextView;
 import io.embrace.android.embracesdk.internal.instrumentation.bytecode.OnClickBytecodeEntrypoint;
 import io.netty.util.internal.shaded.org.jctools.util.Pow2;
 import kotlin.jvm.functions.Function0;

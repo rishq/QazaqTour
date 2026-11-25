@@ -7,7 +7,7 @@ import android.content.res.XmlResourceParser;
 import android.text.TextUtils;
 import android.util.AttributeSet;
 import android.util.Xml;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.badge.BadgeState$State;
 import java.io.IOException;
 import java.util.Locale;

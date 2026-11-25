@@ -11,7 +11,7 @@ public final /* synthetic */ class ygh implements zhe {
     static {
         ygh yghVar = new ygh();
         a = yghVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.experiment.override.KeyAndJsonPayload", yghVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.experiment.override.KeyAndJsonPayload", yghVar, 2);
         qjqVar.k(Action.KEY_ATTRIBUTE, false);
         qjqVar.k("jsonPayload", false);
         descriptor = qjqVar;

@@ -1,11 +1,11 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
 import io.ktor.server.application.ServerConfigBuilder;
 import io.ktor.server.config.ApplicationConfig;
 import io.ktor.server.engine.CommandLineKt;
@@ -196,7 +196,7 @@ public final /* synthetic */ class nb4 implements Function1 {
                             contextRequireContext.getClass();
                             p26 p26VarM = c5q.M(d26Var, contextRequireContext);
                             long remoteId = d26Var.getConnection().getUser().getRemoteId();
-                            jv1 jv1Var = new jv1(2, (q26) connectionRequestsFragment.i.getValue(), q26.class, "executeConnectionUpdate", "executeConnectionUpdate(Lcom/alltrails/alltrails/community/connections/model/ConnectionActionDetails;Lcom/alltrails/alltrails/util/analytics/AnalyticsEnumerations$CommunityConnectActionLocationValues;)V", 0, (byte) 9);
+                            jv1 jv1Var = new jv1(2, (q26) connectionRequestsFragment.i.getValue(), q26.class, "executeConnectionUpdate", "executeConnectionUpdate(Lcom/qazaqtour/qazaqtour/community/connections/model/ConnectionActionDetails;Lcom/qazaqtour/qazaqtour/util/analytics/AnalyticsEnumerations$CommunityConnectActionLocationValues;)V", 0, (byte) 9);
                             ft4 ft4Var = new ft4(1, connectionRequestsFragment, ConnectionRequestsFragment.class, "navigateToProfile", "navigateToProfile(J)V", 0, (byte) 12);
                             l8i viewLifecycleOwner = connectionRequestsFragment.getViewLifecycleOwner();
                             viewLifecycleOwner.getClass();

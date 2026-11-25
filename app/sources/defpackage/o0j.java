@@ -1,24 +1,24 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
 import java.util.ArrayList;
 import kotlin.coroutines.Continuation;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
 public final class o0j implements jni {
-    public final IAllTrailsService a;
+    public final IQazaqTourService a;
     public final ti00 b;
     public final ofy c;
     public final io6 d;
 
-    public o0j(IAllTrailsService iAllTrailsService, ti00 ti00Var, ofy ofyVar, io6 io6Var) {
-        iAllTrailsService.getClass();
+    public o0j(IQazaqTourService iQazaqTourService, ti00 ti00Var, ofy ofyVar, io6 io6Var) {
+        iQazaqTourService.getClass();
         ti00Var.getClass();
         ofyVar.getClass();
         io6Var.getClass();
-        this.a = iAllTrailsService;
+        this.a = iQazaqTourService;
         this.b = ti00Var;
         this.c = ofyVar;
         this.d = io6Var;
@@ -171,12 +171,12 @@ public final class o0j implements jni {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object d(long r20, long r22, com.alltrails.model.rpc.response.UserListCollectionResponse.NetworkUserList r24, defpackage.yk6 r25) {
+    public final java.lang.Object d(long r20, long r22, com.qazaqtour.model.rpc.response.UserListCollectionResponse.NetworkUserList r24, defpackage.yk6 r25) {
         /*
             Method dump skipped, instruction units count: 492
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.o0j.d(long, long, com.alltrails.model.rpc.response.UserListCollectionResponse$NetworkUserList, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.o0j.d(long, long, com.qazaqtour.model.rpc.response.UserListCollectionResponse$NetworkUserList, yk6):java.lang.Object");
     }
 
     /* JADX WARN: Code duplicated, block: B:8:0x0016  */

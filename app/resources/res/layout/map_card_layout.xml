@@ -20,7 +20,7 @@
         app:layout_constraintDimensionRatio="3:2"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
-        <com.alltrails.magicimagepager.MagicImagePager
+        <com.qazaqtour.magicimagepager.MagicImagePager
             android:id="@+id/magicImagePager"
             android:background="?attr/denaliColorBackgroundDisabled"
             android:focusable="true"
@@ -135,7 +135,7 @@
         app:layout_constraintTop_toBottomOf="@+id/imageCardView"
         app:layout_goneMarginEnd="@dimen/space_0"
         style="?attr/denaliTextBold200"/>
-    <com.alltrails.alltrails.ui.map.MapDownloadIndicatorView
+    <com.qazaqtour.qazaqtour.ui.map.MapDownloadIndicatorView
         android:id="@+id/downloadIcon"
         android:tag="binding_8"
         android:background="@drawable/circular_primary_color"

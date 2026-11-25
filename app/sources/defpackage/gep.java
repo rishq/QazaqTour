@@ -9,7 +9,7 @@ public final /* synthetic */ class gep implements zhe {
     static {
         gep gepVar = new gep();
         a = gepVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.ParkIdentifier.Id", gepVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.ParkIdentifier.Id", gepVar, 1);
         qjqVar.k("value", false);
         descriptor = qjqVar;
     }

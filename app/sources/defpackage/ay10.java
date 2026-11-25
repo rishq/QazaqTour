@@ -6,9 +6,9 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.airbnb.lottie.LottieAnimationView;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
 import java.util.Arrays;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;
@@ -130,8 +130,8 @@ public final class ay10 extends vb3 {
                 textView4.setVisibility(8);
                 lottieAnimationView.setVisibility(8);
                 by10 by10Var = (by10) ey10Var;
-                com.alltrails.invalid.localmunity.service.privacy.a aVar = by10Var.c;
-                boolean zF = Intrinsics.f(aVar, com.alltrails.invalid.localmunity.service.privacy.a.d.INSTANCE);
+                com.qazaqtour.invalid.localmunity.service.privacy.a aVar = by10Var.c;
+                boolean zF = Intrinsics.f(aVar, com.qazaqtour.invalid.localmunity.service.privacy.a.d.INSTANCE);
                 String string2 = by10Var.b;
                 if (!zF) {
                     string2 = resources.getString(R.string.string_with_dot, string2);

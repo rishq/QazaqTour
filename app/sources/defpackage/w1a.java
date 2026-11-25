@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.model.rpc.response.UserListItemResponse;
-import com.alltrails.model.rpc.response.conversions.UserListItemResponseConversions;
+import com.qazaqtour.model.rpc.response.UserListItemResponse;
+import com.qazaqtour.model.rpc.response.conversions.UserListItemResponseConversions;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

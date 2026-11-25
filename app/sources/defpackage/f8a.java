@@ -151,7 +151,7 @@ public final class f8a implements ofy, oe20 {
                 Trace trace = (Trace) ((LinkedHashMap) this.h).remove(eazVar.getId());
                 tfj tfjVar = this.e;
                 if (trace != null) {
-                    tfj.i(tfjVar, "FirebasePerformanceLogger", "AllTrails: Canceled trace " + eazVar + " (Default)", null, 12);
+                    tfj.i(tfjVar, "FirebasePerformanceLogger", "QazaqTour: Canceled trace " + eazVar + " (Default)", null, 12);
                 }
                 tfj.k(tfjVar, "FirebasePerformanceLogger", "(" + eazVar + ") Cancelled", null, null, null, 28);
                 break;

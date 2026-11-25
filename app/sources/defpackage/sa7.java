@@ -12,7 +12,7 @@ public final /* synthetic */ class sa7 implements zhe {
     static {
         sa7 sa7Var = new sa7();
         a = sa7Var;
-        qjq qjqVar = new qjq("com.alltrails.byot.domain.draft.CustomRouteDraft", sa7Var, 9);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.domain.draft.CustomRouteDraft", sa7Var, 9);
         qjqVar.k("sessionId", false);
         qjqVar.k("editingMapLocalId", false);
         qjqVar.k(LinkHeader.Parameters.Title, false);

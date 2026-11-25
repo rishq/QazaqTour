@@ -24,10 +24,10 @@ import android.util.Size;
 import android.view.Surface;
 import android.view.View;
 import android.view.ViewGroup;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
-import com.alltrails.model.rpc.response.ReviewCollectionResponse;
-import com.alltrails.model.rpc.response.UserCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.model.rpc.response.ReviewCollectionResponse;
+import com.qazaqtour.model.rpc.response.UserCollectionResponse;
 import com.braze.ui.inappmessage.BrazeInAppMessageManager;
 import com.braze.ui.inappmessage.IInAppMessageViewWrapper;
 import com.braze.ui.inappmessage.listeners.IWebViewClientStateListener;
@@ -553,7 +553,7 @@ public final /* synthetic */ class v90 implements StyleLoadedCallback, IWebViewC
     @Override // defpackage.uin
     public void f(ihn ihnVar) {
         ast astVar = (ast) this.c;
-        IAllTrailsService.IdArrayRequest idArrayRequest = (IAllTrailsService.IdArrayRequest) this.d;
+        IQazaqTourService.IdArrayRequest idArrayRequest = (IQazaqTourService.IdArrayRequest) this.d;
         List list = (List) this.e;
         new qin(astVar.t.getReviews(idArrayRequest, syx.a).E(tvu.b).w(tvu.c), new bis(new w94(list, (byte) 10), (byte) 11), (byte) 2).r(ReviewCollectionResponse.INSTANCE.getNONE()).h(new b7s(new qks(list, astVar, ihnVar, (byte) 6), (byte) 17), new b7s(new pni(ihnVar, (byte) 12), (byte) 18));
     }

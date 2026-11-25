@@ -2,7 +2,7 @@ package defpackage;
 
 import android.os.Bundle;
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.coroutines.Continuation;
 

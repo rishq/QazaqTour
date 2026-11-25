@@ -1371,7 +1371,7 @@
     <style name="Base.v27.Theme.SplashScreen.Light" parent="@style/Base.v21.Theme.SplashScreen.Light">
         <item name="android:windowLayoutInDisplayCutoutMode">1</item>
     </style>
-    <style name="BaseActivityTheme" parent="@style/DenaliAllTrails">
+    <style name="BaseActivityTheme" parent="@style/DenaliQazaqTour">
         <item name="android:colorPrimaryDark">?attr/denaliColorBackgroundPrimary</item>
         <item name="android:navigationBarColor">?attr/denaliColorBackgroundPrimary</item>
         <item name="android:windowLightStatusBar">true</item>
@@ -1403,7 +1403,7 @@
         <item name="itemTextAppearanceActive">@style/TextAppearance.BottomNavigationView.Active</item>
         <item name="itemTextAppearanceInactive">@style/TextAppearance.BottomNavigationView.Inactive</item>
     </style>
-    <style name="BottomSheetAdjustResizeDialogTheme" parent="@style/DenaliAllTrails.BottomSheetDialogTheme">
+    <style name="BottomSheetAdjustResizeDialogTheme" parent="@style/DenaliQazaqTour.BottomSheetDialogTheme">
         <item name="android:windowSoftInputMode">0x10</item>
     </style>
     <style name="Braze" parent="">
@@ -2344,7 +2344,7 @@
         <item name="android:actionOverflowButtonStyle">@style/Denali.OverFlow</item>
         <item name="android:homeAsUpIndicator">@drawable/ic_denali_arrow_sq_left</item>
         <item name="android:actionMenuTextAppearance">@style/Denali.MenuTextAppearance</item>
-        <item name="android:fontFamily">@font/alltrailsaeonik_medium</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_medium</item>
         <item name="android:colorControlNormal">?attr/denaliColorTextPrimary</item>
         <item name="android:colorControlActivated">?attr/denaliColorTextPrimary</item>
         <item name="android:colorControlHighlight">?attr/denaliColorNeutral_200A</item>
@@ -2536,7 +2536,7 @@
         <item name="spinnerStyle">@style/Denali.Spinner</item>
     </style>
     <style name="Denali.AlertDialog" parent="@style/ThemeOverlay.MaterialComponents.Dialog.Alert">
-        <item name="android:fontFamily">@font/alltrailsaeonik_medium</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_medium</item>
         <item name="buttonBarNegativeButtonStyle">@style/Denali.DialogButton</item>
         <item name="buttonBarNeutralButtonStyle">@style/Denali.DialogButton</item>
         <item name="buttonBarPositiveButtonStyle">@style/Denali.DialogButton</item>
@@ -2797,7 +2797,7 @@
         <item name="android:textColorSecondary">@color/color_text_secondary</item>
         <item name="android:actionButtonStyle">@style/Denali.CropImageActionButton</item>
         <item name="android:actionMenuTextAppearance">@style/Denali.CropImageActionMenu</item>
-        <item name="android:fontFamily">@font/alltrailsaeonik_medium</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_medium</item>
         <item name="android:colorControlHighlight">@color/color_text_primary</item>
         <item name="android:colorPrimary">@color/color_background_primary</item>
         <item name="android:statusBarColor">@color/color_background_disabled</item>
@@ -2945,7 +2945,7 @@
         <item name="android:textColorSecondary">@color/color_green_900</item>
         <item name="android:windowBackground">@color/color_background_secondary</item>
         <item name="android:textColor">@color/color_text_secondary</item>
-        <item name="android:fontFamily">@font/alltrailsaeonik_medium</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_medium</item>
         <item name="android:colorAccent">@color/color_green_900</item>
         <item name="buttonBarButtonStyle">@style/Denali.DialogButton</item>
         <item name="colorAccent">@color/color_green_900</item>
@@ -3036,7 +3036,7 @@
     <style name="Denali.Tags" parent="@style/TextAppearance.AppCompat">
         <item name="android:gravity">0x11</item>
         <item name="android:includeFontPadding">false</item>
-        <item name="android:fontFamily">@font/alltrailsaeonik_medium</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_medium</item>
         <item name="android:elegantTextHeight">true</item>
     </style>
     <style name="Denali.Tags.Completed" parent="@style/Denali.Tags">
@@ -3123,8 +3123,8 @@
     <style name="Denali.ToolbarTitleTextAppearance" parent="@style/DenaliText.Heading200">
         <item name="android:elegantTextHeight">true</item>
     </style>
-    <style name="DenaliAllTrails" parent="@style/Denali">
-        <item name="bottomSheetDialogTheme">@style/DenaliAllTrails.BottomSheetDialogTheme</item>
+    <style name="DenaliQazaqTour" parent="@style/Denali">
+        <item name="bottomSheetDialogTheme">@style/DenaliQazaqTour.BottomSheetDialogTheme</item>
         <item name="cardViewStyle">@style/Denali.CardView</item>
         <item name="communityWelcomeDismissElevation">@dimen/community_welcome_dismiss_elevation</item>
         <item name="denaliButtonDefaultRound">@style/Denali.Button.Default.Round</item>
@@ -3134,63 +3134,63 @@
         <item name="denaliColorTextPrimaryLight">?attr/denaliColorNeutral800</item>
         <item name="denaliSpinnerText">?attr/denaliLinkPrimarySmall</item>
         <item name="loadingBackgroundColor">?attr/denaliColorBorderInteractive</item>
-        <item name="mapDownloadIndicator">@style/DenaliAllTrails.MapDownloadIndicator</item>
-        <item name="markerLocation">@style/DenaliAllTrails.MarkerLocation</item>
-        <item name="sharingSnackbarStyle">@style/DenaliAllTrails.SharingSnackbar</item>
+        <item name="mapDownloadIndicator">@style/DenaliQazaqTour.MapDownloadIndicator</item>
+        <item name="markerLocation">@style/DenaliQazaqTour.MarkerLocation</item>
+        <item name="sharingSnackbarStyle">@style/DenaliQazaqTour.SharingSnackbar</item>
         <item name="snackbarButtonStyle">@style/Denali.SnackbarButton</item>
         <item name="snackbarStyle">@style/Denali.CustomSnackbar</item>
         <item name="snackbarTextViewStyle">?attr/denaliText200</item>
         <item name="splitsText">?attr/denaliHeading200</item>
         <item name="tagBackgroundColor">?attr/denaliColorTransparent</item>
-        <item name="tagCloud">@style/DenaliAllTrails.TagCloud</item>
-        <item name="tagCloudChip">@style/DenaliAllTrails.TagCloud.Chip</item>
-        <item name="tagCloudCompact">@style/DenaliAllTrails.TagCloud.Compact</item>
+        <item name="tagCloud">@style/DenaliQazaqTour.TagCloud</item>
+        <item name="tagCloudChip">@style/DenaliQazaqTour.TagCloud.Chip</item>
+        <item name="tagCloudCompact">@style/DenaliQazaqTour.TagCloud.Compact</item>
         <item name="tagNeutralColor">?attr/denaliColorBorderSeparator</item>
         <item name="tagNeutralTextColor">?attr/denaliColorTextSecondary</item>
         <item name="tagSelectedColor">?attr/denaliColorTextPrimary</item>
         <item name="tagSelectedTextColor">?attr/denaliColorTextPrimary</item>
-        <item name="tagTextStyle">@style/DenaliAllTrails.TagTextStyle.Default</item>
-        <item name="tagTextStyleCompact">@style/DenaliAllTrails.TagTextStyle.Compact</item>
+        <item name="tagTextStyle">@style/DenaliQazaqTour.TagTextStyle.Default</item>
+        <item name="tagTextStyleCompact">@style/DenaliQazaqTour.TagTextStyle.Compact</item>
         <item name="toolbarStyle">?attr/denaliToolbarStyle</item>
         <item name="waypointCount">@style/DenaliText.TextBold100.Waypoint</item>
-        <item name="weatherFooter">@style/DenaliAllTrails.WeatherLabel</item>
-        <item name="weatherHeader">@style/DenaliAllTrails.WeatherLabel</item>
+        <item name="weatherFooter">@style/DenaliQazaqTour.WeatherLabel</item>
+        <item name="weatherHeader">@style/DenaliQazaqTour.WeatherLabel</item>
     </style>
-    <style name="DenaliAllTrails.BottomSheetDialogStyle" parent="@style/Widget.MaterialComponents.BottomSheet">
+    <style name="DenaliQazaqTour.BottomSheetDialogStyle" parent="@style/Widget.MaterialComponents.BottomSheet">
         <item name="backgroundTint">?attr/denaliColorBackgroundPrimary</item>
         <item name="behavior_skipCollapsed">true</item>
-        <item name="shapeAppearanceOverlay">@style/DenaliAllTrails.CustomShapeAppearanceBottomSheetDialog</item>
+        <item name="shapeAppearanceOverlay">@style/DenaliQazaqTour.CustomShapeAppearanceBottomSheetDialog</item>
     </style>
-    <style name="DenaliAllTrails.BottomSheetDialogTheme" parent="@style/ThemeOverlay.MaterialComponents.BottomSheetDialog">
-        <item name="bottomSheetStyle">@style/DenaliAllTrails.BottomSheetDialogStyle</item>
+    <style name="DenaliQazaqTour.BottomSheetDialogTheme" parent="@style/ThemeOverlay.MaterialComponents.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/DenaliQazaqTour.BottomSheetDialogStyle</item>
         <item name="dividerHorizontal">?attr/denaliDividerStartEnd</item>
     </style>
-    <style name="DenaliAllTrails.CustomShapeAppearanceBottomSheetDialog" parent="@style/DenaliAllTrails">
+    <style name="DenaliQazaqTour.CustomShapeAppearanceBottomSheetDialog" parent="@style/DenaliQazaqTour">
         <item name="cornerFamily">rounded</item>
         <item name="cornerSizeBottomLeft">0dp</item>
         <item name="cornerSizeBottomRight">0dp</item>
         <item name="cornerSizeTopLeft">16dp</item>
         <item name="cornerSizeTopRight">16dp</item>
     </style>
-    <style name="DenaliAllTrails.IconButton" parent="@style/DenaliAllTrails">
+    <style name="DenaliQazaqTour.IconButton" parent="@style/DenaliQazaqTour">
         <item name="android:padding">0dp</item>
         <item name="backgroundTint">?attr/denaliColorBackgroundPrimary</item>
         <item name="maxImageSize">24dp</item>
         <item name="rippleColor">?attr/denaliColorInteractivePrimaryPress</item>
         <item name="tint">?attr/denaliColorTextPrimary</item>
     </style>
-    <style name="DenaliAllTrails.MapDownloadIndicator" parent="@style/DenaliAllTrails">
+    <style name="DenaliQazaqTour.MapDownloadIndicator" parent="@style/DenaliQazaqTour">
         <item name="android:padding">6dp</item>
         <item name="android:layout_width">36dp</item>
         <item name="android:layout_height">36dp</item>
     </style>
-    <style name="DenaliAllTrails.MarkerLocation" parent="@style/DenaliText.Text100">
+    <style name="DenaliQazaqTour.MarkerLocation" parent="@style/DenaliText.Text100">
         <item name="color">?attr/denaliColorNeutral400</item>
     </style>
-    <style name="DenaliAllTrails.MultiUserAvatar" parent="">
-        <item name="materialThemeOverlay">@style/ThemeOverlay.MultiUserAvatar.DenaliAllTrails</item>
+    <style name="DenaliQazaqTour.MultiUserAvatar" parent="">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.MultiUserAvatar.DenaliQazaqTour</item>
     </style>
-    <style name="DenaliAllTrails.SearchInput" parent="@style/DenaliText.Text200">
+    <style name="DenaliQazaqTour.SearchInput" parent="@style/DenaliText.Text200">
         <item name="android:textColor">?attr/denaliColorTextPrimary</item>
         <item name="android:textColorHint">?attr/denaliColorTextSecondary</item>
         <item name="android:background">@drawable/greytint_background_square</item>
@@ -3199,59 +3199,59 @@
         <item name="android:lines">1</item>
         <item name="android:drawablePadding">@dimen/space_8</item>
     </style>
-    <style name="DenaliAllTrails.SearchInputRound" parent="@style/DenaliAllTrails.SearchInput">
+    <style name="DenaliQazaqTour.SearchInputRound" parent="@style/DenaliQazaqTour.SearchInput">
         <item name="android:background">@drawable/greytint_background_left_side_round</item>
         <item name="android:drawableStart">@drawable/ic_denali_search_small</item>
         <item name="android:paddingStart">@dimen/space_16</item>
         <item name="android:paddingEnd">@dimen/space_8</item>
         <item name="android:paddingVertical">@dimen/space_8</item>
     </style>
-    <style name="DenaliAllTrails.SharingSnackbar" parent="@style/DenaliAllTrails">
+    <style name="DenaliQazaqTour.SharingSnackbar" parent="@style/DenaliQazaqTour">
         <item name="android:background">@drawable/snackbar_background</item>
         <item name="android:layout_marginBottom">16dp</item>
         <item name="android:layout_marginStart">8dp</item>
         <item name="android:layout_marginEnd">8dp</item>
     </style>
-    <style name="DenaliAllTrails.TagCloud" parent="@style/DenaliAllTrails">
+    <style name="DenaliQazaqTour.TagCloud" parent="@style/DenaliQazaqTour">
         <item name="android:layout_width">-1</item>
         <item name="android:layout_height">-2</item>
     </style>
-    <style name="DenaliAllTrails.TagCloud.Chip" parent="@style/DenaliAllTrails.TagCloud">
+    <style name="DenaliQazaqTour.TagCloud.Chip" parent="@style/DenaliQazaqTour.TagCloud">
         <item name="tag_layout">@layout/tag_cloud_chip_tag</item>
     </style>
-    <style name="DenaliAllTrails.TagCloud.Compact" parent="@style/DenaliAllTrails.TagCloud">
+    <style name="DenaliQazaqTour.TagCloud.Compact" parent="@style/DenaliQazaqTour.TagCloud">
         <item name="readOnly">true</item>
         <item name="tag_layout">@layout/tag_cloud_compact_tag</item>
     </style>
-    <style name="DenaliAllTrails.TagTextStyle" parent="@style/DenaliAllTrails">
+    <style name="DenaliQazaqTour.TagTextStyle" parent="@style/DenaliQazaqTour">
         <item name="android:elegantTextHeight">true</item>
     </style>
-    <style name="DenaliAllTrails.TagTextStyle.Compact" parent="@style/DenaliAllTrails.TagTextStyle">
+    <style name="DenaliQazaqTour.TagTextStyle.Compact" parent="@style/DenaliQazaqTour.TagTextStyle">
         <item name="android:textAppearance">@style/DenaliText.Text100.Secondary</item>
         <item name="android:paddingHorizontal">@dimen/space_8</item>
         <item name="android:paddingVertical">@dimen/space_4</item>
     </style>
-    <style name="DenaliAllTrails.TagTextStyle.Default" parent="@style/DenaliAllTrails.TagTextStyle">
+    <style name="DenaliQazaqTour.TagTextStyle.Default" parent="@style/DenaliQazaqTour.TagTextStyle">
         <item name="android:textAppearance">@style/DenaliText.Text100</item>
         <item name="android:paddingHorizontal">@dimen/space_16</item>
         <item name="android:paddingVertical">@dimen/space_4</item>
     </style>
-    <style name="DenaliAllTrails.WeatherLabel" parent="@style/DenaliAllTrails">
+    <style name="DenaliQazaqTour.WeatherLabel" parent="@style/DenaliQazaqTour">
         <item name="android:textAppearance">?attr/denaliText100</item>
     </style>
-    <style name="DenaliAllTrailsMigration" parent="@style/DenaliAllTrails">
+    <style name="DenaliQazaqTourMigration" parent="@style/DenaliQazaqTour">
         <item name="bannerItemBackground">?attr/denaliColorBackgroundPrimary</item>
         <item name="customSnackbarStyle">@style/Denali.CustomSnackbar</item>
         <item name="infoAlertDialogBackgroundColor">?attr/denaliColorBackgroundSecondary</item>
         <item name="infoAlertDialogSubtitleTextStyle">?attr/denaliText200</item>
         <item name="infoAlertDialogTitleTextStyle">?attr/denaliHeading400</item>
-        <item name="multiUserAvatarStyle">@style/DenaliAllTrails.MultiUserAvatar</item>
+        <item name="multiUserAvatarStyle">@style/DenaliQazaqTour.MultiUserAvatar</item>
         <item name="preferenceTheme">@style/DenaliPreferenceTheme</item>
-        <item name="searchInput">@style/DenaliAllTrails.SearchInput</item>
-        <item name="searchInputRound">@style/DenaliAllTrails.SearchInputRound</item>
+        <item name="searchInput">@style/DenaliQazaqTour.SearchInput</item>
+        <item name="searchInputRound">@style/DenaliQazaqTour.SearchInputRound</item>
         <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.MyApp.MediumComponent</item>
     </style>
-    <style name="DenaliAllTrailsMigration.Translucent" parent="@style/DenaliAllTrailsMigration">
+    <style name="DenaliQazaqTourMigration.Translucent" parent="@style/DenaliQazaqTourMigration">
         <item name="android:windowBackground">@color/color_neutral_transparent</item>
         <item name="android:windowIsTranslucent">true</item>
         <item name="android:colorBackgroundCacheHint">@null</item>
@@ -3549,14 +3549,14 @@
         <item name="android:lineSpacingMultiplier">@dimen/font_lineheight_default</item>
     </style>
     <style name="DenaliText.BaseText" parent="@style/DenaliText">
-        <item name="android:fontFamily">@font/alltrailsaeonik_regular</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_regular</item>
         <item name="android:letterSpacing">@dimen/font_letterspacing_default_evo</item>
     </style>
     <style name="DenaliText.BaseTextParagraph" parent="@style/DenaliText">
-        <item name="android:fontFamily">@font/alltrailsaeonik_regular</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_regular</item>
     </style>
     <style name="DenaliText.Heading" parent="@style/DenaliText.Secondary">
-        <item name="android:fontFamily">@font/alltrailsaeonik_medium</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_medium</item>
     </style>
     <style name="DenaliText.Heading100" parent="@style/DenaliText.Heading">
         <item name="android:textSize">@dimen/font_size_100</item>
@@ -3621,13 +3621,13 @@
         <item name="android:textColor">@color/color_text_secondary</item>
     </style>
     <style name="DenaliText.Primary" parent="@style/DenaliText">
-        <item name="android:fontFamily">@font/alltrailsaeonik_regular</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_regular</item>
     </style>
     <style name="DenaliText.Primary.Bold" parent="@style/DenaliText.Primary">
-        <item name="android:fontFamily">@font/alltrailsaeonik_medium</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_medium</item>
     </style>
     <style name="DenaliText.Secondary" parent="@style/DenaliText">
-        <item name="android:fontFamily">@font/alltrailsaeonik_regular</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_regular</item>
     </style>
     <style name="DenaliText.Text100" parent="@style/DenaliText.BaseText">
         <item name="android:textSize">@dimen/font_size_100</item>
@@ -3660,7 +3660,7 @@
     </style>
     <style name="DenaliText.Text50" parent="@style/DenaliText.BaseText">
         <item name="android:textSize">@dimen/font_size_50</item>
-        <item name="android:fontFamily">@font/alltrailsaeonik_medium</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_medium</item>
         <item name="android:letterSpacing">@dimen/font_letterspacing_50_evo</item>
         <item name="android:fontFeatureSettings">ss02</item>
     </style>
@@ -3690,7 +3690,7 @@
     </style>
     <style name="DenaliText.TextBold50" parent="@style/DenaliText.Primary.Bold">
         <item name="android:textSize">@dimen/font_size_50</item>
-        <item name="android:fontFamily">@font/alltrailsaeonik_semibold</item>
+        <item name="android:fontFamily">@font/qazaqtouraeonik_semibold</item>
         <item name="android:letterSpacing">@dimen/font_letterspacing_50_evo</item>
         <item name="android:fontFeatureSettings">ss02</item>
     </style>
@@ -3856,7 +3856,7 @@
         <item name="android:backgroundDimEnabled">true</item>
         <item name="android:windowClipToOutline">false</item>
     </style>
-    <style name="FullScreenDialog" parent="@style/DenaliAllTrails">
+    <style name="FullScreenDialog" parent="@style/DenaliQazaqTour">
         <item name="android:windowBackground">?attr/colorPrimary</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowIsFloating">false</item>
@@ -4588,7 +4588,7 @@
         <item name="android:textViewStyle">@style/Widget.MaterialComponents.TimePicker.Display.HelperText</item>
         <item name="editTextStyle">@style/Widget.MaterialComponents.TimePicker.Display.TextInputEditText</item>
     </style>
-    <style name="ThemeOverlay.MultiUserAvatar.DenaliAllTrails" parent="">
+    <style name="ThemeOverlay.MultiUserAvatar.DenaliQazaqTour" parent="">
         <item name="multiUserAvatarPlaceholderForegroundColor">?attr/denaliColorBackgroundSecondary</item>
         <item name="multiUserAvatarProfileIconBackgroundColor">?attr/denaliColorBackgroundSecondary</item>
     </style>

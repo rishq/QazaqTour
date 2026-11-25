@@ -8,7 +8,7 @@ public abstract /* synthetic */ class j43 {
     static {
         int[] iArr = new int[i43.values().length];
         try {
-            iArr[i43.AllTrails.ordinal()] = 1;
+            iArr[i43.QazaqTour.ordinal()] = 1;
         } catch (NoSuchFieldError unused) {
         }
         try {
@@ -24,7 +24,7 @@ public abstract /* synthetic */ class j43 {
         } catch (NoSuchFieldError unused4) {
         }
         try {
-            iArr[i43.AllTrailsOfflineBase.ordinal()] = 5;
+            iArr[i43.QazaqTourOfflineBase.ordinal()] = 5;
         } catch (NoSuchFieldError unused5) {
         }
         try {
@@ -44,7 +44,7 @@ public abstract /* synthetic */ class j43 {
         } catch (NoSuchFieldError unused9) {
         }
         try {
-            iArr[i43.AllTrailsLegacy.ordinal()] = 10;
+            iArr[i43.QazaqTourLegacy.ordinal()] = 10;
         } catch (NoSuchFieldError unused10) {
         }
         try {

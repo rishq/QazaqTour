@@ -7,7 +7,7 @@ import android.graphics.PorterDuffColorFilter;
 import android.os.Build;
 import android.util.Log;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.handler.codec.http.HttpConstants;
 import io.netty.util.internal.shaded.org.jctools.util.Pow2;
 import java.util.ArrayList;

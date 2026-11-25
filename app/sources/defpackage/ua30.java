@@ -2,7 +2,7 @@ package defpackage;
 
 import android.view.View;
 import android.view.ViewGroup;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;

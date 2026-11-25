@@ -12,7 +12,7 @@ public final /* synthetic */ class ah6 implements zhe {
     static {
         ah6 ah6Var = new ah6();
         a = ah6Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.ContentPageEnvelopeDto", ah6Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.ContentPageEnvelopeDto", ah6Var, 2);
         qjqVar.k("meta", true);
         qjqVar.k("sections", true);
         descriptor = qjqVar;

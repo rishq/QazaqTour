@@ -9,7 +9,7 @@ public final /* synthetic */ class vql implements zhe {
     static {
         vql vqlVar = new vql();
         a = vqlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Authentication", vqlVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Authentication", vqlVar, 1);
         qjqVar.k("deeplink", false);
         descriptor = qjqVar;
     }

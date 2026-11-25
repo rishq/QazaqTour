@@ -11,7 +11,7 @@ public final /* synthetic */ class vx00 implements zhe {
     static {
         vx00 vx00Var = new vx00();
         a = vx00Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.trip.assistant.data.model.TripPlannerPromptParams", vx00Var, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.trip.assistant.data.model.TripPlannerPromptParams", vx00Var, 6);
         qjqVar.k("what", false);
         qjqVar.k("when", false);
         qjqVar.k("num_days", false);

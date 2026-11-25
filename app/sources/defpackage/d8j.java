@@ -12,7 +12,7 @@ import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.fragment.app.Fragment;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.embrace.android.embracesdk.spans.ErrorCode;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.utils.io.ByteChannelKt;
@@ -2429,7 +2429,7 @@ public abstract class d8j {
                 boolean z5 = i2 == 4 || wceVar.j(lg4Var);
                 Object objO6 = wceVar.o0();
                 if (z5 || objO6 == pk5Var) {
-                    mtw mtwVar = new mtw(2, lg4Var, lg4.class, "onTrailMapClicked", "onTrailMapClicked(Lcom/alltrails/navigator/ui/activation/SelectionTrailMapItemIdentifier;Lcom/alltrails/navigator/ui/activation/SectionHeaderType;)V", 0, (byte) 2);
+                    mtw mtwVar = new mtw(2, lg4Var, lg4.class, "onTrailMapClicked", "onTrailMapClicked(Lcom/qazaqtour/navigator/ui/activation/SelectionTrailMapItemIdentifier;Lcom/qazaqtour/navigator/ui/activation/SectionHeaderType;)V", 0, (byte) 2);
                     wceVar.R0(mtwVar);
                     objO6 = mtwVar;
                 }
@@ -2437,7 +2437,7 @@ public abstract class d8j {
                 boolean z6 = i2 == 4 || wceVar.j(lg4Var);
                 Object objO7 = wceVar.o0();
                 if (z6 || objO7 == pk5Var) {
-                    ylx ylxVar2 = new ylx(1, lg4Var, lg4.class, "onListItemClicked", "onListItemClicked(Lcom/alltrails/navigator/ui/activation/SelectionListIdentifier;)V", 0, (byte) 4);
+                    ylx ylxVar2 = new ylx(1, lg4Var, lg4.class, "onListItemClicked", "onListItemClicked(Lcom/qazaqtour/navigator/ui/activation/SelectionListIdentifier;)V", 0, (byte) 4);
                     wceVar.R0(ylxVar2);
                     objO7 = ylxVar2;
                 }
@@ -2445,7 +2445,7 @@ public abstract class d8j {
                 boolean z7 = i2 == 4 || wceVar.j(lg4Var);
                 Object objO8 = wceVar.o0();
                 if (z7 || objO8 == pk5Var) {
-                    ylxVar = new ylx(1, lg4Var, lg4.class, "onSectionHeaderClicked", "onSectionHeaderClicked(Lcom/alltrails/navigator/ui/activation/SectionHeaderType;)V", 0, (byte) 5);
+                    ylxVar = new ylx(1, lg4Var, lg4.class, "onSectionHeaderClicked", "onSectionHeaderClicked(Lcom/qazaqtour/navigator/ui/activation/SectionHeaderType;)V", 0, (byte) 5);
                     wceVar.R0(ylxVar);
                 } else {
                     ylxVar = objO8;

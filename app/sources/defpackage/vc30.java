@@ -9,7 +9,7 @@ public final /* synthetic */ class vc30 implements zhe {
     static {
         vc30 vc30Var = new vc30();
         a = vc30Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.ui.model.YearInReviewNavKey.ShareCarousel", vc30Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.ui.model.YearInReviewNavKey.ShareCarousel", vc30Var, 1);
         qjqVar.k("initialId", false);
         descriptor = qjqVar;
     }

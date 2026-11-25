@@ -45,7 +45,7 @@ public final /* synthetic */ class luq implements Function2 {
                 while (true) {
                     if (it2.hasNext()) {
                         String str = (String) it2.next();
-                        if (!Intrinsics.f(str, "osm-alltrails-lines-private") && !Intrinsics.f(str, "at_polyline_anchor")) {
+                        if (!Intrinsics.f(str, "osm-qazaqtour-lines-private") && !Intrinsics.f(str, "at_polyline_anchor")) {
                             i++;
                         }
                     } else {

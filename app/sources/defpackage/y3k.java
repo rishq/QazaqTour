@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Pair;
@@ -50,7 +50,7 @@ public final class y3k extends lwx implements y3e {
             String layerUid = y50Var.getLayerUid();
             List list3 = bshVar.c;
             layerUid.getClass();
-            boolean zEquals = layerUid.equals(y50.AllTrails.getLayerUid());
+            boolean zEquals = layerUid.equals(y50.QazaqTour.getLayerUid());
             boolean z2 = bshVar.d;
             vn9 vn9VarE0 = tn9.a;
             if (!z2) {

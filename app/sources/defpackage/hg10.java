@@ -12,7 +12,7 @@ public final /* synthetic */ class hg10 implements zhe {
     static {
         hg10 hg10Var = new hg10();
         a = hg10Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.exports.model.UploadApiResponse", hg10Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.exports.model.UploadApiResponse", hg10Var, 1);
         qjqVar.k(MapboxServices.MAPS, false);
         descriptor = qjqVar;
     }

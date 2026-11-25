@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -44,7 +44,7 @@ public final class bbk extends lwx implements Function2 {
             byte r1 = r8.i
             r2 = 2
             r3 = 1
-            com.alltrails.alltrails.ui.sharing.MapShareFragment r4 = r8.j
+            com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment r4 = r8.j
             r5 = 0
             if (r1 == 0) goto L1f
             if (r1 == r3) goto L19
@@ -69,7 +69,7 @@ public final class bbk extends lwx implements Function2 {
             long r6 = r9.getLocalId()
             k8r r9 = r4.f
             if (r9 == 0) goto L5a
-            com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$Map r1 = new com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$Map
+            com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType$Map r1 = new com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType$Map
             r1.<init>(r6)
             r8.h = r6
             r8.i = r3

@@ -3,12 +3,12 @@ package defpackage;
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaAlltrails;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Invalid;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Other;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
-import com.alltrails.greylock.infra.environment.a;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaQazaqTour;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Invalid;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Other;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.a;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
@@ -154,7 +154,7 @@ public abstract class fzm {
             wceVar2.F0(-821337451);
             char c = 4;
             boolean z = true;
-            Iterator it = iz4.j(NetworkEnvironment$Production.INSTANCE, NetworkEnvironment$AlphaAlltrails.INSTANCE, NetworkEnvironment$AlphaMostpaths.INSTANCE, NetworkEnvironment$Invalid.INSTANCE).iterator();
+            Iterator it = iz4.j(NetworkEnvironment$Production.INSTANCE, NetworkEnvironment$AlphaQazaqTour.INSTANCE, NetworkEnvironment$AlphaMostpaths.INSTANCE, NetworkEnvironment$Invalid.INSTANCE).iterator();
             while (true) {
                 boolean zHasNext = it.hasNext();
                 pk5Var = qk5.a;
@@ -372,7 +372,7 @@ public abstract class fzm {
             boolean z = i3 == 4 || wceVar2.j(k0nVar2);
             Object objO1 = wceVar2.o0();
             if (z || objO1 == pk5Var) {
-                objO1 = new ijm(1, k0nVar2, k0n.class, "onAction", "onAction(Lcom/alltrails/debug/drawer/toolboxes/network/NetworkToolboxViewModel$Action;)V", 0, (byte) 18);
+                objO1 = new ijm(1, k0nVar2, k0n.class, "onAction", "onAction(Lcom/qazaqtour/debug/drawer/toolboxes/network/NetworkToolboxViewModel$Action;)V", 0, (byte) 18);
                 wceVar2.R0(objO1);
             }
             wceVar = wceVar2;

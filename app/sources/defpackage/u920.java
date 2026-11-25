@@ -29,7 +29,7 @@ public final /* synthetic */ class u920 implements uin {
                 break;
             default:
                 if (!ba20Var.u.k.t()) {
-                    y.e("UserWorker", "Attempting to set facebook token when not logged in to AllTrails");
+                    y.e("UserWorker", "Attempting to set facebook token when not logged in to QazaqTour");
                     ihnVar.a();
                 } else {
                     ba20Var.t.removeFacebookAuthorizationToken().E(tvu.b).w(tvu.c).b(new vnh(new qbz(new t920(ba20Var, ihnVar, (byte) 0), (byte) 16), new qbz(new pni(ihnVar, (byte) 14), (byte) 19), cn1.e));

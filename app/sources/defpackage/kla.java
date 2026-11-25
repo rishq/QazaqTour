@@ -9,7 +9,7 @@ public final /* synthetic */ class kla implements zhe {
     static {
         kla klaVar = new kla();
         a = klaVar;
-        descriptor = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide.Unknown", klaVar, 0);
+        descriptor = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide.Unknown", klaVar, 0);
     }
 
     @Override // defpackage.zhe

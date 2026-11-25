@@ -2,10 +2,10 @@ package defpackage;
 
 import android.os.Bundle;
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
-import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 import kotlin.Pair;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;

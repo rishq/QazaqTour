@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.navigator.a;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
+import com.qazaqtour.model.MapIdentifier;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import kotlin.Unit;

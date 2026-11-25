@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.ui.alerts.compose.UiAlertSnackbarDialogFragment;
+import com.qazaqtour.ui.alerts.compose.UiAlertSnackbarDialogFragment;
 import io.ktor.client.HttpClientConfig;
 import io.ktor.client.engine.HttpClientEngineConfig;
 import io.ktor.client.engine.HttpClientEngineKt;

@@ -2,12 +2,12 @@ package defpackage;
 
 import android.content.Context;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.navigator.NavigatorAction$RequestSheetAtState;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
-import com.alltrails.alltrails.ui.navigator.a;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.ugc.filter.ui.ReportAndBlockPostConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$RequestSheetAtState;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.ugc.filter.ui.ReportAndBlockPostConfirmationDialogFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

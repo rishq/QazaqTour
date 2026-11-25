@@ -9,7 +9,7 @@ public final /* synthetic */ class ld implements zhe {
     static {
         ld ldVar = new ld();
         a = ldVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.ActiveExperimentDto", ldVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.ActiveExperimentDto", ldVar, 2);
         qjqVar.k("flagKey", true);
         qjqVar.k("variant", true);
         descriptor = qjqVar;

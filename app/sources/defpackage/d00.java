@@ -43,7 +43,7 @@ public final class d00 {
     public final String toString() {
         String strD = q6p.d(this.a);
         String strB = xty.b(this.e);
-        StringBuilder sbW = rr4.w("AllTrailsParkSummary(parkCanonicalId=", strD, ", parkNameText=", this.b, ", trailCount=");
+        StringBuilder sbW = rr4.w("QazaqTourParkSummary(parkCanonicalId=", strD, ", parkNameText=", this.b, ", trailCount=");
         jwo.n(this.c, ", locationText=", this.d, ", updatedAtTime=", sbW);
         return u.p(sbW, strB, ")");
     }

@@ -898,10 +898,10 @@ public abstract class z0v {
     }
 
     public static void M(AppBarLayout appBarLayout, float f2) {
-        int integer = appBarLayout.getResources().getInteger(com.alltrails.alltrails.R.integer.app_bar_elevation_anim_duration);
+        int integer = appBarLayout.getResources().getInteger(com.qazaqtour.qazaqtour.R.integer.app_bar_elevation_anim_duration);
         StateListAnimator stateListAnimator = new StateListAnimator();
         long j2 = integer;
-        stateListAnimator.addState(new int[]{R.attr.state_enabled, com.alltrails.alltrails.R.attr.state_liftable, -com.alltrails.alltrails.R.attr.state_lifted}, ObjectAnimator.ofFloat(appBarLayout, "elevation", 0.0f).setDuration(j2));
+        stateListAnimator.addState(new int[]{R.attr.state_enabled, com.qazaqtour.qazaqtour.R.attr.state_liftable, -com.qazaqtour.qazaqtour.R.attr.state_lifted}, ObjectAnimator.ofFloat(appBarLayout, "elevation", 0.0f).setDuration(j2));
         stateListAnimator.addState(new int[]{R.attr.state_enabled}, ObjectAnimator.ofFloat(appBarLayout, "elevation", f2).setDuration(j2));
         stateListAnimator.addState(new int[0], ObjectAnimator.ofFloat(appBarLayout, "elevation", 0.0f).setDuration(0L));
         appBarLayout.setStateListAnimator(stateListAnimator);
@@ -1031,7 +1031,7 @@ public abstract class z0v {
         if (wceVar.t0(i3 & 1, (i3 & 147) != 146)) {
             egc egcVar = egc.p;
             int i4 = neVar.a;
-            apy apyVarF = dpy.f(uq50.V(com.alltrails.alltrails.R.plurals.activities_plural, i4, new Object[]{Integer.valueOf(i4)}, wceVar));
+            apy apyVarF = dpy.f(uq50.V(com.qazaqtour.qazaqtour.R.plurals.activities_plural, i4, new Object[]{Integer.valueOf(i4)}, wceVar));
             siy siyVar = siy.Size100;
             mx8 mx8Var = zfx.a;
             egcVar.k(apyVarF, siyVar, o7lVar, null, o29.d, null, null, null, false, function0, 0, 0, wceVar, (i3 & 896) | 48 | ((i3 << 24) & 1879048192), 0, 3560);
@@ -1103,11 +1103,11 @@ public abstract class z0v {
             h7z.e(wceVar2, ik5.k);
             h7z.f(wceVar2, o7lVarF, ik5.d);
             vlf vlfVar = vlf.u;
-            vlfVar.y(new apy(str), ut3.J0(l7lVar, 0.0f, 0.0f, 0.0f, yg8.w(wceVar2, com.alltrails.alltrails.R.dimen.space_50), 7), null, null, riy.Size200, null, null, 0, 0, null, wceVar2, 24576, 0, 1004);
+            vlfVar.y(new apy(str), ut3.J0(l7lVar, 0.0f, 0.0f, 0.0f, yg8.w(wceVar2, com.qazaqtour.qazaqtour.R.dimen.space_50), 7), null, null, riy.Size200, null, null, 0, 0, null, wceVar2, 24576, 0, 1004);
             ml6.n(szr.K(-246718738, wceVar2, new me((Object) str2, (Object) uhlVar, (Object) function1, (byte) 7)), wceVar2, 6);
-            uoy uoyVarE = dpy.e(com.alltrails.alltrails.R.string.updated_at_date_and_time, new apy(str3), new apy(str4));
+            uoy uoyVarE = dpy.e(com.qazaqtour.qazaqtour.R.string.updated_at_date_and_time, new apy(str3), new apy(str4));
             mx8 mx8Var = zfx.a;
-            vlfVar.t(uoyVarE, uiy.Size50, ut3.H0(l7lVar, 0.0f, yg8.w(wceVar2, com.alltrails.alltrails.R.dimen.space_8), 1), false, null, null, null, o29.d, null, null, 0, 0, null, 0, wceVar2, 48, 0, 32504);
+            vlfVar.t(uoyVarE, uiy.Size50, ut3.H0(l7lVar, 0.0f, yg8.w(wceVar2, com.qazaqtour.qazaqtour.R.dimen.space_8), 1), false, null, null, null, o29.d, null, null, 0, 0, null, 0, wceVar2, 48, 0, 32504);
             wceVar = wceVar2;
             wceVar.w(true);
         } else {
@@ -1548,11 +1548,11 @@ public abstract class z0v {
             }
             xjeVar.j((lje) objO3);
             kf00 kf00Var = lf00Var.a;
-            uex uexVarR = wgj.R("trail_route_default_collapsed_image_id", com.alltrails.alltrails.R.drawable.map_pin_collapsed_default, Float.valueOf(f2), null, null, null, wceVar, 0, SyslogConstants.LOG_CLOCK);
-            uex uexVarR2 = wgj.R("trail_route_closed_collapsed_image_id", com.alltrails.alltrails.R.drawable.map_pin_collapsed_closed, Float.valueOf(f2), null, null, null, wceVar, 0, SyslogConstants.LOG_CLOCK);
-            uex uexVarR3 = wgj.R("trail_route_completed_collapsed_image_id", com.alltrails.alltrails.R.drawable.map_pin_collapsed_completed, Float.valueOf(f2), null, null, null, wceVar, 0, SyslogConstants.LOG_CLOCK);
-            uex uexVarR4 = wgj.R("trail_route_saved_collapsed_image_id", com.alltrails.alltrails.R.drawable.map_pin_collapsed_saved, Float.valueOf(f2), null, null, null, wceVar, 0, SyslogConstants.LOG_CLOCK);
-            uex uexVarR5 = wgj.R("trail_route_viewed_collapsed_image_id", com.alltrails.alltrails.R.drawable.map_pin_collapsed_viewed, Float.valueOf(f2), null, null, null, wceVar, 0, SyslogConstants.LOG_CLOCK);
+            uex uexVarR = wgj.R("trail_route_default_collapsed_image_id", com.qazaqtour.qazaqtour.R.drawable.map_pin_collapsed_default, Float.valueOf(f2), null, null, null, wceVar, 0, SyslogConstants.LOG_CLOCK);
+            uex uexVarR2 = wgj.R("trail_route_closed_collapsed_image_id", com.qazaqtour.qazaqtour.R.drawable.map_pin_collapsed_closed, Float.valueOf(f2), null, null, null, wceVar, 0, SyslogConstants.LOG_CLOCK);
+            uex uexVarR3 = wgj.R("trail_route_completed_collapsed_image_id", com.qazaqtour.qazaqtour.R.drawable.map_pin_collapsed_completed, Float.valueOf(f2), null, null, null, wceVar, 0, SyslogConstants.LOG_CLOCK);
+            uex uexVarR4 = wgj.R("trail_route_saved_collapsed_image_id", com.qazaqtour.qazaqtour.R.drawable.map_pin_collapsed_saved, Float.valueOf(f2), null, null, null, wceVar, 0, SyslogConstants.LOG_CLOCK);
+            uex uexVarR5 = wgj.R("trail_route_viewed_collapsed_image_id", com.qazaqtour.qazaqtour.R.drawable.map_pin_collapsed_viewed, Float.valueOf(f2), null, null, null, wceVar, 0, SyslogConstants.LOG_CLOCK);
             Float fValueOf = Float.valueOf(f2);
             boolean zH2 = wceVar.h(uexVarR) | wceVar.h(uexVarR2) | wceVar.h(uexVarR3) | wceVar.h(uexVarR4) | wceVar.h(uexVarR5) | ((i4 & 896) == 256 || ((i4 & 512) != 0 && wceVar.j(ofyVar)));
             Object objO4 = wceVar.o0();
@@ -1567,7 +1567,7 @@ public abstract class z0v {
             f6j.c(lf00Var, fValueOf, (y3e) objO4, wceVar, 0);
             s2l s2lVar = s2l.t;
             String id = tsh.Collapsed.getId();
-            x6d x6dVar = new x6d("trail_route_default_collapsed_image_id", com.alltrails.alltrails.R.drawable.map_pin_collapsed_default, s7g.CENTER, Boolean.TRUE, tfgVar2 == null ? mf00.e.a : tfgVar2, null, 448);
+            x6d x6dVar = new x6d("trail_route_default_collapsed_image_id", com.qazaqtour.qazaqtour.R.drawable.map_pin_collapsed_default, s7g.CENTER, Boolean.TRUE, tfgVar2 == null ? mf00.e.a : tfgVar2, null, 448);
             boolean zH3 = wceVar.h(uexVar) | wceVar.h(uexVarR3) | wceVar.h(uexVarR4) | wceVar.h(uexVarR5) | wceVar.h(uexVarR);
             Object objO5 = wceVar.o0();
             if (zH3 || objO5 == pk5Var) {
@@ -2103,7 +2103,7 @@ public abstract class z0v {
                 objO0 = new u03(w5xVarB, (byte) 11);
                 wceVar.R0(objO0);
             }
-            oo3.h(cn3.o0(com.alltrails.alltrails.R.drawable.ic_denali_plus, wceVar, 0), null, ln1.Z(o7lVarN, (Function1) objO0), null, null, 0.0f, new ee3(l09.d.d(wceVar), 5), wceVar, 56, 56);
+            oo3.h(cn3.o0(com.qazaqtour.qazaqtour.R.drawable.ic_denali_plus, wceVar, 0), null, ln1.Z(o7lVarN, (Function1) objO0), null, null, 0.0f, new ee3(l09.d.d(wceVar), 5), wceVar, 56, 56);
             wceVar.w(true);
         } else {
             wceVar.w0();
@@ -2303,7 +2303,7 @@ public abstract class z0v {
                 pcg pcgVar = new pcg((Context) wceVar2.n(AndroidCompositionLocals_androidKt.b));
                 pcgVar.c = str2;
                 rcg rcgVarA = pcgVar.a();
-                String strD0 = uq50.d0(wceVar2, com.alltrails.alltrails.R.string.photo_content_description);
+                String strD0 = uq50.d0(wceVar2, com.qazaqtour.qazaqtour.R.string.photo_content_description);
                 yh6 yh6Var = ofj.l;
                 o7l o7lVarN2 = jq6.n(1.3333334f, phw.e(l7lVar3, 1.0f), false);
                 if (str3 == null) {
@@ -2537,8 +2537,8 @@ public abstract class z0v {
             zfx.a.getClass();
             mx8 mx8Var = mx8.a;
             fx8 fx8Var = fx8.G;
-            String strD0 = uq50.d0(wceVar2, com.alltrails.alltrails.R.string.overflow_menu_button_on_click_label);
-            String strD1 = uq50.d0(wceVar2, com.alltrails.alltrails.R.string.overflow_menu_button_content_description);
+            String strD0 = uq50.d0(wceVar2, com.qazaqtour.qazaqtour.R.string.overflow_menu_button_on_click_label);
+            String strD1 = uq50.d0(wceVar2, com.qazaqtour.qazaqtour.R.string.overflow_menu_button_content_description);
             boolean z = (i4 & 458752) == 131072;
             Object objO1 = wceVar2.o0();
             if (z || objO1 == pk5Var) {

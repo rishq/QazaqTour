@@ -23,7 +23,7 @@ public abstract /* synthetic */ class w33 {
         } catch (NoSuchFieldError unused3) {
         }
         try {
-            iArr2[y50.AllTrails.ordinal()] = 2;
+            iArr2[y50.QazaqTour.ordinal()] = 2;
         } catch (NoSuchFieldError unused4) {
         }
         try {

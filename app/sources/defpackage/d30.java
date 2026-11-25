@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.os.Build;
 import android.os.Environment;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.common.MapboxServices;
 import java.io.File;
 import java.util.List;
@@ -33,8 +33,8 @@ public final class d30 {
         String[] list;
         g0r g0rVar = this.b;
         Context context = this.a;
-        hvp hvpVar = new hvp("AllTrailsUpgradeHandler", "handleUpgrade");
-        y.a("AllTrailsUpgradeHandler", "Performing upgrade tasks between version " + i + " and " + i2);
+        hvp hvpVar = new hvp("QazaqTourUpgradeHandler", "handleUpgrade");
+        y.a("QazaqTourUpgradeHandler", "Performing upgrade tasks between version " + i + " and " + i2);
         if (i < 2513 && j != -1) {
             ((v78) this.e).Q(j, 0L, MapboxServices.MAPS);
         }
@@ -47,13 +47,13 @@ public final class d30 {
                 bwpVar.d(false);
             }
         } catch (Exception e) {
-            y.b("AllTrailsUpgradeHandler", "Unable to determine if location permission needs reset", e);
+            y.b("QazaqTourUpgradeHandler", "Unable to determine if location permission needs reset", e);
         }
         try {
             String string2 = context.getResources().getString(R.string.v_7_6_0_version_code);
             string2.getClass();
             if (i <= Integer.parseInt(string2)) {
-                ln1.D0(ln1.R(new qin(qgn.t(iz4.f("trailImageCache", "mapImageCache", "imageCache")), new pe(new o1(this, hvpVar, (byte) 6), (byte) 3), (byte) 0)), "AllTrailsUpgradeHandler", "Error deleting cache directories", null, new b30(hvpVar, (byte) 0), 4);
+                ln1.D0(ln1.R(new qin(qgn.t(iz4.f("trailImageCache", "mapImageCache", "imageCache")), new pe(new o1(this, hvpVar, (byte) 6), (byte) 3), (byte) 0)), "QazaqTourUpgradeHandler", "Error deleting cache directories", null, new b30(hvpVar, (byte) 0), 4);
                 if (Build.VERSION.SDK_INT >= 29) {
                     hvpVar.e("Migrating photos");
                     File externalFilesDir = context.getExternalFilesDir(Environment.DIRECTORY_PICTURES);
@@ -77,22 +77,22 @@ public final class d30 {
                 }
             }
         } catch (Exception e2) {
-            y.b("AllTrailsUpgradeHandler", "Unable to determine if location permission needs reset", e2);
+            y.b("QazaqTourUpgradeHandler", "Unable to determine if location permission needs reset", e2);
         }
         try {
             String string3 = context.getResources().getString(R.string.v_11_1_6_version_code);
             string3.getClass();
-            if (i <= Integer.parseInt(string3) && !g0rVar.a.getBoolean("ALLTRAILS_CACHE_CLEARED_11_2", false)) {
-                hvpVar.e("Clearing AllTrails tile layer cache");
+            if (i <= Integer.parseInt(string3) && !g0rVar.a.getBoolean("QAZAQTOUR_CACHE_CLEARED_11_2", false)) {
+                hvpVar.e("Clearing QazaqTour tile layer cache");
                 bgn bgnVar = this.d;
-                List listC = a.c("alltrailsv2_vector");
+                List listC = a.c("qazaqtourv2_vector");
                 bgnVar.getClass();
                 listC.getClass();
-                ln1.A0(new de5(new qoi(bgnVar, listC, (byte) 16), (byte) 1).k(tvu.a), "AllTrailsUpgradeHandler", "Error clearing AllTrails tile cache", new u8(hvpVar, (byte) 11));
-                g0rVar.h("ALLTRAILS_CACHE_CLEARED_11_2", true);
+                ln1.A0(new de5(new qoi(bgnVar, listC, (byte) 16), (byte) 1).k(tvu.a), "QazaqTourUpgradeHandler", "Error clearing QazaqTour tile cache", new u8(hvpVar, (byte) 11));
+                g0rVar.h("QAZAQTOUR_CACHE_CLEARED_11_2", true);
             }
         } catch (Exception e3) {
-            y.b("AllTrailsUpgradeHandler", "Error clearing AllTrails tile cache", e3);
+            y.b("QazaqTourUpgradeHandler", "Error clearing QazaqTour tile cache", e3);
         }
         hvpVar.b("");
     }

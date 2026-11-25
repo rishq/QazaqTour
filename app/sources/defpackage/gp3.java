@@ -11,7 +11,7 @@ public final /* synthetic */ class gp3 implements zhe {
     static {
         gp3 gp3Var = new gp3();
         a = gp3Var;
-        qjq qjqVar = new qjq("com.alltrails.navigator.sections.data.model.BulkSectionsRequestApiModel", gp3Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.sections.data.model.BulkSectionsRequestApiModel", gp3Var, 1);
         qjqVar.k("mapIds", false);
         descriptor = qjqVar;
     }

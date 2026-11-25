@@ -7,9 +7,9 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliButtonAccentMedium;
-import com.alltrails.denali.view.DenaliButtonFlatMedium;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliButtonAccentMedium;
+import com.qazaqtour.denali.view.DenaliButtonFlatMedium;
 import kotlin.text.StringsKt;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

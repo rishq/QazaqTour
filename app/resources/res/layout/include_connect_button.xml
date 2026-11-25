@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:animateLayoutChanges="true">
-    <com.alltrails.denali.view.DenaliButtonPrimarySmall
+    <com.qazaqtour.denali.view.DenaliButtonPrimarySmall
         android:id="@+id/primaryButton"
         android:tag="binding_1"
         android:layout_width="match_parent"
@@ -16,7 +16,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"/>
-    <com.alltrails.denali.view.DenaliButtonDefaultSmall
+    <com.qazaqtour.denali.view.DenaliButtonDefaultSmall
         android:id="@+id/secondaryButton"
         android:tag="binding_2"
         android:layout_width="match_parent"
@@ -27,7 +27,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"/>
-    <com.alltrails.denali.view.DenaliButtonDestructiveSmall
+    <com.qazaqtour.denali.view.DenaliButtonDestructiveSmall
         android:id="@+id/destructiveButton"
         android:tag="binding_3"
         android:layout_width="match_parent"

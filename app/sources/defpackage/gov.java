@@ -12,7 +12,7 @@ public final /* synthetic */ class gov implements zhe {
     static {
         gov govVar = new gov();
         a = govVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.ServiceCustomRoutesApiModelShared.Alert", govVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.ServiceCustomRoutesApiModelShared.Alert", govVar, 4);
         qjqVar.k(ContentType.Message.TYPE, false);
         qjqVar.k(LinkHeader.Parameters.Type, false);
         qjqVar.k("iconCode", false);

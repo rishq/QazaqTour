@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.content.res.Resources;
 import android.net.ConnectivityManager;
-import com.alltrails.alltrails.db.a;
+import com.qazaqtour.qazaqtour.db.a;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.HashMap;

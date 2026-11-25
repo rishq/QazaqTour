@@ -120,7 +120,7 @@ public final class f90 implements hhm, eum {
             goto Lae
         L3a:
             defpackage.hzg.W(r1)
-            com.alltrails.shared.premium.upsell.ui.embedded.NavigatorAlongTheTrailUpsell$Type r1 = com.alltrails.shared.premium.upsell.ui.embedded.NavigatorAlongTheTrailUpsell$Type.a
+            com.qazaqtour.shared.premium.upsell.ui.embedded.NavigatorAlongTheTrailUpsell$Type r1 = com.qazaqtour.shared.premium.upsell.ui.embedded.NavigatorAlongTheTrailUpsell$Type.a
             r2.j = r6
             zoe r4 = r0.f
             r4.getClass()

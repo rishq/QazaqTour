@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

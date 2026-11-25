@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
@@ -184,7 +184,7 @@ public final class wc1 extends lwx implements Function2 {
             r10.<init>(r11)
             throw r10
         L9b:
-            com.alltrails.infra.network.offline.NoConnectionException r10 = new com.alltrails.infra.network.offline.NoConnectionException
+            com.qazaqtour.infra.network.offline.NoConnectionException r10 = new com.qazaqtour.infra.network.offline.NoConnectionException
             r10.<init>()
             throw r10
         */
@@ -285,7 +285,7 @@ public final class wc1 extends lwx implements Function2 {
             r10.<init>(r11)
             throw r10
         L9b:
-            com.alltrails.infra.network.offline.NoConnectionException r10 = new com.alltrails.infra.network.offline.NoConnectionException
+            com.qazaqtour.infra.network.offline.NoConnectionException r10 = new com.qazaqtour.infra.network.offline.NoConnectionException
             r10.<init>()
             throw r10
         */

@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListFragment;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
 import java.util.List;
 import kotlin.Pair;
 import kotlin.Unit;

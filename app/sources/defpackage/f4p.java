@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.parks.ParkActivity;
-import com.alltrails.alltrails.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.parks.b;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 import kotlin.jvm.internal.Intrinsics;

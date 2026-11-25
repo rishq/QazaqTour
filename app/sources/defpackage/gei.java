@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.contentlist.components.alertdialog.ListActionModalDialogConfig;
-import com.alltrails.alltrails.ui.contentlist.components.alertdialog.ListActionModalDialogFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.components.alertdialog.ListActionModalDialogConfig;
+import com.qazaqtour.qazaqtour.ui.contentlist.components.alertdialog.ListActionModalDialogFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
 import java.util.ArrayList;
 import java.util.Set;
 import kotlin.collections.CollectionsKt;
@@ -59,11 +59,11 @@ public final class fse {
         	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
         	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
         */
-    public final java.lang.Object a(com.alltrails.alltrails.ui.map.MapPageContext r19, boolean r20, defpackage.yk6 r21) {
+    public final java.lang.Object a(com.qazaqtour.qazaqtour.ui.map.MapPageContext r19, boolean r20, defpackage.yk6 r21) {
         /*
             Method dump skipped, instruction units count: 901
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.fse.a(com.alltrails.alltrails.ui.map.MapPageContext, boolean, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.fse.a(com.qazaqtour.qazaqtour.ui.map.MapPageContext, boolean, yk6):java.lang.Object");
     }
 }

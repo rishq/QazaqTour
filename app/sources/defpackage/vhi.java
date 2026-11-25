@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.net.ConnectivityManager;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.user.profile.photo.UserProfilePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.photo.UserProfilePhotoFragment;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashSet;

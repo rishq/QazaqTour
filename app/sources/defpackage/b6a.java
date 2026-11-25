@@ -2,10 +2,10 @@ package defpackage;
 
 import android.content.Context;
 import android.os.SystemClock;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.alltrails.ui.trail.flyovers.ui.b;
-import com.alltrails.alltrails.ui.user.reviews.FirstPartyReviewsFragment;
-import com.alltrails.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b;
+import com.qazaqtour.qazaqtour.ui.user.reviews.FirstPartyReviewsFragment;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -199,7 +199,7 @@ public final /* synthetic */ class b6a implements Function1 {
                 ?? r0 = xnhVar;
                 if (r0 != 0) {
                     String str18 = r0.b;
-                    joh johVar = (joh) new adb(1, q3cVar2, q3c.class, "findManagerByCode", "findManagerByCode(Ljava/lang/String;)Lcom/alltrails/overlays/ui/landboundaries/LandManager;", 0, (byte) 8).invoke(str18);
+                    joh johVar = (joh) new adb(1, q3cVar2, q3c.class, "findManagerByCode", "findManagerByCode(Ljava/lang/String;)Lcom/qazaqtour/overlays/ui/landboundaries/LandManager;", 0, (byte) 8).invoke(str18);
                     String str19 = r0.a;
                     if (johVar != null) {
                         str18 = johVar.b;

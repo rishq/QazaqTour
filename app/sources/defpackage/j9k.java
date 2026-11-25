@@ -55,7 +55,7 @@ public final class j9k implements sy0, xa0 {
 
     @Override // defpackage.sy0
     public final String c() {
-        return fbu.l("MapPointTapped : ", sjk.e(new Pair("custom_route_id", null), new Pair("is_alltrails_feature", null), new Pair("is_online", this.a), new Pair("is_recording", this.b), new Pair("lat", Double.valueOf(this.c)), new Pair("lng", Double.valueOf(this.d)), new Pair("map_base_layer", null), new Pair("map_id", null), new Pair("map_location", this.e), new Pair("map_style_id", null), new Pair("point_type", this.f), new Pair("source", this.g), new Pair("source_id", this.h), new Pair("tapped_layer_id", null), new Pair("tapped_source_id", null), new Pair("trail_id", null), new Pair("zoom_level", null)));
+        return fbu.l("MapPointTapped : ", sjk.e(new Pair("custom_route_id", null), new Pair("is_qazaqtour_feature", null), new Pair("is_online", this.a), new Pair("is_recording", this.b), new Pair("lat", Double.valueOf(this.c)), new Pair("lng", Double.valueOf(this.d)), new Pair("map_base_layer", null), new Pair("map_id", null), new Pair("map_location", this.e), new Pair("map_style_id", null), new Pair("point_type", this.f), new Pair("source", this.g), new Pair("source_id", this.h), new Pair("tapped_layer_id", null), new Pair("tapped_source_id", null), new Pair("trail_id", null), new Pair("zoom_level", null)));
     }
 
     public final boolean equals(Object obj) {
@@ -82,7 +82,7 @@ public final class j9k implements sy0, xa0 {
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("MapPointTappedEvent(custom_route_id=null, is_alltrails_feature=null, is_online=");
+        StringBuilder sb = new StringBuilder("MapPointTappedEvent(custom_route_id=null, is_qazaqtour_feature=null, is_online=");
         sb.append(this.a);
         sb.append(", is_recording=");
         sb.append(this.b);

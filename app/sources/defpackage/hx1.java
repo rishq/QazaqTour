@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.location.Location;
-import com.alltrails.alltrails.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;

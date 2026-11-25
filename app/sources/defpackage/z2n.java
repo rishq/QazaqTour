@@ -11,7 +11,7 @@ public final class z2n {
 
             {
                 eghVar.getClass();
-                qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.NigelStatusApiModel", this, 5);
+                qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.NigelStatusApiModel", this, 5);
                 qjqVar.k("task_id", false);
                 qjqVar.k("state", false);
                 qjqVar.k("result", true);

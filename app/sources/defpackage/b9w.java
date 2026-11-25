@@ -75,7 +75,7 @@ public final class b9w {
         L4c:
             java.lang.Boolean r9 = (java.lang.Boolean) r9
             boolean r2 = r9.booleanValue()
-            com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Behavioral r9 = com.alltrails.infra.plus.upsell.domain.UpsellTrigger.Behavioral.MultipleDistinctTrailsViewed
+            com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Behavioral r9 = com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger.Behavioral.MultipleDistinctTrailsViewed
             r0.h = r2
             r0.k = r4
             u1h r6 = r8.b

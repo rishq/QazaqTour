@@ -11,7 +11,7 @@ public final /* synthetic */ class akx implements zhe {
     static {
         akx akxVar = new akx();
         a = akxVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.SubscriptionInfo", akxVar, 11);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.SubscriptionInfo", akxVar, 11);
         qjqVar.k("renewalOrEndDate", false);
         qjqVar.k("subscriptionTier", false);
         qjqVar.k("status", false);

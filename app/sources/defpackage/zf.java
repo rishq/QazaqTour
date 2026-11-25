@@ -4,7 +4,7 @@ import android.content.Context;
 import android.graphics.Bitmap;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

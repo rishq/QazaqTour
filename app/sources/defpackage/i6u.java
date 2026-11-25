@@ -11,7 +11,7 @@ public final /* synthetic */ class i6u implements zhe {
     static {
         i6u i6uVar = new i6u();
         a = i6uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.RouteSummaryResultApiModel", i6uVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.RouteSummaryResultApiModel", i6uVar, 2);
         qjqVar.k("itinerary", false);
         qjqVar.k("split_result", true);
         descriptor = qjqVar;

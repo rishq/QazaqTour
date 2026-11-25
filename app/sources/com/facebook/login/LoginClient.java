@@ -6,7 +6,7 @@ import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.facebook.AccessToken;
 import com.facebook.AuthenticationToken;
 import com.facebook.CustomTabMainActivity;

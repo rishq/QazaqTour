@@ -2,8 +2,8 @@ package defpackage;
 
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.alltrails.ui.user.profile.ProfileActivity;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.ProfileActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

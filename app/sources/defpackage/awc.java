@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.reviews.FirstPartyReviewsFragment;
-import com.alltrails.model.filter.conversion.FilterToExploreFiltersKt;
+import com.qazaqtour.qazaqtour.ui.user.reviews.FirstPartyReviewsFragment;
+import com.qazaqtour.model.filter.conversion.FilterToExploreFiltersKt;
 import com.google.firebase.perf.metrics.Trace;
 import com.google.firebase.perf.session.gauges.GaugeManager;
 import io.ktor.client.request.HttpRequestBuilder;

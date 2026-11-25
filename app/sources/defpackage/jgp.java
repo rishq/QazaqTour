@@ -90,7 +90,7 @@ public final /* synthetic */ class jgp implements y3e {
                     boolean zJ5 = wceVar2.j(e4pVar2);
                     Object objO4 = wceVar2.o0();
                     if (zJ5 || objO4 == pk5Var) {
-                        mth mthVar2 = new mth(2, e4pVar2, e4p.class, "onTopSightCardClick", "onTopSightCardClick(Lcom/alltrails/infra/parks/photos/TopSightImageUrl;I)V", 0, (byte) 16);
+                        mth mthVar2 = new mth(2, e4pVar2, e4p.class, "onTopSightCardClick", "onTopSightCardClick(Lcom/qazaqtour/infra/parks/photos/TopSightImageUrl;I)V", 0, (byte) 16);
                         wceVar2.R0(mthVar2);
                         objO4 = mthVar2;
                     }

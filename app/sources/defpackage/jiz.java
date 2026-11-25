@@ -5,7 +5,7 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.UserManager;
 import android.view.View;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.ObjectInputStream;

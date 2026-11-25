@@ -2,7 +2,7 @@ package defpackage;
 
 import android.text.method.PasswordTransformationMethod;
 import android.widget.EditText;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.textfield.TextInputLayout;
 import java.util.LinkedHashSet;
 

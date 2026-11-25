@@ -11,7 +11,7 @@ public final /* synthetic */ class oe4 implements zhe {
     static {
         oe4 oe4Var = new oe4();
         a = oe4Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.challenges.data.responses.ChallengeMetadataApiResponse.SponsorLogoImageDto", oe4Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.challenges.data.responses.ChallengeMetadataApiResponse.SponsorLogoImageDto", oe4Var, 2);
         qjqVar.k(RtspHeaders.Values.URL, true);
         qjqVar.k("darkModeUrl", true);
         descriptor = qjqVar;

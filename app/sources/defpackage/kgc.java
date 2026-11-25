@@ -14,6 +14,6 @@ public final class kgc implements ngc {
     }
 
     public final String toString() {
-        return "AlltrailsAndroidClient";
+        return "QazaqTourAndroidClient";
     }
 }

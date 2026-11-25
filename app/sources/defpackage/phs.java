@@ -2,7 +2,7 @@ package defpackage;
 
 import android.view.View;
 import android.widget.LinearLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.textfield.TextInputEditText;
 import io.netty.handler.codec.http.HttpConstants;
 

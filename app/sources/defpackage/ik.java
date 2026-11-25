@@ -2,7 +2,7 @@ package defpackage;
 
 import android.graphics.Bitmap;
 import android.view.ActionMode;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.MapView;
 import kotlin.jvm.functions.Function1;
 

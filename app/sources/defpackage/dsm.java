@@ -4,9 +4,9 @@ import android.app.Activity;
 import android.os.Build;
 import androidx.fragment.app.y;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
-import com.alltrails.alltrails.ui.navigator.a;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 
@@ -226,7 +226,7 @@ public abstract class dsm implements esm {
             vo6 r1 = defpackage.vo6.COROUTINE_SUSPENDED
             int r2 = r0.l
             nzl r3 = defpackage.nzl.b
-            com.alltrails.alltrails.ui.navigator.a r4 = r10.h
+            com.qazaqtour.qazaqtour.ui.navigator.a r4 = r10.h
             r5 = 3
             r6 = 2
             r7 = 1
@@ -260,8 +260,8 @@ public abstract class dsm implements esm {
             if (r12 != r1) goto L58
             goto L8f
         L58:
-            com.alltrails.alltrails.track.util.SimpleRecorderContent r12 = (com.alltrails.alltrails.track.util.SimpleRecorderContent) r12
-            boolean r12 = r12 instanceof com.alltrails.alltrails.track.util.RouteLoaded
+            com.qazaqtour.qazaqtour.track.util.SimpleRecorderContent r12 = (com.qazaqtour.qazaqtour.track.util.SimpleRecorderContent) r12
+            boolean r12 = r12 instanceof com.qazaqtour.qazaqtour.track.util.RouteLoaded
             if (r11 == 0) goto L97
             if (r12 == 0) goto L97
             vrm r2 = new vrm

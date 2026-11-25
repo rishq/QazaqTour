@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.photo.TrailPhotoEditFragment;
+import com.qazaqtour.qazaqtour.ui.photo.TrailPhotoEditFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;

@@ -11,7 +11,7 @@ public final /* synthetic */ class sh00 implements zhe {
     static {
         sh00 sh00Var = new sh00();
         a = sh00Var;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.TrailRecommendationResponseApiModel.Meta", sh00Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.TrailRecommendationResponseApiModel.Meta", sh00Var, 2);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("recommendationType", true);
         descriptor = qjqVar;

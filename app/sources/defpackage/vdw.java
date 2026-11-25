@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
 

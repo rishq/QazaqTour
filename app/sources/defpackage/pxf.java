@@ -1,12 +1,12 @@
 package defpackage;
 
 import android.os.Parcelable;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
 import com.google.android.gms.location.LocationRequest;
 import com.google.android.gms.location.LocationServices;
 import com.google.android.gms.location.LocationSettingsRequest;

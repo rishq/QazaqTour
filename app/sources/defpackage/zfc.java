@@ -3,9 +3,9 @@ package defpackage;
 import android.content.Context;
 import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.guides.GuideActivity;
-import com.alltrails.guides.ui.a;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.guides.GuideActivity;
+import com.qazaqtour.guides.ui.a;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -129,7 +129,7 @@ public final /* synthetic */ class zfc implements Function2 {
                     boolean zJ2 = wceVar4.j(idfVarH2);
                     Object objO3 = wceVar4.o0();
                     if (zJ2 || objO3 == pk5Var) {
-                        objO3 = new rud(1, idfVarH2, idf.class, "setScrollState", "setScrollState(Lcom/alltrails/guides/ui/GuideScrollState;)V", 0, (byte) 21);
+                        objO3 = new rud(1, idfVarH2, idf.class, "setScrollState", "setScrollState(Lcom/qazaqtour/guides/ui/GuideScrollState;)V", 0, (byte) 21);
                         wceVar4.R0(objO3);
                     }
                     Function1 function5 = (Function1) ((dfh) objO3);
@@ -137,7 +137,7 @@ public final /* synthetic */ class zfc implements Function2 {
                     boolean zJ3 = wceVar4.j(idfVarH3);
                     Object objO4 = wceVar4.o0();
                     if (zJ3 || objO4 == pk5Var) {
-                        objO4 = new rud(1, idfVarH3, idf.class, "logGuidePageAnalyticsEvent", "logGuidePageAnalyticsEvent(Lcom/alltrails/guides/ui/analytics/GuidePageAnalyticsContext;)V", 0, (byte) 22);
+                        objO4 = new rud(1, idfVarH3, idf.class, "logGuidePageAnalyticsEvent", "logGuidePageAnalyticsEvent(Lcom/qazaqtour/guides/ui/analytics/GuidePageAnalyticsContext;)V", 0, (byte) 22);
                         wceVar4.R0(objO4);
                     }
                     Function1 function6 = (Function1) ((dfh) objO4);
@@ -352,7 +352,7 @@ public final /* synthetic */ class zfc implements Function2 {
                     boolean zJ6 = wceVar7.j(eqhVar);
                     Object objO8 = wceVar7.o0();
                     if (zJ6 || objO8 == pk5Var) {
-                        xef xefVar = new xef(1, eqhVar, eqh.class, "onShareItemClick", "onShareItemClick(Lcom/alltrails/infra/file/sharing/ui/model/ShareDestination;)V", 0, (byte) 19);
+                        xef xefVar = new xef(1, eqhVar, eqh.class, "onShareItemClick", "onShareItemClick(Lcom/qazaqtour/infra/file/sharing/ui/model/ShareDestination;)V", 0, (byte) 19);
                         wceVar7.R0(xefVar);
                         objO8 = xefVar;
                     }

@@ -12,7 +12,7 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.embrace.android.embracesdk.internal.instrumentation.bytecode.WebViewClientBytecodeEntrypoint;
 import kotlin.Unit;
 import kotlin.text.c;

@@ -1,11 +1,11 @@
 package defpackage;
 
 import android.graphics.Bitmap;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.cmty.collab.lists.ui.ListLeaveArguments;
-import com.alltrails.infra.map.area.download.AreaImagePreCacheWorker;
-import com.alltrails.observations.ui.workerscheduler.ObservationOfflineWorker;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.cmty.collab.lists.ui.ListLeaveArguments;
+import com.qazaqtour.infra.map.area.download.AreaImagePreCacheWorker;
+import com.qazaqtour.observations.ui.workerscheduler.ObservationOfflineWorker;
 import com.amplitude.android.plugins.AndroidLifecyclePlugin;
 import io.netty.handler.codec.http.HttpConstants;
 import io.netty.handler.codec.rtsp.RtspHeaders;

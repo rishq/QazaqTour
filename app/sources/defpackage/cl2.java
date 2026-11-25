@@ -9,6 +9,6 @@ public final class cl2 {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.auth.domain.AuthTrigger", uosVar.b(ol2.class), new ceh[]{uosVar.b(bl2.class), uosVar.b(fl2.class), uosVar.b(hl2.class), uosVar.b(kl2.class), uosVar.b(ml2.class), uosVar.b(nl2.class)}, new egh[]{new mgn("com.alltrails.infra.auth.domain.AuthTrigger.AppOpen", bl2.INSTANCE, new Annotation[0]), dl2.a, new mgn("com.alltrails.infra.auth.domain.AuthTrigger.ForcedLogOut.ExpiredToken", hl2.INSTANCE, new Annotation[0]), il2.a, new mgn("com.alltrails.infra.auth.domain.AuthTrigger.LogOut", ml2.INSTANCE, new Annotation[0]), new mgn("com.alltrails.infra.auth.domain.AuthTrigger.Unknown", nl2.INSTANCE, new Annotation[0])}, new Annotation[0]);
+        return new v1v("com.qazaqtour.infra.auth.domain.AuthTrigger", uosVar.b(ol2.class), new ceh[]{uosVar.b(bl2.class), uosVar.b(fl2.class), uosVar.b(hl2.class), uosVar.b(kl2.class), uosVar.b(ml2.class), uosVar.b(nl2.class)}, new egh[]{new mgn("com.qazaqtour.infra.auth.domain.AuthTrigger.AppOpen", bl2.INSTANCE, new Annotation[0]), dl2.a, new mgn("com.qazaqtour.infra.auth.domain.AuthTrigger.ForcedLogOut.ExpiredToken", hl2.INSTANCE, new Annotation[0]), il2.a, new mgn("com.qazaqtour.infra.auth.domain.AuthTrigger.LogOut", ml2.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.infra.auth.domain.AuthTrigger.Unknown", nl2.INSTANCE, new Annotation[0])}, new Annotation[0]);
     }
 }

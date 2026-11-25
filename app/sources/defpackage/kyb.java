@@ -17,7 +17,7 @@ public final /* synthetic */ class kyb implements zhe {
     static {
         kyb kybVar = new kyb();
         a = kybVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.SuggestionResult", kybVar, 53);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.SuggestionResult", kybVar, 53);
         qjqVar.k(LinkHeader.Parameters.Type, true);
         qjqVar.k("objectID", true);
         qjqVar.k("ID", true);

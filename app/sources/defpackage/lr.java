@@ -14,14 +14,14 @@ import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.BasePhotoUploadFragment;
-import com.alltrails.alltrails.BaseTrailPhotoUploadFragment;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.alltrails.worker.exception.InsufficientSpaceForDownloadException;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.qazaqtour.BasePhotoUploadFragment;
+import com.qazaqtour.qazaqtour.BaseTrailPhotoUploadFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.worker.exception.InsufficientSpaceForDownloadException;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
 import com.mapbox.common.HttpHeaders;
 import io.ktor.server.config.ApplicationConfig;
 import io.ktor.server.engine.ApplicationEnvironmentBuilder;
@@ -1650,7 +1650,7 @@ public final /* synthetic */ class lr implements Function1 {
                             }
                             break;
                         case 510938126:
-                            if (str3.equals("alltrails")) {
+                            if (str3.equals("qazaqtour")) {
                                 String str5 = y7v.a;
                                 Object obj5 = wvhVar.get();
                                 obj5.getClass();
@@ -1660,7 +1660,7 @@ public final /* synthetic */ class lr implements Function1 {
                             }
                             break;
                         case 531968024:
-                            if (str3.equals("alltrailsv2_vector")) {
+                            if (str3.equals("qazaqtourv2_vector")) {
                                 String str6 = y7v.a;
                                 Object obj6 = wvhVar.get();
                                 obj6.getClass();
@@ -1700,7 +1700,7 @@ public final /* synthetic */ class lr implements Function1 {
                     }
                 }
                 if (a30Var == null) {
-                    String str9 = "No tile provider found for layer: " + str3 + ". See AlltrailsMapLayerKeys for options.";
+                    String str9 = "No tile provider found for layer: " + str3 + ". See QazaqTourMapLayerKeys for options.";
                     y.c("CreateNewMapDownload", str9, true);
                     wg3.l(str9);
                     return null;

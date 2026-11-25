@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.shared.offline.ui.smartdownloads.SmartDownloadActivity;
+import com.qazaqtour.shared.offline.ui.smartdownloads.SmartDownloadActivity;
 import java.lang.annotation.Annotation;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -32,7 +32,7 @@ public final /* synthetic */ class kqv implements Function0 {
             case 6:
                 return new a52(gdx.a, (byte) 0);
             case 7:
-                return nie.v("com.alltrails.alltrails.util.telemetry.export.sessionData.SessionDataExport.SessionDataSession.SessionAppState", tqv.values(), new String[]{"foreground", "background", "unknown"}, new Annotation[][]{null, null, null});
+                return nie.v("com.qazaqtour.qazaqtour.util.telemetry.export.sessionData.SessionDataExport.SessionDataSession.SessionAppState", tqv.values(), new String[]{"foreground", "background", "unknown"}, new Annotation[][]{null, null, null});
             case 8:
                 gdx gdxVar = gdx.a;
                 return new ydi(gdxVar, gdxVar);
@@ -65,7 +65,7 @@ public final /* synthetic */ class kqv implements Function0 {
                 return Unit.a;
             case 21:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.SingleCommunityFeedPostFragmentLaunchConfiguration", uosVar.b(dew.class), new ceh[]{uosVar.b(ydw.class), uosVar.b(cew.class)}, new egh[]{wdw.a, aew.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.SingleCommunityFeedPostFragmentLaunchConfiguration", uosVar.b(dew.class), new ceh[]{uosVar.b(ydw.class), uosVar.b(cew.class)}, new egh[]{wdw.a, aew.a}, new Annotation[0]);
             case 22:
                 return wyu.Companion.serializer();
             case 23:

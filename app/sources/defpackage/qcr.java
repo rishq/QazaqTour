@@ -4,10 +4,10 @@ import android.util.SparseIntArray;
 import android.view.View;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.airbnb.lottie.LottieAnimationView;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliButtonDefaultMedium;
-import com.alltrails.denali.view.DenaliButtonDestructiveMedium;
-import com.alltrails.denali.view.DenaliButtonPrimaryMedium;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliButtonDefaultMedium;
+import com.qazaqtour.denali.view.DenaliButtonDestructiveMedium;
+import com.qazaqtour.denali.view.DenaliButtonPrimaryMedium;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */

@@ -18,7 +18,7 @@ import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.TextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.a8;
 import defpackage.bmk;
 import defpackage.gr4;

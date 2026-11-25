@@ -6,8 +6,8 @@ import android.view.View;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
 import com.mapbox.maps.LayerPosition;
 import com.mapbox.maps.MapView;
 import io.ktor.utils.io.ByteChannelKt;
@@ -902,7 +902,7 @@ public abstract class ghj {
     }
 
     public static void S(q0e q0eVar) {
-        q0eVar.h("UPDATE tile_layer_downloads SET tile_layer_key=? WHERE tile_layer_key=?", new String[]{"alltrails", "alltrails_map"});
+        q0eVar.h("UPDATE tile_layer_downloads SET tile_layer_key=? WHERE tile_layer_key=?", new String[]{"qazaqtour", "qazaqtour_map"});
         q0eVar.h("UPDATE tile_layer_downloads SET tile_layer_key=? WHERE tile_layer_key=?", new String[]{"topo_vector", "nat_geo_topo"});
         q0eVar.h("UPDATE tile_layer_downloads SET tile_layer_key=? WHERE tile_layer_key=?", new String[]{"osm_vector", "osm"});
         q0eVar.h("UPDATE tile_layer_downloads SET tile_layer_key=? WHERE tile_layer_key=?", new String[]{"ocm_vector", "ocm"});

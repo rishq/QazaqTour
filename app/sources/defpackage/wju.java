@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

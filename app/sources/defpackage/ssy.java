@@ -8,7 +8,7 @@ public abstract /* synthetic */ class ssy {
     static {
         int[] iArr = new int[y50.values().length];
         try {
-            iArr[y50.AllTrails.ordinal()] = 1;
+            iArr[y50.QazaqTour.ordinal()] = 1;
         } catch (NoSuchFieldError unused) {
         }
         try {

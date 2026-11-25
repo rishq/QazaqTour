@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.alltrails.ui.settings.privacy.settings.PrivacySettingsFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.settings.PrivacySettingsFragment;
 import java.util.ArrayList;
 import kotlin.Unit;
 import kotlin.collections.a;
@@ -110,9 +110,9 @@ public final class t8r extends lwx implements Function2 {
                                 PrivacyPreferenceType privacyPreferenceType = l8rVar.a;
                                 String string3 = contextRequireContext.getString(l8rVar.b);
                                 string3.getClass();
-                                com.alltrails.invalid.localmunity.service.privacy.a aVarB = n9rVar.b(privacyPreferenceType);
+                                com.qazaqtour.invalid.localmunity.service.privacy.a aVarB = n9rVar.b(privacyPreferenceType);
                                 aVarB.getClass();
-                                com.alltrails.invalid.localmunity.service.privacy.a.b bVar = com.alltrails.invalid.localmunity.service.privacy.a.Companion;
+                                com.qazaqtour.invalid.localmunity.service.privacy.a.b bVar = com.qazaqtour.invalid.localmunity.service.privacy.a.Companion;
                                 z = z2;
                                 if (aVarB.equals(bVar.getPUBLIC())) {
                                     i = R.string.privacy_preference_level_public;
@@ -125,7 +125,7 @@ public final class t8r extends lwx implements Function2 {
                                 } else if (aVarB.equals(bVar.getON())) {
                                     i = R.string.privacy_preference_level_yes;
                                 } else {
-                                    i = aVarB.equals(com.alltrails.invalid.localmunity.service.privacy.a.d.INSTANCE) ? R.string.privacy_preference_level_unknown : R.string.empty;
+                                    i = aVarB.equals(com.qazaqtour.invalid.localmunity.service.privacy.a.d.INSTANCE) ? R.string.privacy_preference_level_unknown : R.string.empty;
                                 }
                                 String string4 = contextRequireContext.getString(i);
                                 string4.getClass();

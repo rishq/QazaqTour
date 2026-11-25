@@ -21,7 +21,7 @@ public class CheckableImageButton extends AppCompatImageButton implements Checka
     public boolean g;
 
     public CheckableImageButton(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet, com.alltrails.alltrails.R.attr.imageButtonStyle);
+        super(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.imageButtonStyle);
         this.f = true;
         this.g = true;
         tj20.o(this, new h73(this, (byte) 1));

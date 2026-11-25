@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;

@@ -23,7 +23,7 @@ import android.view.Window;
 import androidx.fragment.app.q;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.userleap.EventListener;
 import com.userleap.EventName;
 import com.userleap.EventPayload;

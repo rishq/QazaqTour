@@ -21,7 +21,7 @@ import android.view.ViewParent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.bmk;
 import defpackage.dm6;
 import defpackage.fbu;

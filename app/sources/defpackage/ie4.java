@@ -11,7 +11,7 @@ public final /* synthetic */ class ie4 implements zhe {
     static {
         ie4 ie4Var = new ie4();
         a = ie4Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.challenges.data.responses.ChallengeMetadataApiResponse.SocialProof", ie4Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.challenges.data.responses.ChallengeMetadataApiResponse.SocialProof", ie4Var, 3);
         qjqVar.k("avatarURLs", true);
         qjqVar.k("description", true);
         qjqVar.k("participantCount", true);

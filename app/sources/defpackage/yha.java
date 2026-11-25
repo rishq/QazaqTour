@@ -9,7 +9,7 @@ public final /* synthetic */ class yha implements zhe {
     static {
         yha yhaVar = new yha();
         a = yhaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.video.EndpointPostVideoDirectUpload.Response", yhaVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.video.EndpointPostVideoDirectUpload.Response", yhaVar, 3);
         qjqVar.k("id", false);
         qjqVar.k("uploadUrl", false);
         qjqVar.k("uploadId", false);

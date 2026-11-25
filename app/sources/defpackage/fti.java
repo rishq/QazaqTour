@@ -13,7 +13,7 @@ import android.view.MenuItem;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.geojson.LineString;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.Style;
@@ -1844,7 +1844,7 @@ public abstract class fti {
         }
     }
 
-    public static final void r(com.alltrails.invalid.localmunity.service.privacy.a aVar, w7r w7rVar, Function1 function1, o7l o7lVar, rk5 rk5Var, int i, int i2) {
+    public static final void r(com.qazaqtour.invalid.localmunity.service.privacy.a aVar, w7r w7rVar, Function1 function1, o7l o7lVar, rk5 rk5Var, int i, int i2) {
         o7l o7lVar2;
         int i3;
         o7l o7lVar3;
@@ -1892,7 +1892,7 @@ public abstract class fti {
         }
     }
 
-    public static final void s(b7r b7rVar, com.alltrails.invalid.localmunity.service.privacy.a aVar, Function1 function1, rk5 rk5Var, int i) {
+    public static final void s(b7r b7rVar, com.qazaqtour.invalid.localmunity.service.privacy.a aVar, Function1 function1, rk5 rk5Var, int i) {
         wce wceVar = (wce) rk5Var;
         wceVar.H0(-1389371248);
         int i2 = i | (wceVar.j(b7rVar) ? 4 : 2) | (wceVar.j(aVar) ? 32 : 16);

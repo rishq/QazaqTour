@@ -9,8 +9,8 @@ import android.widget.LinearLayout;
 import androidx.appcompat.widget.Toolbar;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.RecyclerView;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliLinkPrimarySmall;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliLinkPrimarySmall;
 import com.canhub.cropper.CropImageView;
 import com.google.android.material.textfield.TextInputEditText;
 

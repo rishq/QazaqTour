@@ -11,7 +11,7 @@ public final /* synthetic */ class lic implements zhe {
     static {
         lic licVar = new lic();
         a = licVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.parser.FeaturesetJson", licVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.parser.FeaturesetJson", licVar, 1);
         qjqVar.k("selectors", true);
         descriptor = qjqVar;
     }

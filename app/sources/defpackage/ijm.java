@@ -2,9 +2,9 @@ package defpackage;
 
 import android.os.Build;
 import android.widget.Toast;
-import com.alltrails.alltrails.ui.navigator.a;
-import com.alltrails.alltrails.ui.observations.ObservationsActivity;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.observations.ObservationsActivity;
+import com.qazaqtour.model.MapIdentifier;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.List;
@@ -321,7 +321,7 @@ public final /* synthetic */ class ijm extends v4e implements Function1 {
                     k0nVar.d.f(a0n.d, ((izm) pzmVar).a, kzq.Apply);
                 } else if (pzmVar instanceof jzm) {
                     ftg ftgVar = k0nVar.f;
-                    com.alltrails.greylock.infra.environment.a aVar = ((jzm) pzmVar).a;
+                    com.qazaqtour.greylock.infra.environment.a aVar = ((jzm) pzmVar).a;
                     ftgVar.getClass();
                     aVar.getClass();
                     String apiHost = aVar.getApiHost();

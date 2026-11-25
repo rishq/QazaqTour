@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.net.Uri;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
 import io.ktor.http.ContentDisposition;
 import java.io.File;
 import okhttp3.OkHttpClient;
@@ -9,14 +9,14 @@ import okhttp3.OkHttpClient;
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
 public final class p5w extends szr {
-    public final IAllTrailsService n;
+    public final IQazaqTourService n;
     public final OkHttpClient o;
     public final hz0 p;
     public final Uri q;
 
-    public p5w(IAllTrailsService iAllTrailsService, OkHttpClient okHttpClient, String str, hz0 hz0Var) {
+    public p5w(IQazaqTourService iQazaqTourService, OkHttpClient okHttpClient, String str, hz0 hz0Var) {
         str.getClass();
-        this.n = iAllTrailsService;
+        this.n = iQazaqTourService;
         this.o = okHttpClient;
         this.p = hz0Var;
         this.q = Uri.parse(str);

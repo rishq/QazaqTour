@@ -409,7 +409,7 @@ public final class dpu extends lwx implements Function2 {
             java.lang.Object r0 = r7.l
             qzi r0 = (defpackage.qzi) r0
             java.lang.Object r1 = r7.k
-            com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity r1 = (com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity) r1
+            com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity r1 = (com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity) r1
             vo6 r2 = defpackage.vo6.COROUTINE_SUSPENDED
             byte r3 = r7.i
             r4 = 0
@@ -434,7 +434,7 @@ public final class dpu extends lwx implements Function2 {
             androidx.fragment.app.Fragment r8 = r8.F(r3)
             if (r8 == 0) goto L5c
             r7.i = r6
-            int r8 = com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity.Q
+            int r8 = com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity.Q
             boolean r8 = r0 instanceof defpackage.kzi
             if (r8 != 0) goto L42
             boolean r8 = r0 instanceof defpackage.hzi
@@ -463,7 +463,7 @@ public final class dpu extends lwx implements Function2 {
             java.lang.Object r8 = r7.j
             xp10 r8 = (defpackage.xp10) r8
             r7.i = r5
-            int r3 = com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity.Q
+            int r3 = com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity.Q
             java.lang.Object r7 = r1.L(r0, r8, r7)
             if (r7 != r2) goto L6b
         L6a:

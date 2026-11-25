@@ -9,7 +9,7 @@ public final /* synthetic */ class mun implements zhe {
     static {
         mun munVar = new mun();
         a = munVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationStatsDataApiResponse", munVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationStatsDataApiResponse", munVar, 2);
         qjqVar.k("numObservations", false);
         qjqVar.k("numSpecies", false);
         descriptor = qjqVar;

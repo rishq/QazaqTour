@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.graphics.PointF;
-import com.alltrails.alltrails.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.parks.b;
 import com.mapbox.bindgen.Value;
 import java.io.Serializable;
 import java.time.LocalDate;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.model.MapIdentifier;
 import java.util.Set;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

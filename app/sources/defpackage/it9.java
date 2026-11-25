@@ -5,8 +5,8 @@ import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
 import androidx.core.app.NotificationManagerCompat;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
 import java.util.ArrayList;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -83,7 +83,7 @@ public final class it9 {
             d8n d8nVar = new d8n(context, "drive_off_notification_channel");
             d8nVar.e = d8n.e(context.getText(R.string.drive_off_crop_notification_title));
             d8nVar.f = d8n.e(context.getText(R.string.drive_off_crop_notification_message_emoji));
-            d8nVar.G.icon = R.drawable.alltrails_notification_icon;
+            d8nVar.G.icon = R.drawable.qazaqtour_notification_icon;
             d8nVar.k = 1;
             d8nVar.h = activities;
             d8nVar.l(16, true);

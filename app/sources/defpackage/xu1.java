@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.ar.finder.ui.ArFinderPermissionFragment;
+import com.qazaqtour.ar.finder.ui.ArFinderPermissionFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function2;

@@ -12,7 +12,7 @@ public final /* synthetic */ class kej implements zhe {
     static {
         kej kejVar = new kej();
         a = kejVar;
-        qjq qjqVar = new qjq("com.alltrails.alltrails.util.telemetry.export.LogManifest.SessionInformation", kejVar, 8);
+        qjq qjqVar = new qjq("com.qazaqtour.qazaqtour.util.telemetry.export.LogManifest.SessionInformation", kejVar, 8);
         qjqVar.k("sessionID", false);
         qjqVar.k("startDate", false);
         qjqVar.k("endTime", true);

@@ -2,7 +2,7 @@ package defpackage;
 
 import android.database.Cursor;
 import androidx.work.OverwritingInputMerger;
-import com.alltrails.infra.map.data.offline.DatabaseOfflineTileCache;
+import com.qazaqtour.infra.map.data.offline.DatabaseOfflineTileCache;
 import io.ktor.sse.ServerSentEventKt;
 import java.io.IOException;
 import kotlin.text.StringsKt;

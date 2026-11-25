@@ -11,7 +11,7 @@ public final /* synthetic */ class zb7 implements zhe {
     static {
         zb7 zb7Var = new zb7();
         a = zb7Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.MapStartingState", zb7Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.MapStartingState", zb7Var, 2);
         qjqVar.k("centerPoint", true);
         qjqVar.k("zoomLevel", true);
         descriptor = qjqVar;

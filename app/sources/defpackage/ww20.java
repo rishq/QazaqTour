@@ -11,7 +11,7 @@ public final /* synthetic */ class ww20 implements zhe {
     static {
         ww20 ww20Var = new ww20();
         a = ww20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaSimpleTrail", ww20Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaSimpleTrail", ww20Var, 5);
         qjqVar.k("trailRemoteId", false);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k("distance", false);

@@ -9,7 +9,7 @@ public final /* synthetic */ class cak implements zhe {
     static {
         cak cakVar = new cak();
         a = cakVar;
-        qjq qjqVar = new qjq("com.alltrails.navigator.sections.data.model.MapSectionApiModel.GeoLocation", cakVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.sections.data.model.MapSectionApiModel.GeoLocation", cakVar, 2);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);
         descriptor = qjqVar;

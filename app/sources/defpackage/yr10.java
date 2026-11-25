@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.contentlist.collablists.invite.InviteInformationModalDialog;
-import com.alltrails.alltrails.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.invite.InviteInformationModalDialog;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.model.MapIdentifier;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;

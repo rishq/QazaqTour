@@ -304,9 +304,9 @@ public class DialogFragment extends Fragment implements DialogInterface.OnCancel
             dialog.show();
             View decorView = this.m.getWindow().getDecorView();
             decorView.getClass();
-            decorView.setTag(com.alltrails.alltrails.R.id.view_tree_lifecycle_owner, this);
-            decorView.setTag(com.alltrails.alltrails.R.id.view_tree_view_model_store_owner, this);
-            decorView.setTag(com.alltrails.alltrails.R.id.view_tree_saved_state_registry_owner, this);
+            decorView.setTag(com.qazaqtour.qazaqtour.R.id.view_tree_lifecycle_owner, this);
+            decorView.setTag(com.qazaqtour.qazaqtour.R.id.view_tree_view_model_store_owner, this);
+            decorView.setTag(com.qazaqtour.qazaqtour.R.id.view_tree_saved_state_registry_owner, this);
         }
     }
 

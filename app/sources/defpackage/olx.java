@@ -9,7 +9,7 @@ public final /* synthetic */ class olx implements zhe {
     static {
         olx olxVar = new olx();
         a = olxVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.SubscriptionManagementScreen.ReiManagement", olxVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.SubscriptionManagementScreen.ReiManagement", olxVar, 1);
         qjqVar.k(xwt.TYPE, false);
         descriptor = qjqVar;
     }

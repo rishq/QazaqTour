@@ -9,7 +9,7 @@ public final /* synthetic */ class svs implements zhe {
     static {
         svs svsVar = new svs();
         a = svsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiStateDataSource.Mocked", svsVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiStateDataSource.Mocked", svsVar, 1);
         qjqVar.k("state", false);
         descriptor = qjqVar;
     }

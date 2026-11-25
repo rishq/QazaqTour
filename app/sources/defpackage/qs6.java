@@ -3,8 +3,8 @@ package defpackage;
 import android.content.Intent;
 import android.os.Build;
 import androidx.activity.result.ActivityResult;
-import com.alltrails.alltrails.ui.content.ListId;
-import com.alltrails.alltrails.ui.list.bottomsheet.SaveToListBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.content.ListId;
+import com.qazaqtour.qazaqtour.ui.list.bottomsheet.SaveToListBottomSheetFragment;
 import kotlin.jvm.internal.Intrinsics;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

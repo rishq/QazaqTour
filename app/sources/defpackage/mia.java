@@ -11,7 +11,7 @@ public final /* synthetic */ class mia implements zhe {
     static {
         mia miaVar = new mia();
         a = miaVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.service.EndpointQuerySuggestions.QuerySuggestionsResponseApiModel", miaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.service.EndpointQuerySuggestions.QuerySuggestionsResponseApiModel", miaVar, 2);
         qjqVar.k("suggestions", false);
         qjqVar.k("meta", false);
         descriptor = qjqVar;

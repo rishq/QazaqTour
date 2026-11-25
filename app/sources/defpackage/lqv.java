@@ -13,7 +13,7 @@ public final /* synthetic */ class lqv implements zhe {
     static {
         lqv lqvVar = new lqv();
         a = lqvVar;
-        qjq qjqVar = new qjq("com.alltrails.alltrails.util.telemetry.export.sessionData.SessionDataExport", lqvVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.qazaqtour.util.telemetry.export.sessionData.SessionDataExport", lqvVar, 3);
         qjqVar.k("sessions", true);
         qjqVar.k("permanentProperties", true);
         qjqVar.k("processProperties", true);

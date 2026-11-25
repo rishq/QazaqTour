@@ -2,8 +2,8 @@ package defpackage;
 
 import android.view.animation.AnimationUtils;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.snackbar.SnackbarView;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.snackbar.SnackbarView;
 import kotlin.Unit;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

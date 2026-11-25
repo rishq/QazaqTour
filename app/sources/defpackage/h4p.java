@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.content.ComponentName;
-import com.alltrails.alltrails.ui.parks.ParkActivity;
-import com.alltrails.alltrails.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.parks.b;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;

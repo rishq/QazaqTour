@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig$PrivacyCheck$Share;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig$PrivacyCheck$Share;
 import java.util.HashMap;
 import java.util.List;
 import kotlin.Unit;

@@ -1,9 +1,9 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 
@@ -73,10 +73,10 @@ public final class d6r {
         do {
             e6xVar = this.c;
             value = e6xVar.getValue();
-            w7r w7rVar = com.alltrails.shared.privacy.level.domain.android.a.a;
+            w7r w7rVar = com.qazaqtour.shared.privacy.level.domain.android.a.a;
             map = new PrivacyPreferenceType.Map(h40Var.b);
             j = h40Var.b;
-        } while (!e6xVar.k(value, i6r.a((i6r) value, aVar, false, com.alltrails.shared.privacy.level.domain.android.a.a(map, new PrivacyPreferenceChooserConfiguration.Default(new PrivacyPreferenceType.Map(j), aVar, Long.valueOf(j), t7r.Save)), 2)));
+        } while (!e6xVar.k(value, i6r.a((i6r) value, aVar, false, com.qazaqtour.shared.privacy.level.domain.android.a.a(map, new PrivacyPreferenceChooserConfiguration.Default(new PrivacyPreferenceType.Map(j), aVar, Long.valueOf(j), t7r.Save)), 2)));
         return Unit.a;
     }
 

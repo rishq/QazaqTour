@@ -251,13 +251,13 @@ public class GoogleApiAvailability extends a {
             d8nVar.v(i3);
             d8nVar.s(2);
             if (cn3.f0(context)) {
-                d8nVar.a(2131231032, pendingIntent, resources.getString(com.alltrails.alltrails.R.string.common_open_on_phone));
+                d8nVar.a(2131231032, pendingIntent, resources.getString(com.qazaqtour.qazaqtour.R.string.common_open_on_phone));
             } else {
                 d8nVar.i(pendingIntent);
             }
         } else {
             d8nVar.v(R.drawable.stat_sys_warning);
-            d8nVar.y(resources.getString(com.alltrails.alltrails.R.string.common_google_play_services_notification_ticker));
+            d8nVar.y(resources.getString(com.qazaqtour.qazaqtour.R.string.common_google_play_services_notification_ticker));
             d8nVar.z(System.currentTimeMillis());
             d8nVar.i(pendingIntent);
             d8nVar.j(strD);
@@ -268,7 +268,7 @@ public class GoogleApiAvailability extends a {
         if (str2 == null) {
             str2 = "com.google.android.gms.availability";
             NotificationChannel notificationChannel = notificationManager.getNotificationChannel("com.google.android.gms.availability");
-            String string = context.getResources().getString(com.alltrails.alltrails.R.string.common_google_play_services_notification_channel_name);
+            String string = context.getResources().getString(com.qazaqtour.qazaqtour.R.string.common_google_play_services_notification_channel_name);
             if (notificationChannel == null) {
                 notificationManager.createNotificationChannel(new NotificationChannel("com.google.android.gms.availability", string, 4));
             } else if (!string.contentEquals(notificationChannel.getName())) {

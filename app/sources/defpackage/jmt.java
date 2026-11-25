@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import java.util.ArrayList;
 import java.util.Collection;

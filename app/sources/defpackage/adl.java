@@ -11,7 +11,7 @@ public final /* synthetic */ class adl implements zhe {
     static {
         adl adlVar = new adl();
         a = adlVar;
-        qjq qjqVar = new qjq("com.alltrails.user.lists.data.request.MultiCopyListRequest", adlVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.user.lists.data.request.MultiCopyListRequest", adlVar, 2);
         qjqVar.k("list_ids", false);
         qjqVar.k("name", false);
         descriptor = qjqVar;

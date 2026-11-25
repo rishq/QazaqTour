@@ -9,7 +9,7 @@ public final /* synthetic */ class j8q implements zhe {
     static {
         j8q j8qVar = new j8q();
         a = j8qVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.PhotoHighlightPhotoDto", j8qVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.PhotoHighlightPhotoDto", j8qVar, 3);
         qjqVar.k("id", true);
         qjqVar.k("photoHash", true);
         qjqVar.k("thumbHash", true);

@@ -9,7 +9,7 @@ public final /* synthetic */ class qcs implements zhe {
     static {
         qcs qcsVar = new qcs();
         a = qcsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.RecordingDetailIdentifier.bySlug", qcsVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.RecordingDetailIdentifier.bySlug", qcsVar, 1);
         qjqVar.k("slug", false);
         descriptor = qjqVar;
     }

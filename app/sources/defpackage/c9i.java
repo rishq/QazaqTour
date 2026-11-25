@@ -19,7 +19,7 @@ import androidx.camera.core.ImageCaptureException;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.media3.ui.PlayerView;
 import com.airbnb.lottie.LottieAnimationView;
-import com.alltrails.alltrails.ui.map.MapDownloadIndicatorView;
+import com.qazaqtour.qazaqtour.ui.map.MapDownloadIndicatorView;
 import com.mapbox.common.LifecycleState;
 import com.mapbox.common.LifecycleUtils;
 import com.mapbox.maps.renderer.MapboxRenderThread;

@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.jvm.functions.Function1;
 
@@ -37,7 +37,7 @@ public final class q5p implements m7v {
             Object objO0 = wceVar.o0();
             if (z || objO0 == qk5.a) {
                 k6pVar2 = k6pVar;
-                sxn sxnVar = new sxn(1, k6pVar2, k6p.class, "onAction", "onAction(Lcom/alltrails/debug/drawer/toolboxes/parkandarea/ParkAndAreaToolboxViewModel$Action;)V", 0, (byte) 12);
+                sxn sxnVar = new sxn(1, k6pVar2, k6p.class, "onAction", "onAction(Lcom/qazaqtour/debug/drawer/toolboxes/parkandarea/ParkAndAreaToolboxViewModel$Action;)V", 0, (byte) 12);
                 wceVar.R0(sxnVar);
                 objO0 = sxnVar;
             } else {

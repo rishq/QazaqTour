@@ -9,7 +9,7 @@ public final /* synthetic */ class qe10 implements zhe {
     static {
         qe10 qe10Var = new qe10();
         a = qe10Var;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.UpdateMapRouteRequestApiModel.LineDisplayProperty", qe10Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.UpdateMapRouteRequestApiModel.LineDisplayProperty", qe10Var, 1);
         qjqVar.k("color", false);
         descriptor = qjqVar;
     }

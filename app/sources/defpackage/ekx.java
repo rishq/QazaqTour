@@ -23,23 +23,23 @@ public final /* synthetic */ class ekx implements Function0 {
             case 0:
                 return a20.Companion.serializer();
             case 1:
-                return new mgn("com.alltrails.infra.purchases.domain.subscription.SubscriptionInfo.SubscriptionStatus.Expired", mkx.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.purchases.domain.subscription.SubscriptionInfo.SubscriptionStatus.Expired", mkx.INSTANCE, new Annotation[0]);
             case 2:
-                return new mgn("com.alltrails.infra.purchases.domain.subscription.SubscriptionInfo.SubscriptionStatus.Pending", nkx.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.purchases.domain.subscription.SubscriptionInfo.SubscriptionStatus.Pending", nkx.INSTANCE, new Annotation[0]);
             case 3:
-                return new mgn("com.alltrails.infra.purchases.domain.subscription.SubscriptionInfo.SubscriptionStatus.Renewing", okx.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.purchases.domain.subscription.SubscriptionInfo.SubscriptionStatus.Renewing", okx.INSTANCE, new Annotation[0]);
             case 4:
-                return new mgn("com.alltrails.infra.purchases.domain.subscription.SubscriptionInfo.SubscriptionStatus.Trial", pkx.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.purchases.domain.subscription.SubscriptionInfo.SubscriptionStatus.Trial", pkx.INSTANCE, new Annotation[0]);
             case 5:
                 return dss.Companion.serializer();
             case 6:
-                return nie.v("com.alltrails.infra.purchases.domain.subscription.SubscriptionPlatform", smx.values(), new String[]{cix.PROVIDER_GOOGLE, cix.PROVIDER_APPLE, cix.PROVIDER_RECURLY}, new Annotation[][]{null, null, null});
+                return nie.v("com.qazaqtour.infra.purchases.domain.subscription.SubscriptionPlatform", smx.values(), new String[]{cix.PROVIDER_GOOGLE, cix.PROVIDER_APPLE, cix.PROVIDER_RECURLY}, new Annotation[][]{null, null, null});
             case 7:
-                return new mgn("com.alltrails.infra.premium.subscription.domain.SubscriptionTier.Free", jnx.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.premium.subscription.domain.SubscriptionTier.Free", jnx.INSTANCE, new Annotation[0]);
             case 8:
-                return new mgn("com.alltrails.infra.premium.subscription.domain.SubscriptionTier.Premium.Peak", lnx.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.premium.subscription.domain.SubscriptionTier.Premium.Peak", lnx.INSTANCE, new Annotation[0]);
             case 9:
-                return new mgn("com.alltrails.infra.premium.subscription.domain.SubscriptionTier.Premium.Plus", mnx.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.premium.subscription.domain.SubscriptionTier.Premium.Plus", mnx.INSTANCE, new Annotation[0]);
             case 10:
                 return Unit.a;
             case 11:

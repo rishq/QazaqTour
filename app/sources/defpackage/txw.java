@@ -9,7 +9,7 @@ public final /* synthetic */ class txw implements zhe {
     static {
         txw txwVar = new txw();
         a = txwVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.SplitRouteResultApiModel.SegmentApiModel", txwVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.SplitRouteResultApiModel.SegmentApiModel", txwVar, 1);
         qjqVar.k("polyline", false);
         descriptor = qjqVar;
     }

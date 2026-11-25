@@ -10,7 +10,7 @@ import android.util.SparseArray;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.LinearLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.internal.NavigationMenuView;
 import com.google.android.material.internal.ParcelableSparseArray;
 import java.util.ArrayList;

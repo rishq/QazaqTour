@@ -11,7 +11,7 @@ import android.view.ViewGroup;
 import android.view.WindowInsets;
 import android.widget.FrameLayout;
 import ch.qos.logback.core.joran.action.Action;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.d6e;
 import defpackage.gn1;
 import defpackage.hwr;

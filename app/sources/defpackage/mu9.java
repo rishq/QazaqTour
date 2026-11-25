@@ -12,7 +12,7 @@ import android.graphics.drawable.StateListDrawable;
 import android.view.accessibility.AccessibilityManager;
 import android.view.animation.LinearInterpolator;
 import android.widget.AutoCompleteTextView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.textfield.TextInputLayout;
 import java.util.LinkedHashSet;
 import java.util.WeakHashMap;

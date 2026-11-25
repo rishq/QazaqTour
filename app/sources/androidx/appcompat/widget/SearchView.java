@@ -34,7 +34,7 @@ import android.widget.AutoCompleteTextView;
 import android.widget.ImageView;
 import androidx.customview.view.AbsSavedState;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.a7v;
 import defpackage.b7v;
 import defpackage.bm1;

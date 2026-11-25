@@ -9,111 +9,111 @@ import android.view.WindowManager;
 import androidx.core.app.NotificationManagerCompat;
 import ch.qos.logback.core.net.SyslogConstants;
 import co.datadome.sdk.DataDomeInterceptor;
-import com.alltrails.alltrails.BasePhotoUploadFragment;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.StartActivity;
-import com.alltrails.alltrails.apiclient.BandwidthSamplingEventListener;
-import com.alltrails.alltrails.apiclient.ConfigInformationServiceRequestInterceptor;
-import com.alltrails.alltrails.apiclient.DeviceInformationServiceRequestInterceptor;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.apiclient.IsUnauthorizedAlltrailsRequestUseCase;
-import com.alltrails.alltrails.apiclient.LogInvalidAuthSessionAnalyticsToEmbraceUseCase;
-import com.alltrails.alltrails.apiclient.NetworkConstraintAwareTimeoutInterceptor;
-import com.alltrails.alltrails.apiclient.NetworkLoggingInterceptor;
-import com.alltrails.alltrails.apiclient.NetworkUsageEventListener;
-import com.alltrails.alltrails.apiclient.ReceivedCookiesInterceptor;
-import com.alltrails.alltrails.apiclient.ServiceUsersV4;
-import com.alltrails.alltrails.apiclient.SwitchApiEnvironmentInterceptor;
-import com.alltrails.alltrails.app.AllTrailsApplication;
-import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
-import com.alltrails.invalid.localmunity.page.CommunityActivity;
-import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
-import com.alltrails.invalid.localponent.ProgressDialogFragment;
-import com.alltrails.alltrails.track.recorder.LiveShareNotificationService;
-import com.alltrails.alltrails.track.service.TrackRecorderService;
-import com.alltrails.alltrails.ui.FullscreenActivity;
-import com.alltrails.alltrails.ui.activityMap.ActivityMapActivity;
-import com.alltrails.alltrails.ui.ads.InterstitialAdActivity;
-import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
-import com.alltrails.alltrails.ui.authentication.AuthActivity;
-import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
-import com.alltrails.alltrails.ui.dialog.AttributeSelectionDialog;
-import com.alltrails.alltrails.ui.dialog.ChoosePhotoTypeDialog;
-import com.alltrails.alltrails.ui.dialog.ErrorDialog;
-import com.alltrails.alltrails.ui.dialog.ItemSelectionDialog;
-import com.alltrails.alltrails.ui.guides.GuideActivity;
-import com.alltrails.alltrails.ui.guides.GuidesLandingPageActivity;
-import com.alltrails.alltrails.ui.hiketogether.HikeTogetherEventActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListActivity;
-import com.alltrails.alltrails.ui.map.EditWaypointActivity;
-import com.alltrails.alltrails.ui.map.EditWaypointFragment;
-import com.alltrails.alltrails.ui.map.TrackingSaveTrailSelectionListActivity;
-import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.gallery.GalleryPagerActivity;
-import com.alltrails.alltrails.ui.map.util.MapPhotoUploadMenuFragment;
-import com.alltrails.alltrails.ui.map.util.mapcontrols.MapControlsFragment;
-import com.alltrails.alltrails.ui.memories.ShareMemoriesActivity;
-import com.alltrails.alltrails.ui.navigator.NavigatorActivity;
-import com.alltrails.alltrails.ui.observations.ObservationsActivity;
-import com.alltrails.alltrails.ui.parkdownloadeducation.ParkDownloadEducationActivity;
-import com.alltrails.alltrails.ui.parks.ParkActivity;
-import com.alltrails.alltrails.ui.parks.ParkDetailsActivity;
-import com.alltrails.alltrails.ui.passport.StampBookActivity;
-import com.alltrails.alltrails.ui.photo.PhotoGalleryActivity;
-import com.alltrails.alltrails.ui.photo.TrailPhotoEditActivity;
-import com.alltrails.alltrails.ui.photo.TrailPhotoEditFragment;
-import com.alltrails.alltrails.ui.record.telemetry.RecordingTelemetryFragment;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
-import com.alltrails.alltrails.ui.recordingdetail.splits.SplitsBottomSheetFragment;
-import com.alltrails.alltrails.ui.recordingshare.RecordingShareActivity;
-import com.alltrails.alltrails.ui.referral.ReferralActivity;
-import com.alltrails.alltrails.ui.report.issue.ReportIssueActivity;
-import com.alltrails.alltrails.ui.reviews.RecentReviewsDialogFragment;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsActivity;
-import com.alltrails.alltrails.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
-import com.alltrails.alltrails.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
-import com.alltrails.alltrails.ui.sharing.ShareActivity;
-import com.alltrails.alltrails.ui.trail.recordings.RecordingExtendedListActivity;
-import com.alltrails.alltrails.ui.trail.reviews.TrailAddReviewActivity;
-import com.alltrails.alltrails.ui.trail.reviews.TrailAddReviewFragment;
-import com.alltrails.alltrails.ui.trail.reviews.TrailReviewEditBottomSheet;
-import com.alltrails.alltrails.ui.user.CalorieInfoActivity;
-import com.alltrails.alltrails.ui.user.CalorieInfoFragment;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
-import com.alltrails.alltrails.ui.user.editprofile.EditProfileActivity;
-import com.alltrails.alltrails.ui.user.profile.ProfileActivity;
-import com.alltrails.alltrails.ui.user.stats.v2.UserStatsV2Activity;
-import com.alltrails.alltrails.ui.util.LocationPromptFragment;
-import com.alltrails.alltrails.ui.waypoints.bottomsheet.WaypointListBottomSheetFragment;
-import com.alltrails.alltrails.util.debugdrawer.ToolboxActivity;
-import com.alltrails.braze.AllTrailsBrazeMessagingService;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
-import com.alltrails.crop.recording.ui.CropRecordingActivity;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
-import com.alltrails.feature.subscription.mgmt.ui.SubscriptionManagementActivity;
-import com.alltrails.feature.sunset.UpgradeRequiredActivity;
-import com.alltrails.feature.trip.assistant.ui.TripAssistantActivity;
-import com.alltrails.growth.plus.upsell.ui.modular.ModularUpsellFragment;
-import com.alltrails.growth.plus.upsell.ui.modular.ProUpgradeActivity;
-import com.alltrails.infra.db.database.content.DatabaseContent;
-import com.alltrails.infra.db.database.user.UserDatabase;
-import com.alltrails.infra.map.data.offline.DatabaseDownloadStatus;
-import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
-import com.alltrails.inspiration.content.ui.InspirationalContentActivity;
-import com.alltrails.map.data.service.MapLayerDownloadService;
-import com.alltrails.navigator.liveshare.ui.LiveShareIntroScreen;
-import com.alltrails.onboarding.ui.education.PlusEducationHubActivity;
-import com.alltrails.onboarding.ui.welcome.PlusWelcomeActivity;
-import com.alltrails.onboarding.ui.welcome.PlusWelcomeFragment;
-import com.alltrails.outdoor.lens.ui.OutdoorLensActivity;
-import com.alltrails.parks.download.alert.UiAlertParkDownloadStartedSnackbarFragment;
-import com.alltrails.report.conditions.ui.ReportConditionsActivity;
-import com.alltrails.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
-import com.alltrails.shared.offline.ui.smartdownloads.SmartDownloadActivity;
+import com.qazaqtour.qazaqtour.BasePhotoUploadFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.StartActivity;
+import com.qazaqtour.qazaqtour.apiclient.BandwidthSamplingEventListener;
+import com.qazaqtour.qazaqtour.apiclient.ConfigInformationServiceRequestInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.DeviceInformationServiceRequestInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.apiclient.IsUnauthorizedQazaqTourRequestUseCase;
+import com.qazaqtour.qazaqtour.apiclient.LogInvalidAuthSessionAnalyticsToEmbraceUseCase;
+import com.qazaqtour.qazaqtour.apiclient.NetworkConstraintAwareTimeoutInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.NetworkLoggingInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.NetworkUsageEventListener;
+import com.qazaqtour.qazaqtour.apiclient.ReceivedCookiesInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.ServiceUsersV4;
+import com.qazaqtour.qazaqtour.apiclient.SwitchApiEnvironmentInterceptor;
+import com.qazaqtour.qazaqtour.app.QazaqTourApplication;
+import com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
+import com.qazaqtour.invalid.localmunity.page.CommunityActivity;
+import com.qazaqtour.invalid.localponent.ConfirmationDialogFragment;
+import com.qazaqtour.invalid.localponent.ProgressDialogFragment;
+import com.qazaqtour.qazaqtour.track.recorder.LiveShareNotificationService;
+import com.qazaqtour.qazaqtour.track.service.TrackRecorderService;
+import com.qazaqtour.qazaqtour.ui.FullscreenActivity;
+import com.qazaqtour.qazaqtour.ui.activityMap.ActivityMapActivity;
+import com.qazaqtour.qazaqtour.ui.ads.InterstitialAdActivity;
+import com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity;
+import com.qazaqtour.qazaqtour.ui.authentication.AuthActivity;
+import com.qazaqtour.qazaqtour.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.dialog.AttributeSelectionDialog;
+import com.qazaqtour.qazaqtour.ui.dialog.ChoosePhotoTypeDialog;
+import com.qazaqtour.qazaqtour.ui.dialog.ErrorDialog;
+import com.qazaqtour.qazaqtour.ui.dialog.ItemSelectionDialog;
+import com.qazaqtour.qazaqtour.ui.guides.GuideActivity;
+import com.qazaqtour.qazaqtour.ui.guides.GuidesLandingPageActivity;
+import com.qazaqtour.qazaqtour.ui.hiketogether.HikeTogetherEventActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListActivity;
+import com.qazaqtour.qazaqtour.ui.map.EditWaypointActivity;
+import com.qazaqtour.qazaqtour.ui.map.EditWaypointFragment;
+import com.qazaqtour.qazaqtour.ui.map.TrackingSaveTrailSelectionListActivity;
+import com.qazaqtour.qazaqtour.ui.map.layermenu.MapLayerMenuSheetFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.gallery.GalleryPagerActivity;
+import com.qazaqtour.qazaqtour.ui.map.util.MapPhotoUploadMenuFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.mapcontrols.MapControlsFragment;
+import com.qazaqtour.qazaqtour.ui.memories.ShareMemoriesActivity;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorActivity;
+import com.qazaqtour.qazaqtour.ui.observations.ObservationsActivity;
+import com.qazaqtour.qazaqtour.ui.parkdownloadeducation.ParkDownloadEducationActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.passport.StampBookActivity;
+import com.qazaqtour.qazaqtour.ui.photo.PhotoGalleryActivity;
+import com.qazaqtour.qazaqtour.ui.photo.TrailPhotoEditActivity;
+import com.qazaqtour.qazaqtour.ui.photo.TrailPhotoEditFragment;
+import com.qazaqtour.qazaqtour.ui.record.telemetry.RecordingTelemetryFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.splits.SplitsBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.recordingshare.RecordingShareActivity;
+import com.qazaqtour.qazaqtour.ui.referral.ReferralActivity;
+import com.qazaqtour.qazaqtour.ui.report.issue.ReportIssueActivity;
+import com.qazaqtour.qazaqtour.ui.reviews.RecentReviewsDialogFragment;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsActivity;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.ShareActivity;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.RecordingExtendedListActivity;
+import com.qazaqtour.qazaqtour.ui.trail.reviews.TrailAddReviewActivity;
+import com.qazaqtour.qazaqtour.ui.trail.reviews.TrailAddReviewFragment;
+import com.qazaqtour.qazaqtour.ui.trail.reviews.TrailReviewEditBottomSheet;
+import com.qazaqtour.qazaqtour.ui.user.CalorieInfoActivity;
+import com.qazaqtour.qazaqtour.ui.user.CalorieInfoFragment;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.user.editprofile.EditProfileActivity;
+import com.qazaqtour.qazaqtour.ui.user.profile.ProfileActivity;
+import com.qazaqtour.qazaqtour.ui.user.stats.v2.UserStatsV2Activity;
+import com.qazaqtour.qazaqtour.ui.util.LocationPromptFragment;
+import com.qazaqtour.qazaqtour.ui.waypoints.bottomsheet.WaypointListBottomSheetFragment;
+import com.qazaqtour.qazaqtour.util.debugdrawer.ToolboxActivity;
+import com.qazaqtour.braze.QazaqTourBrazeMessagingService;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.crop.recording.ui.CropRecordingActivity;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.feature.subscription.mgmt.ui.SubscriptionManagementActivity;
+import com.qazaqtour.feature.sunset.UpgradeRequiredActivity;
+import com.qazaqtour.feature.trip.assistant.ui.TripAssistantActivity;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ModularUpsellFragment;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ProUpgradeActivity;
+import com.qazaqtour.infra.db.database.content.DatabaseContent;
+import com.qazaqtour.infra.db.database.user.UserDatabase;
+import com.qazaqtour.infra.map.data.offline.DatabaseDownloadStatus;
+import com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService;
+import com.qazaqtour.inspiration.content.ui.InspirationalContentActivity;
+import com.qazaqtour.map.data.service.MapLayerDownloadService;
+import com.qazaqtour.navigator.liveshare.ui.LiveShareIntroScreen;
+import com.qazaqtour.onboarding.ui.education.PlusEducationHubActivity;
+import com.qazaqtour.onboarding.ui.welcome.PlusWelcomeActivity;
+import com.qazaqtour.onboarding.ui.welcome.PlusWelcomeFragment;
+import com.qazaqtour.outdoor.lens.ui.OutdoorLensActivity;
+import com.qazaqtour.parks.download.alert.UiAlertParkDownloadStartedSnackbarFragment;
+import com.qazaqtour.report.conditions.ui.ReportConditionsActivity;
+import com.qazaqtour.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
+import com.qazaqtour.shared.offline.ui.smartdownloads.SmartDownloadActivity;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;
 import com.google.gson.Gson;
 import io.netty.handler.codec.http.HttpConstants;
@@ -1392,7 +1392,7 @@ public final class p28 extends yz {
         this.t8 = h18.B(p28Var, 396);
         this.u8 = h18.d(p28Var, 399);
         this.v8 = h18.B(p28Var, 398);
-        this.w8 = h18.d(p28Var, IsUnauthorizedAlltrailsRequestUseCase.UnauthorizedResponseCode);
+        this.w8 = h18.d(p28Var, IsUnauthorizedQazaqTourRequestUseCase.UnauthorizedResponseCode);
     }
 
     public final ov9 F1() {
@@ -1762,10 +1762,10 @@ public final class p28 extends yz {
         pl1VarA.g(SavedActivity.class, this.X1);
         pl1VarA.g(TrackRecorderService.class, this.Y1);
         pl1VarA.g(MapLayerDownloadService.class, this.Z1);
-        pl1VarA.g(AllTrailsWearableListenerService.class, this.a2);
-        pl1VarA.g(AllTrailsBrazeMessagingService.class, this.b2);
+        pl1VarA.g(QazaqTourWearableListenerService.class, this.a2);
+        pl1VarA.g(QazaqTourBrazeMessagingService.class, this.b2);
         pl1VarA.g(ShareMemoriesActivity.class, this.c2);
-        pl1VarA.g(AllTrailsSettingsActivity.class, this.d2);
+        pl1VarA.g(QazaqTourSettingsActivity.class, this.d2);
         pl1VarA.g(SingleCommunityFeedPostActivity.class, this.e2);
         pl1VarA.g(StampBookActivity.class, this.f2);
         pl1VarA.g(UserContentListActivity.class, this.g2);
@@ -1957,8 +1957,8 @@ public final class p28 extends yz {
         return rt60Var;
     }
 
-    public final void R0(AllTrailsApplication allTrailsApplication) {
-        allTrailsApplication.e = N();
+    public final void R0(QazaqTourApplication qazaqtourApplication) {
+        qazaqtourApplication.e = N();
         int i = cgg.d;
         szr.m(10, "expectedSize");
         zfg zfgVar = new zfg(10);
@@ -2006,12 +2006,12 @@ public final class p28 extends yz {
         zfgVar.g(new d((d03) this.w3.get()));
         zfgVar.g(new vc8((ofy) dorVar4.get(), (fvw) this.b3.get()));
         zfgVar.h(jaaVar);
-        allTrailsApplication.f = zfgVar.i();
-        allTrailsApplication.g = (w830) this.G8.get();
-        allTrailsApplication.h = (u1s) this.Z7.get();
+        qazaqtourApplication.f = zfgVar.i();
+        qazaqtourApplication.g = (w830) this.G8.get();
+        qazaqtourApplication.h = (u1s) this.Z7.get();
         o28 o28Var3 = this.V2;
-        allTrailsApplication.i = new xi50((s9) o28Var3.get());
-        allTrailsApplication.j = (ki) this.P2.get();
+        qazaqtourApplication.i = new xi50((s9) o28Var3.get());
+        qazaqtourApplication.j = (ki) this.P2.get();
         llg llgVar = new llg(il9.a(this.E2), (byte) 0);
         dor dorVar6 = this.O2;
         wk3 wk3Var = (wk3) dorVar6.get();
@@ -2072,7 +2072,7 @@ public final class p28 extends yz {
         tab tabVar = new tab();
         tabVar.b = new xi50(tfjVar4);
         tabVar.c = cggVarV;
-        allTrailsApplication.k = tabVar;
+        qazaqtourApplication.k = tabVar;
     }
 
     public final c6j R1() {
@@ -2476,7 +2476,7 @@ public final class p28 extends yz {
         i550 i550VarC = c();
         nj2 nj2Var = (nj2) this.S3.get();
         dor dorVar = this.c3;
-        return new b00(i550VarC, new a40(nj2Var, (ofy) dorVar.get(), new LogInvalidAuthSessionAnalyticsToEmbraceUseCase((ofy) dorVar.get()), new IsUnauthorizedAlltrailsRequestUseCase(), K1()), (DeviceInformationServiceRequestInterceptor) this.x3.get(), (ConfigInformationServiceRequestInterceptor) this.z3.get(), (DataDomeInterceptor) this.A3.get(), (SwitchApiEnvironmentInterceptor) this.B3.get(), (NetworkLoggingInterceptor) this.D3.get(), new ReceivedCookiesInterceptor(K1()), new fg10(this.c.b, K1()), (qf8) this.r4.get(), new sk2((vk2) this.t4.get(), (ofy) dorVar.get()), new NetworkConstraintAwareTimeoutInterceptor((ene) this.u4.get()), (NetworkUsageEventListener) this.v4.get(), new BandwidthSamplingEventListener((d03) this.w3.get()), (rmj) this.t3.get());
+        return new b00(i550VarC, new a40(nj2Var, (ofy) dorVar.get(), new LogInvalidAuthSessionAnalyticsToEmbraceUseCase((ofy) dorVar.get()), new IsUnauthorizedQazaqTourRequestUseCase(), K1()), (DeviceInformationServiceRequestInterceptor) this.x3.get(), (ConfigInformationServiceRequestInterceptor) this.z3.get(), (DataDomeInterceptor) this.A3.get(), (SwitchApiEnvironmentInterceptor) this.B3.get(), (NetworkLoggingInterceptor) this.D3.get(), new ReceivedCookiesInterceptor(K1()), new fg10(this.c.b, K1()), (qf8) this.r4.get(), new sk2((vk2) this.t4.get(), (ofy) dorVar.get()), new NetworkConstraintAwareTimeoutInterceptor((ene) this.u4.get()), (NetworkUsageEventListener) this.v4.get(), new BandwidthSamplingEventListener((d03) this.w3.get()), (rmj) this.t3.get());
     }
 
     public final ebe b0() {
@@ -2597,12 +2597,12 @@ public final class p28 extends yz {
     }
 
     public final skd f1() {
-        IAllTrailsService iAllTrailsService = (IAllTrailsService) this.T3.get();
-        iAllTrailsService.getClass();
+        IQazaqTourService iQazaqTourService = (IQazaqTourService) this.T3.get();
+        iQazaqTourService.getClass();
         ofy ofyVar = (ofy) this.c3.get();
         q0b q0bVar = tvu.b;
         cn3.D(q0bVar);
-        return new skd(iAllTrailsService, ofyVar, q0bVar);
+        return new skd(iQazaqTourService, ofyVar, q0bVar);
     }
 
     public final vkq f2() {
@@ -3016,14 +3016,14 @@ public final class p28 extends yz {
     }
 
     public final xme v0() {
-        IAllTrailsService iAllTrailsService = (IAllTrailsService) this.T3.get();
+        IQazaqTourService iQazaqTourService = (IQazaqTourService) this.T3.get();
         yct yctVar = (yct) this.P3.get();
         q0b q0bVar = tvu.b;
         cn3.D(q0bVar);
-        iAllTrailsService.getClass();
+        iQazaqTourService.getClass();
         yctVar.getClass();
         xme xmeVar = new xme();
-        xmeVar.b = iAllTrailsService;
+        xmeVar.b = iQazaqTourService;
         xmeVar.c = yctVar;
         xmeVar.d = q0bVar;
         return xmeVar;
@@ -3046,11 +3046,11 @@ public final class p28 extends yz {
     }
 
     public final vge w0() {
-        IAllTrailsService iAllTrailsService = (IAllTrailsService) this.T3.get();
+        IQazaqTourService iQazaqTourService = (IQazaqTourService) this.T3.get();
         yct yctVar = (yct) this.P3.get();
         q0b q0bVar = tvu.b;
         cn3.D(q0bVar);
-        return new vge(iAllTrailsService, yctVar, q0bVar);
+        return new vge(iQazaqTourService, yctVar, q0bVar);
     }
 
     public final dfn w1() {
@@ -3086,11 +3086,11 @@ public final class p28 extends yz {
     }
 
     public final tuc x0() {
-        IAllTrailsService iAllTrailsService = (IAllTrailsService) this.T3.get();
+        IQazaqTourService iQazaqTourService = (IQazaqTourService) this.T3.get();
         yct yctVar = (yct) this.P3.get();
         q0b q0bVar = tvu.b;
         cn3.D(q0bVar);
-        return new tuc(iAllTrailsService, yctVar, q0bVar);
+        return new tuc(iQazaqTourService, yctVar, q0bVar);
     }
 
     public final k930 x1() {

@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
-import com.alltrails.alltrails.worker.exception.InsufficientSpaceForDownloadException;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.map.layermenu.MapLayerMenuSheetFragment;
+import com.qazaqtour.qazaqtour.worker.exception.InsufficientSpaceForDownloadException;
 import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.Locale;

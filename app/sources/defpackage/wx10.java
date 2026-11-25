@@ -24,9 +24,9 @@ public final /* synthetic */ class wx10 implements Function0 {
             case 2:
                 return new a52(gdx.a, (byte) 0);
             case 3:
-                return new mgn("com.alltrails.infra.purchases.domain.subscription.UserSubscriptionData.FreeUser", e920.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.purchases.domain.subscription.UserSubscriptionData.FreeUser", e920.INSTANCE, new Annotation[0]);
             case 4:
-                return new mgn("com.alltrails.infra.purchases.domain.subscription.UserSubscriptionData.NonRenewable", f920.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.purchases.domain.subscription.UserSubscriptionData.NonRenewable", f920.INSTANCE, new Annotation[0]);
             case 5:
                 return smx.Companion.serializer();
             case 6:
@@ -42,13 +42,13 @@ public final /* synthetic */ class wx10 implements Function0 {
             case 11:
                 g50[] g50VarArrValues = g50.values();
                 g50VarArrValues.getClass();
-                return new esa("com.alltrails.infra.map.domain.AlltrailsMapDomain.Waypoint.WaypointCategory", g50VarArrValues);
+                return new esa("com.qazaqtour.infra.map.domain.QazaqTourMapDomain.Waypoint.WaypointCategory", g50VarArrValues);
             case 12:
                 return Unit.a;
             case 13:
                 return new a52(gdx.a, (byte) 0);
             case 14:
-                return new mgn("com.alltrails.infra.wear.schema.WearSchemaNoRouteLoaded", mw20.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.wear.schema.WearSchemaNoRouteLoaded", mw20.INSTANCE, new Annotation[0]);
             case 15:
                 return new a52(gdx.a, (byte) 0);
             case 16:
@@ -56,17 +56,17 @@ public final /* synthetic */ class wx10 implements Function0 {
             case 17:
                 return sx20.Companion.serializer();
             case 18:
-                return nie.v("com.alltrails.infra.wear.schema.WearSchemaTurnByTurnBannerType", sx20.values(), new String[]{"cue", "proceedToStart", "routeCompleted", "segmentCompleted", "loading"}, new Annotation[][]{null, null, null, null, null});
+                return nie.v("com.qazaqtour.infra.wear.schema.WearSchemaTurnByTurnBannerType", sx20.values(), new String[]{"cue", "proceedToStart", "routeCompleted", "segmentCompleted", "loading"}, new Annotation[][]{null, null, null, null, null});
             case 19:
                 return new a52(d330.a, (byte) 0);
             case 20:
                 return new a52(x230.a, (byte) 0);
             case 21:
-                return nie.v("com.alltrails.overlays.data.model.WidgetsApiModel.MoonPhase", w230.values(), new String[]{"new_moon", "waxing_crescent", "first_quarter", "waxing_gibbous", "full_moon", "waning_gibbous", "last_quarter", "waning_crescent"}, new Annotation[][]{null, null, null, null, null, null, null, null});
+                return nie.v("com.qazaqtour.overlays.data.model.WidgetsApiModel.MoonPhase", w230.values(), new String[]{"new_moon", "waxing_crescent", "first_quarter", "waxing_gibbous", "full_moon", "waning_gibbous", "last_quarter", "waning_crescent"}, new Annotation[][]{null, null, null, null, null, null, null, null});
             case 22:
-                return new mgn("com.alltrails.feature.yearinreview.ui.model.YearInReviewNavKey.StoryCarousel", yc30.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.feature.yearinreview.ui.model.YearInReviewNavKey.StoryCarousel", yc30.INSTANCE, new Annotation[0]);
             case 23:
-                return new mgn("com.alltrails.feature.yearinreview.ui.model.YearInReviewNavKey.StoryGrid", zc30.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.feature.yearinreview.ui.model.YearInReviewNavKey.StoryGrid", zc30.INSTANCE, new Annotation[0]);
             default:
                 return Unit.a;
         }

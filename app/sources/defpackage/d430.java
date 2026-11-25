@@ -161,12 +161,12 @@ public final class d430 extends xb implements dc {
 
     public final void D(View view) {
         di8 wrapper;
-        ActionBarOverlayLayout actionBarOverlayLayout = (ActionBarOverlayLayout) view.findViewById(com.alltrails.alltrails.R.id.decor_content_parent);
+        ActionBarOverlayLayout actionBarOverlayLayout = (ActionBarOverlayLayout) view.findViewById(com.qazaqtour.qazaqtour.R.id.decor_content_parent);
         this.c = actionBarOverlayLayout;
         if (actionBarOverlayLayout != null) {
             actionBarOverlayLayout.setActionBarVisibilityCallback(this);
         }
-        KeyEvent.Callback callbackFindViewById = view.findViewById(com.alltrails.alltrails.R.id.action_bar);
+        KeyEvent.Callback callbackFindViewById = view.findViewById(com.qazaqtour.qazaqtour.R.id.action_bar);
         if (callbackFindViewById instanceof di8) {
             wrapper = (di8) callbackFindViewById;
         } else {
@@ -176,8 +176,8 @@ public final class d430 extends xb implements dc {
             wrapper = ((Toolbar) callbackFindViewById).getWrapper();
         }
         this.e = wrapper;
-        this.f = (ActionBarContextView) view.findViewById(com.alltrails.alltrails.R.id.action_context_bar);
-        ActionBarContainer actionBarContainer = (ActionBarContainer) view.findViewById(com.alltrails.alltrails.R.id.action_bar_container);
+        this.f = (ActionBarContextView) view.findViewById(com.qazaqtour.qazaqtour.R.id.action_context_bar);
+        ActionBarContainer actionBarContainer = (ActionBarContainer) view.findViewById(com.qazaqtour.qazaqtour.R.id.action_bar_container);
         this.d = actionBarContainer;
         di8 di8Var = this.e;
         if (di8Var == null || this.f == null || actionBarContainer == null) {
@@ -191,8 +191,8 @@ public final class d430 extends xb implements dc {
         }
         int i = context.getApplicationInfo().targetSdkVersion;
         v();
-        F(context.getResources().getBoolean(com.alltrails.alltrails.R.bool.abc_action_bar_embed_tabs));
-        TypedArray typedArrayObtainStyledAttributes = this.a.obtainStyledAttributes(null, kwr.a, com.alltrails.alltrails.R.attr.actionBarStyle, 0);
+        F(context.getResources().getBoolean(com.qazaqtour.qazaqtour.R.bool.abc_action_bar_embed_tabs));
+        TypedArray typedArrayObtainStyledAttributes = this.a.obtainStyledAttributes(null, kwr.a, com.qazaqtour.qazaqtour.R.attr.actionBarStyle, 0);
         if (typedArrayObtainStyledAttributes.getBoolean(14, false)) {
             if (!this.c.n()) {
                 k530.f("Action bar must be in overlay mode (Window.FEATURE_OVERLAY_ACTION_BAR) to enable hide on content scroll");
@@ -378,7 +378,7 @@ public final class d430 extends xb implements dc {
             return context;
         }
         TypedValue typedValue = new TypedValue();
-        this.a.getTheme().resolveAttribute(com.alltrails.alltrails.R.attr.actionBarWidgetTheme, typedValue, true);
+        this.a.getTheme().resolveAttribute(com.qazaqtour.qazaqtour.R.attr.actionBarWidgetTheme, typedValue, true);
         int i = typedValue.resourceId;
         if (i != 0) {
             ContextThemeWrapper contextThemeWrapper = new ContextThemeWrapper(this.a, i);
@@ -415,7 +415,7 @@ public final class d430 extends xb implements dc {
 
     @Override // defpackage.xb
     public final void j() {
-        F(this.a.getResources().getBoolean(com.alltrails.alltrails.R.bool.abc_action_bar_embed_tabs));
+        F(this.a.getResources().getBoolean(com.qazaqtour.qazaqtour.R.bool.abc_action_bar_embed_tabs));
     }
 
     @Override // defpackage.xb

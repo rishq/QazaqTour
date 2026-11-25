@@ -8,7 +8,7 @@ import androidx.compose.foundation.b;
 import androidx.compose.ui.input.pointer.PointerInputEventHandler;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.cloudmessaging.CloudMessage;
 import com.google.android.gms.tasks.Task;
 import com.google.gson.Gson;

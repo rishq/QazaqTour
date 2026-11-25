@@ -12,7 +12,7 @@ public final /* synthetic */ class qqv implements zhe {
     static {
         qqv qqvVar = new qqv();
         a = qqvVar;
-        qjq qjqVar = new qjq("com.alltrails.alltrails.util.telemetry.export.sessionData.SessionDataExport.SessionDataSession", qqvVar, 14);
+        qjq qjqVar = new qjq("com.qazaqtour.qazaqtour.util.telemetry.export.sessionData.SessionDataExport.SessionDataSession", qqvVar, 14);
         qjqVar.k("sessionID", false);
         qjqVar.k("processID", false);
         qjqVar.k("startTime", false);

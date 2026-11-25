@@ -9,7 +9,7 @@ public final /* synthetic */ class x230 implements zhe {
     static {
         x230 x230Var = new x230();
         a = x230Var;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.WidgetsApiModel.Precipitation", x230Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.WidgetsApiModel.Precipitation", x230Var, 3);
         qjqVar.k("day", false);
         qjqVar.k("value", false);
         qjqVar.k("valueHtml", false);

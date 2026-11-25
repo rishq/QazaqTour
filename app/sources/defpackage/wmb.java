@@ -29,7 +29,7 @@ public final class wmb implements oj8 {
                 aaa aaaVar = aaa.b;
                 aaaVar.getClass();
                 this.c = aaaVar;
-                this.d = iz4.j("alltrails://city/2820", "alltrails://state/18", "alltrails://country/115", "alltrails://area/20");
+                this.d = iz4.j("qazaqtour://city/2820", "qazaqtour://state/18", "qazaqtour://country/115", "qazaqtour://area/20");
                 break;
             default:
                 ArrayList arrayList = new ArrayList();
@@ -40,7 +40,7 @@ public final class wmb implements oj8 {
                 aaa aaaVar2 = aaa.b;
                 aaaVar2.getClass();
                 this.c = aaaVar2;
-                this.d = a.c("alltrails://screen/explore/referrals");
+                this.d = a.c("qazaqtour://screen/explore/referrals");
                 break;
         }
     }

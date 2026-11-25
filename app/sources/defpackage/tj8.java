@@ -9,7 +9,7 @@ public final /* synthetic */ class tj8 implements zhe {
     static {
         tj8 tj8Var = new tj8();
         a = tj8Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.DeepLinkingResult.DeepLinkingSuccess", tj8Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.DeepLinkingResult.DeepLinkingSuccess", tj8Var, 2);
         qjqVar.k("deeplinkUri", false);
         qjqVar.k("navStack", false);
         descriptor = qjqVar;

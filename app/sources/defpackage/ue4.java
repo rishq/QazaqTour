@@ -9,7 +9,7 @@ public final /* synthetic */ class ue4 implements zhe {
     static {
         ue4 ue4Var = new ue4();
         a = ue4Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.challenges.data.responses.ChallengeMetadataApiResponse.UserProgress", ue4Var, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.challenges.data.responses.ChallengeMetadataApiResponse.UserProgress", ue4Var, 7);
         qjqVar.k("participantStatus", false);
         qjqVar.k("enrolledAt", true);
         qjqVar.k("current", false);

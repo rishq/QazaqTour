@@ -5,13 +5,13 @@
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:minWidth="300dp">
-    <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+    <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
         android:id="@+id/photo_add_camera_button"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_margin="@dimen/space_8"
         android:text="@string/take_photo"/>
-    <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+    <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
         android:id="@+id/photo_add_gallery_button"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

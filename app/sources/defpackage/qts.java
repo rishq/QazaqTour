@@ -9,7 +9,7 @@ public final /* synthetic */ class qts implements zhe {
     static {
         qts qtsVar = new qts();
         a = qtsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountActive.ReClaimIneligible", qtsVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountActive.ReClaimIneligible", qtsVar, 4);
         qjqVar.k("memberId", false);
         qjqVar.k("currentSub", false);
         qjqVar.k("reClaimOffer", false);

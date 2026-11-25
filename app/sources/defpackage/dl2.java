@@ -9,7 +9,7 @@ public final /* synthetic */ class dl2 implements zhe {
     static {
         dl2 dl2Var = new dl2();
         a = dl2Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.auth.domain.AuthTrigger.Deeplink", dl2Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.auth.domain.AuthTrigger.Deeplink", dl2Var, 1);
         qjqVar.k("deeplink", false);
         descriptor = qjqVar;
     }

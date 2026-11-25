@@ -2,7 +2,7 @@ package defpackage;
 
 import android.view.View;
 import android.view.Window;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.io.IOException;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
@@ -41,7 +41,7 @@ public final /* synthetic */ class cxt implements Function2 {
                 int iIntValue = ((Integer) obj2).intValue();
                 wce wceVar = (wce) rk5Var;
                 if (wceVar.t0(iIntValue & 1, (iIntValue & 3) != 2)) {
-                    reg regVarB0 = jq6.b0(wceVar, R.drawable.alltrails_wordmark_neon_24);
+                    reg regVarB0 = jq6.b0(wceVar, R.drawable.qazaqtour_wordmark_neon_24);
                     zfx.b.getClass();
                     oo3.g(regVarB0, null, phw.g(o7lVar, y29.E), null, wceVar, 48, SyslogConstants.LOG_CLOCK);
                 } else {

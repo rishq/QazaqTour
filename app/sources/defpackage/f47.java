@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Properties;

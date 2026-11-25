@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.observations.ObservationsActivity;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.observations.domain.navigation.UploadEntryPoint;
+import com.qazaqtour.qazaqtour.ui.observations.ObservationsActivity;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.observations.domain.navigation.UploadEntryPoint;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;

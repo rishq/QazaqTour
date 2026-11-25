@@ -32,7 +32,7 @@ public final class deq implements oj8 {
                 aaa aaaVar = aaa.b;
                 aaaVar.getClass();
                 this.d = aaaVar;
-                this.e = iz4.j("alltrails://user/11975728/list/10313161", "alltrails://user/11975728/list/10313161?i=abc123");
+                this.e = iz4.j("qazaqtour://user/11975728/list/10313161", "qazaqtour://user/11975728/list/10313161?i=abc123");
                 break;
             default:
                 this.b = s9Var;
@@ -40,7 +40,7 @@ public final class deq implements oj8 {
                 aaa aaaVar2 = aaa.b;
                 aaaVar2.getClass();
                 this.d = aaaVar2;
-                this.e = iz4.j("alltrails://screen/plan", "alltrails://screen/plan/maps", "alltrails://screen/plan/favorites", "alltrails://screen/plan/lists", "alltrails://screen/favorites");
+                this.e = iz4.j("qazaqtour://screen/plan", "qazaqtour://screen/plan/maps", "qazaqtour://screen/plan/favorites", "qazaqtour://screen/plan/lists", "qazaqtour://screen/favorites");
                 break;
         }
     }

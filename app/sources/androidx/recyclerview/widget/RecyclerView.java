@@ -304,7 +304,7 @@ public class RecyclerView extends ViewGroup implements xvm {
             }
             Resources resources = getContext().getResources();
             i2 = 4;
-            new nbc(this, stateListDrawable, drawable, stateListDrawable2, drawable2, resources.getDimensionPixelSize(com.alltrails.alltrails.R.dimen.fastscroll_default_thickness), resources.getDimensionPixelSize(com.alltrails.alltrails.R.dimen.fastscroll_minimum_range), resources.getDimensionPixelOffset(com.alltrails.alltrails.R.dimen.fastscroll_margin));
+            new nbc(this, stateListDrawable, drawable, stateListDrawable2, drawable2, resources.getDimensionPixelSize(com.qazaqtour.qazaqtour.R.dimen.fastscroll_default_thickness), resources.getDimensionPixelSize(com.qazaqtour.qazaqtour.R.dimen.fastscroll_minimum_range), resources.getDimensionPixelOffset(com.qazaqtour.qazaqtour.R.dimen.fastscroll_margin));
         } else {
             i2 = 4;
         }
@@ -362,7 +362,7 @@ public class RecyclerView extends ViewGroup implements xvm {
         boolean z = typedArrayObtainStyledAttributes2.getBoolean(0, true);
         typedArrayObtainStyledAttributes2.recycle();
         setNestedScrollingEnabled(z);
-        setTag(com.alltrails.alltrails.R.id.is_pooling_container_tag, Boolean.TRUE);
+        setTag(com.qazaqtour.qazaqtour.R.id.is_pooling_container_tag, Boolean.TRUE);
     }
 
     public static RecyclerView H(View view) {
@@ -3719,7 +3719,7 @@ public class RecyclerView extends ViewGroup implements xvm {
     }
 
     public RecyclerView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, com.alltrails.alltrails.R.attr.recyclerViewStyle);
+        this(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.recyclerViewStyle);
     }
 
     public RecyclerView(Context context) {

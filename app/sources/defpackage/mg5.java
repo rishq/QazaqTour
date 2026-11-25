@@ -24,13 +24,13 @@ public abstract class mg5 {
         composeView2.setContent(gh5Var);
         View decorView = componentActivity.getWindow().getDecorView();
         if (jiz.c(decorView) == null) {
-            decorView.setTag(com.alltrails.alltrails.R.id.view_tree_lifecycle_owner, componentActivity);
+            decorView.setTag(com.qazaqtour.qazaqtour.R.id.view_tree_lifecycle_owner, componentActivity);
         }
         if (gr00.b(decorView) == null) {
-            decorView.setTag(com.alltrails.alltrails.R.id.view_tree_view_model_store_owner, componentActivity);
+            decorView.setTag(com.qazaqtour.qazaqtour.R.id.view_tree_view_model_store_owner, componentActivity);
         }
         if (go00.b(decorView) == null) {
-            decorView.setTag(com.alltrails.alltrails.R.id.view_tree_saved_state_registry_owner, componentActivity);
+            decorView.setTag(com.qazaqtour.qazaqtour.R.id.view_tree_saved_state_registry_owner, componentActivity);
         }
         componentActivity.setContentView(composeView2, a);
     }

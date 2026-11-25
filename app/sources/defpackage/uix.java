@@ -11,7 +11,7 @@ public final /* synthetic */ class uix implements zhe {
     static {
         uix uixVar = new uix();
         a = uixVar;
-        cmg cmgVar = new cmg("com.alltrails.infra.purchases.data.subscription.SubscriptionCacheDelegate.CacheMapEntryKey", uixVar);
+        cmg cmgVar = new cmg("com.qazaqtour.infra.purchases.data.subscription.SubscriptionCacheDelegate.CacheMapEntryKey", uixVar);
         cmgVar.k(Action.KEY_ATTRIBUTE, false);
         descriptor = cmgVar;
     }

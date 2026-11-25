@@ -4,8 +4,8 @@ import android.content.Context;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.q;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.infra.permissions.android.PermissionPrePromptDialog;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.infra.permissions.android.PermissionPrePromptDialog;
 import com.mapbox.common.HttpHeaders;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -311,7 +311,7 @@ public final class swp implements twp {
                 boolean z2 = d3jVar instanceof owp;
                 xwp xwpVar = PermissionPrePromptDialog.u;
                 if (z2) {
-                    new xh("PermissionPrePromptDialog", ((owp) d3jVar).b, new wwp(b2), new sxn(1, xwpVar, xwp.class, "newInstance", "newInstance(Lcom/alltrails/alltrails/permissions/RationaleDialogContent$PrePromptContent;)Lcom/alltrails/infra/permissions/android/PermissionPrePromptDialog;", 0, (byte) 29), new dep(new nwp(this, zwpVar, (byte) 2), (byte) 2)).I(uyrVar);
+                    new xh("PermissionPrePromptDialog", ((owp) d3jVar).b, new wwp(b2), new sxn(1, xwpVar, xwp.class, "newInstance", "newInstance(Lcom/qazaqtour/qazaqtour/permissions/RationaleDialogContent$PrePromptContent;)Lcom/qazaqtour/infra/permissions/android/PermissionPrePromptDialog;", 0, (byte) 29), new dep(new nwp(this, zwpVar, (byte) 2), (byte) 2)).I(uyrVar);
                 } else {
                     if (!(d3jVar instanceof pwp)) {
                         k530.a();
@@ -320,7 +320,7 @@ public final class swp implements twp {
                     Fragment fragment = ((pwp) d3jVar).b;
                     nwp nwpVar = new nwp(this, zwpVar, (byte) 3);
                     fragment.getClass();
-                    new xh("PermissionPrePromptDialog", fragment, new gsn((byte) 29), new sxn(1, xwpVar, xwp.class, "newInstance", "newInstance(Lcom/alltrails/alltrails/permissions/RationaleDialogContent$PrePromptContent;)Lcom/alltrails/infra/permissions/android/PermissionPrePromptDialog;", 0, (byte) 28), new dep(nwpVar, b)).I(uyrVar);
+                    new xh("PermissionPrePromptDialog", fragment, new gsn((byte) 29), new sxn(1, xwpVar, xwp.class, "newInstance", "newInstance(Lcom/qazaqtour/qazaqtour/permissions/RationaleDialogContent$PrePromptContent;)Lcom/qazaqtour/infra/permissions/android/PermissionPrePromptDialog;", 0, (byte) 28), new dep(nwpVar, b)).I(uyrVar);
                 }
                 wvpVar.b(jwpVar.b(), zwpVar);
                 return false;
@@ -356,7 +356,7 @@ public final class swp implements twp {
             int i = 1;
             Class<xwp> cls = xwp.class;
             String str = "newInstance";
-            String str2 = "newInstance(Lcom/alltrails/alltrails/permissions/RationaleDialogContent$PrePromptContent;)Lcom/alltrails/infra/permissions/android/PermissionPrePromptDialog;";
+            String str2 = "newInstance(Lcom/qazaqtour/qazaqtour/permissions/RationaleDialogContent$PrePromptContent;)Lcom/qazaqtour/infra/permissions/android/PermissionPrePromptDialog;";
             new xh("PermissionPrePromptDialog", ((owp) d3jVar).b, new wwp((byte) 0), new sxn(i, xwpVar, cls, str, str2, 0, (byte) 29), new dep(new nwp(this, zwpVar, (byte) 0), (byte) 2)).I(uyrVar);
         } else {
             if (!(d3jVar instanceof pwp)) {
@@ -366,7 +366,7 @@ public final class swp implements twp {
             Fragment fragment = ((pwp) d3jVar).b;
             nwp nwpVar = new nwp(this, zwpVar, (byte) 1);
             fragment.getClass();
-            new xh("PermissionPrePromptDialog", fragment, new gsn((byte) 29), new sxn(1, xwpVar, xwp.class, "newInstance", "newInstance(Lcom/alltrails/alltrails/permissions/RationaleDialogContent$PrePromptContent;)Lcom/alltrails/infra/permissions/android/PermissionPrePromptDialog;", 0, (byte) 28), new dep(nwpVar, (byte) 1)).I(uyrVar);
+            new xh("PermissionPrePromptDialog", fragment, new gsn((byte) 29), new sxn(1, xwpVar, xwp.class, "newInstance", "newInstance(Lcom/qazaqtour/qazaqtour/permissions/RationaleDialogContent$PrePromptContent;)Lcom/qazaqtour/infra/permissions/android/PermissionPrePromptDialog;", 0, (byte) 28), new dep(nwpVar, (byte) 1)).I(uyrVar);
         }
         this.c.b(this.b.b(), zwpVar);
     }

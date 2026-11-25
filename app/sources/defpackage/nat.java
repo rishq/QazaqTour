@@ -12,7 +12,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import io.netty.handler.codec.http.HttpConstants;
@@ -1910,7 +1910,7 @@ public abstract class nat {
                 objO1 = wceVar.o0();
                 if (!z9 || objO1 == pk5Var) {
                     i6 = i5;
-                    ft4 ft4Var = new ft4(1, t77Var, t77.class, "onDownloadCtaClick", "onDownloadCtaClick(Lcom/alltrails/infra/map/domain/AlltrailsMapDomain$Identity;)V", 0, (byte) 23);
+                    ft4 ft4Var = new ft4(1, t77Var, t77.class, "onDownloadCtaClick", "onDownloadCtaClick(Lcom/qazaqtour/infra/map/domain/QazaqTourMapDomain$Identity;)V", 0, (byte) 23);
                     t77Var3 = t77Var;
                     wceVar.R0(ft4Var);
                     objO1 = ft4Var;
@@ -1923,7 +1923,7 @@ public abstract class nat {
                 }
                 objO2 = wceVar.o0();
                 if (z8 || objO2 == pk5Var) {
-                    objO2 = new ft4(1, t77Var, t77.class, "onMapCtaClick", "onMapCtaClick(Lcom/alltrails/infra/map/domain/AlltrailsMapDomain$Identity;)V", 0, (byte) 24);
+                    objO2 = new ft4(1, t77Var, t77.class, "onMapCtaClick", "onMapCtaClick(Lcom/qazaqtour/infra/map/domain/QazaqTourMapDomain$Identity;)V", 0, (byte) 24);
                     wceVar.R0(objO2);
                 }
                 uwm.i(o89Var, function3, (Function1) ((dfh) objO2), yg8.n(l7lVar, j2, bb20.k), wceVar, (i8 >> 3) & 14, 0);
@@ -2737,13 +2737,13 @@ public abstract class nat {
             objO1 = wceVar.o0();
             if (z9) {
                 i6 = i5;
-                ft4 ft4Var2 = new ft4(1, t77Var, t77.class, "onDownloadCtaClick", "onDownloadCtaClick(Lcom/alltrails/infra/map/domain/AlltrailsMapDomain$Identity;)V", 0, (byte) 23);
+                ft4 ft4Var2 = new ft4(1, t77Var, t77.class, "onDownloadCtaClick", "onDownloadCtaClick(Lcom/qazaqtour/infra/map/domain/QazaqTourMapDomain$Identity;)V", 0, (byte) 23);
                 t77Var3 = t77Var;
                 wceVar.R0(ft4Var2);
                 objO1 = ft4Var2;
             } else {
                 i6 = i5;
-                ft4 ft4Var3 = new ft4(1, t77Var, t77.class, "onDownloadCtaClick", "onDownloadCtaClick(Lcom/alltrails/infra/map/domain/AlltrailsMapDomain$Identity;)V", 0, (byte) 23);
+                ft4 ft4Var3 = new ft4(1, t77Var, t77.class, "onDownloadCtaClick", "onDownloadCtaClick(Lcom/qazaqtour/infra/map/domain/QazaqTourMapDomain$Identity;)V", 0, (byte) 23);
                 t77Var3 = t77Var;
                 wceVar.R0(ft4Var3);
                 objO1 = ft4Var3;
@@ -2756,10 +2756,10 @@ public abstract class nat {
             }
             objO2 = wceVar.o0();
             if (z8) {
-                objO2 = new ft4(1, t77Var, t77.class, "onMapCtaClick", "onMapCtaClick(Lcom/alltrails/infra/map/domain/AlltrailsMapDomain$Identity;)V", 0, (byte) 24);
+                objO2 = new ft4(1, t77Var, t77.class, "onMapCtaClick", "onMapCtaClick(Lcom/qazaqtour/infra/map/domain/QazaqTourMapDomain$Identity;)V", 0, (byte) 24);
                 wceVar.R0(objO2);
             } else {
-                objO2 = new ft4(1, t77Var, t77.class, "onMapCtaClick", "onMapCtaClick(Lcom/alltrails/infra/map/domain/AlltrailsMapDomain$Identity;)V", 0, (byte) 24);
+                objO2 = new ft4(1, t77Var, t77.class, "onMapCtaClick", "onMapCtaClick(Lcom/qazaqtour/infra/map/domain/QazaqTourMapDomain$Identity;)V", 0, (byte) 24);
                 wceVar.R0(objO2);
             }
             uwm.i(o89Var, function6, (Function1) ((dfh) objO2), yg8.n(l7lVar, j2, bb20.k), wceVar, (i9 >> 3) & 14, 0);

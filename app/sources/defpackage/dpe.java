@@ -19,7 +19,7 @@ public final class dpe {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object a(com.alltrails.model.MapIdentifier r11, defpackage.yk6 r12) {
+    public final java.lang.Object a(com.qazaqtour.model.MapIdentifier r11, defpackage.yk6 r12) {
         /*
             r10 = this;
             boolean r0 = r12 instanceof defpackage.cpe
@@ -95,7 +95,7 @@ public final class dpe {
             v93 r2 = r10.e
             boolean r2 = defpackage.uq50.p(r2)
             if (r2 == 0) goto La2
-            com.alltrails.infra.map.data.offline.DatabaseOfflineTileCache r10 = r10.d()
+            com.qazaqtour.infra.map.data.offline.DatabaseOfflineTileCache r10 = r10.d()
             s58 r10 = r10.z()
             bvt r10 = r10.a
             n9 r2 = new n9
@@ -117,6 +117,6 @@ public final class dpe {
             y9a r10 = defpackage.y9a.b
             return r10
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.dpe.a(com.alltrails.model.MapIdentifier, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.dpe.a(com.qazaqtour.model.MapIdentifier, yk6):java.lang.Object");
     }
 }

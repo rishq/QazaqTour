@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.db.database.content.DatabaseContent;
+import com.qazaqtour.infra.db.database.content.DatabaseContent;
 import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.Iterator;

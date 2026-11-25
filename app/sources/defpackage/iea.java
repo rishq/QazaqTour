@@ -11,7 +11,7 @@ public final /* synthetic */ class iea implements zhe {
     static {
         iea ieaVar = new iea();
         a = ieaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.garmin.retrofit.EndpointGarminUser.Response", ieaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.garmin.retrofit.EndpointGarminUser.Response", ieaVar, 2);
         qjqVar.k("userId", false);
         qjqVar.k("permissions", false);
         descriptor = qjqVar;

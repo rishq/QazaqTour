@@ -1,13 +1,13 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaAlltrails;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Invalid;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Other;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
-import com.alltrails.greylock.infra.environment.a;
-import com.alltrails.infra.auth.alltrails.usecase.AuthRepositoryUseCase$AuthRequestNotSuccessful;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaQazaqTour;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Invalid;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Other;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.a;
+import com.qazaqtour.infra.auth.qazaqtour.usecase.AuthRepositoryUseCase$AuthRequestNotSuccessful;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;
 
@@ -114,7 +114,7 @@ public final class xi2 extends kj2 {
     public final Object b(String str, w92 w92Var) {
         String str2;
         a aVarC = ri1.a.c();
-        if (Intrinsics.f(aVarC, NetworkEnvironment$AlphaAlltrails.INSTANCE) || Intrinsics.f(aVarC, NetworkEnvironment$AlphaMostpaths.INSTANCE)) {
+        if (Intrinsics.f(aVarC, NetworkEnvironment$AlphaQazaqTour.INSTANCE) || Intrinsics.f(aVarC, NetworkEnvironment$AlphaMostpaths.INSTANCE)) {
             str2 = "1uVTEMqJXNO1ycCqSNk6EYRiPtrme925F7DFntRPfMA";
         } else if (Intrinsics.f(aVarC, NetworkEnvironment$Production.INSTANCE)) {
             str2 = "UUyjIKRMwm9dKsgSX9dILJo74EfxEEGHjLInD5uOP1Y";

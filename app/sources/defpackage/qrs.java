@@ -11,7 +11,7 @@ public final /* synthetic */ class qrs implements zhe {
     static {
         qrs qrsVar = new qrs();
         a = qrsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiDiscountOffer.IOS", qrsVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiDiscountOffer.IOS", qrsVar, 2);
         qjqVar.k("offer", false);
         qjqVar.k("tier", true);
         descriptor = qjqVar;

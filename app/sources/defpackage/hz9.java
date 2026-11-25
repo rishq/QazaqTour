@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.ui.user.editprofile.EditProfilePhotoOptionBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.user.editprofile.EditProfilePhotoOptionBottomSheetFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

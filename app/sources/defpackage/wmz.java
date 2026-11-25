@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.shared.premium.upsell.ui.embedded.TrailDetailsBenefitsCardUpsell$Type;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.TrailDetailsBenefitsCardUpsell$Type;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function2;

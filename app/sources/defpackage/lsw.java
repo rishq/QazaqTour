@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.view.View;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import java.io.File;
 import java.util.Comparator;
 import java.util.Locale;

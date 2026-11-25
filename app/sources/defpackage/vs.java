@@ -16,7 +16,7 @@ public final /* synthetic */ class vs implements zhe {
     static {
         vs vsVar = new vs();
         a = vsVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.AddMapRouteResponseApiModel", vsVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.AddMapRouteResponseApiModel", vsVar, 2);
         qjqVar.k(MapboxServices.MAPS, false);
         qjqVar.k("routeIds", true);
         descriptor = qjqVar;

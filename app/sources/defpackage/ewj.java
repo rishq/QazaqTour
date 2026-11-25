@@ -5,17 +5,17 @@ import android.view.ViewGroup;
 import androidx.compose.runtime.snapshots.SnapshotStateList;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.alltrails.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
-import com.alltrails.alltrails.ui.sharing.BaseShareFragment;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.map.layermenu.MapLayerMenuSheetFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.BaseShareFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.File;
 import java.util.ArrayList;
@@ -145,7 +145,7 @@ public final class ewj extends lwx implements Function2 {
             case ct10.DISPLAYSPEED_FIELD_NUMBER /* 27 */:
                 return new ewj((NavigatorComposeFragment) this.i, (List) obj2, continuation, (byte) 27);
             case ct10.MARKETINGLANGUAGE_FIELD_NUMBER /* 28 */:
-                ewj ewjVar18 = new ewj((com.alltrails.alltrails.ui.navigator.a) obj2, continuation, (byte) 28);
+                ewj ewjVar18 = new ewj((com.qazaqtour.qazaqtour.ui.navigator.a) obj2, continuation, (byte) 28);
                 ewjVar18.i = obj;
                 return ewjVar18;
             default:
@@ -606,7 +606,7 @@ public final class ewj extends lwx implements Function2 {
                 vo6 vo6Var28 = vo6.COROUTINE_SUSPENDED;
                 hzg.W(obj);
                 NavigatorComposeFragment navigatorComposeFragment2 = (NavigatorComposeFragment) this.i;
-                com.alltrails.alltrails.ui.navigator.a aVarR0 = navigatorComposeFragment2.r0();
+                com.qazaqtour.qazaqtour.ui.navigator.a aVarR0 = navigatorComposeFragment2.r0();
                 List list2 = (List) obj2;
                 ln1.f0(a930.G(aVarR0), null, null, new sdm(aVarR0, list2.contains(qlo.HeatmapOverlay), null), 3);
                 ((g0k) navigatorComposeFragment2.y1.getValue()).B6(list2);
@@ -616,8 +616,8 @@ public final class ewj extends lwx implements Function2 {
                 vo6 vo6Var29 = vo6.COROUTINE_SUSPENDED;
                 hzg.W(obj);
                 htm htmVar = new htm(list3);
-                dgh[] dghVarArr2 = com.alltrails.alltrails.ui.navigator.a.q2;
-                ((com.alltrails.alltrails.ui.navigator.a) obj2).L6(htmVar);
+                dgh[] dghVarArr2 = com.qazaqtour.qazaqtour.ui.navigator.a.q2;
+                ((com.qazaqtour.qazaqtour.ui.navigator.a) obj2).L6(htmVar);
                 return Unit.a;
             default:
                 vo6 vo6Var30 = vo6.COROUTINE_SUSPENDED;

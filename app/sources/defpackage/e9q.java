@@ -5,7 +5,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 import androidx.recyclerview.widget.h;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.io.File;
 import java.util.Iterator;
 import java.util.List;

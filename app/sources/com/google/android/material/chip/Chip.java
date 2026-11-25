@@ -80,7 +80,7 @@ public class Chip extends AppCompatCheckBox implements uxv, Checkable {
 
     public Chip(Context context, AttributeSet attributeSet) {
         int resourceId;
-        super(j740.f0(context, attributeSet, com.alltrails.alltrails.R.attr.chipStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Chip_Action), attributeSet, com.alltrails.alltrails.R.attr.chipStyle);
+        super(j740.f0(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.chipStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Chip_Action), attributeSet, com.qazaqtour.qazaqtour.R.attr.chipStyle);
         this.u = new Rect();
         this.v = new RectF();
         this.w = new al4(this, (byte) 0);
@@ -117,7 +117,7 @@ public class Chip extends AppCompatCheckBox implements uxv, Checkable {
         cl4 cl4Var = new cl4(context2, attributeSet);
         Context context3 = cl4Var.C1;
         int[] iArr = uvr.g;
-        TypedArray typedArrayO = isg.O(context3, attributeSet, iArr, com.alltrails.alltrails.R.attr.chipStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
+        TypedArray typedArrayO = isg.O(context3, attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.chipStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
         cl4Var.c2 = typedArrayO.hasValue(37);
         Context context4 = cl4Var.C1;
         ColorStateList colorStateListA = j740.A(context4, typedArrayO, 24);
@@ -221,18 +221,18 @@ public class Chip extends AppCompatCheckBox implements uxv, Checkable {
         }
         cl4Var.b2 = typedArrayO.getDimensionPixelSize(4, Integer.MAX_VALUE);
         typedArrayO.recycle();
-        isg.s(context2, attributeSet, com.alltrails.alltrails.R.attr.chipStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Chip_Action);
-        isg.t(context2, attributeSet, iArr, com.alltrails.alltrails.R.attr.chipStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
-        TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, com.alltrails.alltrails.R.attr.chipStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Chip_Action);
+        isg.s(context2, attributeSet, com.qazaqtour.qazaqtour.R.attr.chipStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Chip_Action);
+        isg.t(context2, attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.chipStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
+        TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.chipStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Chip_Action);
         this.o = typedArrayObtainStyledAttributes.getBoolean(32, false);
         this.q = (int) Math.ceil(typedArrayObtainStyledAttributes.getDimension(20, (float) Math.ceil(ga20.d(48, getContext()))));
         typedArrayObtainStyledAttributes.recycle();
         setChipDrawable(cl4Var);
         WeakHashMap weakHashMap = tj20.a;
         cl4Var.l(getElevation());
-        isg.s(context2, attributeSet, com.alltrails.alltrails.R.attr.chipStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Chip_Action);
-        isg.t(context2, attributeSet, iArr, com.alltrails.alltrails.R.attr.chipStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
-        TypedArray typedArrayObtainStyledAttributes2 = context2.obtainStyledAttributes(attributeSet, iArr, com.alltrails.alltrails.R.attr.chipStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Chip_Action);
+        isg.s(context2, attributeSet, com.qazaqtour.qazaqtour.R.attr.chipStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Chip_Action);
+        isg.t(context2, attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.chipStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
+        TypedArray typedArrayObtainStyledAttributes2 = context2.obtainStyledAttributes(attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.chipStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Chip_Action);
         boolean zHasValue = typedArrayObtainStyledAttributes2.hasValue(37);
         typedArrayObtainStyledAttributes2.recycle();
         this.s = new bl4(this, this);

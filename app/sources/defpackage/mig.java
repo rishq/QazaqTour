@@ -9,7 +9,7 @@ public final /* synthetic */ class mig implements zhe {
     static {
         mig migVar = new mig();
         a = migVar;
-        qjq qjqVar = new qjq("alltrails.kmp.model.location.IndexedLocation", migVar, 2);
+        qjq qjqVar = new qjq("qazaqtour.kmp.model.location.IndexedLocation", migVar, 2);
         qjqVar.k("index", false);
         qjqVar.k("location", false);
         descriptor = qjqVar;

@@ -9,7 +9,7 @@ public final /* synthetic */ class aak implements zhe {
     static {
         aak aakVar = new aak();
         a = aakVar;
-        qjq qjqVar = new qjq("com.alltrails.navigator.sections.data.model.MapSectionApiModel", aakVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.sections.data.model.MapSectionApiModel", aakVar, 6);
         qjqVar.k("startLocation", false);
         qjqVar.k("endLocation", false);
         qjqVar.k("difficulty", false);

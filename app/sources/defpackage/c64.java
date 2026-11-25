@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

@@ -1,0 +1,19 @@
+package com.qazaqtour.infra.plus.upsell.domain;
+
+import defpackage.ceh;
+import defpackage.egh;
+import defpackage.tos;
+import defpackage.uos;
+import defpackage.v1v;
+import java.lang.annotation.Annotation;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes3.dex */
+public final class a0 {
+    public static final /* synthetic */ a0 a = new a0();
+
+    public final egh serializer() {
+        uos uosVar = tos.a;
+        return new v1v("com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger.GenericWithParams.TierPreSelect", uosVar.b(UpsellTrigger.GenericWithParams.TierPreSelect.class), new ceh[]{uosVar.b(UpsellTrigger.GenericWithParams.MembershipBenefitsCard.class), uosVar.b(UpsellTrigger.GenericWithParams.SubscriptionManagement.class), uosVar.b(UpsellTrigger.GenericWithParams.UpsellDeeplink.class)}, new egh[]{u.a, y.a, b0.a}, new Annotation[0]);
+    }
+}

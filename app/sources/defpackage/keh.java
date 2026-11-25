@@ -15,8 +15,8 @@ import androidx.compose.runtime.snapshots.SnapshotStateSet;
 import androidx.compose.ui.input.pointer.PointerInputEventHandler;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.c;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
 import com.bumptech.glide.a;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -2113,7 +2113,7 @@ public abstract class keh {
                         }
                         pk5Var9 = pk5Var8;
                         function5 = function4;
-                        adb adbVar2 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/alltrails/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
+                        adb adbVar2 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/qazaqtour/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
                         q3cVar2 = q3cVar;
                         wceVar2.R0(adbVar2);
                         objO2 = adbVar2;
@@ -2374,7 +2374,7 @@ public abstract class keh {
                     }
                     pk5Var9 = pk5Var8;
                     function5 = function4;
-                    adb adbVar4 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/alltrails/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
+                    adb adbVar4 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/qazaqtour/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
                     q3cVar2 = q3cVar;
                     wceVar2.R0(adbVar4);
                     objO2 = adbVar4;
@@ -2649,7 +2649,7 @@ public abstract class keh {
                     }
                     pk5Var9 = pk5Var8;
                     function5 = function4;
-                    adb adbVar5 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/alltrails/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
+                    adb adbVar5 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/qazaqtour/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
                     q3cVar2 = q3cVar;
                     wceVar2.R0(adbVar5);
                     objO2 = adbVar5;
@@ -2912,7 +2912,7 @@ public abstract class keh {
                 }
                 pk5Var9 = pk5Var8;
                 function5 = function4;
-                adb adbVar7 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/alltrails/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
+                adb adbVar7 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/qazaqtour/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
                 q3cVar2 = q3cVar;
                 wceVar2.R0(adbVar7);
                 objO2 = adbVar7;
@@ -3033,7 +3033,7 @@ public abstract class keh {
                 s2j.u(r3cVar, e1iVar, tfgVarC0, debVar, ygzVar, osyVar, lseVar, function6, z2, function1111117, function1111118, function1111119, function11111110, (Function2) objO6, (Function1) dfhVar2, (Function0) dfhVar10, function2, function3, null, (Function1) dfhVar14, function5, (Function1) dfhVar16, wceVar, (i112 & 14) | 8 | (i112 & SyslogConstants.LOG_ALERT));
             }
             pk5Var3 = pk5Var2;
-            adb adbVar8 = new adb(1, q3cVar, q3c.class, "onCardCompletelyVisibleViewed", "onCardCompletelyVisibleViewed(Lcom/alltrails/alltrails/ui/homepage/hybrid/compose/models/ExploreResultUiModel;)V", 0, HttpConstants.CR);
+            adb adbVar8 = new adb(1, q3cVar, q3c.class, "onCardCompletelyVisibleViewed", "onCardCompletelyVisibleViewed(Lcom/qazaqtour/qazaqtour/ui/homepage/hybrid/compose/models/ExploreResultUiModel;)V", 0, HttpConstants.CR);
             wceVar2.R0(adbVar8);
             objO9 = adbVar8;
             dfh dfhVar17 = (dfh) objO9;
@@ -3201,7 +3201,7 @@ public abstract class keh {
                     }
                     pk5Var9 = pk5Var8;
                     function5 = function4;
-                    adb adbVar9 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/alltrails/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
+                    adb adbVar9 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/qazaqtour/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
                     q3cVar2 = q3cVar;
                     wceVar2.R0(adbVar9);
                     objO2 = adbVar9;
@@ -3464,7 +3464,7 @@ public abstract class keh {
                 }
                 pk5Var9 = pk5Var8;
                 function5 = function4;
-                adb adbVar11 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/alltrails/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
+                adb adbVar11 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/qazaqtour/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
                 q3cVar2 = q3cVar;
                 wceVar2.R0(adbVar11);
                 objO2 = adbVar11;
@@ -3741,7 +3741,7 @@ public abstract class keh {
                 }
                 pk5Var9 = pk5Var8;
                 function5 = function4;
-                adb adbVar12 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/alltrails/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
+                adb adbVar12 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/qazaqtour/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
                 q3cVar2 = q3cVar;
                 wceVar2.R0(adbVar12);
                 objO2 = adbVar12;
@@ -4004,7 +4004,7 @@ public abstract class keh {
             }
             pk5Var9 = pk5Var8;
             function5 = function4;
-            adb adbVar14 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/alltrails/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
+            adb adbVar14 = new adb(1, q3cVar, q3c.class, "onTripAssistantBannerViewed", "onTripAssistantBannerViewed(Lcom/qazaqtour/shared/trip/assistant/analytics/TripAssistantAnalyticsContext;)V", 0, (byte) 15);
             q3cVar2 = q3cVar;
             wceVar2.R0(adbVar14);
             objO2 = adbVar14;

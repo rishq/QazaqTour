@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

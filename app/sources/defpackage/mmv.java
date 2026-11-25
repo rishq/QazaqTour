@@ -9,7 +9,7 @@ public final /* synthetic */ class mmv implements zhe {
     static {
         mmv mmvVar = new mmv();
         a = mmvVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.location.SerializableLocationLog", mmvVar, 13);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.location.SerializableLocationLog", mmvVar, 13);
         qjqVar.k("la", false);
         qjqVar.k("ln", false);
         qjqVar.k("a", false);

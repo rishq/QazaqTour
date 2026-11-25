@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.notifications.NotificationsInboxFragment;
-import com.alltrails.alltrails.ui.contentlist.listmapview.ListMapViewComposeFragment;
+import com.qazaqtour.invalid.localmunity.notifications.NotificationsInboxFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.listmapview.ListMapViewComposeFragment;
 import com.google.firebase.crashlytics.FirebaseCrashlytics;
 import dagger.android.support.a;
 import java.util.HashSet;

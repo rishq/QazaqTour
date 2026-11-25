@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.guides.GuideActivity;
-import com.alltrails.alltrails.ui.guides.GuidesLandingPageActivity;
-import com.alltrails.infra.ui.exoplayer.FullScreenVideoActivity;
+import com.qazaqtour.qazaqtour.ui.guides.GuideActivity;
+import com.qazaqtour.qazaqtour.ui.guides.GuidesLandingPageActivity;
+import com.qazaqtour.infra.ui.exoplayer.FullScreenVideoActivity;
 import io.embrace.android.embracesdk.internal.config.instrumented.schema.InstrumentedConfig;
 import java.util.List;
 import kotlin.Unit;

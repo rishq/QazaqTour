@@ -11,7 +11,7 @@ public final /* synthetic */ class uf8 implements zhe {
     static {
         uf8 uf8Var = new uf8();
         a = uf8Var;
-        qjq qjqVar = new qjq("com.alltrails.debug.drawer.toolboxes.network.DebugNetworkResponseOverrides.Response", uf8Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.debug.drawer.toolboxes.network.DebugNetworkResponseOverrides.Response", uf8Var, 5);
         qjqVar.k("matcher", true);
         qjqVar.k("responseCode", true);
         qjqVar.k("loadingDelayMs", true);

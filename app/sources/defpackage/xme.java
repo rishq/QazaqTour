@@ -9,8 +9,8 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.media3.common.a;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
 import com.bumptech.glide.load.ImageHeaderParser$ImageType;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
@@ -247,7 +247,7 @@ public final class xme implements jcg, rgn, g53, s9v, s5e, qcg {
         Collection collectionValues = new TreeMap(linkedHashMap).values();
         collectionValues.getClass();
         String strB0 = CollectionsKt.b0(collectionValues, "\n", null, null, new jtr(this), 30);
-        return ndx.d("\n            |<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n            |<gpx version=\"1.1\" creator=\"AllTrails.com\" xmlns=\"http://www.topografix.com/GPX/1/1\">\n            |  <trk>\n            |    <name>" + ogsVar.a + "</name>\n            |" + strB0 + "\n            |  </trk>\n            |</gpx>\n        ");
+        return ndx.d("\n            |<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n            |<gpx version=\"1.1\" creator=\"QazaqTour.com\" xmlns=\"http://www.topografix.com/GPX/1/1\">\n            |  <trk>\n            |    <name>" + ogsVar.a + "</name>\n            |" + strB0 + "\n            |  </trk>\n            |</gpx>\n        ");
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */

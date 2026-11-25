@@ -9,7 +9,7 @@ public final /* synthetic */ class os10 implements zhe {
     static {
         os10 os10Var = new os10();
         a = os10Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.UserContentListNavType.ByLoadConfig", os10Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.UserContentListNavType.ByLoadConfig", os10Var, 1);
         qjqVar.k("loadConfig", false);
         descriptor = qjqVar;
     }

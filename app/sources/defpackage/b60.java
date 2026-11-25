@@ -27,6 +27,6 @@ public final class b60 {
     }
 
     public final String toString() {
-        return "AlltrailsMapLayerDownloadTileStatus(layerUid=" + c60.a(this.a) + ", fractionComplete=" + this.b + ")";
+        return "QazaqTourMapLayerDownloadTileStatus(layerUid=" + c60.a(this.a) + ", fractionComplete=" + this.b + ")";
     }
 }

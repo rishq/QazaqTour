@@ -5,8 +5,8 @@ import android.content.Context;
 import android.net.Uri;
 import android.view.textclassifier.TextClassification;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.trail.reviews.TrailAddReviewFragment;
-import com.alltrails.trails.gallery.ui.interop.TrailGalleryFragment;
+import com.qazaqtour.qazaqtour.ui.trail.reviews.TrailAddReviewFragment;
+import com.qazaqtour.trails.gallery.ui.interop.TrailGalleryFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
@@ -83,7 +83,7 @@ public final /* synthetic */ class r1x implements Function2 {
                     boolean zJ = wceVar2.j(nmxVar);
                     Object objO0 = wceVar2.o0();
                     if (zJ || objO0 == pk5Var) {
-                        objO0 = new ylx(1, nmxVar, nmx.class, "onAction", "onAction(Lcom/alltrails/feature/subscription/mgmt/ui/SubscriptionManagementAction;)V", 0, (byte) 0);
+                        objO0 = new ylx(1, nmxVar, nmx.class, "onAction", "onAction(Lcom/qazaqtour/feature/subscription/mgmt/ui/SubscriptionManagementAction;)V", 0, (byte) 0);
                         wceVar2.R0(objO0);
                     }
                     swi.l(omxVar, (Function1) ((dfh) objO0), wceVar2, 0);

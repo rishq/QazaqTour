@@ -1,11 +1,11 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
-import com.alltrails.saved.area.ui.SavedAreasFragment;
-import com.alltrails.saved.parks.ui.SavedParksFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.saved.area.ui.SavedAreasFragment;
+import com.qazaqtour.saved.parks.ui.SavedParksFragment;
 import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -340,7 +340,7 @@ public final /* synthetic */ class xjr implements Function2 {
                     boolean zJ5 = wceVar7.j(p1wVar);
                     Object objO6 = wceVar7.o0();
                     if (zJ5 || objO6 == pk5Var) {
-                        esu esuVar = new esu(1, p1wVar, p1w.class, "onEvent", "onEvent(Lcom/alltrails/memories/ui/model/ShareMemoriesEvent;)V", 0, (byte) 12);
+                        esu esuVar = new esu(1, p1wVar, p1w.class, "onEvent", "onEvent(Lcom/qazaqtour/memories/ui/model/ShareMemoriesEvent;)V", 0, (byte) 12);
                         wceVar7.R0(esuVar);
                         objO6 = esuVar;
                     }

@@ -11,7 +11,7 @@ public final /* synthetic */ class p3f implements zhe {
     static {
         p3f p3fVar = new p3f();
         a = p3fVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.GradientRgb", p3fVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.GradientRgb", p3fVar, 2);
         qjqVar.k(MapboxMap.QFE_OFFSET, false);
         qjqVar.k("color", false);
         descriptor = qjqVar;

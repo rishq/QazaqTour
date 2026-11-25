@@ -24,24 +24,24 @@ public class nk1 extends AutoCompleteTextView {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public nk1(Context context, AttributeSet attributeSet, int i) {
-        super(context, attributeSet, com.alltrails.alltrails.R.attr.autoCompleteTextViewStyle);
+        super(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.autoCompleteTextViewStyle);
         rvy.a(context);
         wpy.a(getContext(), this);
-        c9j c9jVarQ = c9j.q(getContext(), attributeSet, e, com.alltrails.alltrails.R.attr.autoCompleteTextViewStyle);
+        c9j c9jVarQ = c9j.q(getContext(), attributeSet, e, com.qazaqtour.qazaqtour.R.attr.autoCompleteTextViewStyle);
         if (((TypedArray) c9jVarQ.d).hasValue(0)) {
             setDropDownBackgroundDrawable(c9jVarQ.m(0));
         }
         c9jVarQ.u();
         ok1 ok1Var = new ok1(this);
         this.b = ok1Var;
-        ok1Var.d(attributeSet, com.alltrails.alltrails.R.attr.autoCompleteTextViewStyle);
+        ok1Var.d(attributeSet, com.qazaqtour.qazaqtour.R.attr.autoCompleteTextViewStyle);
         lm1 lm1Var = new lm1(this);
         this.c = lm1Var;
-        lm1Var.f(attributeSet, com.alltrails.alltrails.R.attr.autoCompleteTextViewStyle);
+        lm1Var.f(attributeSet, com.qazaqtour.qazaqtour.R.attr.autoCompleteTextViewStyle);
         lm1Var.b();
         z930 z930Var = new z930(this);
         this.d = z930Var;
-        z930Var.r(attributeSet, com.alltrails.alltrails.R.attr.autoCompleteTextViewStyle);
+        z930Var.r(attributeSet, com.qazaqtour.qazaqtour.R.attr.autoCompleteTextViewStyle);
         KeyListener keyListener = getKeyListener();
         if (keyListener instanceof NumberKeyListener) {
             return;

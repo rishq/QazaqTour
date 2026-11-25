@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 

@@ -1,10 +1,10 @@
 package defpackage;
 
 import android.os.Parcelable;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -686,7 +686,7 @@ public final /* synthetic */ class xun implements y3e {
                     boolean zJ = wceVar7.j(krrVar);
                     Object objO5 = wceVar7.o0();
                     if (zJ || objO5 == pk5Var) {
-                        wyp wypVar = new wyp(1, krrVar, krr.class, "onAction", "onAction$feature_debugdrawer(Lcom/alltrails/debug/drawer/toolboxes/upsell/PurchaseSandboxAction;)V", 0, (byte) 16);
+                        wyp wypVar = new wyp(1, krrVar, krr.class, "onAction", "onAction$feature_debugdrawer(Lcom/qazaqtour/debug/drawer/toolboxes/upsell/PurchaseSandboxAction;)V", 0, (byte) 16);
                         wceVar7.R0(wypVar);
                         objO5 = wypVar;
                     }

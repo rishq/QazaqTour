@@ -11,7 +11,7 @@ public final /* synthetic */ class aau implements zhe {
     static {
         aau aauVar = new aau();
         a = aauVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingMetadataResponseApiModel", aauVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingMetadataResponseApiModel", aauVar, 2);
         qjqVar.k("routes", false);
         qjqVar.k("metadata", false);
         descriptor = qjqVar;

@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
-import com.alltrails.greylock.infra.environment.a;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.a;
 import java.util.ArrayList;
 import kotlin.jvm.internal.Intrinsics;
 
@@ -35,18 +35,18 @@ public final class nn3 {
 
     static {
         NetworkEnvironment$AlphaMostpaths networkEnvironment$AlphaMostpaths = NetworkEnvironment$AlphaMostpaths.INSTANCE;
-        nn3 nn3Var = new nn3("Dev", 0, networkEnvironment$AlphaMostpaths, "com.alltrails.alltrailsmobiledev", "mobileDevRelease", "mobiledev");
+        nn3 nn3Var = new nn3("Dev", 0, networkEnvironment$AlphaMostpaths, "com.qazaqtour.qazaqtourmobiledev", "mobileDevRelease", "mobiledev");
         Dev = nn3Var;
-        nn3 nn3Var2 = new nn3("QA", 1, networkEnvironment$AlphaMostpaths, "com.alltrails.alltrailsalpha", "alphaRelease", "alpha");
+        nn3 nn3Var2 = new nn3("QA", 1, networkEnvironment$AlphaMostpaths, "com.qazaqtour.qazaqtouralpha", "alphaRelease", "alpha");
         QA = nn3Var2;
         NetworkEnvironment$Production networkEnvironment$Production = NetworkEnvironment$Production.INSTANCE;
-        nn3 nn3Var3 = new nn3("QAProd", 2, networkEnvironment$Production, "com.alltrails.alltrailsbeta", "betaRelease", "beta");
+        nn3 nn3Var3 = new nn3("QAProd", 2, networkEnvironment$Production, "com.qazaqtour.qazaqtourbeta", "betaRelease", "beta");
         QAProd = nn3Var3;
-        nn3 nn3Var4 = new nn3("Staging", 3, networkEnvironment$AlphaMostpaths, "com.alltrails.alltrailsstaging", "stagingRelease", "staging");
+        nn3 nn3Var4 = new nn3("Staging", 3, networkEnvironment$AlphaMostpaths, "com.qazaqtour.qazaqtourstaging", "stagingRelease", "staging");
         Staging = nn3Var4;
-        nn3 nn3Var5 = new nn3("StagingProd", 4, networkEnvironment$Production, "com.alltrails.alltrailsstagingprod", "stagingProdRelease", "stagingProd");
+        nn3 nn3Var5 = new nn3("StagingProd", 4, networkEnvironment$Production, "com.qazaqtour.qazaqtourstagingprod", "stagingProdRelease", "stagingProd");
         StagingProd = nn3Var5;
-        nn3 nn3Var6 = new nn3("Prod", 5, networkEnvironment$Production, "com.alltrails.alltrails", "productionRelease", "production");
+        nn3 nn3Var6 = new nn3("Prod", 5, networkEnvironment$Production, "com.qazaqtour.qazaqtour", "productionRelease", "production");
         Prod = nn3Var6;
         nn3[] nn3VarArr = {nn3Var, nn3Var2, nn3Var3, nn3Var4, nn3Var5, nn3Var6};
         f = nn3VarArr;

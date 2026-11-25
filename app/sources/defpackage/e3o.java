@@ -544,7 +544,7 @@ public class e3o implements ex7, a9n, tl6, nfy, v810, f7, saa, g {
             if (z || objO0 == pk5Var2) {
                 pk5Var = pk5Var2;
                 i3 = i5;
-                vi7 vi7Var = new vi7(1, v4bVar, v4b.class, "onOptionSelected", "onOptionSelected$feature_debugdrawer(Lcom/alltrails/debug/drawer/toolboxes/experiments/ExperimentState$Option;)V", 0, (byte) 19);
+                vi7 vi7Var = new vi7(1, v4bVar, v4b.class, "onOptionSelected", "onOptionSelected$feature_debugdrawer(Lcom/qazaqtour/debug/drawer/toolboxes/experiments/ExperimentState$Option;)V", 0, (byte) 19);
                 wceVar2.R0(vi7Var);
                 objO0 = vi7Var;
             } else {
@@ -555,7 +555,7 @@ public class e3o implements ex7, a9n, tl6, nfy, v810, f7, saa, g {
             boolean z2 = i3 == 4 || wceVar2.j(v4bVar);
             Object objO1 = wceVar2.o0();
             if (z2 || objO1 == pk5Var) {
-                vi7 vi7Var2 = new vi7(1, v4bVar, v4b.class, "onViewPayload", "onViewPayload$feature_debugdrawer(Lcom/alltrails/debug/drawer/toolboxes/experiments/ExperimentState$Option;)V", 0, (byte) 20);
+                vi7 vi7Var2 = new vi7(1, v4bVar, v4b.class, "onViewPayload", "onViewPayload$feature_debugdrawer(Lcom/qazaqtour/debug/drawer/toolboxes/experiments/ExperimentState$Option;)V", 0, (byte) 20);
                 wceVar2.R0(vi7Var2);
                 objO1 = vi7Var2;
             }
@@ -578,7 +578,7 @@ public class e3o implements ex7, a9n, tl6, nfy, v810, f7, saa, g {
             boolean z5 = i3 == 4 || wceVar2.j(v4bVar);
             Object objO4 = wceVar2.o0();
             if (z5 || objO4 == pk5Var) {
-                objO4 = new vi7(1, v4bVar, v4b.class, "onRemoveCustom", "onRemoveCustom$feature_debugdrawer(Lcom/alltrails/debug/drawer/toolboxes/experiments/ExperimentState$Option;)V", 0, (byte) 21);
+                objO4 = new vi7(1, v4bVar, v4b.class, "onRemoveCustom", "onRemoveCustom$feature_debugdrawer(Lcom/qazaqtour/debug/drawer/toolboxes/experiments/ExperimentState$Option;)V", 0, (byte) 21);
                 wceVar2.R0(objO4);
             }
             wceVar = wceVar2;

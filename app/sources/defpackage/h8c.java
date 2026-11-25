@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.model.rpc.Error;
-import com.alltrails.model.rpc.ErrorCollection;
-import com.alltrails.model.rpc.response.ThirdPartyAuthResponse;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.model.rpc.Error;
+import com.qazaqtour.model.rpc.ErrorCollection;
+import com.qazaqtour.model.rpc.response.ThirdPartyAuthResponse;
 import com.google.firebase.analytics.FirebaseAnalytics;
 import java.util.HashMap;
 import java.util.List;
@@ -67,7 +67,7 @@ public final /* synthetic */ class h8c implements Function1 {
                             p7c.b("ERROR_CODE_OBJ_NULL", p8c.a(thirdPartyAuthResponse.getErrors()));
                         } else {
                             y.h("FacebookConnectionWorker", "Third party auth login/auth error:" + thirdPartyAuthResponse.getErrors());
-                            p7c.b("alltrails_failure", p8c.a(thirdPartyAuthResponse.getErrors()));
+                            p7c.b("qazaqtour_failure", p8c.a(thirdPartyAuthResponse.getErrors()));
                             ErrorCollection errors3 = thirdPartyAuthResponse.getErrors();
                             Object obj2 = null;
                             List<Error> errors4 = errors3 != null ? errors3.getErrors() : null;

@@ -11,7 +11,7 @@ public final /* synthetic */ class z7u implements zhe {
     static {
         z7u z7uVar = new z7u();
         a = z7uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutesReorderRequestApiModel", z7uVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutesReorderRequestApiModel", z7uVar, 1);
         qjqVar.k("ordered_route_ids", false);
         descriptor = qjqVar;
     }

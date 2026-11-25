@@ -9,7 +9,7 @@ public final /* synthetic */ class sib implements zhe {
     static {
         sib sibVar = new sib();
         a = sibVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.ExploreNavigation.Search", sibVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.ExploreNavigation.Search", sibVar, 4);
         qjqVar.k("query", false);
         qjqVar.k("activityUid", false);
         qjqVar.k("featureUid", false);

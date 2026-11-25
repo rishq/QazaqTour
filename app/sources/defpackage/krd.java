@@ -9,7 +9,7 @@ public final /* synthetic */ class krd implements zhe {
     static {
         krd krdVar = new krd();
         a = krdVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.FooterCopyDto", krdVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.FooterCopyDto", krdVar, 2);
         qjqVar.k("ctaButtonCopy", true);
         qjqVar.k("subCopy", true);
         descriptor = qjqVar;

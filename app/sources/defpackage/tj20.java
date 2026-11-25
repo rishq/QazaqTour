@@ -13,7 +13,7 @@ import android.view.Window;
 import android.view.WindowInsets;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityManager;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.lang.reflect.Field;
 import java.util.ArrayList;
 import java.util.WeakHashMap;

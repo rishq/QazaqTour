@@ -17,7 +17,7 @@ public final class nfx {
 
     public final String a() {
         String str = this.a;
-        if (Intrinsics.f(str, "alltrails")) {
+        if (Intrinsics.f(str, "qazaqtour")) {
             return u.k("https://console.mapbox.com/studio/styles/", str, "/", this.b, "/");
         }
         return null;

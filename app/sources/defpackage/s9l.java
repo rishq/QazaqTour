@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.infra.plus.upsell.domain.e0;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.e0;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -105,7 +105,7 @@ public final class s9l extends bl20 implements ho8, a6x, hxa {
         ofyVar.m(new dvp("upsell_trigger", upsellTrigger), x8lVar);
         ofyVar.m(new dvp("user_tier", onxVar.toString()), x8lVar);
         uq50.O(new ced(td8Var.f, new ewj(this, continuation, (byte) 20), (byte) 2), a930.G(this));
-        ssrVar.c(new ryp((byte) 28), new hsk(1, this, s9l.class, "onPurchaseOutcome", "onPurchaseOutcome(Lcom/alltrails/infra/purchases/domain/purchasemanager/PurchasingDelegate$PurchaseOutcome;)V", 0, (byte) 3));
+        ssrVar.c(new ryp((byte) 28), new hsk(1, this, s9l.class, "onPurchaseOutcome", "onPurchaseOutcome(Lcom/qazaqtour/infra/purchases/domain/purchasemanager/PurchasingDelegate$PurchaseOutcome;)V", 0, (byte) 3));
         ln1.f0(a930.G(this), null, null, new m9l(this, continuation, b), 3);
     }
 

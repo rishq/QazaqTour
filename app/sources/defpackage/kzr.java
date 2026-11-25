@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
 import java.lang.annotation.Annotation;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -29,7 +29,7 @@ public final /* synthetic */ class kzr implements Function0 {
                 return Unit.a;
             case 4:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.RecordingDetailIdentifier", uosVar.b(tcs.class), new ceh[]{uosVar.b(mcs.class), uosVar.b(pcs.class), uosVar.b(scs.class)}, new egh[]{kcs.a, ncs.a, qcs.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.RecordingDetailIdentifier", uosVar.b(tcs.class), new ceh[]{uosVar.b(mcs.class), uosVar.b(pcs.class), uosVar.b(scs.class)}, new egh[]{kcs.a, ncs.a, qcs.a}, new Annotation[0]);
             case 5:
                 return b.d("", vlf.t);
             case 6:
@@ -43,17 +43,17 @@ public final /* synthetic */ class kzr implements Function0 {
             case 10:
                 return nnx.Companion.serializer();
             case 11:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.ReiManagementRoute.ConnectAccountForm", ass.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.ReiManagementRoute.ConnectAccountForm", ass.INSTANCE, new Annotation[0]);
             case 12:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.ReiManagementRoute.ConnectAccountStartup", bss.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.ReiManagementRoute.ConnectAccountStartup", bss.INSTANCE, new Annotation[0]);
             case 13:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.ReiManagementRoute.MembershipStatus", css.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.ReiManagementRoute.MembershipStatus", css.INSTANCE, new Annotation[0]);
             case 14:
                 return hts.INSTANCE;
             case 15:
                 return new a52(wrs.Companion.serializer(), (byte) 0);
             case 16:
-                return new mgn("com.alltrails.infra.purchases.domain.rei.ReiMembershipState.NotConnected", hts.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.purchases.domain.rei.ReiMembershipState.NotConnected", hts.INSTANCE, new Annotation[0]);
             case 17:
                 return wrs.Companion.serializer();
             case 18:
@@ -73,13 +73,13 @@ public final /* synthetic */ class kzr implements Function0 {
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:
                 return wrs.Companion.serializer();
             case ct10.CITYID_FIELD_NUMBER /* 26 */:
-                return new mgn("com.alltrails.feature.subscription.mgmt.ui.reimanagement.ReiMembershipStatusScreenRoot.Destination.Base", nus.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.feature.subscription.mgmt.ui.reimanagement.ReiMembershipStatusScreenRoot.Destination.Base", nus.INSTANCE, new Annotation[0]);
             case ct10.DISPLAYSPEED_FIELD_NUMBER /* 27 */:
-                return new mgn("com.alltrails.feature.subscription.mgmt.ui.reimanagement.ReiMembershipStatusScreenRoot.Destination.WebCheckout", ous.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.feature.subscription.mgmt.ui.reimanagement.ReiMembershipStatusScreenRoot.Destination.WebCheckout", ous.INSTANCE, new Annotation[0]);
             case ct10.MARKETINGLANGUAGE_FIELD_NUMBER /* 28 */:
                 return dus.Companion.serializer();
             default:
-                return new mgn("com.alltrails.infra.purchases.domain.rei.ReiStateDataSource.RealData", vvs.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.purchases.domain.rei.ReiStateDataSource.RealData", vvs.INSTANCE, new Annotation[0]);
         }
     }
 }

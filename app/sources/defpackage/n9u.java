@@ -11,7 +11,7 @@ public final /* synthetic */ class n9u implements zhe {
     static {
         n9u n9uVar = new n9u();
         a = n9uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingMapMatchResponseApiModel.RouteError", n9uVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingMapMatchResponseApiModel.RouteError", n9uVar, 3);
         qjqVar.k(ContentType.Message.TYPE, false);
         qjqVar.k("errorType", false);
         qjqVar.k("iconCode", false);

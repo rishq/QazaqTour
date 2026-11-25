@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.foundation.b;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import kotlin.jvm.functions.Function0;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -44,7 +44,7 @@ public abstract class hc30 {
             h7z.e(wceVar, ik5.k);
             h7z.f(wceVar, o7lVarF, ik5.d);
             String str = (szr.D(wceVar) ? kc30Var.e : kc30Var.d).a;
-            b2p b2pVarO0 = cn3.o0(R.drawable.alltrails_logo_color_48, wceVar, 0);
+            b2p b2pVarO0 = cn3.o0(R.drawable.qazaqtour_logo_color_48, wceVar, 0);
             l7l l7lVar = l7l.b;
             p45.b(str, null, phw.n(l7lVar, 70.0f), null, b2pVarO0, null, null, null, wceVar, 33200, 0, 65512);
             float f = y29.E;

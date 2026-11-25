@@ -1,9 +1,9 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
-import com.alltrails.navigator.liveshare.ui.LiveShareExpiringLinkDialog;
-import com.alltrails.navigator.liveshare.ui.LiveShareIntroScreen;
+import com.qazaqtour.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
+import com.qazaqtour.navigator.liveshare.ui.LiveShareExpiringLinkDialog;
+import com.qazaqtour.navigator.liveshare.ui.LiveShareIntroScreen;
 import java.lang.annotation.Annotation;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -58,15 +58,15 @@ public final /* synthetic */ class nei implements Function0 {
                 return new LiveShareIntroScreen();
             case 18:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.LoadConfig", uosVar.b(qzi.class), new ceh[]{uosVar.b(yyi.class), uosVar.b(czi.class), uosVar.b(fzi.class), uosVar.b(gzi.class), uosVar.b(hzi.class), uosVar.b(kzi.class), uosVar.b(nzi.class), uosVar.b(ozi.class), uosVar.b(pzi.class)}, new egh[]{wyi.a, azi.a, dzi.a, new mgn("com.alltrails.infra.deeplink.navtypes.LoadConfig.Empty", gzi.INSTANCE, new Annotation[0]), new mgn("com.alltrails.infra.deeplink.navtypes.LoadConfig.Favorites", hzi.INSTANCE, new Annotation[0]), izi.a, lzi.a, new mgn("com.alltrails.infra.deeplink.navtypes.LoadConfig.NearbyTrails", ozi.INSTANCE, new Annotation[0]), new mgn("com.alltrails.infra.deeplink.navtypes.LoadConfig.OfflineMaps", pzi.INSTANCE, new Annotation[0])}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.LoadConfig", uosVar.b(qzi.class), new ceh[]{uosVar.b(yyi.class), uosVar.b(czi.class), uosVar.b(fzi.class), uosVar.b(gzi.class), uosVar.b(hzi.class), uosVar.b(kzi.class), uosVar.b(nzi.class), uosVar.b(ozi.class), uosVar.b(pzi.class)}, new egh[]{wyi.a, azi.a, dzi.a, new mgn("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.Empty", gzi.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.Favorites", hzi.INSTANCE, new Annotation[0]), izi.a, lzi.a, new mgn("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.NearbyTrails", ozi.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.OfflineMaps", pzi.INSTANCE, new Annotation[0])}, new Annotation[0]);
             case 19:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.LoadConfig.Empty", gzi.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.Empty", gzi.INSTANCE, new Annotation[0]);
             case 20:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.LoadConfig.Favorites", hzi.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.Favorites", hzi.INSTANCE, new Annotation[0]);
             case 21:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.LoadConfig.NearbyTrails", ozi.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.NearbyTrails", ozi.INSTANCE, new Annotation[0]);
             case 22:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.LoadConfig.OfflineMaps", pzi.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.OfflineMaps", pzi.INSTANCE, new Annotation[0]);
             case 23:
                 return null;
             case 24:

@@ -11,7 +11,7 @@ public final /* synthetic */ class bca implements zhe {
     static {
         bca bcaVar = new bca();
         a = bcaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.subscription.EndpointCancelRecurlySubscription.Response", bcaVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.subscription.EndpointCancelRecurlySubscription.Response", bcaVar, 3);
         qjqVar.k("operation", false);
         qjqVar.k(ContentType.Message.TYPE, false);
         qjqVar.k("currentSubscription", false);

@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.res.Resources;
 import android.net.ConnectivityManager;
 import android.net.NetworkInfo;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.net.InetAddress;
 import java.net.URI;
 import java.util.HashMap;

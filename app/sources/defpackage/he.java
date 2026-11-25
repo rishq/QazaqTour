@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import android.graphics.Bitmap;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView;
 import com.mapbox.maps.Style;
 import java.util.ArrayList;
 import kotlin.Unit;

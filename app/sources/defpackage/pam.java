@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.alltrails.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;

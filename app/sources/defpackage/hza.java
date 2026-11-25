@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
 import com.google.android.filament.utils.Float3;
 import com.google.android.filament.utils.Float4;
 import java.util.concurrent.atomic.AtomicReference;

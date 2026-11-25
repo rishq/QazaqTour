@@ -2,10 +2,10 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.model.MapIdentifier;
-import com.alltrails.observations.domain.navigation.UploadEntryPoint;
+import com.qazaqtour.qazaqtour.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.model.MapIdentifier;
+import com.qazaqtour.observations.domain.navigation.UploadEntryPoint;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

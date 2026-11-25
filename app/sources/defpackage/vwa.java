@@ -11,7 +11,7 @@ public final /* synthetic */ class vwa implements zhe {
     static {
         vwa vwaVar = new vwa();
         a = vwaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.hike.together.data.model.EventAttendeesResponse", vwaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.hike.together.data.model.EventAttendeesResponse", vwaVar, 1);
         qjqVar.k("attendees", true);
         descriptor = qjqVar;
     }

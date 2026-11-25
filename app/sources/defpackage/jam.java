@@ -9,7 +9,7 @@ public final /* synthetic */ class jam implements zhe {
     static {
         jam jamVar = new jam();
         a = jamVar;
-        qjq qjqVar = new qjq("com.alltrails.navigator.statecontainer.navigationdetection.NavigatorDetectedTrail", jamVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.statecontainer.navigationdetection.NavigatorDetectedTrail", jamVar, 4);
         qjqVar.k("trailRemoteId", false);
         qjqVar.k("onTrailDistanceFromTrailhead", false);
         qjqVar.k("detectedEpochMillis", false);

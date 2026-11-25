@@ -1,10 +1,10 @@
 package defpackage;
 
 import androidx.appcompat.widget.SearchView;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.alltrails.ui.user.profile.photo.UserProfilePhotoFragment;
-import com.alltrails.model.rpc.response.SyncStatusResponse;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.photo.UserProfilePhotoFragment;
+import com.qazaqtour.model.rpc.response.SyncStatusResponse;
 import com.mapbox.geojson.LineString;
 import com.mapbox.geojson.Point;
 import io.netty.handler.codec.http.HttpConstants;

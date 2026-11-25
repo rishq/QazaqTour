@@ -9,7 +9,7 @@ import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.fragment.app.y;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.MapView;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.File;

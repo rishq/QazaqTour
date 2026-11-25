@@ -2,7 +2,7 @@
 <resources>
     <style name="Base.Theme.SplashScreen.DayNight" parent="@style/Base.Theme.SplashScreen">
     </style>
-    <style name="BaseActivityTheme" parent="@style/DenaliAllTrails">
+    <style name="BaseActivityTheme" parent="@style/DenaliQazaqTour">
         <item name="android:colorPrimaryDark">?attr/denaliColorBackgroundPrimary</item>
         <item name="android:navigationBarColor">?attr/denaliColorBackgroundPrimary</item>
         <item name="android:windowLightStatusBar">false</item>

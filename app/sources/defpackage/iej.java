@@ -13,7 +13,7 @@ public final /* synthetic */ class iej implements zhe {
     static {
         iej iejVar = new iej();
         a = iejVar;
-        qjq qjqVar = new qjq("com.alltrails.alltrails.util.telemetry.export.LogManifest", iejVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.qazaqtour.util.telemetry.export.LogManifest", iejVar, 6);
         qjqVar.k("userID", true);
         qjqVar.k("deviceModel", true);
         qjqVar.k("deviceMemory", true);

@@ -1,10 +1,10 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
-import com.alltrails.alltrails.ui.trail.reviews.TrailReviewEditBottomSheet;
-import com.alltrails.parks.download.alert.UiAlertParkDownloadStartedSnackbarFragment;
-import com.alltrails.report.conditions.ui.ReportConditionsActivity;
-import com.alltrails.shared.device.integration.ui.settings.ConnectedDeviceSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
+import com.qazaqtour.qazaqtour.ui.trail.reviews.TrailReviewEditBottomSheet;
+import com.qazaqtour.parks.download.alert.UiAlertParkDownloadStartedSnackbarFragment;
+import com.qazaqtour.report.conditions.ui.ReportConditionsActivity;
+import com.qazaqtour.shared.device.integration.ui.settings.ConnectedDeviceSettingsFragment;
 import dagger.android.support.a;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

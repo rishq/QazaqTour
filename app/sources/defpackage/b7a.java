@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.location.Location;
-import com.alltrails.alltrails.ui.homepage.hybrid.ExploreOfflineDialog;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.ExploreOfflineDialog;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

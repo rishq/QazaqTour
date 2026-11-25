@@ -2,9 +2,9 @@ package defpackage;
 
 import android.location.Location;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
 import java.util.ArrayList;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
@@ -263,7 +263,7 @@ public final class a9 implements ycd {
                 int i12 = y00Var.i;
                 if (i12 == 0) {
                     hzg.W(obj8);
-                    z8 z8Var6 = new z8(addVar, (AllTrailsSettingsFragment) obj, (byte) 5);
+                    z8 z8Var6 = new z8(addVar, (QazaqTourSettingsFragment) obj, (byte) 5);
                     y00Var.i = 1;
                     if (((ycd) obj2).collect(z8Var6, y00Var) == vo6Var6) {
                         return vo6Var6;

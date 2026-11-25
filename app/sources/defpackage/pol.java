@@ -11,7 +11,7 @@ public final /* synthetic */ class pol implements zhe {
     static {
         pol polVar = new pol();
         a = polVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavStack", polVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavStack", polVar, 1);
         qjqVar.k("stack", false);
         descriptor = qjqVar;
     }

@@ -2,15 +2,15 @@ package defpackage;
 
 import android.net.Uri;
 import androidx.fragment.app.q;
-import com.alltrails.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogConfig;
-import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogFragment;
-import com.alltrails.cmty.collab.lists.ui.dialog.a;
+import com.qazaqtour.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogConfig;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogFragment;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.a;
 import com.canhub.cropper.CropImageActivity;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;
 import java.io.File;
@@ -97,7 +97,7 @@ public final /* synthetic */ class ft4 extends v4e implements Function1 {
             case 7:
                 String str = (String) obj;
                 str.getClass();
-                com.alltrails.invalid.localmunity.connections.integrations.permission.a aVar = (com.alltrails.invalid.localmunity.connections.integrations.permission.a) this.receiver;
+                com.qazaqtour.invalid.localmunity.connections.integrations.permission.a aVar = (com.qazaqtour.invalid.localmunity.connections.integrations.permission.a) this.receiver;
                 aVar.getClass();
                 d0e d0eVar = aVar.c;
                 d0eVar.getClass();
@@ -347,7 +347,7 @@ public final /* synthetic */ class ft4 extends v4e implements Function1 {
                 ((t77) this.receiver).J3(str2);
                 return Unit.a;
             case 21:
-                com.alltrails.invalid.localmunity.service.privacy.a aVar2 = (com.alltrails.invalid.localmunity.service.privacy.a) obj;
+                com.qazaqtour.invalid.localmunity.service.privacy.a aVar2 = (com.qazaqtour.invalid.localmunity.service.privacy.a) obj;
                 aVar2.getClass();
                 ((t77) this.receiver).C0(aVar2);
                 return Unit.a;

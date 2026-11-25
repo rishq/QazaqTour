@@ -46,7 +46,7 @@ public final /* synthetic */ class dgp implements y3e {
                     boolean zJ = wceVar.j(e4pVar);
                     Object objO0 = wceVar.o0();
                     if (zJ || objO0 == pk5Var) {
-                        q31 q31Var = new q31(3, e4pVar, e4p.class, "onGuideClick", "onGuideClick(Lcom/alltrails/guides/ui/shared/cardlistitem/GuideCardListItemViewState;II)V", 0, (byte) 8);
+                        q31 q31Var = new q31(3, e4pVar, e4p.class, "onGuideClick", "onGuideClick(Lcom/qazaqtour/guides/ui/shared/cardlistitem/GuideCardListItemViewState;II)V", 0, (byte) 8);
                         wceVar.R0(q31Var);
                         objO0 = q31Var;
                     }

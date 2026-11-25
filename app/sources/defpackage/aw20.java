@@ -9,7 +9,7 @@ public final /* synthetic */ class aw20 implements zhe {
     static {
         aw20 aw20Var = new aw20();
         a = aw20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaElapsedTimeInfo", aw20Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaElapsedTimeInfo", aw20Var, 2);
         qjqVar.k("accumulatedMs", true);
         qjqVar.k("segmentStartMs", true);
         descriptor = qjqVar;

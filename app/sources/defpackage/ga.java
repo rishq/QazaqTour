@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
-import com.alltrails.shared.custom.route.gallery.ui.a;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
+import com.qazaqtour.shared.custom.route.gallery.ui.a;
 import io.ktor.server.application.Application;
 import io.ktor.server.engine.EmbeddedServer;
 import java.io.File;

@@ -82,7 +82,7 @@ public final class i6m implements add {
         L40:
             defpackage.hzg.W(r9)
             ab9 r10 = (defpackage.ab9) r10
-            com.alltrails.alltrails.ui.navigator.a r9 = r1.e
+            com.qazaqtour.qazaqtour.ui.navigator.a r9 = r1.e
             r30 r9 = r9.N6()
             if (r9 == 0) goto L50
             long r3 = r9.a

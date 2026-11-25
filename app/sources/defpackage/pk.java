@@ -2,10 +2,10 @@ package defpackage;
 
 import androidx.compose.foundation.b;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -483,7 +483,7 @@ public final /* synthetic */ class pk implements y3e {
             boolean zJ5 = wceVar.j(nffVar);
             Object objO6 = wceVar.o0();
             if (zJ5 || objO6 == pk5Var) {
-                yef yefVar = new yef(5, nffVar, nff.class, "onGuideCardClicked", "onGuideCardClicked-jsDwwAs(JLjava/lang/String;Lcom/alltrails/guides/landing/ui/GuidesLandingPageViewModel$GuideCardClickSource;Ljava/lang/Integer;Ljava/lang/Integer;)V", 0);
+                yef yefVar = new yef(5, nffVar, nff.class, "onGuideCardClicked", "onGuideCardClicked-jsDwwAs(JLjava/lang/String;Lcom/qazaqtour/guides/landing/ui/GuidesLandingPageViewModel$GuideCardClickSource;Ljava/lang/Integer;Ljava/lang/Integer;)V", 0);
                 wceVar.R0(yefVar);
                 objO6 = yefVar;
             }

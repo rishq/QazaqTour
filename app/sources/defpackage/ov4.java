@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.net.Uri;
-import com.alltrails.infra.deeplink.navtypes.ResultEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.ResultEntryPoint;
 import java.time.ZonedDateTime;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicReference;

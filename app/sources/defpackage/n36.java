@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
@@ -66,7 +66,7 @@ public final /* synthetic */ class n36 implements Function1 {
                         }
                         p26 p26VarM = c5q.M((d26) obj2, context);
                         ArrayList arrayList2 = arrayList;
-                        arrayList2.add(new o26(p26VarM.e, p26VarM, new jv1(2, (w56) vhiVar.d, w56.class, "executeRequestConnectionUpdate", "executeRequestConnectionUpdate(Lcom/alltrails/alltrails/community/connections/model/ConnectionActionDetails;Lcom/alltrails/alltrails/util/analytics/AnalyticsEnumerations$CommunityConnectActionLocationValues;)V", 0, (byte) 11), (ft4) vhiVar.f, i, l8iVar, null, owmVarA, SyslogConstants.LOG_LOCAL4));
+                        arrayList2.add(new o26(p26VarM.e, p26VarM, new jv1(2, (w56) vhiVar.d, w56.class, "executeRequestConnectionUpdate", "executeRequestConnectionUpdate(Lcom/qazaqtour/qazaqtour/community/connections/model/ConnectionActionDetails;Lcom/qazaqtour/qazaqtour/util/analytics/AnalyticsEnumerations$CommunityConnectActionLocationValues;)V", 0, (byte) 11), (ft4) vhiVar.f, i, l8iVar, null, owmVarA, SyslogConstants.LOG_LOCAL4));
                         n56Var = n56Var;
                         arrayList = arrayList2;
                         i = i2;

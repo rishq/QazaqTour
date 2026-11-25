@@ -11,7 +11,7 @@ public final /* synthetic */ class ddl implements zhe {
     static {
         ddl ddlVar = new ddl();
         a = ddlVar;
-        qjq qjqVar = new qjq("com.alltrails.user.lists.data.response.MultiCopyListResponse", ddlVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.user.lists.data.response.MultiCopyListResponse", ddlVar, 1);
         qjqVar.k("lists", false);
         descriptor = qjqVar;
     }

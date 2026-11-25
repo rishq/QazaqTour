@@ -1,11 +1,11 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
-import com.alltrails.observations.data.models.NoObservationAssetException;
-import com.alltrails.observations.data.models.NoSuggestionObservationException;
-import com.alltrails.observations.data.models.UnidentifiableObservationException;
+import com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
+import com.qazaqtour.observations.data.models.NoObservationAssetException;
+import com.qazaqtour.observations.data.models.NoSuggestionObservationException;
+import com.qazaqtour.observations.data.models.UnidentifiableObservationException;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -332,7 +332,7 @@ public final class jnn implements dsn {
             trn r0 = defpackage.trn.a
             return r0
         L7a:
-            boolean r0 = r9 instanceof com.alltrails.alltrails.util.network.NetworkDisconnectedException
+            boolean r0 = r9 instanceof com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException
             if (r0 == 0) goto L81
             srn r0 = defpackage.srn.a
             return r0

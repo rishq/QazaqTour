@@ -1,10 +1,10 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.apiclient.IAllTrailsMapCreationService;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourMapCreationService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
 import java.text.Normalizer;
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -33,18 +33,18 @@ public final class sfk extends jal implements rle, yme, ebk, b23 {
     public final p2h K;
     public final b5i s;
     public final wng t;
-    public final IAllTrailsService u;
-    public final IAllTrailsMapCreationService v;
+    public final IQazaqTourService u;
+    public final IQazaqTourMapCreationService v;
     public final fkk w;
     public final ti00 x;
     public final meu y;
     public final s5k z;
 
-    public sfk(b5i b5iVar, wng wngVar, IAllTrailsService iAllTrailsService, IAllTrailsMapCreationService iAllTrailsMapCreationService, fkk fkkVar, ti00 ti00Var, meu meuVar, s5k s5kVar, qlf qlfVar, pui puiVar, to6 to6Var, io6 io6Var, p8b p8bVar, tfj tfjVar, yuf yufVar, mpd mpdVar, qf4 qf4Var, lc10 lc10Var, p2h p2hVar) {
+    public sfk(b5i b5iVar, wng wngVar, IQazaqTourService iQazaqTourService, IQazaqTourMapCreationService iQazaqTourMapCreationService, fkk fkkVar, ti00 ti00Var, meu meuVar, s5k s5kVar, qlf qlfVar, pui puiVar, to6 to6Var, io6 io6Var, p8b p8bVar, tfj tfjVar, yuf yufVar, mpd mpdVar, qf4 qf4Var, lc10 lc10Var, p2h p2hVar) {
         b5iVar.getClass();
         wngVar.getClass();
-        iAllTrailsService.getClass();
-        iAllTrailsMapCreationService.getClass();
+        iQazaqTourService.getClass();
+        iQazaqTourMapCreationService.getClass();
         fkkVar.getClass();
         ti00Var.getClass();
         meuVar.getClass();
@@ -57,8 +57,8 @@ public final class sfk extends jal implements rle, yme, ebk, b23 {
         p2hVar.getClass();
         this.s = b5iVar;
         this.t = wngVar;
-        this.u = iAllTrailsService;
-        this.v = iAllTrailsMapCreationService;
+        this.u = iQazaqTourService;
+        this.v = iQazaqTourMapCreationService;
         this.w = fkkVar;
         this.x = ti00Var;
         this.y = meuVar;
@@ -103,9 +103,9 @@ public final class sfk extends jal implements rle, yme, ebk, b23 {
                 String str4 = str;
                 hvp hvpVar = new hvp("MapWorker", cy3.i(j2, "retrieveMapsForUserRemoteId - ", "- ", str4));
                 sfk sfkVar2 = sfkVar;
-                IAllTrailsService iAllTrailsService = sfkVar2.u;
+                IQazaqTourService iQazaqTourService = sfkVar2.u;
                 boolean z2 = z;
-                iAllTrailsService.getMapsByUserRemoteId(j2, str4, z2 ? "deep" : "shallow", num2, str3).E(tvu.b).w(tvu.c).b(new vnh(new moi(new u81((Object) sfkVar2, z2, (Object) hvpVar, (Object) ihnVar, (byte) 4), (byte) 22), new moi(new jfk(sfkVar2, ihnVar, (byte) 1), (byte) 23), cn1.e));
+                iQazaqTourService.getMapsByUserRemoteId(j2, str4, z2 ? "deep" : "shallow", num2, str3).E(tvu.b).w(tvu.c).b(new vnh(new moi(new u81((Object) sfkVar2, z2, (Object) hvpVar, (Object) ihnVar, (byte) 4), (byte) 22), new moi(new jfk(sfkVar2, ihnVar, (byte) 1), (byte) 23), cn1.e));
             }
         }, (byte) 2);
     }

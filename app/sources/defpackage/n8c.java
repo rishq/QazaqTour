@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.location.Location;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.ui.settings.facebookconnection.FacebookConnectionFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.ui.settings.facebookconnection.FacebookConnectionFragment;
 import com.facebook.AccessToken;
 import com.facebook.FacebookException;
 import io.netty.handler.codec.http.HttpConstants;
@@ -156,16 +156,16 @@ public final class n8c extends bl20 implements t8c {
             public final void f(ihn ihnVar) {
                 ba20 ba20Var2 = ba20Var;
                 if (!ba20Var2.u.k.t()) {
-                    y.e("UserWorker", "Attempting to set facebook token when not logged in to AllTrails");
+                    y.e("UserWorker", "Attempting to set facebook token when not logged in to QazaqTour");
                     ihnVar.a();
                     return;
                 }
-                IAllTrailsService iAllTrailsService = ba20Var2.t;
+                IQazaqTourService iQazaqTourService = ba20Var2.t;
                 String str3 = str;
                 String str4 = str2;
                 String str5 = gMTString;
                 d6e.y(str3, str4, str5);
-                iAllTrailsService.linkFacebook(str3, str4, str5, dDoubleValue, dDoubleValue2, zE, strA, strC).E(tvu.b).w(tvu.c).b(new vnh(new qbz(new t920(ba20Var2, ihnVar, (byte) 2), (byte) 17), new qbz(new pni(ihnVar, HttpConstants.CR), (byte) 18), cn1.e));
+                iQazaqTourService.linkFacebook(str3, str4, str5, dDoubleValue, dDoubleValue2, zE, strA, strC).E(tvu.b).w(tvu.c).b(new vnh(new qbz(new t920(ba20Var2, ihnVar, (byte) 2), (byte) 17), new qbz(new pni(ihnVar, HttpConstants.CR), (byte) 18), cn1.e));
             }
         }, b).E(this.o).w(this.p).o(new m00(new h8c(this, (byte) 0), (byte) 17)), "FacebookConnectionViewModel", null, null, new h8c(this, b), 6);
         al5 al5Var = this.x;

@@ -7,7 +7,7 @@ import android.view.View;
 import android.view.accessibility.AccessibilityManager;
 import android.widget.Checkable;
 import androidx.appcompat.widget.SwitchCompat;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.avr;
 import defpackage.b0r;
 import defpackage.fj4;

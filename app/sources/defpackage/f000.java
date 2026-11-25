@@ -14,7 +14,7 @@ import android.os.RemoteException;
 import android.text.TextUtils;
 import android.util.Log;
 import androidx.media3.common.ParserException;
-import com.alltrails.feature.trip.assistant.ui.TripAssistantActivity;
+import com.qazaqtour.feature.trip.assistant.ui.TripAssistantActivity;
 import com.google.android.gms.ads.internal.client.zze;
 import com.google.android.gms.ads.internal.util.zzbb;
 import com.google.android.gms.internal.ads.zzbtn;

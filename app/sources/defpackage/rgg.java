@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;

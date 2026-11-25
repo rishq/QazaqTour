@@ -14,8 +14,8 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.e;
 import androidx.recyclerview.widget.h;
 import androidx.work.Worker;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService;
 import com.google.android.gms.ads.internal.overlay.AdOverlayInfoParcel;
 import com.google.android.gms.ads.internal.util.client.zzr;
 import com.google.android.gms.common.GooglePlayServicesNotAvailableException;
@@ -326,9 +326,9 @@ public final class d660 implements Runnable {
                     }
                 case 16:
                     zzbj zzbjVar = (zzbj) this.c;
-                    AllTrailsWearableListenerService allTrailsWearableListenerService = ((xu30) this.d).d;
-                    zzbjVar.Z(allTrailsWearableListenerService);
-                    zzbjVar.Z(allTrailsWearableListenerService.i);
+                    QazaqTourWearableListenerService qazaqtourWearableListenerService = ((xu30) this.d).d;
+                    zzbjVar.Z(qazaqtourWearableListenerService);
+                    zzbjVar.Z(qazaqtourWearableListenerService.i);
                     return;
                 case 17:
                     Future future2 = (Future) this.c;

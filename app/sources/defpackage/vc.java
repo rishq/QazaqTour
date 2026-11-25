@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.text.SpannableString;
-import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
-import com.alltrails.alltrails.ui.settings.advanced.AdvancedSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.AdvancedSettingsFragment;
 import com.mapbox.maps.MapView;
 import com.mapbox.maps.MapboxMap;
 import java.util.Iterator;

@@ -7,8 +7,8 @@ import android.widget.ProgressBar;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.fragment.app.y;
 import androidx.preference.Preference;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -20,26 +20,26 @@ import support.ada.embed.ui.AdaEmbedDialog;
 public final class t00 extends lwx implements Function2 {
     public final /* synthetic */ byte h;
     public boolean i;
-    public final /* synthetic */ AllTrailsSettingsFragment j;
+    public final /* synthetic */ QazaqTourSettingsFragment j;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ t00(byte b, AllTrailsSettingsFragment allTrailsSettingsFragment, Continuation continuation) {
+    public /* synthetic */ t00(byte b, QazaqTourSettingsFragment qazaqtourSettingsFragment, Continuation continuation) {
         super(2, continuation);
         this.h = b;
-        this.j = allTrailsSettingsFragment;
+        this.j = qazaqtourSettingsFragment;
     }
 
     @Override // defpackage.x23
     public final Continuation create(Object obj, Continuation continuation) {
         byte b = this.h;
-        AllTrailsSettingsFragment allTrailsSettingsFragment = this.j;
+        QazaqTourSettingsFragment qazaqtourSettingsFragment = this.j;
         switch (b) {
             case 0:
-                return new t00((byte) 0, allTrailsSettingsFragment, continuation);
+                return new t00((byte) 0, qazaqtourSettingsFragment, continuation);
             case 1:
-                return new t00((byte) 1, allTrailsSettingsFragment, continuation);
+                return new t00((byte) 1, qazaqtourSettingsFragment, continuation);
             default:
-                return new t00((byte) 2, allTrailsSettingsFragment, continuation);
+                return new t00((byte) 2, qazaqtourSettingsFragment, continuation);
         }
     }
 
@@ -63,7 +63,7 @@ public final class t00 extends lwx implements Function2 {
         ComposeView composeView2;
         ProgressBar progressBar2;
         byte b = this.h;
-        AllTrailsSettingsFragment allTrailsSettingsFragment = this.j;
+        QazaqTourSettingsFragment qazaqtourSettingsFragment = this.j;
         switch (b) {
             case 0:
                 vo6 vo6Var = vo6.COROUTINE_SUSPENDED;
@@ -71,12 +71,12 @@ public final class t00 extends lwx implements Function2 {
                 byte b2 = 0;
                 if (!z) {
                     hzg.W(obj);
-                    ss4 ss4Var = AllTrailsSettingsFragment.J1;
-                    nvd nvdVarC0 = allTrailsSettingsFragment.c0();
+                    ss4 ss4Var = QazaqTourSettingsFragment.J1;
+                    nvd nvdVarC0 = qazaqtourSettingsFragment.c0();
                     if (nvdVarC0 != null && (progressBar = nvdVarC0.u) != null) {
                         progressBar.setVisibility(0);
                     }
-                    n640 n640Var = allTrailsSettingsFragment.F1;
+                    n640 n640Var = qazaqtourSettingsFragment.F1;
                     if (n640Var == null) {
                         Intrinsics.l("chatbotMetadataDataSource");
                         throw null;
@@ -94,30 +94,30 @@ public final class t00 extends lwx implements Function2 {
                     hzg.W(obj);
                 }
                 dj4 dj4Var = (dj4) obj;
-                ss4 ss4Var2 = AllTrailsSettingsFragment.J1;
-                nvd nvdVarC1 = allTrailsSettingsFragment.c0();
+                ss4 ss4Var2 = QazaqTourSettingsFragment.J1;
+                nvd nvdVarC1 = qazaqtourSettingsFragment.c0();
                 if (nvdVarC1 != null && (progressBar2 = nvdVarC1.u) != null) {
                     progressBar2.setVisibility(8);
                 }
                 if (Intrinsics.f(dj4Var, aj4.a)) {
-                    j00 j00Var = new j00(allTrailsSettingsFragment, (byte) 6);
-                    nvd nvdVarC2 = allTrailsSettingsFragment.c0();
+                    j00 j00Var = new j00(qazaqtourSettingsFragment, (byte) 6);
+                    nvd nvdVarC2 = qazaqtourSettingsFragment.c0();
                     if (nvdVarC2 != null && (composeView2 = nvdVarC2.s) != null) {
                         composeView2.setVisibility(0);
-                        composeView2.setContent(new gh5(true, -270821543, new p00(allTrailsSettingsFragment, j00Var, b2)));
+                        composeView2.setContent(new gh5(true, -270821543, new p00(qazaqtourSettingsFragment, j00Var, b2)));
                     }
                 } else if (Intrinsics.f(dj4Var, bj4.a)) {
-                    nvd nvdVarC3 = allTrailsSettingsFragment.c0();
+                    nvd nvdVarC3 = qazaqtourSettingsFragment.c0();
                     if (nvdVarC3 != null && (composeView = nvdVarC3.s) != null) {
                         composeView.setVisibility(0);
-                        composeView.setContent(new gh5(true, 1680674258, new g00(allTrailsSettingsFragment, (byte) 7)));
+                        composeView.setContent(new gh5(true, 1680674258, new g00(qazaqtourSettingsFragment, (byte) 7)));
                     }
                 } else {
                     if (!(dj4Var instanceof cj4)) {
                         k530.a();
                         return null;
                     }
-                    mvv mvvVarG0 = allTrailsSettingsFragment.g0();
+                    mvv mvvVarG0 = qazaqtourSettingsFragment.g0();
                     Parcelable parcelable = ((cj4) dj4Var).a;
                     z340 z340Var = mvvVarG0.d;
                     y yVar = mvvVarG0.b;
@@ -135,8 +135,8 @@ public final class t00 extends lwx implements Function2 {
                 boolean z2 = this.i;
                 if (!z2) {
                     hzg.W(obj);
-                    allTrailsSettingsFragment.b0().b(new vuv(qs0.EmailPreferences));
-                    mvv mvvVarG1 = allTrailsSettingsFragment.g0();
+                    qazaqtourSettingsFragment.b0().b(new vuv(qs0.EmailPreferences));
+                    mvv mvvVarG1 = qazaqtourSettingsFragment.g0();
                     this.i = true;
                     if (mvvVarG1.a(this) == vo6Var2) {
                         return vo6Var2;
@@ -148,16 +148,16 @@ public final class t00 extends lwx implements Function2 {
                     }
                     hzg.W(obj);
                 }
-                ss4 ss4Var3 = AllTrailsSettingsFragment.J1;
-                allTrailsSettingsFragment.l0();
+                ss4 ss4Var3 = QazaqTourSettingsFragment.J1;
+                qazaqtourSettingsFragment.l0();
                 return Unit.a;
             default:
                 vo6 vo6Var3 = vo6.COROUTINE_SUSPENDED;
                 boolean z3 = this.i;
                 if (!z3) {
                     hzg.W(obj);
-                    allTrailsSettingsFragment.t.setValue(allTrailsSettingsFragment, AllTrailsSettingsFragment.K1[10], allTrailsSettingsFragment.T(allTrailsSettingsFragment.getString(R.string.preference_key_connect_device)));
-                    j10 j10VarI0 = allTrailsSettingsFragment.i0();
+                    qazaqtourSettingsFragment.t.setValue(qazaqtourSettingsFragment, QazaqTourSettingsFragment.K1[10], qazaqtourSettingsFragment.T(qazaqtourSettingsFragment.getString(R.string.preference_key_connect_device)));
+                    j10 j10VarI0 = qazaqtourSettingsFragment.i0();
                     this.i = true;
                     obj = j10VarI0.B6(this);
                     if (obj == vo6Var3) {
@@ -171,23 +171,23 @@ public final class t00 extends lwx implements Function2 {
                     hzg.W(obj);
                 }
                 b10 b10Var = (b10) obj;
-                ss4 ss4Var4 = AllTrailsSettingsFragment.J1;
-                Preference preferenceD0 = allTrailsSettingsFragment.d0();
+                ss4 ss4Var4 = QazaqTourSettingsFragment.J1;
+                Preference preferenceD0 = qazaqtourSettingsFragment.d0();
                 if (preferenceD0 != null) {
-                    String string = allTrailsSettingsFragment.getString(b10Var.a);
+                    String string = qazaqtourSettingsFragment.getString(b10Var.a);
                     if (!TextUtils.equals(string, preferenceD0.i)) {
                         preferenceD0.i = string;
                         preferenceD0.h();
                     }
                 }
-                Preference preferenceD1 = allTrailsSettingsFragment.d0();
+                Preference preferenceD1 = qazaqtourSettingsFragment.d0();
                 if (preferenceD1 != null) {
                     Integer num = b10Var.b;
-                    preferenceD1.v(allTrailsSettingsFragment.getString(num != null ? num.intValue() : R.string.empty));
+                    preferenceD1.v(qazaqtourSettingsFragment.getString(num != null ? num.intValue() : R.string.empty));
                 }
-                Preference preferenceD2 = allTrailsSettingsFragment.d0();
+                Preference preferenceD2 = qazaqtourSettingsFragment.d0();
                 if (preferenceD2 != null) {
-                    preferenceD2.w(allTrailsSettingsFragment.i0().m.isConnected());
+                    preferenceD2.w(qazaqtourSettingsFragment.i0().m.isConnected());
                 }
                 return Unit.a;
         }

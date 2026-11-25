@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.model.filter.Filter;
 import java.util.ArrayList;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

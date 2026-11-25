@@ -9,7 +9,7 @@ public final /* synthetic */ class zz6 implements zhe {
     static {
         zz6 zz6Var = new zz6();
         a = zz6Var;
-        qjq qjqVar = new qjq("com.alltrails.route.directions.data.model.CueApiModel", zz6Var, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.route.directions.data.model.CueApiModel", zz6Var, 6);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);
         qjqVar.k("cueType", false);

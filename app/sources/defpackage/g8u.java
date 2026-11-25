@@ -11,7 +11,7 @@ public final /* synthetic */ class g8u implements zhe {
     static {
         g8u g8uVar = new g8u();
         a = g8uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingInfoResponseApiModel", g8uVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingInfoResponseApiModel", g8uVar, 3);
         qjqVar.k("routingTypes", false);
         qjqVar.k("costings", false);
         qjqVar.k("activityTypes", false);

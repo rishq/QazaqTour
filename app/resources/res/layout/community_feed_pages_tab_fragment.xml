@@ -16,7 +16,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 app:layout_scrollFlags="enterAlways|scroll"/>
-            <com.alltrails.denali.view.DenaliTabLayout
+            <com.qazaqtour.denali.view.DenaliTabLayout
                 android:id="@+id/community_page_tablayout"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"/>

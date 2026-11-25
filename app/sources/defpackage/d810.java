@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.parks.download.alert.a;
+import com.qazaqtour.parks.download.alert.a;
 import java.util.Set;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -10,7 +10,7 @@ public final class d810 {
     public final ofy b;
     public final Set c;
 
-    public d810(q810 q810Var, ofy ofyVar, vu4 vu4Var, a aVar, com.alltrails.area.download.ui.alert.a aVar2) {
+    public d810(q810 q810Var, ofy ofyVar, vu4 vu4Var, a aVar, com.qazaqtour.area.download.ui.alert.a aVar2) {
         q810Var.getClass();
         ofyVar.getClass();
         this.a = q810Var;

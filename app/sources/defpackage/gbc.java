@@ -3,7 +3,7 @@ package defpackage;
 import android.content.res.Configuration;
 import android.text.format.DateFormat;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;

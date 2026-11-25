@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
 import com.google.android.material.appbar.AppBarLayout;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

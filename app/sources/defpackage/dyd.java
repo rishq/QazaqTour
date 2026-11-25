@@ -11,12 +11,12 @@ import androidx.compose.ui.platform.ComposeView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.RecyclerView;
 import ch.qos.logback.core.util.FileSize;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.map.MapDownloadIndicatorView;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.denali.view.DenaliButtonDefaultMedium;
-import com.alltrails.denali.view.DenaliLinkPrimaryMedium;
-import com.alltrails.tagcloud.TagCloud;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.map.MapDownloadIndicatorView;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.denali.view.DenaliButtonDefaultMedium;
+import com.qazaqtour.denali.view.DenaliLinkPrimaryMedium;
+import com.qazaqtour.tagcloud.TagCloud;
 import io.netty.handler.codec.http.multipart.DefaultHttpDataFactory;
 import java.util.List;
 

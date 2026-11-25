@@ -32,7 +32,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/title"
         style="?attr/denaliText200Secondary"/>
-    <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+    <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
         android:id="@+id/primaryActionButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -52,7 +52,7 @@
         app:lottie_autoPlay="true"
         app:lottie_loop="true"
         app:lottie_rawRes="@raw/loading_dots"/>
-    <com.alltrails.denali.view.DenaliButtonFlatMedium
+    <com.qazaqtour.denali.view.DenaliButtonFlatMedium
         android:gravity="center"
         android:id="@+id/secondaryActionButton"
         android:layout_width="wrap_content"

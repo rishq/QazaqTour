@@ -2,9 +2,9 @@ package defpackage;
 
 import androidx.compose.runtime.b;
 import androidx.compose.runtime.snapshots.SnapshotStateList;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
 import com.mapbox.maps.LayerPosition;
 import java.util.ArrayList;
 import java.util.List;

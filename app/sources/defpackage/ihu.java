@@ -11,7 +11,7 @@ public final /* synthetic */ class ihu implements zhe {
     static {
         ihu ihuVar = new ihu();
         a = ihuVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.hike.together.data.model.SaveEventRequest", ihuVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.hike.together.data.model.SaveEventRequest", ihuVar, 7);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k("mapId", false);
         qjqVar.k("mapType", false);

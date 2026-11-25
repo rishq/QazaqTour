@@ -9,7 +9,7 @@ public final /* synthetic */ class qtv implements zhe {
     static {
         qtv qtvVar = new qtv();
         a = qtvVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.coros.integration.data.models.SetCodeRequest", qtvVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.coros.integration.data.models.SetCodeRequest", qtvVar, 1);
         qjqVar.k("code", false);
         descriptor = qjqVar;
     }

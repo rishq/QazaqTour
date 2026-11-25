@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
 import java.util.LinkedHashMap;
 import kotlin.collections.CollectionsKt;
 import kotlin.jvm.functions.Function0;

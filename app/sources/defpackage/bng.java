@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.recordingdetail.recordingsaveflow.RecordingSaveFlowFragment;
-import com.alltrails.alltrails.ui.recordingdetail.reviewedit.RecordingReviewEditBottomSheet;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.recordingsaveflow.RecordingSaveFlowFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.reviewedit.RecordingReviewEditBottomSheet;
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment;
 import java.util.Iterator;
 import kotlin.Unit;

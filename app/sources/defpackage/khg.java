@@ -23,8 +23,8 @@ import androidx.compose.runtime.snapshots.SnapshotStateList;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.c;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;
 import com.google.protobuf.InvalidProtocolBufferException;
 import com.google.protobuf.d;
@@ -872,7 +872,7 @@ public abstract class khg {
             rj3.a(yg8.n(o7lVarD2, ay8.d.d(wceVar), bb20.k), wceVar, 0);
             Object objO3 = wceVar.o0();
             if (objO3 == pk5Var) {
-                z0 z0Var = new z0(1, jw8Var, jw8.class, "navigate", "navigate(Lcom/alltrails/debug/drawer/toolboxes/denali/demos/DemoSheetNavKey;)V", 0, (byte) 5);
+                z0 z0Var = new z0(1, jw8Var, jw8.class, "navigate", "navigate(Lcom/qazaqtour/debug/drawer/toolboxes/denali/demos/DemoSheetNavKey;)V", 0, (byte) 5);
                 wceVar.R0(z0Var);
                 objO3 = z0Var;
             }

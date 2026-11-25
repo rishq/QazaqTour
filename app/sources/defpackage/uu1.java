@@ -2,11 +2,11 @@ package defpackage;
 
 import android.view.MotionEvent;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.alltrails.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
-import com.alltrails.shared.premium.upsell.ui.embedded.g;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.g;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.File;
 import kotlin.Unit;

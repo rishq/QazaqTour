@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.parks.b;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.ui.parks.b;
+import com.qazaqtour.model.MapIdentifier;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

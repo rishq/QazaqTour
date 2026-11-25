@@ -11,7 +11,7 @@ public final /* synthetic */ class wbu implements zhe {
     static {
         wbu wbuVar = new wbu();
         a = wbuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutingRouteRequestApiModel.Route", wbuVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutingRouteRequestApiModel.Route", wbuVar, 1);
         qjqVar.k("locations", false);
         descriptor = qjqVar;
     }

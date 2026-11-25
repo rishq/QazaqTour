@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.navigator.a;
-import com.alltrails.alltrails.ui.parks.b;
-import com.alltrails.alltrails.ui.util.LocationPromptFragment;
-import com.alltrails.infra.parks.downloads.worker.ParkDownloadContentWorker;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.util.LocationPromptFragment;
+import com.qazaqtour.infra.parks.downloads.worker.ParkDownloadContentWorker;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.Map;
 import kotlin.Unit;
@@ -458,7 +458,7 @@ public final class ibd extends lwx implements Function2 {
         /*
             r8 = this;
             java.lang.Object r0 = r8.k
-            com.alltrails.infra.parks.downloads.worker.ParkDownloadContentWorker r0 = (com.alltrails.infra.parks.downloads.worker.ParkDownloadContentWorker) r0
+            com.qazaqtour.infra.parks.downloads.worker.ParkDownloadContentWorker r0 = (com.qazaqtour.infra.parks.downloads.worker.ParkDownloadContentWorker) r0
             cap r1 = r0.z
             java.lang.Object r2 = r8.j
             g4x r2 = (defpackage.g4x) r2
@@ -535,7 +535,7 @@ public final class ibd extends lwx implements Function2 {
         /*
             r7 = this;
             java.lang.Object r0 = r7.k
-            com.alltrails.alltrails.ui.parks.b r0 = (com.alltrails.alltrails.ui.parks.b) r0
+            com.qazaqtour.qazaqtour.ui.parks.b r0 = (com.qazaqtour.qazaqtour.ui.parks.b) r0
             java.lang.Object r1 = r7.j
             nhp r1 = (defpackage.nhp) r1
             vo6 r2 = defpackage.vo6.COROUTINE_SUSPENDED
@@ -607,7 +607,7 @@ public final class ibd extends lwx implements Function2 {
         /*
             r8 = this;
             java.lang.Object r0 = r8.j
-            com.alltrails.alltrails.ui.parks.b r0 = (com.alltrails.alltrails.ui.parks.b) r0
+            com.qazaqtour.qazaqtour.ui.parks.b r0 = (com.qazaqtour.qazaqtour.ui.parks.b) r0
             vo6 r1 = defpackage.vo6.COROUTINE_SUSPENDED
             byte r2 = r8.i
             r3 = 0

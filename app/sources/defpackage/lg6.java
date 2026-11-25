@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.contentlist.collablists.CollabListSnackbarConfig;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.CollabListSnackbarConfig;
 import java.util.List;
 import kotlin.jvm.internal.Intrinsics;
 

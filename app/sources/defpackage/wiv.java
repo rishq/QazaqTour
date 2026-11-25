@@ -5,7 +5,7 @@ import android.content.Intent;
 import android.net.Uri;
 import androidx.core.content.FileProvider;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.io.File;
 import kotlin.text.StringsKt;
 
@@ -107,7 +107,7 @@ public final class wiv {
                     tfj.k(lvwVar2.d, "SendAtzipFile", "Failed to build .atzip log export", null, null, null, 24);
                 } else {
                     ect ectVar = gct.c;
-                    fctVar = FileProvider.c(context, "com.alltrails.alltrails.provider", file);
+                    fctVar = FileProvider.c(context, "com.qazaqtour.qazaqtour.provider", file);
                     thB = gct.b(fctVar);
                     if (thB == null) {
                         obj3 = fctVar;
@@ -143,7 +143,7 @@ public final class wiv {
                     } else {
                         try {
                             ect ectVar2 = gct.c;
-                            fctVar = FileProvider.c(context, "com.alltrails.alltrails.provider", file);
+                            fctVar = FileProvider.c(context, "com.qazaqtour.qazaqtour.provider", file);
                         } catch (Throwable th3) {
                             ect ectVar3 = gct.c;
                             fctVar = new fct(th3);

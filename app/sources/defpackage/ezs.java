@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.res.Resources;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.Map;
 import kotlin.Pair;
 
@@ -28,6 +28,6 @@ public final class ezs {
         String str = v7v.a;
         String strI = d3j.I();
         String str2 = w7v.a;
-        this.b = sjk.e(pair, pair2, pair3, pair4, pair5, pair6, pair7, pair8, pair9, new Pair("garmin_connect_configuration_android", ndx.c("\n                {\n                    \"consumerKey\": \"" + strI + "\",\n                    \"consumerSecret\": \"" + l3j.H() + "\",\n                    \"usesTokenSecret\": false\n                }\n        ")), new Pair("pro_upsell_drawer_cool_down_period_in_days_android", Double.valueOf(30.0d)), new Pair("normal_pricing_sku_no_trial_android", "alltrails_pro_35_99_int"), new Pair("normal_pricing_sku_trial_android", "alltrails_pro_35_99_trial7_int"), new Pair("map_downloads_reconciliation", bool), new Pair("photos_scale_and_compress", bool), new Pair("distance_away", bool2), new Pair("3d_maps", bool2), new Pair("achievements_loading_bg_color_android", "#F1F0E0"));
+        this.b = sjk.e(pair, pair2, pair3, pair4, pair5, pair6, pair7, pair8, pair9, new Pair("garmin_connect_configuration_android", ndx.c("\n                {\n                    \"consumerKey\": \"" + strI + "\",\n                    \"consumerSecret\": \"" + l3j.H() + "\",\n                    \"usesTokenSecret\": false\n                }\n        ")), new Pair("pro_upsell_drawer_cool_down_period_in_days_android", Double.valueOf(30.0d)), new Pair("normal_pricing_sku_no_trial_android", "qazaqtour_pro_35_99_int"), new Pair("normal_pricing_sku_trial_android", "qazaqtour_pro_35_99_trial7_int"), new Pair("map_downloads_reconciliation", bool), new Pair("photos_scale_and_compress", bool), new Pair("distance_away", bool2), new Pair("3d_maps", bool2), new Pair("achievements_loading_bg_color_android", "#F1F0E0"));
     }
 }

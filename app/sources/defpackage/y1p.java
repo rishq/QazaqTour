@@ -9,7 +9,7 @@ public final /* synthetic */ class y1p implements zhe {
     static {
         y1p y1pVar = new y1p();
         a = y1pVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.parser.PaintJson", y1pVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.parser.PaintJson", y1pVar, 1);
         qjqVar.k("fill-color", true);
         descriptor = qjqVar;
     }

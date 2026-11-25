@@ -2,13 +2,13 @@ package defpackage;
 
 import androidx.compose.runtime.snapshots.SnapshotStateList;
 import androidx.compose.ui.tooling.PreviewActivity;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.alltrails.ui.report.issue.ReportIssueActivity;
-import com.alltrails.alltrails.ui.settings.privacy.settings.PrivacySettingsFragment;
-import com.alltrails.onboarding.ui.education.PlusEducationHubActivity;
-import com.alltrails.report.conditions.ui.ReportConditionsActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.report.issue.ReportIssueActivity;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.settings.PrivacySettingsFragment;
+import com.qazaqtour.onboarding.ui.education.PlusEducationHubActivity;
+import com.qazaqtour.report.conditions.ui.ReportConditionsActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -84,7 +84,7 @@ public final /* synthetic */ class n8q implements Function2 {
                     boolean zJ3 = wceVar.j(skqVarS2);
                     Object objO2 = wceVar.o0();
                     if (zJ3 || objO2 == pk5Var) {
-                        wyp wypVar = new wyp(1, skqVarS2, skq.class, "getVideoPlayer", "getVideoPlayer(Lcom/alltrails/onboarding/ui/education/PlusEducationDetailContent;)Lcom/alltrails/infra/ui/exoplayer/VideoPlayer;", 0, (byte) 8);
+                        wyp wypVar = new wyp(1, skqVarS2, skq.class, "getVideoPlayer", "getVideoPlayer(Lcom/qazaqtour/onboarding/ui/education/PlusEducationDetailContent;)Lcom/qazaqtour/infra/ui/exoplayer/VideoPlayer;", 0, (byte) 8);
                         wceVar.R0(wypVar);
                         objO2 = wypVar;
                     }
@@ -102,7 +102,7 @@ public final /* synthetic */ class n8q implements Function2 {
                     boolean zJ5 = wceVar.j(skqVarS4);
                     Object objO4 = wceVar.o0();
                     if (zJ5 || objO4 == pk5Var) {
-                        wyp wypVar2 = new wyp(1, skqVarS4, skq.class, "onPageViewed", "onPageViewed(Lcom/alltrails/onboarding/ui/education/PlusEducationViewModel$TopicWithPage;)V", 0, (byte) 9);
+                        wyp wypVar2 = new wyp(1, skqVarS4, skq.class, "onPageViewed", "onPageViewed(Lcom/qazaqtour/onboarding/ui/education/PlusEducationViewModel$TopicWithPage;)V", 0, (byte) 9);
                         wceVar.R0(wypVar2);
                         objO4 = wypVar2;
                     }

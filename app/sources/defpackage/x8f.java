@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.ComponentName;
-import com.alltrails.alltrails.ui.guides.GuideActivity;
+import com.qazaqtour.qazaqtour.ui.guides.GuideActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;

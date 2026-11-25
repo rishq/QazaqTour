@@ -3,7 +3,7 @@ package com.google.android.material.datepicker;
 import android.view.LayoutInflater;
 import android.view.ViewGroup;
 import android.widget.TextView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.ac30;
 import defpackage.da20;
 import defpackage.m45;

@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.network.service.download.area.EndpointPostAreaDownloadBoundary;
+import com.qazaqtour.infra.network.service.download.area.EndpointPostAreaDownloadBoundary;
 import java.util.List;
 import kotlin.coroutines.Continuation;
 

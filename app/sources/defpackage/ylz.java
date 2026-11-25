@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.explore.TrailDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.explore.TrailDetailsActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -125,7 +125,7 @@ public final class ylz extends lwx implements Function2 {
     	... 7 more
      */
     /* JADX WARN: Failed to calculate best type for var: r13v7 ??
-    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r13v7 ??, new type: com.alltrails.alltrails.ui.trail.TrailDetailsFragment
+    jadx.core.utils.exceptions.JadxRuntimeException: Type update failed for variable: r13v7 ??, new type: com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment
     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:109)
     	at jadx.core.dex.visitors.typeinference.TypeUpdate.apply(TypeUpdate.java:59)
     	at jadx.core.dex.visitors.typeinference.TypeInferenceVisitor.calculateFromBounds(TypeInferenceVisitor.java:147)

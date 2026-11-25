@@ -167,12 +167,12 @@ public final class w4y extends LinearLayout {
         boolean z = false;
         if (this.g == null) {
             if (this.d == null) {
-                ImageView imageView2 = (ImageView) LayoutInflater.from(getContext()).inflate(com.alltrails.alltrails.R.layout.design_layout_tab_icon, (ViewGroup) this, false);
+                ImageView imageView2 = (ImageView) LayoutInflater.from(getContext()).inflate(com.qazaqtour.qazaqtour.R.layout.design_layout_tab_icon, (ViewGroup) this, false);
                 this.d = imageView2;
                 addView(imageView2, 0);
             }
             if (this.c == null) {
-                TextView textView3 = (TextView) LayoutInflater.from(getContext()).inflate(com.alltrails.alltrails.R.layout.design_layout_tab_text, (ViewGroup) this, false);
+                TextView textView3 = (TextView) LayoutInflater.from(getContext()).inflate(com.qazaqtour.qazaqtour.R.layout.design_layout_tab_text, (ViewGroup) this, false);
                 this.c = textView3;
                 addView(textView3);
                 this.k = this.c.getMaxLines();
@@ -347,7 +347,7 @@ public final class w4y extends LinearLayout {
             accessibilityNodeInfo.setClickable(false);
             accessibilityNodeInfo.removeAction((AccessibilityNodeInfo.AccessibilityAction) v7.g.a);
         }
-        accessibilityNodeInfo.getExtras().putCharSequence("AccessibilityNodeInfo.roleDescription", getResources().getString(com.alltrails.alltrails.R.string.item_view_role_description));
+        accessibilityNodeInfo.getExtras().putCharSequence("AccessibilityNodeInfo.roleDescription", getResources().getString(com.qazaqtour.qazaqtour.R.string.item_view_role_description));
     }
 
     @Override // android.widget.LinearLayout, android.view.View

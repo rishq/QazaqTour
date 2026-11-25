@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.navigator.overflowmenu.settings.units.UnitsFragment;
-import com.alltrails.alltrails.ui.trail.reviews.TrailReviewEditBottomSheet;
-import com.alltrails.parks.download.alert.UiAlertParkDownloadStartedSnackbarFragment;
-import com.alltrails.trails.gallery.ui.interop.TrailGalleryFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.overflowmenu.settings.units.UnitsFragment;
+import com.qazaqtour.qazaqtour.ui.trail.reviews.TrailReviewEditBottomSheet;
+import com.qazaqtour.parks.download.alert.UiAlertParkDownloadStartedSnackbarFragment;
+import com.qazaqtour.trails.gallery.ui.interop.TrailGalleryFragment;
 import kotlin.jvm.functions.Function0;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

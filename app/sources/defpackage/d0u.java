@@ -9,7 +9,7 @@ public final /* synthetic */ class d0u implements zhe {
     static {
         d0u d0uVar = new d0u();
         a = d0uVar;
-        qjq qjqVar = new qjq("com.alltrails.route.directions.data.model.RouteDirectionsResponseApiModel", d0uVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.route.directions.data.model.RouteDirectionsResponseApiModel", d0uVar, 5);
         qjqVar.k("trailId", true);
         qjqVar.k("atMapId", false);
         qjqVar.k("routeType", true);

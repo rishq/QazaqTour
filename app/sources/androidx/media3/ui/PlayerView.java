@@ -30,7 +30,7 @@ import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.exoplayer.image.ImageOutput;
 import androidx.media3.ui.PlayerView;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.axw;
 import defpackage.ciq;
 import defpackage.dh20;

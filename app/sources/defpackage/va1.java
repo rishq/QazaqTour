@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.Parcelable;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.CameraState;
 import com.mapbox.maps.MapboxLogger;

@@ -82,7 +82,7 @@ public final class l9w {
         L56:
             java.lang.Boolean r12 = (java.lang.Boolean) r12
             boolean r12 = r12.booleanValue()
-            com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Behavioral r1 = com.alltrails.infra.plus.upsell.domain.UpsellTrigger.Behavioral.SingleTrailViewedMultipleTimes
+            com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Behavioral r1 = com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger.Behavioral.SingleTrailViewedMultipleTimes
             r6.h = r10
             r6.i = r12
             r6.l = r2

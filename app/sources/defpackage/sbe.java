@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.R;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.CameraOptions;
 import com.mapbox.maps.extension.compose.annotation.IconImage;
@@ -266,7 +266,7 @@ public final /* synthetic */ class sbe implements y3e {
                             wce wceVar3 = (wce) rk5Var3;
                             if (wceVar3.t0(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
                                 vlf vlfVar = vlf.u;
-                                vlfVar.I(new apy("Deferred high-accuracy location requests are normally batched (window is tunable via an Amplitude experiment, 60s by default) to save battery. Disabling this forces AllTrails to use a Realtime request instead, any time a caller requests Deferred, collecting locations at 1hz in realtime, always."), null, null, null, null, 0, 0, null, null, null, wceVar3, 0, 0, 1022);
+                                vlfVar.I(new apy("Deferred high-accuracy location requests are normally batched (window is tunable via an Amplitude experiment, 60s by default) to save battery. Disabling this forces QazaqTour to use a Realtime request instead, any time a caller requests Deferred, collecting locations at 1hz in realtime, always."), null, null, null, null, 0, 0, null, null, null, wceVar3, 0, 0, 1022);
                                 apy apyVar3 = new apy("Enable location batching for HighAccuracyDeferred");
                                 boolean z4 = crmVar2.e;
                                 int i = crmVar2.g;
@@ -480,7 +480,7 @@ public final /* synthetic */ class sbe implements y3e {
                             wce wceVar3 = (wce) rk5Var3;
                             if (wceVar3.t0(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
                                 vlf vlfVar = vlf.u;
-                                vlfVar.I(new apy("Deferred high-accuracy location requests are normally batched (window is tunable via an Amplitude experiment, 60s by default) to save battery. Disabling this forces AllTrails to use a Realtime request instead, any time a caller requests Deferred, collecting locations at 1hz in realtime, always."), null, null, null, null, 0, 0, null, null, null, wceVar3, 0, 0, 1022);
+                                vlfVar.I(new apy("Deferred high-accuracy location requests are normally batched (window is tunable via an Amplitude experiment, 60s by default) to save battery. Disabling this forces QazaqTour to use a Realtime request instead, any time a caller requests Deferred, collecting locations at 1hz in realtime, always."), null, null, null, null, 0, 0, null, null, null, wceVar3, 0, 0, 1022);
                                 apy apyVar3 = new apy("Enable location batching for HighAccuracyDeferred");
                                 boolean z4 = crmVar2.e;
                                 int i = crmVar2.g;
@@ -695,7 +695,7 @@ public final /* synthetic */ class sbe implements y3e {
                             wce wceVar3 = (wce) rk5Var3;
                             if (wceVar3.t0(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
                                 vlf vlfVar = vlf.u;
-                                vlfVar.I(new apy("Deferred high-accuracy location requests are normally batched (window is tunable via an Amplitude experiment, 60s by default) to save battery. Disabling this forces AllTrails to use a Realtime request instead, any time a caller requests Deferred, collecting locations at 1hz in realtime, always."), null, null, null, null, 0, 0, null, null, null, wceVar3, 0, 0, 1022);
+                                vlfVar.I(new apy("Deferred high-accuracy location requests are normally batched (window is tunable via an Amplitude experiment, 60s by default) to save battery. Disabling this forces QazaqTour to use a Realtime request instead, any time a caller requests Deferred, collecting locations at 1hz in realtime, always."), null, null, null, null, 0, 0, null, null, null, wceVar3, 0, 0, 1022);
                                 apy apyVar3 = new apy("Enable location batching for HighAccuracyDeferred");
                                 boolean z4 = crmVar2.e;
                                 int i = crmVar2.g;

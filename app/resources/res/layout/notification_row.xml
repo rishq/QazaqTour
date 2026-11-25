@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:paddingVertical="@dimen/space_8">
-    <com.alltrails.multiuseravatar.MultiUserAvatar
+    <com.qazaqtour.multiuseravatar.MultiUserAvatar
         android:id="@+id/userImageThumbnail"
         android:tag="binding_1"
         android:layout_width="48dp"
@@ -39,7 +39,7 @@
         app:layout_constraintBottom_toBottomOf="@+id/userImageThumbnail"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="@+id/userImageThumbnail"/>
-    <com.alltrails.denali.view.DenaliButtonPrimarySmall
+    <com.qazaqtour.denali.view.DenaliButtonPrimarySmall
         android:id="@+id/primaryButton"
         android:tag="binding_3"
         android:visibility="invisible"
@@ -54,7 +54,7 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toStartOf="@+id/x_button"
         app:layout_constraintTop_toTopOf="parent"/>
-    <com.alltrails.denali.view.DenaliButtonDefaultSmall
+    <com.qazaqtour.denali.view.DenaliButtonDefaultSmall
         android:id="@+id/secondaryButton"
         android:tag="binding_4"
         android:visibility="invisible"

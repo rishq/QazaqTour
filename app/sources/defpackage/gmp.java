@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.parks.ParkActivityNavigationBehavior;
-import com.alltrails.alltrails.ui.parks.b;
-import com.alltrails.parks.ui.deeplink.android.ParkScreenDeepLink;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivityNavigationBehavior;
+import com.qazaqtour.qazaqtour.ui.parks.b;
+import com.qazaqtour.parks.ui.deeplink.android.ParkScreenDeepLink;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

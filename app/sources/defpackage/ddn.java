@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.notifications.NotificationsInboxFragment;
+import com.qazaqtour.invalid.localmunity.notifications.NotificationsInboxFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

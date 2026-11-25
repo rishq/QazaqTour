@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.shared.flexmap.android.models.FlexMapPadding$Dp;
+import com.qazaqtour.shared.flexmap.android.models.FlexMapPadding$Dp;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

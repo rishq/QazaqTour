@@ -7,7 +7,7 @@ import android.media.MediaExtractor;
 import android.media.MediaMetadataRetriever;
 import android.view.View;
 import androidx.core.widget.NestedScrollView;
-import com.alltrails.denali.view.DenaliTabLayout;
+import com.qazaqtour.denali.view.DenaliTabLayout;
 import com.userleap.internal.data.ReplayRequest;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;

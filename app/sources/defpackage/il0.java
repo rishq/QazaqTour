@@ -19,7 +19,7 @@ jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 il0[
 /* JADX INFO: loaded from: classes3.dex */
 public final class il0 {
     Unknown("unknown"),
-    Alltrails("alltrails"),
+    QazaqTour("qazaqtour"),
     Satellite("satellite");
 
     public static final hl0 Companion = new hl0();

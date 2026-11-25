@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
 import kotlin.Pair;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

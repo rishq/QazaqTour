@@ -2,11 +2,11 @@ package defpackage;
 
 import ch.qos.logback.core.rolling.helper.DateTokenConverter;
 import ch.qos.logback.core.rolling.helper.IntegerTokenConverter;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaAlltrails;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Invalid;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Other;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaQazaqTour;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Invalid;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Other;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
 import com.appsflyer.AdRevenueScheme;
 import com.google.gson.annotations.SerializedName;
 import com.mapbox.common.HttpHeaders;
@@ -56,8 +56,8 @@ public interface aha {
         /* JADX WARN: Code duplicated, block: B:13:0x0028  */
         public a(String str, String str2, String str3) {
             String str4;
-            com.alltrails.greylock.infra.environment.a aVarC = ri1.a.c();
-            if (Intrinsics.f(aVarC, NetworkEnvironment$AlphaAlltrails.INSTANCE) || Intrinsics.f(aVarC, NetworkEnvironment$AlphaMostpaths.INSTANCE)) {
+            com.qazaqtour.greylock.infra.environment.a aVarC = ri1.a.c();
+            if (Intrinsics.f(aVarC, NetworkEnvironment$AlphaQazaqTour.INSTANCE) || Intrinsics.f(aVarC, NetworkEnvironment$AlphaMostpaths.INSTANCE)) {
                 str4 = "1uVTEMqJXNO1ycCqSNk6EYRiPtrme925F7DFntRPfMA";
             } else if (Intrinsics.f(aVarC, NetworkEnvironment$Production.INSTANCE)) {
                 str4 = "UUyjIKRMwm9dKsgSX9dILJo74EfxEEGHjLInD5uOP1Y";

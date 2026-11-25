@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.review.flow.ui.review.ReviewDataSourceId;
+import com.qazaqtour.review.flow.ui.review.ReviewDataSourceId;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

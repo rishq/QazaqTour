@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.worker.map.MapDownloadException;
+import com.qazaqtour.qazaqtour.worker.map.MapDownloadException;
 import java.util.concurrent.ConcurrentHashMap;
 import kotlin.Pair;
 import kotlin.coroutines.Continuation;

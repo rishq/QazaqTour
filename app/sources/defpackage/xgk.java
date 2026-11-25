@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
 import com.mapbox.common.HttpRequest;
 import com.mapbox.common.HttpRequestOrResponse;
 import com.mapbox.common.HttpResponse;

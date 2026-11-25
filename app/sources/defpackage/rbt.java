@@ -9,7 +9,7 @@ public final /* synthetic */ class rbt implements zhe {
     static {
         rbt rbtVar = new rbt();
         a = rbtVar;
-        qjq qjqVar = new qjq("com.alltrails.user.lists.data.response.ResponseList", rbtVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.user.lists.data.response.ResponseList", rbtVar, 1);
         qjqVar.k("id", false);
         descriptor = qjqVar;
     }

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

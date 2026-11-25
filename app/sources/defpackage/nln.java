@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
 import com.mapbox.bindgen.Value;
 import java.util.Collection;
 import java.util.Iterator;

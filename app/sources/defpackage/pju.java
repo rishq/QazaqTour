@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

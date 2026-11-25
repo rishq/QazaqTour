@@ -3,7 +3,7 @@ package defpackage;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.input.pointer.PointerInputEventHandler;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.ArrayList;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

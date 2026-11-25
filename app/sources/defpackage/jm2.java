@@ -11,7 +11,7 @@ public final class jm2 implements nm2 {
 
     @Override // defpackage.nm2
     public final String getValue() {
-        return "ALLTRAILS";
+        return "QAZAQTOUR";
     }
 
     public final int hashCode() {

@@ -11,7 +11,7 @@ public final /* synthetic */ class sdr implements zhe {
     static {
         sdr sdrVar = new sdr();
         a = sdrVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.ProfilePhotoDto", sdrVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.ProfilePhotoDto", sdrVar, 3);
         qjqVar.k("id", true);
         qjqVar.k("createdAt", true);
         qjqVar.k(RtspHeaders.Values.URL, true);

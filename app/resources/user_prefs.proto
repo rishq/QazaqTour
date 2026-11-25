@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-option java_package = "com.alltrails.user";
+option java_package = "com.qazaqtour.user";
 option java_multiple_files = true;
 
 

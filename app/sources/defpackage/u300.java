@@ -3,9 +3,9 @@ package defpackage;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.a;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
-import com.alltrails.trails.gallery.ui.interop.TrailGalleryFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.trails.gallery.ui.interop.TrailGalleryFragment;
 import kotlin.Pair;
 import kotlin.jvm.internal.Intrinsics;
 

@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Unit;

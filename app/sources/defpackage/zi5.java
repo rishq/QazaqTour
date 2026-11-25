@@ -2,8 +2,8 @@ package defpackage;
 
 import androidx.compose.runtime.b;
 import ch.qos.logback.classic.Level;
-import com.alltrails.denali.compose.dialog.ComposeHostBottomSheetDialogFragment;
-import com.alltrails.infra.ui.compose.fragment.ComposeFragment;
+import com.qazaqtour.denali.compose.dialog.ComposeHostBottomSheetDialogFragment;
+import com.qazaqtour.infra.ui.compose.fragment.ComposeFragment;
 import java.util.Collection;
 import java.util.List;
 import java.util.Set;

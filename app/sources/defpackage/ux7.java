@@ -1,15 +1,15 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.activitytabs.ActivityTabsFragment;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
-import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
-import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
-import com.alltrails.invalid.localmunity.feed.community.b;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.invalid.localmunity.notifications.NotificationsInboxFragment;
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.invalid.localmunity.activitytabs.ActivityTabsFragment;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
+import com.qazaqtour.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.qazaqtour.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
+import com.qazaqtour.invalid.localmunity.feed.community.b;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.invalid.localmunity.notifications.NotificationsInboxFragment;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */

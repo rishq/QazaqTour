@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.trails.gallery.ui.interop.TrailGalleryFragment;
+import com.qazaqtour.trails.gallery.ui.interop.TrailGalleryFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

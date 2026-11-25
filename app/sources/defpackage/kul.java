@@ -9,7 +9,7 @@ public final /* synthetic */ class kul implements zhe {
     static {
         kul kulVar = new kul();
         a = kulVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.UserStats", kulVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.UserStats", kulVar, 3);
         qjqVar.k("userRemoteId", false);
         qjqVar.k("achievementKey", false);
         qjqVar.k("userUuid", true);

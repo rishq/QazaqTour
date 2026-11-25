@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import android.content.res.Resources;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
 import com.mapbox.maps.Style;
 import java.io.File;
 import java.io.FileOutputStream;

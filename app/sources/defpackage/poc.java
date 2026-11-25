@@ -2,7 +2,7 @@ package defpackage;
 
 import android.util.SparseIntArray;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
@@ -20,7 +20,7 @@ public final class poc extends ek20 {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     /* JADX WARN: Code restructure failed: missing block: B:35:0x00bc, code lost:
     
-        if (defpackage.h7z.a(r1, com.alltrails.alltrails.R.id.trailEditOverlay) != null) goto L39;
+        if (defpackage.h7z.a(r1, com.qazaqtour.qazaqtour.R.id.trailEditOverlay) != null) goto L39;
      */
     /*
         Code decompiled incorrectly, please refer to instructions dump.

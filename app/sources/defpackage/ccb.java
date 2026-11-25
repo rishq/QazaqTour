@@ -2,10 +2,10 @@ package defpackage;
 
 import android.content.Context;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.l;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.l;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import kotlin.jvm.functions.Function0;
 

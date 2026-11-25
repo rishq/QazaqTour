@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.explore.TrailDetailsActivity;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.ui.explore.TrailDetailsActivity;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.internal.Intrinsics;

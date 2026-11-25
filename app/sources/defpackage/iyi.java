@@ -15,7 +15,7 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
 import co.datadome.sdk.DataDomeUtils;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.utils.io.ByteChannelKt;
 import java.lang.reflect.Method;
 import java.util.ArrayList;

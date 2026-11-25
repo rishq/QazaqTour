@@ -10,7 +10,7 @@ import androidx.compose.ui.platform.ComposeView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.c;
 import androidx.recyclerview.widget.h;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.Iterator;
 import java.util.List;
 

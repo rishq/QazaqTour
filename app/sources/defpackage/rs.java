@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;

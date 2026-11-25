@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
-import com.alltrails.alltrails.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 import kotlin.Unit;
@@ -211,7 +211,7 @@ public final /* synthetic */ class l7m implements Function2 {
                     boolean zJ6 = wceVar3.j(navigatorComposeFragment2);
                     Object objO10 = wceVar3.o0();
                     if (zJ6 || objO10 == pk5Var) {
-                        hsk hskVar = new hsk(1, navigatorComposeFragment2, NavigatorComposeFragment.class, "handleDeviceConnectionMessage", "handleDeviceConnectionMessage(Lcom/alltrails/navigator/statecontainer/DeviceIntegrationMessage;)V", 0, (byte) 7);
+                        hsk hskVar = new hsk(1, navigatorComposeFragment2, NavigatorComposeFragment.class, "handleDeviceConnectionMessage", "handleDeviceConnectionMessage(Lcom/qazaqtour/navigator/statecontainer/DeviceIntegrationMessage;)V", 0, (byte) 7);
                         wceVar3.R0(hskVar);
                         objO10 = hskVar;
                     }

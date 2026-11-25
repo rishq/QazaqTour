@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
 import com.mapbox.maps.MapView;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
@@ -299,7 +299,7 @@ public final class moq extends lwx implements Function2 {
             if (r8 != r2) goto L3d
             goto L63
         L3d:
-            com.alltrails.infra.map.data.offline.DatabaseOfflineTileCache r8 = r0.d()
+            com.qazaqtour.infra.map.data.offline.DatabaseOfflineTileCache r8 = r0.d()
             s58 r8 = r8.z()
             bvt r8 = r8.a
             java.lang.String r0 = "MAP_LAYER_DOWNLOAD"
@@ -391,7 +391,7 @@ public final class moq extends lwx implements Function2 {
             goto L61
         L3e:
             b40 r7 = (defpackage.b40) r7
-            com.alltrails.invalid.localmunity.service.privacy.a r2 = r7.getPrivacyLevel()
+            com.qazaqtour.invalid.localmunity.service.privacy.a r2 = r7.getPrivacyLevel()
             if (r2 != 0) goto L51
             k8r r2 = r0.c
             r6.i = r4

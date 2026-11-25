@@ -2,7 +2,7 @@ package defpackage;
 
 import android.view.View;
 import android.view.Window;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.j;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.j;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

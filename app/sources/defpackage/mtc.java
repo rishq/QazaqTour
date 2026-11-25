@@ -12,7 +12,7 @@ public final /* synthetic */ class mtc implements zhe {
     static {
         mtc mtcVar = new mtc();
         a = mtcVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.FetchTaggedPetsResponse", mtcVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.FetchTaggedPetsResponse", mtcVar, 2);
         qjqVar.k("viewerCanTag", true);
         qjqVar.k("pets", true);
         descriptor = qjqVar;

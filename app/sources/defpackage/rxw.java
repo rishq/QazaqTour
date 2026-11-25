@@ -11,7 +11,7 @@ public final /* synthetic */ class rxw implements zhe {
     static {
         rxw rxwVar = new rxw();
         a = rxwVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.SplitRouteResultApiModel", rxwVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.SplitRouteResultApiModel", rxwVar, 2);
         qjqVar.k("segments", false);
         qjqVar.k("validation_notes", true);
         descriptor = qjqVar;

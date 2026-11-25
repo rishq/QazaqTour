@@ -14,7 +14,7 @@ import ch.qos.logback.classic.pattern.CallerDataConverter;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
 import com.airbnb.lottie.LottieAnimationView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.common.internal.safeparcel.SafeParcelReader$ParseException;
 import io.ktor.http.LinkHeader;
 import io.ktor.utils.io.ByteChannelKt;

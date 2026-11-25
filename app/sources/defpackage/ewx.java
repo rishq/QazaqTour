@@ -33,8 +33,8 @@ public final class ewx {
     CompletedCount("num_completed"),
     MapsCount("num_maps"),
     FavoritesCount("num_favorites"),
-    Language("alltrails_language"),
-    CountryCode("alltrails_country_code"),
+    Language("qazaqtour_language"),
+    CountryCode("qazaqtour_country_code"),
     SignupDate("signup_date");
 
     public static final /* synthetic */ yra d;

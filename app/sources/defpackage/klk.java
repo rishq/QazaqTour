@@ -10,7 +10,7 @@ import android.graphics.drawable.RippleDrawable;
 import android.os.Build;
 import android.util.AttributeSet;
 import androidx.cardview.widget.CardView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.card.MaterialCardView;
 import java.util.WeakHashMap;
 

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.feature.sunset.UpgradeRequiredActivity;
+import com.qazaqtour.feature.sunset.UpgradeRequiredActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 

@@ -9,7 +9,7 @@ public final /* synthetic */ class d7f implements zhe {
     static {
         d7f d7fVar = new d7f();
         a = d7fVar;
-        qjq qjqVar = new qjq("com.alltrails.report.conditions.data.network.GroundReportResponse", d7fVar, 12);
+        qjq qjqVar = new qjq("com.qazaqtour.report.conditions.data.network.GroundReportResponse", d7fVar, 12);
         qjqVar.k("id", false);
         qjqVar.k("source", true);
         qjqVar.k("sourceId", true);

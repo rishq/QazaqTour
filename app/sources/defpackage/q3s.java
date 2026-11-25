@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.ui.reviews.RecentReviewsDialogFragment;
+import com.qazaqtour.qazaqtour.ui.reviews.RecentReviewsDialogFragment;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

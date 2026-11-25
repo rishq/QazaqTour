@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.BaseTrailPhotoUploadFragment;
+import com.qazaqtour.qazaqtour.BaseTrailPhotoUploadFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

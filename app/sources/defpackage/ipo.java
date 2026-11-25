@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.res.Resources;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
 import io.netty.handler.codec.http.HttpConstants;
 import java.time.Instant;
 import java.time.ZoneId;
@@ -403,7 +403,7 @@ public final class ipo extends bl20 {
         }
         j = nnoVar.h;
         hzg.W(objR);
-        ((pyi) objR).a(new sxn(1, this, ipo.class, "updateSurfaceTypes", "updateSurfaceTypes(Lcom/alltrails/overlays/domain/model/SurfaceTypes;)V", 0, (byte) 11), new bz0((Object) this, j, (byte) 14));
+        ((pyi) objR).a(new sxn(1, this, ipo.class, "updateSurfaceTypes", "updateSurfaceTypes(Lcom/qazaqtour/overlays/domain/model/SurfaceTypes;)V", 0, (byte) 11), new bz0((Object) this, j, (byte) 14));
         return Unit.a;
     }
 

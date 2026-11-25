@@ -3,8 +3,8 @@ package defpackage;
 import android.content.Context;
 import android.widget.ImageView;
 import androidx.compose.foundation.b;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.hiketogether.HikeTogetherEventActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.hiketogether.HikeTogetherEventActivity;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;
@@ -261,7 +261,7 @@ public final /* synthetic */ class ydc implements Function2 {
                     boolean zJ2 = wceVar5.j(hsfVarH);
                     Object objO1 = wceVar5.o0();
                     if (zJ2 || objO1 == pk5Var) {
-                        xef xefVar = new xef(1, hsfVarH, hsf.class, "onEvent", "onEvent(Lcom/alltrails/shared/hike/together/ui/HikeTogetherEventDetailEvent;)V", 0, (byte) 3);
+                        xef xefVar = new xef(1, hsfVarH, hsf.class, "onEvent", "onEvent(Lcom/qazaqtour/shared/hike/together/ui/HikeTogetherEventDetailEvent;)V", 0, (byte) 3);
                         wceVar5.R0(xefVar);
                         objO1 = xefVar;
                     }

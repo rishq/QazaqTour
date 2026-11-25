@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditActivity;
 import java.io.Serializable;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

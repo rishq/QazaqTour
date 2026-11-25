@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.growth.plus.upsell.ui.dialog.PurchaseErrorDialogFragment;
+import com.qazaqtour.growth.plus.upsell.ui.dialog.PurchaseErrorDialogFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

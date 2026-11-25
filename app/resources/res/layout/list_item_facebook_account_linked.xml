@@ -30,7 +30,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textview_facebooklogin_login"
         style="?attr/denaliText300"/>
-    <com.alltrails.denali.view.DenaliButtonDefaultMedium
+    <com.qazaqtour.denali.view.DenaliButtonDefaultMedium
         android:id="@+id/button_disconnect_facebook"
         android:layout_width="0dp"
         android:layout_height="wrap_content"

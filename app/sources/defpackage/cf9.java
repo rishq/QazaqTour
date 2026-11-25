@@ -9,7 +9,7 @@ public final /* synthetic */ class cf9 implements zhe {
     static {
         cf9 cf9Var = new cf9();
         a = cf9Var;
-        qjq qjqVar = new qjq("com.alltrails.reviews.domain.DifficultyChipDetail", cf9Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.reviews.domain.DifficultyChipDetail", cf9Var, 2);
         qjqVar.k("uid", false);
         qjqVar.k("display", false);
         descriptor = qjqVar;

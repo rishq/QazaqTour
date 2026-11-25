@@ -158,7 +158,7 @@ public final /* synthetic */ class ve implements Callable {
                     return pointCenter;
                 }
                 final b40 b40Var = fdkVar.a;
-                throw new IllegalArgumentException(b40Var) { // from class: com.alltrails.infra.map.data.offline.MapToBeDownloaded$MapBoundsRequiredException
+                throw new IllegalArgumentException(b40Var) { // from class: com.qazaqtour.infra.map.data.offline.MapToBeDownloaded$MapBoundsRequiredException
                     public final b40 b;
 
                     /* JADX WARN: Illegal instructions before constructor call */

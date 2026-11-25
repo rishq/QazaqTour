@@ -11,7 +11,7 @@ public final /* synthetic */ class c1u implements zhe {
     static {
         c1u c1uVar = new c1u();
         a = c1uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.domain.draft.RouteHandleDraft", c1uVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.domain.draft.RouteHandleDraft", c1uVar, 4);
         qjqVar.k(LinkHeader.Parameters.Type, false);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);

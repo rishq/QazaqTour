@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.shared.poi.ui.page.PoiPageType;
+import com.qazaqtour.shared.poi.ui.page.PoiPageType;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

@@ -11,7 +11,7 @@ public final /* synthetic */ class egf implements zhe {
     static {
         egf egfVar = new egf();
         a = egfVar;
-        qjq qjqVar = new qjq("com.alltrails.guides.data.landing.GuidesLocationParkApiModel", egfVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.guides.data.landing.GuidesLocationParkApiModel", egfVar, 7);
         qjqVar.k("ID", false);
         qjqVar.k("name", false);
         qjqVar.k("short_name", true);

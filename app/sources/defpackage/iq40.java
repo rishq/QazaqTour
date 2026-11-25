@@ -7,7 +7,7 @@ import android.view.View;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.TextView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.handler.codec.rtsp.RtspHeaders;
 import java.util.HashMap;
 

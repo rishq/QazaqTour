@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.util.state.ManualCameraMode$Bounds;
-import com.alltrails.alltrails.ui.map.util.state.ManualCameraMode$Location;
+import com.qazaqtour.qazaqtour.ui.map.util.state.ManualCameraMode$Bounds;
+import com.qazaqtour.qazaqtour.ui.map.util.state.ManualCameraMode$Location;
 import com.mapbox.maps.CoordinateBounds;
 import kotlin.jvm.functions.Function2;
 import kotlin.jvm.internal.Intrinsics;

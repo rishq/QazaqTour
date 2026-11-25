@@ -11,7 +11,7 @@ public final /* synthetic */ class trs implements zhe {
     static {
         trs trsVar = new trs();
         a = trsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiDiscountOffer.Web", trsVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiDiscountOffer.Web", trsVar, 2);
         qjqVar.k("offer", false);
         qjqVar.k("tier", true);
         descriptor = qjqVar;

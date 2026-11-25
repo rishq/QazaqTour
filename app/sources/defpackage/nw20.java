@@ -11,7 +11,7 @@ public final /* synthetic */ class nw20 implements zhe {
     static {
         nw20 nw20Var = new nw20();
         a = nw20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaRouteLoaded", nw20Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaRouteLoaded", nw20Var, 2);
         qjqVar.k("routeLength", false);
         qjqVar.k("verifiedRoutePolylines", true);
         descriptor = qjqVar;

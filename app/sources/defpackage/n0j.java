@@ -2,8 +2,8 @@ package defpackage;
 
 import android.net.Uri;
 import android.view.InputEvent;
-import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
-import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
+import com.qazaqtour.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
+import com.qazaqtour.qazaqtour.ui.map.layermenu.MapLayerMenuSheetFragment;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.MapView;
 import io.netty.handler.codec.http.HttpConstants;

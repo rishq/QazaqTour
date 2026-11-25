@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.content.res.Resources;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
 import java.util.ArrayList;
 import java.util.Iterator;
 

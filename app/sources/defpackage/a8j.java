@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
 import io.ktor.client.engine.okhttp.OkHttpEngine;
 import io.ktor.server.netty.NettyChannelInitializer;
 import java.lang.annotation.Annotation;

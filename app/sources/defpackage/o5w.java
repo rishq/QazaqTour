@@ -704,7 +704,7 @@ public final /* synthetic */ class o5w implements y3e {
                     boolean zJ4 = wceVar9.j(hd30Var);
                     Object objO14 = wceVar9.o0();
                     if (zJ4 || objO14 == pk5Var) {
-                        objO14 = new f820(1, hd30Var, hd30.class, "onEvent", "onEvent(Lcom/alltrails/infra/file/sharing/ui/model/ShareScreenEvent;)V", 0, (byte) 8);
+                        objO14 = new f820(1, hd30Var, hd30.class, "onEvent", "onEvent(Lcom/qazaqtour/infra/file/sharing/ui/model/ShareScreenEvent;)V", 0, (byte) 8);
                         wceVar9.R0(objO14);
                     }
                     Function1 function12 = (Function1) ((dfh) objO14);

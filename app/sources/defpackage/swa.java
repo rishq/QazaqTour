@@ -9,7 +9,7 @@ public final /* synthetic */ class swa implements zhe {
     static {
         swa swaVar = new swa();
         a = swaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.hike.together.data.model.EventAttendeeApiModel", swaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.hike.together.data.model.EventAttendeeApiModel", swaVar, 1);
         qjqVar.k("user", true);
         descriptor = qjqVar;
     }

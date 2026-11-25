@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.onboarding.ui.education.PlusEducationHubActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.onboarding.ui.education.PlusEducationHubActivity;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

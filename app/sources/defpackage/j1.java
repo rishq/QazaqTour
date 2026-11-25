@@ -43,7 +43,7 @@ public final class j1 implements Function1 {
                 }
                 switch (cz0.c[i43VarFromLegacyEquivalent.ordinal()]) {
                     case 1:
-                        al0Var = al0.Alltrailsv2;
+                        al0Var = al0.QazaqTourv2;
                         break;
                     case 2:
                         al0Var = al0.Osm;

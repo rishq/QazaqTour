@@ -24,7 +24,7 @@ import androidx.compose.runtime.b;
 import ch.qos.logback.classic.net.SyslogAppender;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.o0n;
 import io.embrace.android.embracesdk.internal.instrumentation.bytecode.OnClickBytecodeEntrypoint;
 import io.ktor.http.LinkHeader;
@@ -168,7 +168,7 @@ public abstract class sm30 {
         uRLSpanArr.getClass();
         for (URLSpan uRLSpan : uRLSpanArr) {
             final String url = uRLSpan.getURL();
-            B(spannableString, uRLSpan, new URLSpan(url) { // from class: com.alltrails.guides.ui.shared.GuideSpannableFromHtmlKt$replaceUrlSpans$1$newUrlSpan$1
+            B(spannableString, uRLSpan, new URLSpan(url) { // from class: com.qazaqtour.guides.ui.shared.GuideSpannableFromHtmlKt$replaceUrlSpans$1$newUrlSpan$1
                 @Override // android.text.style.URLSpan, android.text.style.ClickableSpan
                 public final void onClick(View view) {
                     OnClickBytecodeEntrypoint.onClick(view);

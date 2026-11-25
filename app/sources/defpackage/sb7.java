@@ -9,7 +9,7 @@ public final /* synthetic */ class sb7 implements zhe {
     static {
         sb7 sb7Var = new sb7();
         a = sb7Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.VerifiedRoute", sb7Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.VerifiedRoute", sb7Var, 3);
         qjqVar.k("trailRemoteId", false);
         qjqVar.k("openRouteAssistantMenu", true);
         qjqVar.k("withRouteAssistantGtmModal", true);

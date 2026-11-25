@@ -8,11 +8,11 @@ import android.text.SpannableStringBuilder;
 import android.util.Log;
 import android.view.View;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.FilterKt;
-import com.alltrails.model.filter.conversion.FilterToExploreSearchRequestConversionsKt;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.FilterKt;
+import com.qazaqtour.model.filter.conversion.FilterToExploreSearchRequestConversionsKt;
 import com.appsflyer.AdRevenueScheme;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import java.io.ByteArrayOutputStream;
@@ -787,12 +787,12 @@ public final class iu {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public java.lang.Object g(defpackage.qob r19, com.alltrails.model.filter.Filter r20, defpackage.wc5 r21, defpackage.yk6 r22) {
+    public java.lang.Object g(defpackage.qob r19, com.qazaqtour.model.filter.Filter r20, defpackage.wc5 r21, defpackage.yk6 r22) {
         /*
             Method dump skipped, instruction units count: 209
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.iu.g(qob, com.alltrails.model.filter.Filter, wc5, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.iu.g(qob, com.qazaqtour.model.filter.Filter, wc5, yk6):java.lang.Object");
     }
 
     /* JADX WARN: Code duplicated, block: B:31:0x00cd  */
@@ -816,12 +816,12 @@ public final class iu {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public java.lang.Object h(defpackage.sob r17, com.alltrails.model.filter.Filter r18, defpackage.psb r19, boolean r20, defpackage.wc5 r21, defpackage.yk6 r22) {
+    public java.lang.Object h(defpackage.sob r17, com.qazaqtour.model.filter.Filter r18, defpackage.psb r19, boolean r20, defpackage.wc5 r21, defpackage.yk6 r22) {
         /*
             Method dump skipped, instruction units count: 392
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.iu.h(sob, com.alltrails.model.filter.Filter, psb, boolean, wc5, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.iu.h(sob, com.qazaqtour.model.filter.Filter, psb, boolean, wc5, yk6):java.lang.Object");
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */

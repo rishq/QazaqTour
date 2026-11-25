@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.memories.ui.interop.ShareMemoriesFragment;
+import com.qazaqtour.memories.ui.interop.ShareMemoriesFragment;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
 

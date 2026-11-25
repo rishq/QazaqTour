@@ -12,7 +12,7 @@ public final /* synthetic */ class jca implements zhe {
     static {
         jca jcaVar = new jca();
         a = jcaVar;
-        qjq qjqVar = new qjq("com.alltrails.user.lists.data.service.EndpointCompletedTrailsByUuid.Response", jcaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.user.lists.data.service.EndpointCompletedTrailsByUuid.Response", jcaVar, 2);
         qjqVar.k("trailIds", true);
         qjqVar.k("pageInfo", true);
         descriptor = qjqVar;

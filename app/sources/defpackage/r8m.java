@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.res.Resources;
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.jvm.internal.Intrinsics;
 

@@ -368,14 +368,14 @@ public final /* synthetic */ class fv1 implements a4e {
                     boolean zJ15 = wceVar6.j(ygzVar);
                     Object objO20 = wceVar6.o0();
                     if (zJ15 || objO20 == obj5) {
-                        objO20 = new ux4(1, ygzVar, ygz.class, "cardClicked", "cardClicked(Lcom/alltrails/infra/trails/model/AlltrailsTrail$Identity;Ljava/lang/Integer;Z)V", 0, (byte) 9);
+                        objO20 = new ux4(1, ygzVar, ygz.class, "cardClicked", "cardClicked(Lcom/qazaqtour/infra/trails/model/QazaqTourTrail$Identity;Ljava/lang/Integer;Z)V", 0, (byte) 9);
                         wceVar6.R0(objO20);
                     }
                     Function1 function19 = (Function1) objO20;
                     boolean zJ16 = wceVar6.j(ygzVar);
                     Object objO21 = wceVar6.o0();
                     if (zJ16 || objO21 == obj5) {
-                        objO21 = new ux4(1, ygzVar, ygz.class, "favoriteIconClicked", "favoriteIconClicked(Lcom/alltrails/infra/trails/model/AlltrailsTrail$Identity;Ljava/lang/Integer;Z)V", 0, (byte) 10);
+                        objO21 = new ux4(1, ygzVar, ygz.class, "favoriteIconClicked", "favoriteIconClicked(Lcom/qazaqtour/infra/trails/model/QazaqTourTrail$Identity;Ljava/lang/Integer;Z)V", 0, (byte) 10);
                         wceVar6.R0(objO21);
                     }
                     Function1 function20 = (Function1) objO21;

@@ -2,8 +2,8 @@ package defpackage;
 
 import androidx.compose.foundation.b;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import io.netty.handler.codec.rtsp.RtspHeaders;
 import java.util.List;
 import kotlin.jvm.functions.Function0;

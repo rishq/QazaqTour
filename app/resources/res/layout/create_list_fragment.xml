@@ -62,7 +62,7 @@
                 android:imeOptions="actionDone"
                 style="?attr/denaliEditTextLong"/>
         </com.google.android.material.textfield.TextInputLayout>
-        <com.alltrails.privacylineitem.PrivacyLineItem
+        <com.qazaqtour.privacylineitem.PrivacyLineItem
             android:id="@+id/createListPrivacyLevel"
             android:tag="binding_6"
             android:layout_width="0dp"
@@ -92,7 +92,7 @@
                 android:background="?attr/denaliColorBorderSeparator"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"/>
-            <com.alltrails.denali.view.DenaliButtonFlatMedium
+            <com.qazaqtour.denali.view.DenaliButtonFlatMedium
                 android:textColor="?attr/denaliColorTextError"
                 android:id="@+id/listActionButton"
                 android:tag="binding_8"
@@ -107,7 +107,7 @@
             android:layout_height="1dp"
             android:layout_marginBottom="@dimen/space_16"
             app:layout_constraintBottom_toTopOf="@+id/saveButton"/>
-        <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+        <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
             android:id="@+id/saveButton"
             android:tag="binding_9"
             android:layout_width="match_parent"

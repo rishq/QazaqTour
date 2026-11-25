@@ -11,7 +11,7 @@ public final /* synthetic */ class rzt implements zhe {
     static {
         rzt rztVar = new rzt();
         a = rztVar;
-        qjq qjqVar = new qjq("com.alltrails.route.directions.data.model.RouteDirectionsBatchRequestApiModel", rztVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.route.directions.data.model.RouteDirectionsBatchRequestApiModel", rztVar, 1);
         qjqVar.k("atMapIds", false);
         descriptor = qjqVar;
     }

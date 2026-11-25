@@ -31,7 +31,7 @@ public abstract /* synthetic */ class osw {
         a = iArr;
         int[] iArr2 = new int[kvb.values().length];
         try {
-            iArr2[kvb.AllTrailsSort.ordinal()] = 1;
+            iArr2[kvb.QazaqTourSort.ordinal()] = 1;
         } catch (NoSuchFieldError unused6) {
         }
         try {

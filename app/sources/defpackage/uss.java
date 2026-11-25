@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.app.Activity;
-import com.alltrails.feature.subscription.mgmt.ui.SubscriptionManagementActivity;
+import com.qazaqtour.feature.subscription.mgmt.ui.SubscriptionManagementActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

@@ -1,10 +1,10 @@
 package defpackage;
 
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
-import com.alltrails.infra.permissions.android.PermissionDialog;
-import com.alltrails.infra.permissions.android.PermissionPrePromptDialog;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
+import com.qazaqtour.infra.permissions.android.PermissionDialog;
+import com.qazaqtour.infra.permissions.android.PermissionPrePromptDialog;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 

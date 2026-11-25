@@ -12,7 +12,7 @@ public final /* synthetic */ class pwa implements zhe {
     static {
         pwa pwaVar = new pwa();
         a = pwaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.hike.together.data.model.EventApiModel", pwaVar, 11);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.hike.together.data.model.EventApiModel", pwaVar, 11);
         qjqVar.k("id", false);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k("mapId", false);

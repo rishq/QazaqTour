@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.util.Log;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.alltrails.ui.sharing.ShareActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.ui.sharing.ShareActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Collection;
@@ -282,7 +282,7 @@ public final class egt extends lwx implements Function2 {
                         xst xstVar = kgtVar.e;
                         long jLongValue = l.longValue();
                         this.i = true;
-                        objB = ((gtt) xstVar).b(jLongValue, ttt.AllTrailsSort.getRequestParam(), 1, 30, this);
+                        objB = ((gtt) xstVar).b(jLongValue, ttt.QazaqTourSort.getRequestParam(), 1, 30, this);
                         if (objB == vo6Var2) {
                             return vo6Var2;
                         }

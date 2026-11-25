@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
-import com.alltrails.feature.yearinreview.ui.YearInReviewActivity;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.feature.yearinreview.ui.YearInReviewActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;

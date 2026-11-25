@@ -9,7 +9,7 @@ public final /* synthetic */ class zkl implements zhe {
     static {
         zkl zklVar = new zkl();
         a = zklVar;
-        qjq qjqVar = new qjq("com.alltrails.parks.passport.data.model.NationalParkVisitApiResponse", zklVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.parks.passport.data.model.NationalParkVisitApiResponse", zklVar, 7);
         qjqVar.k("id", true);
         qjqVar.k("name", true);
         qjqVar.k("parkId", true);

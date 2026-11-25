@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.model.filter.Filter;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;

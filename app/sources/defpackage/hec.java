@@ -9,7 +9,7 @@ public final /* synthetic */ class hec implements zhe {
     static {
         hec hecVar = new hec();
         a = hecVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.ExpiringRetentionDiscount", hecVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.ExpiringRetentionDiscount", hecVar, 1);
         qjqVar.k("retentionState", false);
         descriptor = qjqVar;
     }

@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.model.MapIdentifier;
 import java.util.List;
 import java.util.Map;
 import kotlin.collections.CollectionsKt;

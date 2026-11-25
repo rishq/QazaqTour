@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
 import kotlin.Pair;
 import kotlin.coroutines.Continuation;
 

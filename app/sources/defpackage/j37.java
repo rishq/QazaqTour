@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.MapView;
 import com.mapbox.maps.MapboxMap;
 import kotlin.Unit;

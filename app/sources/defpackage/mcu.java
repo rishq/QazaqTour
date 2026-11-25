@@ -40,13 +40,13 @@ public final /* synthetic */ class mcu implements Function0 {
                 return new HashSet();
             case 8:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.ScrollPosition", uosVar.b(wyu.class), new ceh[]{uosVar.b(pyu.class), uosVar.b(qyu.class), uosVar.b(syu.class), uosVar.b(vyu.class)}, new egh[]{new mgn("com.alltrails.infra.deeplink.navtypes.ScrollPosition.Bottom", pyu.INSTANCE, new Annotation[0]), new mgn("com.alltrails.infra.deeplink.navtypes.ScrollPosition.CommentHeader", qyu.INSTANCE, new Annotation[0]), new mgn("com.alltrails.infra.deeplink.navtypes.ScrollPosition.None", syu.INSTANCE, new Annotation[0]), tyu.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.ScrollPosition", uosVar.b(wyu.class), new ceh[]{uosVar.b(pyu.class), uosVar.b(qyu.class), uosVar.b(syu.class), uosVar.b(vyu.class)}, new egh[]{new mgn("com.qazaqtour.infra.deeplink.navtypes.ScrollPosition.Bottom", pyu.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.infra.deeplink.navtypes.ScrollPosition.CommentHeader", qyu.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.infra.deeplink.navtypes.ScrollPosition.None", syu.INSTANCE, new Annotation[0]), tyu.a}, new Annotation[0]);
             case 9:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.ScrollPosition.Bottom", pyu.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.ScrollPosition.Bottom", pyu.INSTANCE, new Annotation[0]);
             case 10:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.ScrollPosition.CommentHeader", qyu.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.ScrollPosition.CommentHeader", qyu.INSTANCE, new Annotation[0]);
             case 11:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.ScrollPosition.None", syu.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.ScrollPosition.None", syu.INSTANCE, new Annotation[0]);
             case 12:
                 return Long.valueOf(SystemClock.currentThreadTimeMillis());
             case 13:
@@ -74,15 +74,15 @@ public final /* synthetic */ class mcu implements Function0 {
             case 22:
                 return Unit.a;
             case 23:
-                return nie.v("com.alltrails.byot.data.nigel.model.SentenceUnitsApiModel", glv.values(), new String[]{"m", IntegerTokenConverter.CONVERTER_KEY}, new Annotation[][]{null, null});
+                return nie.v("com.qazaqtour.byot.data.nigel.model.SentenceUnitsApiModel", glv.values(), new String[]{"m", IntegerTokenConverter.CONVERTER_KEY}, new Annotation[][]{null, null});
             case 24:
                 return kov.Companion.serializer();
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:
-                return nie.v("com.alltrails.byot.data.model.ServiceCustomRoutesApiModelShared.AlertLevel", kov.values(), new String[]{"danger", "closure", "caution", "information"}, new Annotation[][]{null, null, null, null});
+                return nie.v("com.qazaqtour.byot.data.model.ServiceCustomRoutesApiModelShared.AlertLevel", kov.values(), new String[]{"danger", "closure", "caution", "information"}, new Annotation[][]{null, null, null, null});
             case ct10.CITYID_FIELD_NUMBER /* 26 */:
                 return new a52(gdx.a, (byte) 0);
             case ct10.DISPLAYSPEED_FIELD_NUMBER /* 27 */:
-                return nie.v("com.alltrails.byot.data.model.ServiceCustomRoutesApiModelShared.RoutingMode", tov.values(), new String[]{"hike", "bike", "mtb", "car", "offroad"}, new Annotation[][]{null, null, null, null, null});
+                return nie.v("com.qazaqtour.byot.data.model.ServiceCustomRoutesApiModelShared.RoutingMode", tov.values(), new String[]{"hike", "bike", "mtb", "car", "offroad"}, new Annotation[][]{null, null, null, null, null});
             case ct10.MARKETINGLANGUAGE_FIELD_NUMBER /* 28 */:
                 return new a52(qqv.a, (byte) 0);
             default:

@@ -11,7 +11,7 @@ public final /* synthetic */ class ykn implements zhe {
     static {
         ykn yknVar = new ykn();
         a = yknVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiResponse.Safety", yknVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiResponse.Safety", yknVar, 3);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k("description", false);
         qjqVar.k("descriptionInRequestedLanguage", false);

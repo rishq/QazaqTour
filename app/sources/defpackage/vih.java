@@ -9,7 +9,7 @@ public final /* synthetic */ class vih implements zhe {
     static {
         vih vihVar = new vih();
         a = vihVar;
-        cmg cmgVar = new cmg("com.alltrails.base.units.Kilometers", vihVar);
+        cmg cmgVar = new cmg("com.qazaqtour.base.units.Kilometers", vihVar);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

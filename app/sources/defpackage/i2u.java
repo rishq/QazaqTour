@@ -9,7 +9,7 @@ public final /* synthetic */ class i2u implements zhe {
     static {
         i2u i2uVar = new i2u();
         a = i2uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutePhotoTourResponseApiModel.PhotoResponseApiModel", i2uVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutePhotoTourResponseApiModel.PhotoResponseApiModel", i2uVar, 3);
         qjqVar.k("id", false);
         qjqVar.k("photoHash", false);
         qjqVar.k("user", false);

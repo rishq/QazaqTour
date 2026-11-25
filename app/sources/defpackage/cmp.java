@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.parks.b;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;

@@ -9,7 +9,7 @@ public final /* synthetic */ class iau implements zhe {
     static {
         iau iauVar = new iau();
         a = iauVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingMetadataResponseApiModel.RouteMetadataResponseApiModel", iauVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingMetadataResponseApiModel.RouteMetadataResponseApiModel", iauVar, 3);
         qjqVar.k("smoothedElevations", false);
         qjqVar.k("metadata", false);
         qjqVar.k("location", false);

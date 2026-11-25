@@ -11,7 +11,7 @@ public final /* synthetic */ class kkn implements zhe {
     static {
         kkn kknVar = new kkn();
         a = kknVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiResponse", kknVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiResponse", kknVar, 4);
         qjqVar.k("observationId", true);
         qjqVar.k("suggestions", true);
         qjqVar.k("details", true);

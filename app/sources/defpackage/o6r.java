@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
-import com.alltrails.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
+import com.qazaqtour.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.List;
@@ -74,13 +74,13 @@ public final class o6r extends lwx implements Function2 {
                 x7r x7rVar = (x7r) privacyPreferenceChooserBottomSheetFragment.d0().i.b.getValue();
                 PrivacyPreferenceChooserConfiguration privacyPreferenceChooserConfiguration = (PrivacyPreferenceChooserConfiguration) privacyPreferenceChooserBottomSheetFragment.t.getValue();
                 Class<z6r> cls = z6r.class;
-                wyp wypVar = new wyp(1, privacyPreferenceChooserBottomSheetFragment.d0(), cls, "setPreference", "setPreference(Lcom/alltrails/alltrails/community/service/privacy/PrivacyPreferenceLevel;)V", 0, HttpConstants.CR);
+                wyp wypVar = new wyp(1, privacyPreferenceChooserBottomSheetFragment.d0(), cls, "setPreference", "setPreference(Lcom/qazaqtour/qazaqtour/community/service/privacy/PrivacyPreferenceLevel;)V", 0, HttpConstants.CR);
                 xyp xypVar = new xyp(0, privacyPreferenceChooserBottomSheetFragment.d0(), cls, "onPrivacyPreferenceSaveClick", "onPrivacyPreferenceSaveClick()V", 0, (byte) 15);
                 x7rVar.getClass();
                 privacyPreferenceChooserConfiguration.getClass();
                 vei veiVarB = a.b();
-                w7r w7rVar = com.alltrails.shared.privacy.level.domain.android.a.a;
-                w7r w7rVarA = com.alltrails.shared.privacy.level.domain.android.a.a(x7rVar.a, privacyPreferenceChooserConfiguration);
+                w7r w7rVar = com.qazaqtour.shared.privacy.level.domain.android.a.a;
+                w7r w7rVarA = com.qazaqtour.shared.privacy.level.domain.android.a.a(x7rVar.a, privacyPreferenceChooserConfiguration);
                 oao oaoVar = w7rVarA.a;
                 oao oaoVar2 = w7rVarA.d;
                 List list = w7rVarA.b;

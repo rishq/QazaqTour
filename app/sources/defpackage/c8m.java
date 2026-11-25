@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Intent;
 import android.os.Bundle;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;
 import kotlin.collections.a;

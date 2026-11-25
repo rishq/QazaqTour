@@ -1,7 +1,7 @@
 package io.netty.handler.codec.http;
 
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.apiclient.IsUnauthorizedAlltrailsRequestUseCase;
+import com.qazaqtour.qazaqtour.apiclient.IsUnauthorizedQazaqTourRequestUseCase;
 import defpackage.bwm;
 import defpackage.k530;
 import defpackage.rr4;
@@ -41,7 +41,7 @@ public class HttpResponseStatus implements Comparable<HttpResponseStatus> {
     public static final HttpResponseStatus TEMPORARY_REDIRECT = newStatus(307, "Temporary Redirect");
     public static final HttpResponseStatus PERMANENT_REDIRECT = newStatus(308, "Permanent Redirect");
     public static final HttpResponseStatus BAD_REQUEST = newStatus(400, "Bad Request");
-    public static final HttpResponseStatus UNAUTHORIZED = newStatus(IsUnauthorizedAlltrailsRequestUseCase.UnauthorizedResponseCode, "Unauthorized");
+    public static final HttpResponseStatus UNAUTHORIZED = newStatus(IsUnauthorizedQazaqTourRequestUseCase.UnauthorizedResponseCode, "Unauthorized");
     public static final HttpResponseStatus PAYMENT_REQUIRED = newStatus(402, "Payment Required");
     public static final HttpResponseStatus FORBIDDEN = newStatus(403, "Forbidden");
     public static final HttpResponseStatus NOT_FOUND = newStatus(404, "Not Found");
@@ -185,7 +185,7 @@ public class HttpResponseStatus implements Comparable<HttpResponseStatus> {
                                 switch (i) {
                                     case 400:
                                         return BAD_REQUEST;
-                                    case IsUnauthorizedAlltrailsRequestUseCase.UnauthorizedResponseCode /* 401 */:
+                                    case IsUnauthorizedQazaqTourRequestUseCase.UnauthorizedResponseCode /* 401 */:
                                         return UNAUTHORIZED;
                                     case 402:
                                         return PAYMENT_REQUIRED;

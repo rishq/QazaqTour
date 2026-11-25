@@ -9,7 +9,7 @@ public final /* synthetic */ class l6y implements zhe {
     static {
         l6y l6yVar = new l6y();
         a = l6yVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.TagPetRequest", l6yVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.TagPetRequest", l6yVar, 1);
         qjqVar.k("pet_id", false);
         descriptor = qjqVar;
     }

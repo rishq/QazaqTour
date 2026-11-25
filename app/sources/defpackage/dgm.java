@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.collections.a;

@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
 import io.ktor.http.CodecsKt;
 import java.util.List;
 import java.util.Map;

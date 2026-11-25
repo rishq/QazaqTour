@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.model.rpc.response.TrailPhotoCollectionResponse;
+import com.qazaqtour.model.rpc.response.TrailPhotoCollectionResponse;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Unit;

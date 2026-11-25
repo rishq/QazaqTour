@@ -19,7 +19,7 @@ jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v16 al0
 /* JADX INFO: loaded from: classes.dex */
 public final class al0 {
     Unknown("unknown"),
-    Alltrailsv2("alltrailsv2"),
+    QazaqTourv2("qazaqtourv2"),
     BritishOs("british os"),
     Custom("custom"),
     GoogleSatellite("google satellite"),

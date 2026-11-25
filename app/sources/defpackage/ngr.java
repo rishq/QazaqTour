@@ -2,11 +2,11 @@ package defpackage;
 
 import android.view.ViewGroup;
 import androidx.compose.ui.platform.ComposeView;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.alltrails.ui.report.issue.ReportIssueActivity;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.report.issue.ReportIssueActivity;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
 import io.ktor.http.CookieEncoding;
 import io.ktor.http.CookieKt;
 import java.util.regex.Matcher;

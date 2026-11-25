@@ -71,6 +71,6 @@ public final class inx {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.premium.subscription.domain.SubscriptionTier", uosVar.b(onx.class), new ceh[]{uosVar.b(jnx.class), uosVar.b(lnx.class), uosVar.b(mnx.class)}, new egh[]{new mgn("com.alltrails.infra.premium.subscription.domain.SubscriptionTier.Free", jnx.INSTANCE, new Annotation[0]), new mgn("com.alltrails.infra.premium.subscription.domain.SubscriptionTier.Premium.Peak", lnx.INSTANCE, new Annotation[0]), new mgn("com.alltrails.infra.premium.subscription.domain.SubscriptionTier.Premium.Plus", mnx.INSTANCE, new Annotation[0])}, new Annotation[0]);
+        return new v1v("com.qazaqtour.infra.premium.subscription.domain.SubscriptionTier", uosVar.b(onx.class), new ceh[]{uosVar.b(jnx.class), uosVar.b(lnx.class), uosVar.b(mnx.class)}, new egh[]{new mgn("com.qazaqtour.infra.premium.subscription.domain.SubscriptionTier.Free", jnx.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.infra.premium.subscription.domain.SubscriptionTier.Premium.Peak", lnx.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.infra.premium.subscription.domain.SubscriptionTier.Premium.Plus", mnx.INSTANCE, new Annotation[0])}, new Annotation[0]);
     }
 }

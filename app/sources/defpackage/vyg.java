@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.ads.InterstitialAdConfig;
+import com.qazaqtour.qazaqtour.ui.ads.InterstitialAdConfig;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;
 

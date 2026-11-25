@@ -9,7 +9,7 @@ import android.content.res.Resources;
 import android.media.AudioDeviceInfo;
 import android.os.Build;
 import android.util.Log;
-import com.alltrails.alltrails.ui.record.telemetry.RecordingTelemetryFragment;
+import com.qazaqtour.qazaqtour.ui.record.telemetry.RecordingTelemetryFragment;
 import com.facebook.CustomTabActivity;
 import com.facebook.CustomTabMainActivity;
 import java.util.ArrayList;

@@ -20,7 +20,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.customview.view.AbsSavedState;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.awm;
 import defpackage.cm6;
 import defpackage.cur;

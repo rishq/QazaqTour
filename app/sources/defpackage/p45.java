@@ -215,7 +215,7 @@ public abstract class p45 {
         Object next;
         String id;
         style.getClass();
-        Set setA0 = w52.a0(new String[]{"osm-alltrails-lines-private", "at_polyline_anchor", "content.polyline", "recorder_map_divider"});
+        Set setA0 = w52.a0(new String[]{"osm-qazaqtour-lines-private", "at_polyline_anchor", "content.polyline", "recorder_map_divider"});
         Iterator<T> it = style.getStyleLayers().iterator();
         do {
             if (!it.hasNext()) {

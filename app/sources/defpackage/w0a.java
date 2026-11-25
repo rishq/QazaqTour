@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.text.DecimalFormat;
 import java.util.ArrayList;
 import java.util.Iterator;

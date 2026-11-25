@@ -99,7 +99,7 @@ public final class wxe extends lwx implements Function2 {
         L41:
             p9b r11 = r10.j     // Catch: java.lang.Exception -> L27
             java.lang.Object r11 = r11.d     // Catch: java.lang.Exception -> L27
-            com.alltrails.alltrails.apiclient.IAllTrailsService r11 = (com.alltrails.alltrails.apiclient.IAllTrailsService) r11     // Catch: java.lang.Exception -> L27
+            com.qazaqtour.qazaqtour.apiclient.IQazaqTourService r11 = (com.qazaqtour.qazaqtour.apiclient.IQazaqTourService) r11     // Catch: java.lang.Exception -> L27
             long r8 = r10.k     // Catch: java.lang.Exception -> L27
             r10.i = r0     // Catch: java.lang.Exception -> L27
             r10.h = r5     // Catch: java.lang.Exception -> L27

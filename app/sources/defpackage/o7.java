@@ -5,7 +5,7 @@ import android.content.IntentFilter;
 import android.content.pm.PackageManager;
 import android.os.IBinder;
 import android.view.MenuItem;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.dynamic.RemoteCreator$RemoteCreatorException;
 import io.ktor.http.ContentType;
 import io.netty.handler.codec.http.HttpConstants;

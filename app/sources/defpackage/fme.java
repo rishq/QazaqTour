@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.network.service.download.area.EndpointPostAreaDownloadBoundary;
+import com.qazaqtour.infra.network.service.download.area.EndpointPostAreaDownloadBoundary;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;

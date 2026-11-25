@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.compose.runtime.snapshots.SnapshotStateList;
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.internal.Intrinsics;

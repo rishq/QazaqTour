@@ -8,7 +8,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import androidx.appcompat.widget.ActionBarContextView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.lang.reflect.Method;
 import java.util.WeakHashMap;
 

@@ -2,7 +2,7 @@ package defpackage;
 
 import android.system.ErrnoException;
 import android.system.OsConstants;
-import com.alltrails.alltrails.worker.map.MapDownloadException;
+import com.qazaqtour.qazaqtour.worker.map.MapDownloadException;
 import java.io.IOException;
 import java.net.SocketTimeoutException;
 import java.net.UnknownHostException;

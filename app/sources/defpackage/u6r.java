@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
-import com.alltrails.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
+import com.qazaqtour.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
 import kotlin.coroutines.Continuation;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

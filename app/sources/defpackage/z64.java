@@ -4,12 +4,12 @@ import android.content.Context;
 import android.database.sqlite.SQLiteException;
 import android.view.View;
 import androidx.core.app.NotificationManagerCompat;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
-import com.alltrails.crop.recording.ui.CropRecordingActivity;
-import com.alltrails.infra.db.database.user.UserDatabase;
-import com.alltrails.model.MapIdentifier;
-import com.alltrails.shared.device.integration.ui.settings.ConnectedDeviceSettingsFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
+import com.qazaqtour.crop.recording.ui.CropRecordingActivity;
+import com.qazaqtour.infra.db.database.user.UserDatabase;
+import com.qazaqtour.model.MapIdentifier;
+import com.qazaqtour.shared.device.integration.ui.settings.ConnectedDeviceSettingsFragment;
 import io.ktor.client.plugins.sse.DefaultClientSSESession;
 import io.ktor.http.CodecsKt;
 import io.netty.handler.codec.http.HttpConstants;
@@ -280,7 +280,7 @@ public final /* synthetic */ class z64 implements Function1 {
                         } catch (Exception e2) {
                             y.b("DataManager", "Error resetting database", e2);
                         }
-                        v78Var.c.deleteDatabase("alltrails");
+                        v78Var.c.deleteDatabase("qazaqtour");
                         v78Var.e = lsxVarL.L0();
                         v78Var.c();
                         hvpVar.e("Database reset");
@@ -418,7 +418,7 @@ public final /* synthetic */ class z64 implements Function1 {
                     d8n d8nVar = new d8n(context, "offline");
                     d8nVar.e = d8n.e(context.getString(R.string.download_group_notification_title));
                     d8nVar.f = d8n.e(context.getResources().getQuantityString(R.plurals.download_group_notification_text, iE));
-                    d8nVar.G.icon = R.drawable.alltrails_notification_icon;
+                    d8nVar.G.icon = R.drawable.qazaqtour_notification_icon;
                     d8nVar.r = "DOWNLOAD_GROUP";
                     d8nVar.s = true;
                     d8nVar.H = true;

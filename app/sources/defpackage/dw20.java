@@ -9,7 +9,7 @@ public final /* synthetic */ class dw20 implements zhe {
     static {
         dw20 dw20Var = new dw20();
         a = dw20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaGeoCoordinate", dw20Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaGeoCoordinate", dw20Var, 2);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);
         descriptor = qjqVar;

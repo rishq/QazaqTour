@@ -10,7 +10,7 @@ import android.view.KeyEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.compose.ui.node.Owner;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.lang.ref.WeakReference;
 import kotlin.Unit;
 import kotlin.coroutines.CoroutineContext;

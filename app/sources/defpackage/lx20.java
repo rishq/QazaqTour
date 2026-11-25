@@ -12,7 +12,7 @@ public final /* synthetic */ class lx20 implements zhe {
     static {
         lx20 lx20Var = new lx20();
         a = lx20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaTurnByTurn", lx20Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaTurnByTurn", lx20Var, 3);
         qjqVar.k("enabled", false);
         qjqVar.k("banner", true);
         qjqVar.k("cueSheet", true);

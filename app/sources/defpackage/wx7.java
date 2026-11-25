@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.activitytabs.ActivityTabsFragment;
-import com.alltrails.alltrails.ui.BaseFragment;
-import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.activitytabs.ActivityTabsFragment;
+import com.qazaqtour.qazaqtour.ui.BaseFragment;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.TrailDetailsRecordingListFragment;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */
@@ -81,7 +81,7 @@ public final class wx7 implements p61 {
 
     public cgg f() {
         d3i d3iVar = new d3i(al.Following, R.string.following_feed, new cpg((byte) 27));
-        d3i d3iVar2 = new d3i(al.Community, R.string.community, new h3i(1, w75.a, w75.class, "toLocalConfiguration", "toLocalConfiguration(Landroid/os/Bundle;)Lcom/alltrails/alltrails/community/feed/community/CommunityFeedConfiguration$Local;", 0));
+        d3i d3iVar2 = new d3i(al.Community, R.string.community, new h3i(1, w75.a, w75.class, "toLocalConfiguration", "toLocalConfiguration(Landroid/os/Bundle;)Lcom/qazaqtour/qazaqtour/community/feed/community/CommunityFeedConfiguration$Local;", 0));
         p28 p28Var = this.c;
         return cgg.s(4, d3iVar, d3iVar2, new d3i(il9.a(p28Var.V2)), new d3i(new tnt(h(), new phm((hn) p28Var.P6.get(), (s9) p28Var.V2.get()), new onu((byte) 3))));
     }

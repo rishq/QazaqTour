@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.view.MotionEvent;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import kotlin.Unit;
 import kotlin.collections.a;
 import kotlin.jvm.functions.Function1;

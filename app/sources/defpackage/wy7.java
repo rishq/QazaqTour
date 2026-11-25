@@ -1,10 +1,10 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.TrackingSaveTrailSelectionListFragment;
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditFragment;
-import com.alltrails.alltrails.ui.recordingshare.RecordingShareFragment;
-import com.alltrails.alltrails.ui.user.editprofile.EditProfileFragment;
-import com.alltrails.alltrails.ui.user.stats.v2.UserStatsV2Fragment;
+import com.qazaqtour.qazaqtour.ui.map.TrackingSaveTrailSelectionListFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditFragment;
+import com.qazaqtour.qazaqtour.ui.recordingshare.RecordingShareFragment;
+import com.qazaqtour.qazaqtour.ui.user.editprofile.EditProfileFragment;
+import com.qazaqtour.qazaqtour.ui.user.stats.v2.UserStatsV2Fragment;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */

@@ -9,7 +9,7 @@ public final /* synthetic */ class ef30 implements zhe {
     static {
         ef30 ef30Var = new ef30();
         a = ef30Var;
-        cmg cmgVar = new cmg("com.alltrails.base.map.primitives.ZoomLevel", ef30Var);
+        cmg cmgVar = new cmg("com.qazaqtour.base.map.primitives.ZoomLevel", ef30Var);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.icu.text.DecimalFormat;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;
 

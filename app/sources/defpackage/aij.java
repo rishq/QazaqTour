@@ -15,7 +15,7 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.classic.spi.CallerData;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.facebook.AccessToken;
 import com.facebook.AuthenticationToken;
 import com.facebook.FacebookException;
@@ -1000,7 +1000,7 @@ public abstract class aij {
             ((nqw) cyxVar.E0).setValue(new s05(kjp.c));
             ((nqw) cyxVar.H0).setValue(new rl9(2.0d));
             ((nqw) cyxVar.P).setValue(new rl9(13.0d));
-            ((nqw) cyxVar.A).setValue(new cdx(a.c("AllTrails Aeonik Medium")));
+            ((nqw) cyxVar.A).setValue(new cdx(a.c("QazaqTour Aeonik Medium")));
             ((nqw) cyxVar.I).setValue(new ml9(kjp.b));
             ((nqw) cyxVar.J).setValue(new lg3(true));
             ((nqw) cyxVar.t).setValue(new rl9((Value) yg8.C(p9d.Priority.getKey())));

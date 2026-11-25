@@ -14,7 +14,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.fragment.app.Fragment;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.filament.Engine;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.util.date.GMTDateParser;
@@ -1097,7 +1097,7 @@ public abstract class nn1 {
             if (z5 || objO7 == pk5Var2) {
                 ofyVar = ofyVar2;
                 i5 = i19;
-                adbVar = new adb(1, q3cVar, q3c.class, "onMapPinClick", "onMapPinClick(Lcom/alltrails/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 5);
+                adbVar = new adb(1, q3cVar, q3c.class, "onMapPinClick", "onMapPinClick(Lcom/qazaqtour/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 5);
                 wceVar2.R0(adbVar);
             } else {
                 adbVar = objO7;
@@ -1109,7 +1109,7 @@ public abstract class nn1 {
             boolean z6 = i5 == 8388608;
             Object objO8 = wceVar2.o0();
             if (z6 || objO8 == pk5Var2) {
-                adb adbVar2 = new adb(1, q3cVar, q3c.class, "onFeaturePinClick", "onFeaturePinClick(Lcom/alltrails/shared/flexmap/ui/model/FeatureData;)V", 0, (byte) 6);
+                adb adbVar2 = new adb(1, q3cVar, q3c.class, "onFeaturePinClick", "onFeaturePinClick(Lcom/qazaqtour/shared/flexmap/ui/model/FeatureData;)V", 0, (byte) 6);
                 wceVar2.R0(adbVar2);
                 objO8 = adbVar2;
             }
@@ -1118,7 +1118,7 @@ public abstract class nn1 {
             Object objO9 = wceVar2.o0();
             if (z7 || objO9 == pk5Var2) {
                 q3cVar2 = q3cVar;
-                adb adbVar3 = new adb(1, q3cVar2, q3c.class, "onCommunityWaypointClick", "onCommunityWaypointClick(Lcom/alltrails/flexmap/ui/providers/mapbox/waypoints/CommunityWaypointFeatureData;)V", 0, (byte) 7);
+                adb adbVar3 = new adb(1, q3cVar2, q3c.class, "onCommunityWaypointClick", "onCommunityWaypointClick(Lcom/qazaqtour/flexmap/ui/providers/mapbox/waypoints/CommunityWaypointFeatureData;)V", 0, (byte) 7);
                 wceVar2.R0(adbVar3);
                 objO9 = adbVar3;
             } else {
@@ -1240,7 +1240,7 @@ public abstract class nn1 {
             boolean z14 = i7 == i6;
             Object objO20 = wceVar3.o0();
             if (z14 || objO20 == pk5Var4) {
-                adb adbVar4 = new adb(1, q3cVar, q3c.class, "onDownloadAreaInfoToastShown", "onDownloadAreaInfoToastShown(Lcom/alltrails/shared/download/area/ui/DownloadAreaToastType;)V", 0, (byte) 4);
+                adb adbVar4 = new adb(1, q3cVar, q3c.class, "onDownloadAreaInfoToastShown", "onDownloadAreaInfoToastShown(Lcom/qazaqtour/shared/download/area/ui/DownloadAreaToastType;)V", 0, (byte) 4);
                 wceVar3.R0(adbVar4);
                 objO20 = adbVar4;
             }

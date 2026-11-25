@@ -12,7 +12,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import androidx.appcompat.widget.AppCompatImageView;
 import com.airbnb.lottie.LottieAnimationView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.alj;
 import defpackage.cmj;
 import defpackage.cqd;

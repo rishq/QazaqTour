@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.saved.area.ui.SavedAreasFragment;
+import com.qazaqtour.saved.area.ui.SavedAreasFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

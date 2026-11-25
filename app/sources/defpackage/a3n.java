@@ -16,7 +16,7 @@ public final class a3n<T> {
     public final f3n e;
 
     static {
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.NigelStatusApiModel", null, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.NigelStatusApiModel", null, 5);
         qjqVar.k("task_id", false);
         qjqVar.k("state", false);
         qjqVar.k("result", true);

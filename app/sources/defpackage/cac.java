@@ -4,7 +4,7 @@ import android.content.Context;
 import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.coroutines.Continuation;
@@ -166,7 +166,7 @@ public abstract class cac {
                     zJ4 = wceVar2.j(facVar);
                     objO4 = wceVar2.o0();
                     if (zJ4 || objO4 == pk5Var) {
-                        adb adbVar = new adb(1, facVar, cls, "onEvent", "onEvent(Lcom/alltrails/overlays/ui/foliage/FallFoliageMapKeyEvent;)V", 0, (byte) 20);
+                        adb adbVar = new adb(1, facVar, cls, "onEvent", "onEvent(Lcom/qazaqtour/overlays/ui/foliage/FallFoliageMapKeyEvent;)V", 0, (byte) 20);
                         wceVar2.R0(adbVar);
                         objO4 = adbVar;
                     }
@@ -275,11 +275,11 @@ public abstract class cac {
                 zJ4 = wceVar2.j(facVar);
                 objO4 = wceVar2.o0();
                 if (zJ4) {
-                    adb adbVar2 = new adb(1, facVar, cls, "onEvent", "onEvent(Lcom/alltrails/overlays/ui/foliage/FallFoliageMapKeyEvent;)V", 0, (byte) 20);
+                    adb adbVar2 = new adb(1, facVar, cls, "onEvent", "onEvent(Lcom/qazaqtour/overlays/ui/foliage/FallFoliageMapKeyEvent;)V", 0, (byte) 20);
                     wceVar2.R0(adbVar2);
                     objO4 = adbVar2;
                 } else {
-                    adb adbVar3 = new adb(1, facVar, cls, "onEvent", "onEvent(Lcom/alltrails/overlays/ui/foliage/FallFoliageMapKeyEvent;)V", 0, (byte) 20);
+                    adb adbVar3 = new adb(1, facVar, cls, "onEvent", "onEvent(Lcom/qazaqtour/overlays/ui/foliage/FallFoliageMapKeyEvent;)V", 0, (byte) 20);
                     wceVar2.R0(adbVar3);
                     objO4 = adbVar3;
                 }

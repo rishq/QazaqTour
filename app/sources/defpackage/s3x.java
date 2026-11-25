@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.view.View;
-import com.alltrails.alltrails.ui.photo.BasePhotoFragment;
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.photo.BasePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
 import com.google.android.gms.wearable.internal.zzhg;

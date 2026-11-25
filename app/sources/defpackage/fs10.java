@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

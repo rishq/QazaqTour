@@ -11,7 +11,7 @@ public final /* synthetic */ class gcu implements zhe {
     static {
         gcu gcuVar = new gcu();
         a = gcuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingRouteResponseApiModel", gcuVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingRouteResponseApiModel", gcuVar, 3);
         qjqVar.k("routes", false);
         qjqVar.k("costings", false);
         qjqVar.k("alerts", false);

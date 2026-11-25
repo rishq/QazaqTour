@@ -9,7 +9,7 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.media3.common.ParserException;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.tasks.Task;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import java.lang.reflect.Field;
@@ -2159,7 +2159,7 @@ public abstract class v5g implements dcv {
             boolean zJ = wceVar.j(omfVar);
             Object objO1 = wceVar.o0();
             if (zJ || objO1 == pk5Var) {
-                xef xefVar = new xef(1, omfVar, cls, "onEvent", "onEvent(Lcom/alltrails/overlays/ui/heatmap/HeatmapMapKeyEvent;)V", 0, (byte) 2);
+                xef xefVar = new xef(1, omfVar, cls, "onEvent", "onEvent(Lcom/qazaqtour/overlays/ui/heatmap/HeatmapMapKeyEvent;)V", 0, (byte) 2);
                 wceVar.R0(xefVar);
                 objO1 = xefVar;
             }

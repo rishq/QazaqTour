@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.TrailDetailsRecordingListFragment;
+import com.qazaqtour.model.MapIdentifier;
 import com.google.gson.Gson;
 import com.userleap.internal.data.ReplayRequest;
 import io.ktor.sse.ServerSentEventKt;

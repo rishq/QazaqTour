@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.deeplink.navtypes.ResultEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.ResultEntryPoint;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */
@@ -11,7 +11,7 @@ public final /* synthetic */ class vwn implements zhe {
     static {
         vwn vwnVar = new vwn();
         a = vwnVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.ObservationsDestination.Result", vwnVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.ObservationsDestination.Result", vwnVar, 5);
         qjqVar.k("observationLocalId", false);
         qjqVar.k("entryPoint", false);
         qjqVar.k("preRenderImageFile", true);

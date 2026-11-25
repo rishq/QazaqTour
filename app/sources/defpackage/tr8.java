@@ -1,11 +1,11 @@
 package defpackage;
 
 import android.text.TextUtils;
-import com.alltrails.alltrails.apiclient.EndpointReviewTrail;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.response.ReviewCollectionResponse;
-import com.alltrails.model.rpc.response.TrailPhotoCollectionResponse;
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.EndpointReviewTrail;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.response.ReviewCollectionResponse;
+import com.qazaqtour.model.rpc.response.TrailPhotoCollectionResponse;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
 import io.ktor.http.ContentType;
 import io.ktor.http.LinkHeader;
 import io.netty.handler.codec.http.HttpConstants;
@@ -110,8 +110,8 @@ public final /* synthetic */ class tr8 implements as8, uin, ifw {
         EndpointReviewTrail.ReviewRequest reviewRequest = new EndpointReviewTrail.ReviewRequest(rating, str, comment, arrayList, metadata != null ? metadata.getCreatedAt() : null, arrayList2, arrayList3, Integer.valueOf(fetVar.getDifficulty()), fetVar.getDifficultyReasonUids());
         hvpVar2.e("Uploading new review to server");
         long trailId = fetVar.getTrailId();
-        IAllTrailsService iAllTrailsService = astVar.t;
-        qgn<ReviewCollectionResponse> qgnVarReviewTrail = z ? iAllTrailsService.reviewTrail(trailId, reviewRequest, syx.a) : iAllTrailsService.reviewTrail(trailId, reviewRequest);
+        IQazaqTourService iQazaqTourService = astVar.t;
+        qgn<ReviewCollectionResponse> qgnVarReviewTrail = z ? iQazaqTourService.reviewTrail(trailId, reviewRequest, syx.a) : iQazaqTourService.reviewTrail(trailId, reviewRequest);
         bis bisVar = new bis(new f9s(trailId, HttpConstants.CR), (byte) 10);
         qgnVarReviewTrail.getClass();
         ReviewCollectionResponse reviewCollectionResponse = (ReviewCollectionResponse) new qin(qgnVarReviewTrail, bisVar, (byte) 2).d();
@@ -187,11 +187,11 @@ public final /* synthetic */ class tr8 implements as8, uin, ifw {
             case 1:
                 List list = (List) obj3;
                 jpi jpiVar = (jpi) obj2;
-                IAllTrailsService.IdArrayRequest idArrayRequest = (IAllTrailsService.IdArrayRequest) obj;
+                IQazaqTourService.IdArrayRequest idArrayRequest = (IQazaqTourService.IdArrayRequest) obj;
                 hvp hvpVar = new hvp("ListWorker", d6e.h(list.size(), "retrieveCurrentUserListsByRemoteId - ", " lists"));
                 hvpVar.e("List remote ids to retrieve: " + list);
-                IAllTrailsService iAllTrailsService = jpiVar.t;
-                qin qinVar = new qin((this.c ? iAllTrailsService.getLists(idArrayRequest, syx.a) : iAllTrailsService.getLists(idArrayRequest)).E(jpiVar.x).w(jpiVar.y), new qni(new w94(list, (byte) 4), (byte) 17), (byte) 2);
+                IQazaqTourService iQazaqTourService = jpiVar.t;
+                qin qinVar = new qin((this.c ? iQazaqTourService.getLists(idArrayRequest, syx.a) : iQazaqTourService.getLists(idArrayRequest)).E(jpiVar.x).w(jpiVar.y), new qni(new w94(list, (byte) 4), (byte) 17), (byte) 2);
                 UserListCollectionResponse userListCollectionResponse = UserListCollectionResponse.NONE;
                 cn1.d0(userListCollectionResponse, "defaultItem is null");
                 cn1.k0(new shn(qinVar, qgn.u(userListCollectionResponse), b2), new pni(ihnVar, (byte) 3), null, new ai((Object) hvpVar, (Object) list, (Object) jpiVar, (Object) ihnVar, (byte) 23), 2);
@@ -297,7 +297,7 @@ public final /* synthetic */ class tr8 implements as8, uin, ifw {
         this.c = z;
     }
 
-    public /* synthetic */ tr8(List list, boolean z, jpi jpiVar, IAllTrailsService.IdArrayRequest idArrayRequest) {
+    public /* synthetic */ tr8(List list, boolean z, jpi jpiVar, IQazaqTourService.IdArrayRequest idArrayRequest) {
         this.b = (byte) 1;
         this.d = list;
         this.c = z;

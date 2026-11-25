@@ -11,7 +11,7 @@ public final /* synthetic */ class oix implements zhe {
     static {
         oix oixVar = new oix();
         a = oixVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.SubscriptionBenefitsTitleDto", oixVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.SubscriptionBenefitsTitleDto", oixVar, 1);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         descriptor = qjqVar;
     }

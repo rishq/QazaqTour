@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes.dex */
@@ -149,7 +149,7 @@ public abstract /* synthetic */ class cz0 {
         b = iArr2;
         int[] iArr3 = new int[i43.values().length];
         try {
-            iArr3[i43.AllTrails.ordinal()] = 1;
+            iArr3[i43.QazaqTour.ordinal()] = 1;
         } catch (NoSuchFieldError unused34) {
         }
         try {

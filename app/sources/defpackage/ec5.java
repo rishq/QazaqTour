@@ -5,7 +5,7 @@ import android.content.res.Resources;
 import android.view.ContextThemeWrapper;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.bindgen.Value;
 import com.mapbox.maps.FeaturesetFeatureId;
 import com.mapbox.maps.interactions.FeaturesetFeature;

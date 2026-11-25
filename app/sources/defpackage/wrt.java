@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
@@ -121,9 +121,9 @@ public final class wrt extends lwx implements Function2 {
                 try {
                     if (!z3) {
                         hzg.W(obj);
-                        IAllTrailsService iAllTrailsService = astVar.t;
+                        IQazaqTourService iQazaqTourService = astVar.t;
                         this.i = true;
-                        userRatingsBreakdown = iAllTrailsService.getUserRatingsBreakdown(j, this);
+                        userRatingsBreakdown = iQazaqTourService.getUserRatingsBreakdown(j, this);
                         if (userRatingsBreakdown == vo6Var3) {
                             return vo6Var3;
                         }

@@ -9,7 +9,7 @@ public final /* synthetic */ class jr20 implements zhe {
     static {
         jr20 jr20Var = new jr20();
         a = jr20Var;
-        qjq qjqVar = new qjq("com.alltrails.byot.domain.draft.WaypointDraft", jr20Var, 16);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.domain.draft.WaypointDraft", jr20Var, 16);
         qjqVar.k("localId", false);
         qjqVar.k("canonicalId", false);
         qjqVar.k("mapLocalId", false);

@@ -21,6 +21,6 @@ public final class rlp implements wlp {
     }
 
     public final String toString() {
-        return d6e.j(this.a, "ShowAllTrailsClicked(parkId=", ")");
+        return d6e.j(this.a, "ShowQazaqTourClicked(parkId=", ")");
     }
 }

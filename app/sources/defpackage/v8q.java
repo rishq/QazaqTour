@@ -5,7 +5,7 @@ import android.content.res.Resources;
 import android.view.View;
 import android.widget.ImageView;
 import androidx.databinding.DataBinderMapperImpl;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.File;
 import kotlin.Unit;

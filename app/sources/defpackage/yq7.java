@@ -1,10 +1,10 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.byot.ui.navigation.GetFlyoverIntentProvider$CustomRouteFlyoverArgs;
-import com.alltrails.shared.flexmap.android.models.FlexMapPadding$Dp;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.byot.ui.navigation.GetFlyoverIntentProvider$CustomRouteFlyoverArgs;
+import com.qazaqtour.shared.flexmap.android.models.FlexMapPadding$Dp;
 import io.ktor.sse.ServerSentEventKt;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
@@ -341,7 +341,7 @@ public final class yq7 extends bl20 implements lf7, mf7, lv20, st20, hxa, dio, a
         uq50.O(new nfd(this.V, j740.v(new nfd(new k0((g1s) this.n.n, (byte) 29), new ku5(this.N.o, (byte) 5), new x00(b14, continuation5, b14))), new a21(this, continuation5, b14)), a930.G(this));
         lp3Var.n(a930.G(this));
         byte b15 = 2;
-        uq50.O(new ced((m4w) this.C.f, new y61(2, this, cls, "handleDialogEvent", "handleDialogEvent(Lcom/alltrails/byot/ui/delegate/CustomRoutesDialogDelegate$CustomRoutesDialogEvent;)V", 4, (byte) 3), b15), a930.G(this));
+        uq50.O(new ced((m4w) this.C.f, new y61(2, this, cls, "handleDialogEvent", "handleDialogEvent(Lcom/qazaqtour/byot/ui/delegate/CustomRoutesDialogDelegate$CustomRoutesDialogEvent;)V", 4, (byte) 3), b15), a930.G(this));
         dl dlVar3 = this.G;
         mr4 mr4VarG3 = a930.G(this);
         dlVar3.getClass();
@@ -1837,8 +1837,8 @@ public final class yq7 extends bl20 implements lf7, mf7, lv20, st20, hxa, dio, a
             n3l n3lVar = vieVar.d;
             Double dValueOf2 = n3lVar != null ? Double.valueOf(n3lVar.a) : null;
             g50 g50Var = h50Var.l;
-            com.alltrails.invalid.localmunity.service.privacy.a aVar = h50Var.m;
-            arrayList2.add(new lr20(j, j2, j3, str8, str10, str12, str14, str16, str18, i3, d, d2, dValueOf2, g50Var, aVar != null ? Boolean.valueOf(aVar.equals(com.alltrails.invalid.localmunity.service.privacy.a.Companion.getPUBLIC())) : null, h50Var.n));
+            com.qazaqtour.invalid.localmunity.service.privacy.a aVar = h50Var.m;
+            arrayList2.add(new lr20(j, j2, j3, str8, str10, str12, str14, str16, str18, i3, d, d2, dValueOf2, g50Var, aVar != null ? Boolean.valueOf(aVar.equals(com.qazaqtour.invalid.localmunity.service.privacy.a.Companion.getPUBLIC())) : null, h50Var.n));
             uid = str19;
         }
         String str20 = uid;

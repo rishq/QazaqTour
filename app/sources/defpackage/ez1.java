@@ -2,10 +2,10 @@ package defpackage;
 
 import android.content.Context;
 import androidx.work.WorkerParameters;
-import com.alltrails.alltrails.sync.workmanager.liveshare.LiveShareSendMissedDataWorker;
-import com.alltrails.ar.finder.data.android.worker.ArPoiDownloadWorker;
-import com.alltrails.infra.video.upload.android.worker.CreateVideoUploadWorker;
-import com.alltrails.trails.data.legacy.EvacuateLegacyTrailsToContentDatabaseWorker;
+import com.qazaqtour.qazaqtour.sync.workmanager.liveshare.LiveShareSendMissedDataWorker;
+import com.qazaqtour.ar.finder.data.android.worker.ArPoiDownloadWorker;
+import com.qazaqtour.infra.video.upload.android.worker.CreateVideoUploadWorker;
+import com.qazaqtour.trails.data.legacy.EvacuateLegacyTrailsToContentDatabaseWorker;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes4.dex */

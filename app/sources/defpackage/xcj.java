@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
 import java.util.ArrayList;
 import java.util.Iterator;
 import kotlin.collections.CollectionsKt;

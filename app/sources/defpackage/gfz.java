@@ -7,7 +7,7 @@ import android.os.Bundle;
 import android.os.RemoteException;
 import android.os.SystemClock;
 import android.util.Log;
-import com.alltrails.alltrails.ui.map.TrackingSaveTrailSelectionListFragment;
+import com.qazaqtour.qazaqtour.ui.map.TrackingSaveTrailSelectionListFragment;
 import com.google.android.gms.ads.internal.client.zze;
 import com.google.android.gms.internal.ads.zzanx;
 import com.google.android.gms.internal.ads.zzaoc;

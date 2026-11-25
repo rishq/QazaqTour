@@ -9,6 +9,6 @@ public final class nlx {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.deeplink.navtypes.SubscriptionManagementScreen", uosVar.b(ulx.class), new ceh[]{uosVar.b(qlx.class), uosVar.b(tlx.class)}, new egh[]{olx.a, rlx.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.infra.deeplink.navtypes.SubscriptionManagementScreen", uosVar.b(ulx.class), new ceh[]{uosVar.b(qlx.class), uosVar.b(tlx.class)}, new egh[]{olx.a, rlx.a}, new Annotation[0]);
     }
 }

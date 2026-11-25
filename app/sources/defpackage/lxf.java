@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import kotlin.Unit;
 import kotlin.collections.a;
 import kotlin.jvm.functions.Function1;

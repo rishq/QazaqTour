@@ -11,7 +11,7 @@ public final /* synthetic */ class dtw implements zhe {
     static {
         dtw dtwVar = new dtw();
         a = dtwVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.parser.SourceJson", dtwVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.parser.SourceJson", dtwVar, 1);
         qjqVar.k("tiles", false);
         descriptor = qjqVar;
     }

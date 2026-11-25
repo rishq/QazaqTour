@@ -247,7 +247,7 @@ public final class q9t {
                         k530.a();
                         return null;
                     }
-                    strA = "com.alltrails.peak.int";
+                    strA = "com.qazaqtour.peak.int";
                 }
             }
             y2r.Companion.getClass();

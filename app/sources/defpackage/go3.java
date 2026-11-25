@@ -1,10 +1,10 @@
 package defpackage;
 
 import androidx.compose.runtime.snapshots.SnapshotStateList;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;

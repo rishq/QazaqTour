@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.denali.compose.dialog.ComposeHostDialogFragment;
+import com.qazaqtour.denali.compose.dialog.ComposeHostDialogFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 

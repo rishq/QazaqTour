@@ -2,7 +2,7 @@ package defpackage;
 
 import android.os.Build;
 import android.view.Window;
-import com.alltrails.alltrails.ui.foryou.ForYouActivity;
+import com.qazaqtour.qazaqtour.ui.foryou.ForYouActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

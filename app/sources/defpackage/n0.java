@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.Context;
 import androidx.work.WorkerParameters;
-import com.alltrails.alltrails.track.service.ATWatchdog;
-import com.alltrails.infra.image.precache.ImagePreCacheWorker;
-import com.alltrails.infra.map.area.download.AreaImagePreCacheWorker;
+import com.qazaqtour.qazaqtour.track.service.ATWatchdog;
+import com.qazaqtour.infra.image.precache.ImagePreCacheWorker;
+import com.qazaqtour.infra.map.area.download.AreaImagePreCacheWorker;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */

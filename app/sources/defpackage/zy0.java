@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;

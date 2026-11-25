@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.CalorieInfoFragment;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.qazaqtour.ui.user.CalorieInfoFragment;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
 import com.braze.models.cards.ICardListener;
 import com.mapbox.bindgen.Expected;
 import com.mapbox.bindgen.None;

@@ -12,7 +12,7 @@ public final /* synthetic */ class bdu implements zhe {
     static {
         bdu bduVar = new bdu();
         a = bduVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingTakeMeThereResponseApiModel.RouteTakeMeThereResponseApiModel", bduVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingTakeMeThereResponseApiModel.RouteTakeMeThereResponseApiModel", bduVar, 2);
         qjqVar.k("paths", true);
         qjqVar.k("smoothedElevations", true);
         descriptor = qjqVar;

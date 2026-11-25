@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 

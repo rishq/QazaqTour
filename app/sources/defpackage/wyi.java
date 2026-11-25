@@ -9,7 +9,7 @@ public final /* synthetic */ class wyi implements zhe {
     static {
         wyi wyiVar = new wyi();
         a = wyiVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.LoadConfig.Activities", wyiVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.Activities", wyiVar, 4);
         qjqVar.k("isSelfUser", false);
         qjqVar.k("userRemoteId", false);
         qjqVar.k("isCurrentSelfUser", false);

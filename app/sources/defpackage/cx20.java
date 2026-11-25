@@ -9,7 +9,7 @@ public final /* synthetic */ class cx20 implements zhe {
     static {
         cx20 cx20Var = new cx20();
         a = cx20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaTrackRecorderLocation", cx20Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaTrackRecorderLocation", cx20Var, 2);
         qjqVar.k("start", true);
         qjqVar.k("last", true);
         descriptor = qjqVar;

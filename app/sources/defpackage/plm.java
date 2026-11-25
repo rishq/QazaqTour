@@ -41,7 +41,7 @@ public final class plm extends bl20 implements dio {
         Set setQ0 = CollectionsKt.Q0(xkm.getEntries());
         vie vieVar = ykmVar.g;
         vie vieVar2 = (vie) CollectionsKt.U(ykmVar.a);
-        i43 i43Var = i43.AllTrails;
+        i43 i43Var = i43.QazaqTour;
         jaa jaaVar = jaa.b;
         e6x e6xVarO = al6.O(new qlm(ykmVar, setQ0, false, null, vieVar, 0.0f, vieVar2, 0.0f, i43Var, jaaVar));
         this.k = e6xVarO;

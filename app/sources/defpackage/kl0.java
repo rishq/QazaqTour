@@ -22,7 +22,7 @@ public final class kl0 {
     Activity(ggz.ACTIVITY),
     AddCustomMap("add custom map"),
     AdvancedCustomRouteBuilder("advanced custom route builder"),
-    AskAlltrails("ask alltrails"),
+    AskQazaqTour("ask qazaqtour"),
     Community("community"),
     Contribute("contribute"),
     CustomRoute("custom route"),

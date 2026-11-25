@@ -5,7 +5,7 @@ import android.content.res.Resources;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.Trace;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.gson.Gson;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
@@ -96,7 +96,7 @@ public final class i60 implements fn2 {
         kbtVar.getClass();
         Continuation continuation = null;
         if (!((i2h) this.f).e) {
-            tfj.b(ofyVar.a(), "AlltrailsReactiveAuthenticator", "[Reactive Authentication] - Identity service is off, skipping id service authenticator", null, 12);
+            tfj.b(ofyVar.a(), "QazaqTourReactiveAuthenticator", "[Reactive Authentication] - Identity service is off, skipping id service authenticator", null, 12);
             return null;
         }
         s9 s9Var = (s9) this.g;
@@ -104,24 +104,24 @@ public final class i60 implements fn2 {
         ws10 ws10Var = s9Var.a.k;
         ws10Var.getClass();
         if (!ws10Var.t()) {
-            tfj.b(ofyVar.a(), "AlltrailsReactiveAuthenticator", "[Reactive Authentication] - No logged in user, skipping id service authenticator", null, 12);
+            tfj.b(ofyVar.a(), "QazaqTourReactiveAuthenticator", "[Reactive Authentication] - No logged in user, skipping id service authenticator", null, 12);
             return null;
         }
         if (!((s0o) this.h).isConnected()) {
-            tfj.b(ofyVar.a(), "AlltrailsReactiveAuthenticator", "[Reactive Authentication] - No internet connection, cannot refresh", null, 12);
+            tfj.b(ofyVar.a(), "QazaqTourReactiveAuthenticator", "[Reactive Authentication] - No internet connection, cannot refresh", null, 12);
             return null;
         }
         tfj tfjVarA = ofyVar.a();
         String strConcat = "[Reactive Authentication] - ".concat("Problem authenticating with Identity Service, response code: " + kbtVar.e);
         pfj pfjVar = pfj.a;
-        tfj.h(tfjVarA, "AlltrailsReactiveAuthenticator", strConcat, null, null, luv.b(pfjVar), 12);
+        tfj.h(tfjVarA, "QazaqTourReactiveAuthenticator", strConcat, null, null, luv.b(pfjVar), 12);
         int i = ((AtomicInteger) this.l).get();
         if (i < 3) {
             m6t m6tVarB = kbtVar.b.b();
             gn1.V(new gw(this, m6tVarB, continuation, (byte) 1));
             return m6tVarB.b();
         }
-        tfj.k(ofyVar.a(), "AlltrailsReactiveAuthenticator", "[Reactive Authentication] - ".concat("Failing after " + i + " attempts"), null, null, luv.b(pfjVar), 12);
+        tfj.k(ofyVar.a(), "QazaqTourReactiveAuthenticator", "[Reactive Authentication] - ".concat("Failing after " + i + " attempts"), null, null, luv.b(pfjVar), 12);
         return null;
     }
 
@@ -139,9 +139,9 @@ public final class i60 implements fn2 {
             case 3:
                 return k("mapbox/streets-v10");
             case 4:
-                return k("alltrails/cjpbskuvg2f622smu19gk59y7");
+                return k("qazaqtour/cjpbskuvg2f622smu19gk59y7");
             case 5:
-                return m("alltrails_offline_base.json");
+                return m("qazaqtour_offline_base.json");
             case 6:
                 return m("osm.json");
             case 7:
@@ -151,7 +151,7 @@ public final class i60 implements fn2 {
             case 9:
                 return m("worldTopo.json");
             case 10:
-                return m("alltrails_legacy.json");
+                return m("qazaqtour_legacy.json");
             case 11:
                 return m("satellite_legacy.json");
             case 12:
@@ -333,9 +333,9 @@ public final class i60 implements fn2 {
             case 3:
                 return i("mapbox/streets-v10");
             case 4:
-                return i("alltrails/cjpbskuvg2f622smu19gk59y7");
+                return i("qazaqtour/cjpbskuvg2f622smu19gk59y7");
             case 5:
-                return qgn.u("file://android_asset/mapboxBaseLayerStyles/alltrails_offline_base.json");
+                return qgn.u("file://android_asset/mapboxBaseLayerStyles/qazaqtour_offline_base.json");
             case 6:
                 return qgn.u("file://android_asset/mapboxBaseLayerStyles/osm.json");
             case 7:
@@ -345,7 +345,7 @@ public final class i60 implements fn2 {
             case 9:
                 return qgn.u("file://android_asset/mapboxBaseLayerStyles/worldTopo.json");
             case 10:
-                return qgn.u("file://android_asset/mapboxBaseLayerStyles/alltrails_legacy.json");
+                return qgn.u("file://android_asset/mapboxBaseLayerStyles/qazaqtour_legacy.json");
             case 11:
                 return qgn.u("file://android_asset/mapboxBaseLayerStyles/satellite_legacy.json");
             case 12:

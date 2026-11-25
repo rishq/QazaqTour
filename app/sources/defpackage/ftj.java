@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import java.util.Set;
 import kotlin.jvm.functions.Function1;

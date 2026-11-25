@@ -109,7 +109,7 @@ public final class b7k extends lwx implements a4e {
             if (r12 != r8) goto L7e
             qlo r11 = r6.a
             zgo r12 = r6.b
-            com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Feature$Paywall r12 = r12.getPreviewEndedTrigger()
+            com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Feature$Paywall r12 = r12.getPreviewEndedTrigger()
             cl20 r0 = r7.f
             gho r1 = new gho
             r1.<init>(r12, r11)

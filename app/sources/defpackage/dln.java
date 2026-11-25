@@ -11,7 +11,7 @@ public final /* synthetic */ class dln implements zhe {
     static {
         dln dlnVar = new dln();
         a = dlnVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiResponse.Suggestion", dlnVar, 8);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiResponse.Suggestion", dlnVar, 8);
         qjqVar.k("id", true);
         qjqVar.k("probability", false);
         qjqVar.k("displayName", false);

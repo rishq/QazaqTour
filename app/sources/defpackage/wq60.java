@@ -13,7 +13,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.internal.CheckableImageButton;
 import com.google.android.material.textfield.TextInputLayout;
 import io.ktor.utils.io.ByteChannelKt;
@@ -636,7 +636,7 @@ public abstract class wq60 {
                     boolean z3 = (57344 & i3) == 16384;
                     Object objO2 = wceVar.o0();
                     if (z3 || objO2 == pk5Var) {
-                        ft4 ft4Var = new ft4(1, lf7Var, lf7.class, "onCommunityWaypointClick", "onCommunityWaypointClick(Lcom/alltrails/flexmap/ui/providers/mapbox/waypoints/CommunityWaypointFeatureData;)V", 0, (byte) 26);
+                        ft4 ft4Var = new ft4(1, lf7Var, lf7.class, "onCommunityWaypointClick", "onCommunityWaypointClick(Lcom/qazaqtour/flexmap/ui/providers/mapbox/waypoints/CommunityWaypointFeatureData;)V", 0, (byte) 26);
                         wceVar.R0(ft4Var);
                         objO2 = ft4Var;
                     }
@@ -752,7 +752,7 @@ public abstract class wq60 {
             boolean z10 = i5 == 32;
             Object objO1 = wceVar.o0();
             if (z10 || objO1 == pk5Var) {
-                objO1 = new ft4(1, lf7Var, lf7.class, "onContextActionMenuItemClick", "onContextActionMenuItemClick(Lcom/alltrails/byot/ui/model/contextualactionmenu/CustomRouteEditorActionMenuItem;)V", 0, (byte) 27);
+                objO1 = new ft4(1, lf7Var, lf7.class, "onContextActionMenuItemClick", "onContextActionMenuItemClick(Lcom/qazaqtour/byot/ui/model/contextualactionmenu/CustomRouteEditorActionMenuItem;)V", 0, (byte) 27);
                 wceVar.R0(objO1);
             }
             hj30.f(w5xVar, function6, (Function1) ((dfh) objO1), szr.K(-683762377, wceVar, new Function2() { // from class: si7
@@ -821,7 +821,7 @@ public abstract class wq60 {
                         boolean zH = wceVar2.h(lf7Var2);
                         Object objO5 = wceVar2.o0();
                         if (zH || objO5 == pk5Var2) {
-                            objO5 = new ft4(1, lf7Var2, lf7.class, "onMapPinSelected", "onMapPinSelected(Lcom/alltrails/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 29);
+                            objO5 = new ft4(1, lf7Var2, lf7.class, "onMapPinSelected", "onMapPinSelected(Lcom/qazaqtour/shared/flexmap/android/models/layers/MapPin;)V", 0, (byte) 29);
                             wceVar2.R0(objO5);
                         }
                         dfh dfhVar = (dfh) objO5;
@@ -838,7 +838,7 @@ public abstract class wq60 {
                         Object objO7 = wceVar2.o0();
                         if (zH3 || objO7 == pk5Var2) {
                             cikVar = cikVar2;
-                            vi7Var = new vi7(1, lf7Var2, lf7.class, "onFeaturePinClick", "onFeaturePinClick(Lcom/alltrails/shared/flexmap/ui/model/FeatureData;)V", 0, (byte) 1);
+                            vi7Var = new vi7(1, lf7Var2, lf7.class, "onFeaturePinClick", "onFeaturePinClick(Lcom/qazaqtour/shared/flexmap/ui/model/FeatureData;)V", 0, (byte) 1);
                             wceVar2.R0(vi7Var);
                         } else {
                             vi7Var = objO7;

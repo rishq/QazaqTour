@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.feature.trip.assistant.ui.TripAssistantActivity;
-import com.alltrails.parks.download.alert.UiAlertParkDownloadStartedSnackbarFragment;
+import com.qazaqtour.feature.trip.assistant.ui.TripAssistantActivity;
+import com.qazaqtour.parks.download.alert.UiAlertParkDownloadStartedSnackbarFragment;
 import io.ktor.http.URLBuilder;
 import io.ktor.http.URLParserKt;
 import io.netty.handler.codec.http.HttpConstants;

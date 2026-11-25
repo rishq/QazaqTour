@@ -121,7 +121,7 @@
             "tileSize": 256
         }
     },
-    "sprite": "mapbox://sprites/alltrails/clvcwsfe6000k01obbso94pbu/emiqnap1p4mlcfzpwp9za4bt8",
+    "sprite": "mapbox://sprites/qazaqtour/clvcwsfe6000k01obbso94pbu/emiqnap1p4mlcfzpwp9za4bt8",
     "glyphs": "mapbox://fonts/mapbox/{fontstack}/{range}.pbf",
     "layers": [
         {
@@ -150,7 +150,7 @@
     "created": "2024-04-23T21:39:26.574Z",
     "modified": "2024-04-29T15:57:46.424Z",
     "id": "clvcwsfe6000k01obbso94pbu",
-    "owner": "alltrails",
+    "owner": "qazaqtour",
     "visibility": "private",
     "protected": true,
     "draft": false

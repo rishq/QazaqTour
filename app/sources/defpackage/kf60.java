@@ -12,7 +12,7 @@ import androidx.datastore.core.DirectBootUsageException;
 import androidx.media3.common.a;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.gson.JsonObject;
 import com.mapbox.geojson.Feature;
 import io.ktor.sse.ServerSentEventKt;
@@ -81,7 +81,7 @@ public abstract class kf60 {
 
     public static final ssd A(boolean z, boolean z2) {
         if (z) {
-            return new ssd(R.string.membership, R.drawable.alltrails_logo_mono_24);
+            return new ssd(R.string.membership, R.drawable.qazaqtour_logo_mono_24);
         }
         return z2 ? new ssd(R.string.for_you, R.drawable.ic_denali_card_list) : new ssd(R.string.for_you, R.drawable.ic_denali_card_list_subtle);
     }
@@ -2442,7 +2442,7 @@ public abstract class kf60 {
             boolean z4 = (i5 & 3670016) == i6;
             Object objO7 = wceVar2.o0();
             if (z4 || objO7 == pk5Var) {
-                objO7 = new ft4(1, lf7Var, lf7.class, "onStateChangeRequestAction", "onStateChangeRequestAction(Lcom/alltrails/denali/compose/foundation/sheet/SheetState;)V", 0, (byte) 25);
+                objO7 = new ft4(1, lf7Var, lf7.class, "onStateChangeRequestAction", "onStateChangeRequestAction(Lcom/qazaqtour/denali/compose/foundation/sheet/SheetState;)V", 0, (byte) 25);
                 wceVar2.R0(objO7);
             }
             egcVar.s(null, gh5Var, szr.K(-571577147, wceVar2, new y3e() { // from class: kg7

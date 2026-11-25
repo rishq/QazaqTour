@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.LogbookEntryPoint;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */
@@ -11,7 +11,7 @@ public final /* synthetic */ class pwn implements zhe {
     static {
         pwn pwnVar = new pwn();
         a = pwnVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.ObservationsDestination.LogBook", pwnVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.ObservationsDestination.LogBook", pwnVar, 1);
         qjqVar.k("entryPoint", false);
         descriptor = qjqVar;
     }

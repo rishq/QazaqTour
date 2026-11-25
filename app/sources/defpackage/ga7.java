@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
-import com.alltrails.shared.custom.route.gallery.ui.a;
+import com.qazaqtour.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
+import com.qazaqtour.shared.custom.route.gallery.ui.a;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;
@@ -44,7 +44,7 @@ public final class ga7 extends lwx implements Function1 {
             }
             ln1.f0(a930.G(dl20Var), null, null, new qs00(dl20Var, o97Var, (Continuation) null, (byte) 29), 3);
         } else {
-            tfj.k(ka7Var.u.a(), "CustomRouteDetailsViewModel", "AlltrailsTrailMapDomain is null when handle withPremiumFeature for photo tour in CRD.", null, null, null, 28);
+            tfj.k(ka7Var.u.a(), "CustomRouteDetailsViewModel", "QazaqTourTrailMapDomain is null when handle withPremiumFeature for photo tour in CRD.", null, null, null, 28);
         }
         return Unit.a;
     }

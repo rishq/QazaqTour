@@ -91,14 +91,14 @@ public final /* synthetic */ class dbm implements y3e {
                         boolean zJ2 = wceVar.j(t6mVar);
                         Object objO1 = wceVar.o0();
                         if (zJ2 || objO1 == pk5Var) {
-                            objO1 = new hsk(1, t6mVar, t6m.class, "handleNavigatorSheetActionClick", "handleNavigatorSheetActionClick(Lcom/alltrails/navigator/ui/bottomsheet/state/NavigatorSheetAction;)V", 0, (byte) 17);
+                            objO1 = new hsk(1, t6mVar, t6m.class, "handleNavigatorSheetActionClick", "handleNavigatorSheetActionClick(Lcom/qazaqtour/navigator/ui/bottomsheet/state/NavigatorSheetAction;)V", 0, (byte) 17);
                             wceVar.R0(objO1);
                         }
                         Function1 function2 = (Function1) ((dfh) objO1);
                         boolean zJ3 = wceVar.j(aumVar);
                         Object objO2 = wceVar.o0();
                         if (zJ3 || objO2 == pk5Var) {
-                            objO2 = new hsk(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 18);
+                            objO2 = new hsk(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 18);
                             wceVar.R0(objO2);
                         }
                         lwi.k(kplVar, zBooleanValue, wm9Var, this.c, f, function1, function0, function2, (Function1) ((dfh) objO2), wceVar, 0);
@@ -108,7 +108,7 @@ public final /* synthetic */ class dbm implements y3e {
                         boolean zJ4 = wceVar.j(ipoVar);
                         Object objO3 = wceVar.o0();
                         if (zJ4 || objO3 == pk5Var) {
-                            objO3 = new hsk(1, ipoVar, ipo.class, "onOverlayEvent", "onOverlayEvent(Lcom/alltrails/overlays/ui/OverlayUiEvent;)V", 0, (byte) 19);
+                            objO3 = new hsk(1, ipoVar, ipo.class, "onOverlayEvent", "onOverlayEvent(Lcom/qazaqtour/overlays/ui/OverlayUiEvent;)V", 0, (byte) 19);
                             wceVar.R0(objO3);
                         }
                         jpo jpoVar2 = jpo.d;

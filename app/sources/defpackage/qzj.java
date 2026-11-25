@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.res.Resources;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.FilterKt;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.FilterKt;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

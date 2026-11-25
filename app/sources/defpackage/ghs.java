@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.recordingdetail.reviewedit.RecordingReviewEditBottomSheet;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.reviewedit.RecordingReviewEditBottomSheet;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

@@ -9,7 +9,7 @@ public final /* synthetic */ class naq implements zhe {
     static {
         naq naqVar = new naq();
         a = naqVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.domain.photostory.nav.PhotoStoryKey.PlaceholderPhoto", naqVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.domain.photostory.nav.PhotoStoryKey.PlaceholderPhoto", naqVar, 2);
         qjqVar.k("photoId", false);
         qjqVar.k("thumbHash", false);
         descriptor = qjqVar;

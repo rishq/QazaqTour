@@ -8,7 +8,7 @@ public abstract class x33 {
             case 1:
                 return new a43("os-gb.json");
             case 2:
-                return new b43("alltrails-base");
+                return new b43("qazaqtour-base");
             case 3:
                 return new b43("satellite");
             case 4:

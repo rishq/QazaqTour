@@ -37,10 +37,10 @@ public final class o2r {
     public static x2r e(nnx nnxVar) {
         nnxVar.getClass();
         if (nnxVar.equals(mnx.INSTANCE)) {
-            return new x2r("com.alltrails.plus.int");
+            return new x2r("com.qazaqtour.plus.int");
         }
         if (nnxVar.equals(lnx.INSTANCE)) {
-            return new x2r("com.alltrails.peak.int");
+            return new x2r("com.qazaqtour.peak.int");
         }
         k530.a();
         return null;
@@ -56,6 +56,6 @@ public final class o2r {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.purchases.domain.subscription.PremiumOffer", uosVar.b(y2r.class), new ceh[]{uosVar.b(r2r.class), uosVar.b(u2r.class), uosVar.b(x2r.class)}, new egh[]{p2r.a, s2r.a, v2r.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.infra.purchases.domain.subscription.PremiumOffer", uosVar.b(y2r.class), new ceh[]{uosVar.b(r2r.class), uosVar.b(u2r.class), uosVar.b(x2r.class)}, new egh[]{p2r.a, s2r.a, v2r.a}, new Annotation[0]);
     }
 }

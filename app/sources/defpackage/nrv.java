@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
 import java.util.List;
 import java.util.concurrent.ConcurrentHashMap;
 import kotlin.Unit;

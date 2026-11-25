@@ -11,7 +11,7 @@ public final /* synthetic */ class aqo implements zhe {
     static {
         aqo aqoVar = new aqo();
         a = aqoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlaysMetadataResponse.Measurement", aqoVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlaysMetadataResponse.Measurement", aqoVar, 2);
         qjqVar.k("ticks", false);
         qjqVar.k("unit", false);
         descriptor = qjqVar;

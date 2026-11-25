@@ -129,7 +129,7 @@
                     android:text="@string/favorite_activity_types"
                     android:layout_marginStart="@dimen/space_16"
                     style="?attr/denaliTextBold200"/>
-                <com.alltrails.tagcloud.TagCloud
+                <com.qazaqtour.tagcloud.TagCloud
                     android:tag="binding_10"
                     android:layout_marginTop="@dimen/space_8"
                     android:layout_marginStart="@dimen/space_16"

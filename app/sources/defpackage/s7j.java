@@ -958,7 +958,7 @@ public abstract class s7j {
                         uq50.s(vnlVar, uosVar.b(ndo.class), aaaVar, y9aVar, null, null, null, null, new gh5(true, 789633315, new xl(function3, function4, h44Var2, ky1Var2, cphVar2, dolVar2, i6)));
                         byte b = 9;
                         tj2 tj2Var = new tj2(dolVar2, b);
-                        sxn sxnVar = new sxn(1, hphVar, hph.class, "handlePoiUiEffects", "handlePoiUiEffects(Lcom/alltrails/shared/poi/ui/page/PoiPageViewModel$PoiPageUiEffect;)V", 0, (byte) 8);
+                        sxn sxnVar = new sxn(1, hphVar, hph.class, "handlePoiUiEffects", "handlePoiUiEffects(Lcom/qazaqtour/shared/poi/ui/page/PoiPageViewModel$PoiPageUiEffect;)V", 0, (byte) 8);
                         aqu aquVar2 = aquVar;
                         aquVar2.getClass();
                         function3.getClass();
@@ -997,8 +997,8 @@ public abstract class s7j {
         int i2 = i | (wceVar.h(str) ? 4 : 2) | (wceVar.j(function1) ? 32 : 16) | 384;
         if (wceVar.t0(i2 & 1, (i2 & 147) != 146)) {
             jy9 jy9Var = jy9.r;
-            bpy bpyVar = new bpy(com.alltrails.alltrails.R.string.permit_information_book);
-            bpy bpyVar2 = new bpy(com.alltrails.alltrails.R.string.permit_information_book_content_description);
+            bpy bpyVar = new bpy(com.qazaqtour.qazaqtour.R.string.permit_information_book);
+            bpy bpyVar2 = new bpy(com.qazaqtour.qazaqtour.R.string.permit_information_book_content_description);
             xp3 xp3Var = xp3.SMALL;
             boolean z = ((i2 & SyslogConstants.LOG_ALERT) == 32) | ((i2 & 14) == 4);
             Object objO0 = wceVar.o0();
@@ -1114,7 +1114,7 @@ public abstract class s7j {
             h7z.e(wceVar, ik5.k);
             h7z.f(wceVar, o7lVarF, ik5.d);
             int i3 = i2;
-            vlf.u.y(new bpy(com.alltrails.alltrails.R.string.permit_information_booking), null, null, null, riy.Size300, null, null, 0, 0, null, wceVar, 24576, 0, 1006);
+            vlf.u.y(new bpy(com.qazaqtour.qazaqtour.R.string.permit_information_booking), null, null, null, riy.Size300, null, null, 0, 0, null, wceVar, 24576, 0, 1006);
             wceVar = wceVar;
             if (aypVar == null) {
                 wceVar.F0(-798380174);
@@ -1184,7 +1184,7 @@ public abstract class s7j {
             String str = aypVar.a.format(c8j.c0(wceVar).a);
             vlfVar.J(yjx.g(str, str), uvhVar, null, null, viy.Size200, 0, 0, null, null, null, wceVar, 24576, 1004);
             wceVar.w(true);
-            vlfVar.I(new bpy(com.alltrails.alltrails.R.string.permit_information_available_now), null, null, o29.d, uiy.Size100, 0, 0, null, null, null, wceVar, 24576, 0, 998);
+            vlfVar.I(new bpy(com.qazaqtour.qazaqtour.R.string.permit_information_available_now), null, null, o29.d, uiy.Size100, 0, 0, null, null, null, wceVar, 24576, 0, 998);
             wceVar.w(true);
         } else {
             wceVar.w0();
@@ -1218,7 +1218,7 @@ public abstract class s7j {
             i2 |= wceVar.i(z) ? 256 : 128;
         }
         if (wceVar.t0(i2 & 1, (i2 & 147) != 146)) {
-            String strD0 = uq50.d0(wceVar, z3 ? com.alltrails.alltrails.R.string.manage_subscription_current_plan_a11y_content_description : com.alltrails.alltrails.R.string.manage_subscription_upcoming_plan_a11y_content_description);
+            String strD0 = uq50.d0(wceVar, z3 ? com.qazaqtour.qazaqtour.R.string.manage_subscription_current_plan_a11y_content_description : com.qazaqtour.qazaqtour.R.string.manage_subscription_upcoming_plan_a11y_content_description);
             l7l l7lVar = l7l.b;
             o7l o7lVarE = phw.e(l7lVar, 1.0f);
             mx8 mx8Var = zfx.a;
@@ -1254,9 +1254,9 @@ public abstract class s7j {
             feq feqVar = feq.a;
             if (!Intrinsics.f(jeqVar, feqVar) || z3) {
                 if (Intrinsics.f(jeqVar, feqVar)) {
-                    bpyVar = new bpy(com.alltrails.alltrails.R.string.manage_subscription_plan_ended);
+                    bpyVar = new bpy(com.qazaqtour.qazaqtour.R.string.manage_subscription_plan_ended);
                 } else {
-                    bpyVar = z3 ? new bpy(com.alltrails.alltrails.R.string.manage_subscription_current_plan) : new bpy(com.alltrails.alltrails.R.string.manage_subscription_upcoming_plan);
+                    bpyVar = z3 ? new bpy(com.qazaqtour.qazaqtour.R.string.manage_subscription_current_plan) : new bpy(com.qazaqtour.qazaqtour.R.string.manage_subscription_upcoming_plan);
                 }
                 zdqVar = new zdq(bpyVar, wdqVar.d, wdqVar.i);
             } else {
@@ -1456,8 +1456,8 @@ public abstract class s7j {
                 wceVar.F0(93992242);
                 e78.d(wceVar, phw.g(l7lVar, y29.G));
                 jy9 jy9Var = jy9.r;
-                bpy bpyVar = new bpy(com.alltrails.alltrails.R.string.manage_subscription_cancel_subscription);
-                bpy bpyVar2 = new bpy(com.alltrails.alltrails.R.string.manage_subscription_cancel_subscription_a11y_click_label);
+                bpy bpyVar = new bpy(com.qazaqtour.qazaqtour.R.string.manage_subscription_cancel_subscription);
+                bpy bpyVar2 = new bpy(com.qazaqtour.qazaqtour.R.string.manage_subscription_cancel_subscription_a11y_click_label);
                 boolean z2 = i3 == 32;
                 Object objO0 = wceVar.o0();
                 if (z2 || objO0 == qk5.a) {
@@ -2330,7 +2330,7 @@ public abstract class s7j {
             h7z.f(wceVar2, o7lVarF3, wa1Var4);
             e0t e0tVar = e0t.r;
             umu umuVar = nnuVar.b;
-            p2v p2vVar = new p2v(umuVar.b, umuVar.a, new bpy(com.alltrails.alltrails.R.string.saved_parks_search_parks_content_description), new bpy(com.alltrails.alltrails.R.string.saved_parks_search_parks_content_description), null, SyslogConstants.LOG_ALERT);
+            p2v p2vVar = new p2v(umuVar.b, umuVar.a, new bpy(com.qazaqtour.qazaqtour.R.string.saved_parks_search_parks_content_description), new bpy(com.qazaqtour.qazaqtour.R.string.saved_parks_search_parks_content_description), null, SyslogConstants.LOG_ALERT);
             int i4 = i3 & SyslogConstants.LOG_ALERT;
             e0tVar.z(p2vVar, mmuVar, null, wceVar2, i4, 4);
             mmuVar2 = mmuVar;
@@ -2798,7 +2798,7 @@ public abstract class s7j {
             wa1 wa1Var4 = ik5.d;
             h7z.f(wceVar2, o7lVarF, wa1Var4);
             vlf vlfVar = vlf.u;
-            bpy bpyVar = new bpy(com.alltrails.alltrails.R.string.trail_difficulty_alltrails_difficulty);
+            bpy bpyVar = new bpy(com.qazaqtour.qazaqtour.R.string.trail_difficulty_qazaqtour_difficulty);
             uiy uiyVar = uiy.Size200;
             mx8 mx8Var = zfx.a;
             r29 r29Var = r29.d;
@@ -2820,7 +2820,7 @@ public abstract class s7j {
             h7z.f(wceVar2, q2qVarP2, wa1Var2);
             u.A(iHashCode2, wceVar2, wa1Var3, wceVar2, qa0Var);
             h7z.f(wceVar2, o7lVarF2, wa1Var4);
-            ofj.p.o(f600VarL.e, cy3.h(com.alltrails.alltrails.R.string.trail_difficulty_icon_content_description, 0, wceVar2), null, m8g.Medium, f600VarL.d, wceVar2, 3072, 4);
+            ofj.p.o(f600VarL.e, cy3.h(com.qazaqtour.qazaqtour.R.string.trail_difficulty_icon_content_description, 0, wceVar2), null, m8g.Medium, f600VarL.d, wceVar2, 3072, 4);
             e78.d(wceVar2, phw.r(l7lVar, y29.C));
             vlfVar.y(dpy.f(f600VarL.b.c(wceVar2, 0)), null, null, null, riy.Size400, null, null, 0, 0, null, wceVar2, 24576, 0, 1006);
             wceVar2.w(true);
@@ -2838,7 +2838,7 @@ public abstract class s7j {
             p510.k(str2, (Function0) objO0, wceVar2, i3);
             e78.d(wceVar2, phw.g(l7lVar, f));
             j62.i(null, o09.d.d(wceVar2), 1.0f, wceVar2, 384, 9);
-            vlfVar.I(jwo.g(l7lVar, f, wceVar2, com.alltrails.alltrails.R.string.trail_difficulty_community_difficulty), null, null, r29Var, uiyVar, 0, 0, null, null, null, wceVar2, 24576, 0, 998);
+            vlfVar.I(jwo.g(l7lVar, f, wceVar2, com.qazaqtour.qazaqtour.R.string.trail_difficulty_community_difficulty), null, null, r29Var, uiyVar, 0, 0, null, null, null, wceVar2, 24576, 0, 998);
             Integer num = null;
             if (qa5Var != null) {
                 wceVar2.F0(1726183570);
@@ -2860,7 +2860,7 @@ public abstract class s7j {
                     hj30.h(f4, wceVar, 0);
                     e78.d(wceVar, phw.g(l7lVar, f));
                     af9 af9Var = qa5Var2.c;
-                    uf30.f(iz4.j(new Pair(cy3.h(com.alltrails.alltrails.R.string.trail_difficulty_easy, 0, wceVar), af9Var.a), new Pair(cy3.h(com.alltrails.alltrails.R.string.trail_difficulty_medium, 0, wceVar), af9Var.b), new Pair(cy3.h(com.alltrails.alltrails.R.string.trail_difficulty_hard, 0, wceVar), af9Var.c), new Pair(cy3.h(com.alltrails.alltrails.R.string.trail_difficulty_strenuous, 0, wceVar), af9Var.d)), wceVar, 0);
+                    uf30.f(iz4.j(new Pair(cy3.h(com.qazaqtour.qazaqtour.R.string.trail_difficulty_easy, 0, wceVar), af9Var.a), new Pair(cy3.h(com.qazaqtour.qazaqtour.R.string.trail_difficulty_medium, 0, wceVar), af9Var.b), new Pair(cy3.h(com.qazaqtour.qazaqtour.R.string.trail_difficulty_hard, 0, wceVar), af9Var.c), new Pair(cy3.h(com.qazaqtour.qazaqtour.R.string.trail_difficulty_strenuous, 0, wceVar), af9Var.d)), wceVar, 0);
                     wceVar.w(false);
                     zi00Var2 = zi00Var;
                 } catch (Throwable th) {
@@ -2871,7 +2871,7 @@ public abstract class s7j {
                 qa5Var2 = qa5Var;
                 wceVar2.F0(1727426112);
                 zi00Var2 = zi00Var;
-                bpy bpyVar2 = new bpy(((zi00Var == null || (ag9Var = zi00Var2.a) == null) ? null : ag9Var.a) == null ? com.alltrails.alltrails.R.string.trail_difficulty_no_community_ratings_title : com.alltrails.alltrails.R.string.trail_difficulty_rating_not_yet_posted_title);
+                bpy bpyVar2 = new bpy(((zi00Var == null || (ag9Var = zi00Var2.a) == null) ? null : ag9Var.a) == null ? com.qazaqtour.qazaqtour.R.string.trail_difficulty_no_community_ratings_title : com.qazaqtour.qazaqtour.R.string.trail_difficulty_rating_not_yet_posted_title);
                 e78.d(wceVar2, phw.g(l7lVar, f3));
                 vlfVar.y(bpyVar2, null, null, r29Var, riy.Size300, null, null, 0, 0, null, wceVar2, 24576, 0, 998);
                 wceVar = wceVar2;
@@ -2881,7 +2881,7 @@ public abstract class s7j {
                 wceVar.F0(1728229353);
                 z7jVar2 = z7jVar;
                 if (z7jVar2 instanceof r600) {
-                    bpy bpyVarH = yjx.h(1728330785, com.alltrails.alltrails.R.string.trail_difficulty_button_add_your_rating_success_message, wceVar);
+                    bpy bpyVarH = yjx.h(1728330785, com.qazaqtour.qazaqtour.R.string.trail_difficulty_button_add_your_rating_success_message, wceVar);
                     zfx.a.getClass();
                     mx8 mx8Var2 = mx8.a;
                     wce wceVar3 = wceVar;
@@ -2891,7 +2891,7 @@ public abstract class s7j {
                     wceVar2.w(false);
                 } else {
                     if (z7jVar2 instanceof p600) {
-                        bpy bpyVarH2 = yjx.h(1728778177, com.alltrails.alltrails.R.string.trail_difficulty_button_add_your_rating_failure_message, wceVar);
+                        bpy bpyVarH2 = yjx.h(1728778177, com.qazaqtour.qazaqtour.R.string.trail_difficulty_button_add_your_rating_failure_message, wceVar);
                         zfx.a.getClass();
                         mx8 mx8Var3 = mx8.a;
                         wce wceVar4 = wceVar;
@@ -2906,7 +2906,7 @@ public abstract class s7j {
                         wceVar.F0(1729238372);
                         wce wceVar5 = wceVar;
                         function4 = function3;
-                        ss4.i.k(new bpy(com.alltrails.alltrails.R.string.network_connection_required_title), new tb60(new bpy(com.alltrails.alltrails.R.string.got_it), function4), null, new bpy(com.alltrails.alltrails.R.string.network_connection_required_text), zvz.e, null, null, null, wceVar5, 24576, 228);
+                        ss4.i.k(new bpy(com.qazaqtour.qazaqtour.R.string.network_connection_required_title), new tb60(new bpy(com.qazaqtour.qazaqtour.R.string.got_it), function4), null, new bpy(com.qazaqtour.qazaqtour.R.string.network_connection_required_text), zvz.e, null, null, null, wceVar5, 24576, 228);
                         wceVar2 = wceVar5;
                         z = false;
                         wceVar2.w(false);
@@ -2922,7 +2922,7 @@ public abstract class s7j {
                 if (zi00Var2 != null && (ag9Var2 = zi00Var2.a) != null) {
                     num = ag9Var2.a;
                 }
-                bpy bpyVar3 = new bpy(num == null ? com.alltrails.alltrails.R.string.trail_difficulty_button_add_your_rating : com.alltrails.alltrails.R.string.trail_difficulty_button_change_your_rating);
+                bpy bpyVar3 = new bpy(num == null ? com.qazaqtour.qazaqtour.R.string.trail_difficulty_button_add_your_rating : com.qazaqtour.qazaqtour.R.string.trail_difficulty_button_change_your_rating);
                 e78.d(wceVar, phw.g(l7lVar, f3));
                 wce wceVar6 = wceVar;
                 jy9.r.y(bpyVar3, bpyVar3, function1, o41.O(phw.e(l7lVar, 1.0f)), null, false, false, null, null, 0, 0, wceVar6, (i2 >> 3) & 896, 4080);

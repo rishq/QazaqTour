@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
 import java.io.File;
 import java.util.Iterator;
 import kotlin.Unit;

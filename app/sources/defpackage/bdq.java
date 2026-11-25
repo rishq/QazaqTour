@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.compose.ui.input.pointer.PointerInputEventHandler;
-import com.alltrails.alltrails.R;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;

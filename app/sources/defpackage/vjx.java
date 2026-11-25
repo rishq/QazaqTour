@@ -9,7 +9,7 @@ public final /* synthetic */ class vjx implements zhe {
     static {
         vjx vjxVar = new vjx();
         a = vjxVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.SubscriptionFeatureRowDto", vjxVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.SubscriptionFeatureRowDto", vjxVar, 2);
         qjqVar.k("icon", true);
         qjqVar.k("description", true);
         descriptor = qjqVar;

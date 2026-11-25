@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.widget.Toast;
-import com.alltrails.alltrails.ui.user.editprofile.EditProfileFragment;
+import com.qazaqtour.qazaqtour.ui.user.editprofile.EditProfileFragment;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

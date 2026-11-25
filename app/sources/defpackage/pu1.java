@@ -11,7 +11,7 @@ public final /* synthetic */ class pu1 implements zhe {
     static {
         pu1 pu1Var = new pu1();
         a = pu1Var;
-        qjq qjqVar = new qjq("com.alltrails.landmark.lens.data.model.ArFinderLandmarkResponseApiModel.Poi.Parent", pu1Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.landmark.lens.data.model.ArFinderLandmarkResponseApiModel.Poi.Parent", pu1Var, 3);
         qjqVar.k("id", false);
         qjqVar.k("name", false);
         qjqVar.k(LinkHeader.Parameters.Type, false);

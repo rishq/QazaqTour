@@ -3,9 +3,9 @@ package defpackage;
 import android.content.Context;
 import androidx.core.app.NotificationManagerCompat;
 import androidx.work.WorkerParameters;
-import com.alltrails.infra.parks.downloads.worker.ParkImagePreCacheWorker;
-import com.alltrails.observations.ui.workerscheduler.ObservationOfflineWorker;
-import com.alltrails.observations.ui.workerscheduler.ObservationOnTrailNotificationWorker;
+import com.qazaqtour.infra.parks.downloads.worker.ParkImagePreCacheWorker;
+import com.qazaqtour.observations.ui.workerscheduler.ObservationOfflineWorker;
+import com.qazaqtour.observations.ui.workerscheduler.ObservationOnTrailNotificationWorker;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */

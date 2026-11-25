@@ -11,7 +11,7 @@ public final /* synthetic */ class xtc implements zhe {
     static {
         xtc xtcVar = new xtc();
         a = xtcVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.FetchTaggedPetsResponse.PhotoLocationResponse", xtcVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.FetchTaggedPetsResponse.PhotoLocationResponse", xtcVar, 6);
         qjqVar.k("postalCode", true);
         qjqVar.k("city", true);
         qjqVar.k("region", true);

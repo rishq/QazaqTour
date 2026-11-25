@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.reviews.RecentReviewsDialogFragment;
+import com.qazaqtour.qazaqtour.ui.reviews.RecentReviewsDialogFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

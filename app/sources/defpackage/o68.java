@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.HashMap;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -23,7 +23,7 @@ public abstract class o68 {
         rr4.z(R.layout.follow_list_fragment, map, "layout/follow_list_fragment_0", R.layout.follow_lists_fragment, "layout/follow_lists_fragment_0");
         rr4.z(R.layout.fragment_all_trails_settings, map, "layout/fragment_all_trails_settings_0", R.layout.fragment_connections_list_overflow, "layout/fragment_connections_list_overflow_0");
         rr4.z(R.layout.fragment_contact_settings, map, "layout/fragment_contact_settings_0", R.layout.fragment_container, "layout/fragment_container_0");
-        rr4.z(R.layout.fragment_facebook_connection, map, "layout/fragment_facebook_connection_0", R.layout.fragment_friends_on_alltrails_list, "layout/fragment_friends_on_alltrails_list_0");
+        rr4.z(R.layout.fragment_facebook_connection, map, "layout/fragment_facebook_connection_0", R.layout.fragment_friends_on_qazaqtour_list, "layout/fragment_friends_on_qazaqtour_list_0");
         rr4.z(R.layout.fragment_gdpr_email_signup, map, "layout/fragment_gdpr_email_signup_0", R.layout.fragment_log_level_picker, "layout/fragment_log_level_picker_0");
         rr4.z(R.layout.fragment_navigation_units, map, "layout/fragment_navigation_units_0", R.layout.fragment_navigator_list_details, "layout/fragment_navigator_list_details_0");
         rr4.z(R.layout.fragment_navigator_settings, map, "layout/fragment_navigator_settings_0", R.layout.fragment_new_followers_list, "layout/fragment_new_followers_list_0");

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.io.IOException;
 import java.io.Serializable;
 import org.xmlpull.v1.XmlPullParserException;

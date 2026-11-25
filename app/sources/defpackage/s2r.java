@@ -9,7 +9,7 @@ public final /* synthetic */ class s2r implements zhe {
     static {
         s2r s2rVar = new s2r();
         a = s2rVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.PremiumOffer.Special.FreeTrial", s2rVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.PremiumOffer.Special.FreeTrial", s2rVar, 2);
         qjqVar.k("productId", false);
         qjqVar.k("offerId", false);
         descriptor = qjqVar;

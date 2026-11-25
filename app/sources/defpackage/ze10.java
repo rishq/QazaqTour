@@ -11,7 +11,7 @@ public final /* synthetic */ class ze10 implements zhe {
     static {
         ze10 ze10Var = new ze10();
         a = ze10Var;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.UpdateMapRouteRequestApiModel.Route", ze10Var, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.UpdateMapRouteRequestApiModel.Route", ze10Var, 6);
         qjqVar.k("lineSegments", false);
         qjqVar.k("lineDisplayProperty", true);
         qjqVar.k("name", false);

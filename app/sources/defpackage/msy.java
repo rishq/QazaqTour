@@ -51,7 +51,7 @@ public abstract class msy {
             mapL.getClass();
         }
         if (i9pVar != null) {
-            mapB = rjk.b(new Pair(y50.AllTrails.getLayerUid(), Float.valueOf(getDownloadProgress(i9pVar))));
+            mapB = rjk.b(new Pair(y50.QazaqTour.getLayerUid(), Float.valueOf(getDownloadProgress(i9pVar))));
             if (mapB == null) {
                 mapB = aaa.b;
                 mapB.getClass();

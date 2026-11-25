@@ -2,7 +2,7 @@ package defpackage;
 
 import android.app.Activity;
 import androidx.fragment.app.y;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.model.MapIdentifier;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
+import com.qazaqtour.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

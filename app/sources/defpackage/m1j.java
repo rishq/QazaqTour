@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import com.mapbox.maps.CameraChangedCoalesced;
 import com.mapbox.maps.StyleDataLoaded;
 import com.mapbox.maps.StyleDataLoadedType;

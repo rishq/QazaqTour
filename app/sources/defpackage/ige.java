@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.app.Activity;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;

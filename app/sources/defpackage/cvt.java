@@ -9,7 +9,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.spi.CallerData;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.http.ContentType;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.utils.io.ByteChannelKt;
@@ -907,7 +907,7 @@ public abstract /* synthetic */ class cvt {
             boolean z = i4 == 4 || wceVar2.j(ky1Var2);
             Object objO1 = wceVar2.o0();
             if (z || objO1 == pk5Var) {
-                xef xefVar = new xef(1, ky1Var2, ky1.class, "onEvent", "onEvent(Lcom/alltrails/ar/finder/ui/model/ArFinderEvent;)V", 0, (byte) 17);
+                xef xefVar = new xef(1, ky1Var2, ky1.class, "onEvent", "onEvent(Lcom/qazaqtour/ar/finder/ui/model/ArFinderEvent;)V", 0, (byte) 17);
                 wceVar2.R0(xefVar);
                 objO1 = xefVar;
             }
@@ -923,7 +923,7 @@ public abstract /* synthetic */ class cvt {
                     boolean z2 = i4 == 4 || wceVar2.j(ky1Var2);
                     Object objO2 = wceVar2.o0();
                     if (z2 || objO2 == pk5Var) {
-                        xef xefVar2 = new xef(1, ky1Var, ky1.class, "onEvent", "onEvent(Lcom/alltrails/ar/finder/ui/model/ArFinderEvent;)V", 0, (byte) 18);
+                        xef xefVar2 = new xef(1, ky1Var, ky1.class, "onEvent", "onEvent(Lcom/qazaqtour/ar/finder/ui/model/ArFinderEvent;)V", 0, (byte) 18);
                         ky1Var2 = ky1Var;
                         wceVar2.R0(xefVar2);
                         objO2 = xefVar2;

@@ -20,7 +20,7 @@ public final /* synthetic */ class we6 implements i4e {
 
     @Override // defpackage.i4e
     public final b4e getFunctionDelegate() {
-        return new v4e(1, this.b, zb6.class, "navigateClicked", "navigateClicked(Lcom/alltrails/model/MapIdentifier;)V", 0);
+        return new v4e(1, this.b, zb6.class, "navigateClicked", "navigateClicked(Lcom/qazaqtour/model/MapIdentifier;)V", 0);
     }
 
     public final int hashCode() {

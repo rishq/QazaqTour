@@ -12,7 +12,7 @@ public final /* synthetic */ class u230 implements zhe {
     static {
         u230 u230Var = new u230();
         a = u230Var;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.WidgetsApiModel", u230Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.WidgetsApiModel", u230Var, 4);
         qjqVar.k("temperature", true);
         qjqVar.k("precipitation", true);
         qjqVar.k("aqi", true);

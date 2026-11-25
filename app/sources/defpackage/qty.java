@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.map.data.offline.DatabaseOfflineTileCache;
+import com.qazaqtour.infra.map.data.offline.DatabaseOfflineTileCache;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.Callable;

@@ -1,10 +1,10 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.hybrid.ExploreOfflineDialog;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.ExploreOfflineDialog;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

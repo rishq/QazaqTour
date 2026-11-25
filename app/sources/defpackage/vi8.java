@@ -14,7 +14,7 @@ public final class vi8 implements xi8 {
 
     @Override // defpackage.xi8
     public final String a() {
-        return "alltrails://".concat(CollectionsKt.b0(this.a, "/", null, null, new xb8((byte) 23), 30));
+        return "qazaqtour://".concat(CollectionsKt.b0(this.a, "/", null, null, new xb8((byte) 23), 30));
     }
 
     @Override // defpackage.xi8

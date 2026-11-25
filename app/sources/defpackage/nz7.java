@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.content.res.Resources;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.ui.trail.flyovers.ui.b;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */
@@ -63,9 +63,9 @@ public final class nz7 implements y62 {
                 rkd rkdVar = (rkd) ((dor) ey7Var3.m).get();
                 g830 g830Var = (g830) ((dor) ey7Var3.q).get();
                 io6 io6Var2 = (io6) p28Var7.M2.get();
-                IAllTrailsService iAllTrailsService = (IAllTrailsService) p28Var7.T3.get();
-                iAllTrailsService.getClass();
-                return new b(ti00Var, sfkVar, tabVar, q0bVar, gifVar, spuVar, g0rVar, skdVar, ijcVar, io6Var, resources, rkdVar, g830Var, new p9b(io6Var2, iAllTrailsService));
+                IQazaqTourService iQazaqTourService = (IQazaqTourService) p28Var7.T3.get();
+                iQazaqTourService.getClass();
+                return new b(ti00Var, sfkVar, tabVar, q0bVar, gifVar, spuVar, g0rVar, skdVar, ijcVar, io6Var, resources, rkdVar, g830Var, new p9b(io6Var2, iQazaqTourService));
         }
     }
 }

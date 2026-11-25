@@ -11,7 +11,7 @@ public final /* synthetic */ class cib implements zhe {
     static {
         cib cibVar = new cib();
         a = cibVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.ExploreMoreCardDto", cibVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.ExploreMoreCardDto", cibVar, 6);
         qjqVar.k("slug", true);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("subtitle", true);

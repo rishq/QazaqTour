@@ -1,10 +1,10 @@
 package defpackage;
 
 import android.location.Location;
-import com.alltrails.model.filter.BoundingBoxFilter;
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.FilterKt;
-import com.alltrails.model.filter.LocationFilter;
+import com.qazaqtour.model.filter.BoundingBoxFilter;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.FilterKt;
+import com.qazaqtour.model.filter.LocationFilter;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.jvm.internal.Intrinsics;
 

@@ -13,7 +13,7 @@ public final /* synthetic */ class sje implements zhe {
     static {
         sje sjeVar = new sje();
         a = sjeVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.landmark.lens.domain.GeoJsonPolygon", sjeVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.landmark.lens.domain.GeoJsonPolygon", sjeVar, 2);
         qjqVar.k(LinkHeader.Parameters.Type, true);
         qjqVar.k("coordinates", false);
         descriptor = qjqVar;

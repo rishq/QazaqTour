@@ -9,7 +9,7 @@ public final /* synthetic */ class tyu implements zhe {
     static {
         tyu tyuVar = new tyu();
         a = tyuVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.ScrollPosition.SpecificComment", tyuVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.ScrollPosition.SpecificComment", tyuVar, 1);
         qjqVar.k("commentId", false);
         descriptor = qjqVar;
     }

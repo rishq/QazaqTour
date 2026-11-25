@@ -9,7 +9,7 @@ public final /* synthetic */ class trl implements zhe {
     static {
         trl trlVar = new trl();
         a = trlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.External", trlVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.External", trlVar, 1);
         qjqVar.k("deeplinkUri", false);
         descriptor = qjqVar;
     }

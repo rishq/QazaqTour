@@ -11,7 +11,7 @@ public final /* synthetic */ class wsl implements zhe {
     static {
         wsl wslVar = new wsl();
         a = wslVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Profile.ChildNavigationEntry.Following", wslVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Profile.ChildNavigationEntry.Following", wslVar, 1);
         qjqVar.k(MapboxServices.SEARCH, false);
         descriptor = qjqVar;
     }

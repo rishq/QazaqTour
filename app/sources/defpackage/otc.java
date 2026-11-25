@@ -11,7 +11,7 @@ public final /* synthetic */ class otc implements zhe {
     static {
         otc otcVar = new otc();
         a = otcVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.FetchTaggedPetsResponse.LinkResponse", otcVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.FetchTaggedPetsResponse.LinkResponse", otcVar, 3);
         qjqVar.k(LinkHeader.Parameters.Rel, true);
         qjqVar.k("href", true);
         qjqVar.k("method", true);

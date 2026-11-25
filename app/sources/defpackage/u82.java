@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsAuthenticationService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourAuthenticationService;
 import com.mapbox.bindgen.Expected;
 import com.mapbox.bindgen.None;
 import com.mapbox.bindgen.Value;
@@ -47,7 +47,7 @@ public final /* synthetic */ class u82 implements Expected.Action, uin, wks, Sou
         String str3 = (String) this.f;
         en2 en2Var = (en2) this.g;
         hvp hvpVar = new hvp("AuthenticationWorker", "login");
-        IAllTrailsAuthenticationService.LoginRequest loginRequest = new IAllTrailsAuthenticationService.LoginRequest(str, str2, pg2Var.a, str3, pg2Var.b);
+        IQazaqTourAuthenticationService.LoginRequest loginRequest = new IQazaqTourAuthenticationService.LoginRequest(str, str2, pg2Var.a, str3, pg2Var.b);
         en2Var.b.b();
         en2Var.h.a(cn1.k0(ln1.l0(en2Var.a.login(loginRequest)), new wm2(hvpVar, ihnVar, (byte) 2), null, new xm2(hvpVar, en2Var, ihnVar, (byte) 2), 2));
     }

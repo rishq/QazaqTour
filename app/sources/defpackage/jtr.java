@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.graphics.Bitmap;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
 import io.ktor.http.RangesSpecifier;
 import java.time.Instant;
 import java.util.ArrayList;

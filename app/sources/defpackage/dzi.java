@@ -9,7 +9,7 @@ public final /* synthetic */ class dzi implements zhe {
     static {
         dzi dziVar = new dzi();
         a = dziVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.LoadConfig.CustomRoutesAndMaps", dziVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.CustomRoutesAndMaps", dziVar, 3);
         qjqVar.k("isSelfUser", false);
         qjqVar.k("isCurrentSelfUser", false);
         qjqVar.k("userRemoteId", false);

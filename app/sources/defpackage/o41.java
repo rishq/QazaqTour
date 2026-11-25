@@ -23,7 +23,7 @@ import android.view.View;
 import android.view.ViewParent;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.joran.action.ActionConst;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.Collections;

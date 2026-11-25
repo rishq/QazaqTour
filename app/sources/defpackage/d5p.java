@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.handler.codec.http.HttpConstants;
 import java.time.LocalDate;
 import java.time.ZonedDateTime;

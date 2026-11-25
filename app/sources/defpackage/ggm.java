@@ -4,7 +4,7 @@ import android.app.Activity;
 import android.content.Context;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;
@@ -664,7 +664,7 @@ public final /* synthetic */ class ggm implements y3e {
             boolean zH3 = wceVar.h(lf7Var);
             Object objO2 = wceVar.o0();
             if (zH3 || objO2 == pk5Var) {
-                esu esuVar3 = new esu(1, lf7Var, lf7.class, "onSegmentColorSelect", "onSegmentColorSelect(Lcom/alltrails/shared/custom/route/details/domain/model/SegmentColorDomain;)V", 0, (byte) 8);
+                esu esuVar3 = new esu(1, lf7Var, lf7.class, "onSegmentColorSelect", "onSegmentColorSelect(Lcom/qazaqtour/shared/custom/route/details/domain/model/SegmentColorDomain;)V", 0, (byte) 8);
                 wceVar.R0(esuVar3);
                 objO2 = esuVar3;
             }
@@ -948,7 +948,7 @@ public final /* synthetic */ class ggm implements y3e {
                     boolean zJ2 = wceVar.j(aumVar);
                     Object objO1 = wceVar.o0();
                     if (zJ2 || objO1 == pk5Var2) {
-                        objO1 = new hsk(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 22);
+                        objO1 = new hsk(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 22);
                         wceVar.R0(objO1);
                     }
                     Function1 function1 = (Function1) ((dfh) objO1);

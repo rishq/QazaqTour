@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.db.a;
+import com.qazaqtour.qazaqtour.db.a;
 import java.util.Locale;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

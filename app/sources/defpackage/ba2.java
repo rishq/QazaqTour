@@ -5,7 +5,7 @@ import android.content.Context;
 import android.net.Uri;
 import androidx.fragment.app.y;
 import ch.qos.logback.core.joran.action.Action;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.model.MapIdentifier;
 import io.netty.handler.codec.http.multipart.HttpPostBodyUtil;
 import java.io.File;
 import java.io.FileOutputStream;

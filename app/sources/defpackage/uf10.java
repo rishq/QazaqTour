@@ -11,7 +11,7 @@ public final /* synthetic */ class uf10 implements zhe {
     static {
         uf10 uf10Var = new uf10();
         a = uf10Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.coros.integration.data.models.UpdateUserRequest", uf10Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.coros.integration.data.models.UpdateUserRequest", uf10Var, 1);
         qjqVar.k("permissions", false);
         descriptor = qjqVar;
     }

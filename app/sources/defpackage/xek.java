@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.ContentValues;
-import com.alltrails.alltrails.apiclient.IAllTrailsMapCreationService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourMapCreationService;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
@@ -143,7 +143,7 @@ public final /* synthetic */ class xek implements uin {
             sfk.j0(((a8k) it4.next()).getLocation());
         }
         hvpVar.e("Polylines generated");
-        IAllTrailsMapCreationService.MapCreationEnvelope mapCreationEnvelope = new IAllTrailsMapCreationService.MapCreationEnvelope();
+        IQazaqTourMapCreationService.MapCreationEnvelope mapCreationEnvelope = new IQazaqTourMapCreationService.MapCreationEnvelope();
         Long l = (Long) gn1.U(h.b, new lfk(sfkVar, b40Var, null, (byte) 1));
         mapCreationEnvelope.data_uid = b40Var.getDataUid();
         mapCreationEnvelope.map = b40Var;
@@ -164,7 +164,7 @@ public final /* synthetic */ class xek implements uin {
                             String ndimensionalData = polyline != null ? polyline.getNdimensionalData() : null;
                             if (ndimensionalData == null || ndimensionalData.length() == 0) {
                                 hvpVar.e("Map creation envelope: " + mapCreationEnvelope.map);
-                                tfj.h(sfkVar.F, "MapWorker", "Attempting map creation with blank polyline", new Exception() { // from class: com.alltrails.alltrails.worker.map.MapWorker$RecordingEmptyException
+                                tfj.h(sfkVar.F, "MapWorker", "Attempting map creation with blank polyline", new Exception() { // from class: com.qazaqtour.qazaqtour.worker.map.MapWorker$RecordingEmptyException
                                 }, null, null, 24);
                                 r01.d(s39.z("Recording_Empty_Error"), null);
                                 break loop4;
@@ -179,8 +179,8 @@ public final /* synthetic */ class xek implements uin {
         if (z2) {
             qgnVarCreateMap = oo3.S(h.b, new a47(b40Var, l, z3, sfkVar, (Continuation) null)).m();
         } else {
-            IAllTrailsMapCreationService iAllTrailsMapCreationService = sfkVar.v;
-            qgnVarCreateMap = z3 ? iAllTrailsMapCreationService.createMap(mapCreationEnvelope, syx.a) : iAllTrailsMapCreationService.createMap(mapCreationEnvelope);
+            IQazaqTourMapCreationService iQazaqTourMapCreationService = sfkVar.v;
+            qgnVarCreateMap = z3 ? iQazaqTourMapCreationService.createMap(mapCreationEnvelope, syx.a) : iQazaqTourMapCreationService.createMap(mapCreationEnvelope);
         }
         qgnVarCreateMap.E(tvu.b).w(tvu.c).b(new vnh(new moi(new dfk(sfkVar, ihnVar, hvpVar, j, b40Var2, b40Var), (byte) 17), new moi(new rg3((Object) sfkVar, (Object) ihnVar, (Object) hvpVar, j, (byte) 5), (byte) 18), cn1.e));
     }

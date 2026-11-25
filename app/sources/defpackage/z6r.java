@@ -1,9 +1,9 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
 import java.util.concurrent.CancellationException;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

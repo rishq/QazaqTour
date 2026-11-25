@@ -9,7 +9,7 @@
     android:paddingStart="@dimen/space_16"
     android:paddingEnd="@dimen/space_16"
     style="?attr/toolbarStyle">
-    <com.alltrails.bannertoolbar.BannerToolbarItemCard
+    <com.qazaqtour.bannertoolbar.BannerToolbarItemCard
         android:id="@+id/navigationIcon"
         android:visibility="gone"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -32,14 +32,14 @@
         app:layout_constraintStart_toEndOf="@+id/navigationIcon"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_goneMarginStart="0dp"/>
-    <com.alltrails.bannertoolbar.BannerToolbarItemCard
+    <com.qazaqtour.bannertoolbar.BannerToolbarItemCard
         android:id="@+id/overflowIcon"
         android:visibility="gone"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         style="@style/Widget.BannerToolbar.Item"/>
-    <com.alltrails.bannertoolbar.BannerToolbarItemCard
+    <com.qazaqtour.bannertoolbar.BannerToolbarItemCard
         android:id="@+id/primaryActionIcon"
         android:visibility="gone"
         android:layout_marginEnd="@dimen/space_16"
@@ -47,7 +47,7 @@
         app:layout_constraintEnd_toStartOf="@+id/overflowIcon"
         app:layout_constraintTop_toTopOf="parent"
         style="@style/Widget.BannerToolbar.Item"/>
-    <com.alltrails.bannertoolbar.BannerToolbarItemCard
+    <com.qazaqtour.bannertoolbar.BannerToolbarItemCard
         android:id="@+id/secondaryActionIcon"
         android:visibility="gone"
         android:layout_marginEnd="@dimen/space_16"

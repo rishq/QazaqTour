@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.view.ViewGroup;
-import com.alltrails.ui.alerts.compose.UiAlertDialogFragment;
+import com.qazaqtour.ui.alerts.compose.UiAlertDialogFragment;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;

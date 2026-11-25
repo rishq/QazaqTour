@@ -11,7 +11,7 @@ public final /* synthetic */ class qyw implements zhe {
     static {
         qyw qywVar = new qyw();
         a = qywVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.SponsorLogoImageDto", qywVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.SponsorLogoImageDto", qywVar, 2);
         qjqVar.k(RtspHeaders.Values.URL, true);
         qjqVar.k("darkModeUrl", true);
         descriptor = qjqVar;

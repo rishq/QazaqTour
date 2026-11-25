@@ -4,10 +4,10 @@ import android.media.AudioFocusRequest;
 import android.media.AudioManager;
 import android.net.Uri;
 import android.speech.tts.TextToSpeech;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.report.conditions.ui.ReportConditionsActivity;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.report.conditions.ui.ReportConditionsActivity;
 import com.mapbox.maps.MapboxMap;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
@@ -437,7 +437,7 @@ public final class riq extends lwx implements Function2 {
                 boolean z10 = this.i;
                 if (!z10) {
                     hzg.W(obj);
-                    if (Intrinsics.f(str, y50.AllTrails.getLayerUid())) {
+                    if (Intrinsics.f(str, y50.QazaqTour.getLayerUid())) {
                         List list = ojrVar.d;
                         ArrayList arrayList = new ArrayList();
                         for (Object obj3 : list) {

@@ -9,7 +9,7 @@ public final /* synthetic */ class oxb implements zhe {
     static {
         oxb oxbVar = new oxb();
         a = oxbVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.ExploreCollectionInfo", oxbVar, 11);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.ExploreCollectionInfo", oxbVar, 11);
         qjqVar.k("objectID", true);
         qjqVar.k("ID", true);
         qjqVar.k("slug", true);

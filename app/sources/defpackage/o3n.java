@@ -9,7 +9,7 @@ public final /* synthetic */ class o3n implements zhe {
     static {
         o3n o3nVar = new o3n();
         a = o3nVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.NigelValidationConfigApiModel", o3nVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.NigelValidationConfigApiModel", o3nVar, 1);
         qjqVar.k("enabled", false);
         descriptor = qjqVar;
     }

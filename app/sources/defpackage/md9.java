@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.compose.runtime.snapshots.SnapshotStateList;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.db.database.user.UserDatabase;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.db.database.user.UserDatabase;
 import defpackage.c1r;
 import java.io.File;
 import java.io.FileOutputStream;
@@ -143,24 +143,24 @@ public final class md9 extends lwx implements Function2 {
                 hzg.W(obj);
                 File file = (File) this.i;
                 new s5d((byte) 2);
-                gvp gvpVar = new gvp("PreloadManager", "Obtaining file:alltrails_ship_at_settings");
+                gvp gvpVar = new gvp("PreloadManager", "Obtaining file:qazaqtour_ship_at_settings");
                 aaa aaaVar = aaa.b;
                 aaaVar.getClass();
                 lgj lgjVar = new lgj(new anc(new z(aaaVar), qfj.INFO), (byte) 0);
                 lgjVar.f(gvpVar);
-                File file2 = new File(file, "alltrails_ship_at_settings");
+                File file2 = new File(file, "qazaqtour_ship_at_settings");
                 if (!file2.exists()) {
                     try {
-                        InputStream inputStreamOpenRawResource = ((e1r) obj3).a.getResources().openRawResource(R.raw.alltrails_ship_at_settings);
+                        InputStream inputStreamOpenRawResource = ((e1r) obj3).a.getResources().openRawResource(R.raw.qazaqtour_ship_at_settings);
                         inputStreamOpenRawResource.getClass();
                         FileOutputStream fileOutputStream = new FileOutputStream(file2);
                         a930.x(inputStreamOpenRawResource, fileOutputStream);
                         fileOutputStream.close();
-                        ((ykg) lgjVar.o()).g(gvpVar, new ruw("Extracted file from assets: alltrails_ship_at_settings", gvpVar.asSpanRoot()), hvw.a("Extracted file from assets: alltrails_ship_at_settings"));
+                        ((ykg) lgjVar.o()).g(gvpVar, new ruw("Extracted file from assets: qazaqtour_ship_at_settings", gvpVar.asSpanRoot()), hvw.a("Extracted file from assets: qazaqtour_ship_at_settings"));
                     } catch (Exception e) {
-                        y.b("PreloadManager", "Error extracting file from assets: alltrails_ship_at_settings", e);
+                        y.b("PreloadManager", "Error extracting file from assets: qazaqtour_ship_at_settings", e);
                         final c1r c1rVar = c1r.UnableToUnzip;
-                        throw new Exception(c1rVar, e) { // from class: com.alltrails.alltrails.util.PreloadManager$PreloadException
+                        throw new Exception(c1rVar, e) { // from class: com.qazaqtour.qazaqtour.util.PreloadManager$PreloadException
                             public final c1r b;
                             public final Throwable c;
 

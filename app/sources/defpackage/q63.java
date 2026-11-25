@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.sharing.BaseShareFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.BaseShareFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

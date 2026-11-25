@@ -9,7 +9,7 @@ public final /* synthetic */ class mtl implements zhe {
     static {
         mtl mtlVar = new mtl();
         a = mtlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.SingleCommunityFeedPost", mtlVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.SingleCommunityFeedPost", mtlVar, 1);
         qjqVar.k("config", false);
         descriptor = qjqVar;
     }

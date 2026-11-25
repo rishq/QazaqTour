@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import java.util.Map;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;

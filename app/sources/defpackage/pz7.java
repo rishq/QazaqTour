@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.alltrails.ui.settings.facebookconnection.FacebookConnectionFragment;
-import com.alltrails.feature.subscription.mgmt.ui.SubscriptionManagementActivity;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.qazaqtour.ui.settings.facebookconnection.FacebookConnectionFragment;
+import com.qazaqtour.feature.subscription.mgmt.ui.SubscriptionManagementActivity;
 import com.google.firebase.crashlytics.FirebaseCrashlytics;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

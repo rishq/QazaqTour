@@ -9,7 +9,7 @@ public final /* synthetic */ class rxb implements zhe {
     static {
         rxb rxbVar = new rxb();
         a = rxbVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.GeoLoc", rxbVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.GeoLoc", rxbVar, 2);
         qjqVar.k("lat", true);
         qjqVar.k("lng", true);
         descriptor = qjqVar;

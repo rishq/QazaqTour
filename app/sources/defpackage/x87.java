@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
 import io.ktor.server.application.Application;
 import io.ktor.server.engine.EmbeddedServer;
 import io.netty.handler.codec.http.HttpConstants;
@@ -401,7 +401,7 @@ public final /* synthetic */ class x87 implements Function2 {
                         boolean zJ6 = wceVar9.j(mfcVar);
                         Object objO7 = wceVar9.o0();
                         if (zJ6 || objO7 == pk5Var) {
-                            adb adbVar = new adb(1, mfcVar, mfc.class, "onAction", "onAction(Lcom/alltrails/shared/premium/upsell/ui/featurebenefits/FeatureBenefitsScreen$Action;)V", 0, (byte) 21);
+                            adb adbVar = new adb(1, mfcVar, mfc.class, "onAction", "onAction(Lcom/qazaqtour/shared/premium/upsell/ui/featurebenefits/FeatureBenefitsScreen$Action;)V", 0, (byte) 21);
                             wceVar9.R0(adbVar);
                             objO7 = adbVar;
                         }
@@ -417,7 +417,7 @@ public final /* synthetic */ class x87 implements Function2 {
                         boolean zJ7 = wceVar9.j(mfcVar);
                         Object objO8 = wceVar9.o0();
                         if (zJ7 || objO8 == pk5Var) {
-                            adb adbVar2 = new adb(1, mfcVar, mfc.class, "onAction", "onAction(Lcom/alltrails/shared/premium/upsell/ui/featurebenefits/FeatureBenefitsScreen$Action;)V", 0, (byte) 22);
+                            adb adbVar2 = new adb(1, mfcVar, mfc.class, "onAction", "onAction(Lcom/qazaqtour/shared/premium/upsell/ui/featurebenefits/FeatureBenefitsScreen$Action;)V", 0, (byte) 22);
                             wceVar9.R0(adbVar2);
                             objO8 = adbVar2;
                         }

@@ -11,7 +11,7 @@ public final /* synthetic */ class c6u implements zhe {
     static {
         c6u c6uVar = new c6u();
         a = c6uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.RouteSummaryRequestApiModel", c6uVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.RouteSummaryRequestApiModel", c6uVar, 6);
         qjqVar.k("polylines", false);
         qjqVar.k("user_prompt", true);
         qjqVar.k("sentence_units", true);

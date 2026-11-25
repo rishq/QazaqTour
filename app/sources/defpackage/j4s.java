@@ -11,7 +11,7 @@ public final /* synthetic */ class j4s implements zhe {
     static {
         j4s j4sVar = new j4s();
         a = j4sVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.RecentTrailsResponseApiModel", j4sVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.RecentTrailsResponseApiModel", j4sVar, 2);
         qjqVar.k("meta", true);
         qjqVar.k("recentViews", true);
         descriptor = qjqVar;

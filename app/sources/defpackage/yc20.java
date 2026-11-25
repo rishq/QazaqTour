@@ -11,7 +11,7 @@ public final /* synthetic */ class yc20 implements zhe {
     static {
         yc20 yc20Var = new yc20();
         a = yc20Var;
-        qjq qjqVar = new qjq("com.alltrails.vendor.amplitude.management.api.models.data.VariantListItem", yc20Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.vendor.amplitude.management.api.models.data.VariantListItem", yc20Var, 5);
         qjqVar.k(Action.KEY_ATTRIBUTE, false);
         qjqVar.k("name", false);
         qjqVar.k("payload", false);

@@ -2,7 +2,7 @@ package defpackage;
 
 import android.location.Location;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
 import com.mapbox.bindgen.Expected;
 import com.mapbox.common.FlushOperationResultCallback;
 import com.mapbox.common.TelemetryUtilsResponseCallback;

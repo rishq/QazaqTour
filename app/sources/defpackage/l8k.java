@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.util.MapPhotoUploadMenuFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.MapPhotoUploadMenuFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

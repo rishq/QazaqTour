@@ -9,7 +9,7 @@ public final /* synthetic */ class o20 implements zhe {
     static {
         o20 o20Var = new o20();
         a = o20Var;
-        cmg cmgVar = new cmg("com.alltrails.infra.purchases.domain.subscription.AllTrailsSubscription.ProductId", o20Var);
+        cmg cmgVar = new cmg("com.qazaqtour.infra.purchases.domain.subscription.QazaqTourSubscription.ProductId", o20Var);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

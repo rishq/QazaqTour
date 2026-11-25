@@ -9,7 +9,7 @@ public final /* synthetic */ class qtl implements zhe {
     static {
         qtl qtlVar = new qtl();
         a = qtlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.SubscriptionManagement", qtlVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.SubscriptionManagement", qtlVar, 1);
         qjqVar.k("screen", false);
         descriptor = qjqVar;
     }

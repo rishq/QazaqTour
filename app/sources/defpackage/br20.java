@@ -6,7 +6,7 @@ import android.view.ViewGroup;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.recyclerview.widget.c;
 import androidx.recyclerview.widget.h;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.concurrent.Executor;

@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
 import java.util.Set;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;

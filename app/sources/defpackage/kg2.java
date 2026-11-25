@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

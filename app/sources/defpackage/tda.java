@@ -9,7 +9,7 @@ public final /* synthetic */ class tda implements zhe {
     static {
         tda tdaVar = new tda();
         a = tdaVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.service.EndpointForYouDismissSection.Request", tdaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.service.EndpointForYouDismissSection.Request", tdaVar, 1);
         qjqVar.k("sectionId", false);
         descriptor = qjqVar;
     }

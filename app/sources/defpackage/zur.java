@@ -6,5 +6,5 @@ import android.R;
 public abstract class zur {
     public static final int[] a = {R.attr.name};
     public static final int[] b = {R.attr.name};
-    public static final int[] c = {com.alltrails.alltrails.R.attr.defaultNavHost};
+    public static final int[] c = {com.qazaqtour.qazaqtour.R.attr.defaultNavHost};
 }

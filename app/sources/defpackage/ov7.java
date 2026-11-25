@@ -204,7 +204,7 @@ public final class ov7 {
             ect r8 = defpackage.gct.c     // Catch: java.lang.Throwable -> L2c
             goto L83
         L79:
-            com.alltrails.alltrails.util.network.NetworkDisconnectedException r8 = com.alltrails.alltrails.util.network.NetworkDisconnectedException.b     // Catch: java.lang.Throwable -> L2c
+            com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException r8 = com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException.b     // Catch: java.lang.Throwable -> L2c
             throw r8     // Catch: java.lang.Throwable -> L2c
         L7c:
             ect r9 = defpackage.gct.c
@@ -230,7 +230,7 @@ public final class ov7 {
             java.lang.String r1 = "CustomRoutesStaticImagesRepositoryImpl"
             r4 = 0
             defpackage.tfj.k(r0, r1, r2, r3, r4, r5, r6)
-            com.alltrails.alltrails.util.network.NetworkDisconnectedException r7 = com.alltrails.alltrails.util.network.NetworkDisconnectedException.b
+            com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException r7 = com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException.b
             boolean r7 = r3.equals(r7)
             if (r7 == 0) goto Lb9
             cue r7 = defpackage.cue.a

@@ -12,7 +12,7 @@ public final /* synthetic */ class bgo implements zhe {
     static {
         bgo bgoVar = new bgo();
         a = bgoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlayApiModel.RelatedReview", bgoVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlayApiModel.RelatedReview", bgoVar, 6);
         qjqVar.k("comment", true);
         qjqVar.k("commentHtml", true);
         qjqVar.k("rating", false);

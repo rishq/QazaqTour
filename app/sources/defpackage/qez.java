@@ -71,7 +71,7 @@ public final class qez implements ho8 {
         int i = 0;
         int i2 = 1;
         Class<sez> cls = sez.class;
-        al5Var.a(cn1.l0(sezVar.a.P.q(sezVar.g).f(100L).j(gifVar), new ylx(i2, sezVar, cls, "onTrackRecordingError", "onTrackRecordingError(Ljava/lang/Throwable;)V", i, (byte) 16), new ylx(i2, sezVar, cls, "onGpsStatusChanged", "onGpsStatusChanged(Lcom/alltrails/base/trackrecorder/GpsStatus;)V", i, (byte) 15), 2));
+        al5Var.a(cn1.l0(sezVar.a.P.q(sezVar.g).f(100L).j(gifVar), new ylx(i2, sezVar, cls, "onTrackRecordingError", "onTrackRecordingError(Ljava/lang/Throwable;)V", i, (byte) 16), new ylx(i2, sezVar, cls, "onGpsStatusChanged", "onGpsStatusChanged(Lcom/qazaqtour/base/trackrecorder/GpsStatus;)V", i, (byte) 15), 2));
         al5Var.a(ln1.D0(new qin(ln1.I(new vf3(sezVar.b.j(), (byte) 5), new nhn(x93Var, (byte) 1)).q(new s3x(new fmy((byte) 18), (byte) 21)), new s3x(new fmy((byte) 19), (byte) 22), (byte) 0).z(iez.a, new s3x(new xhw((byte) 21), (byte) 23)).x(jez.class).E(tvu.a).w(gifVar), "TrackRecorderWatcher", null, null, new hez(sezVar, (byte) 5), 6));
         ln1.f0(vbh.B(l8iVar.getLifecycle()), null, null, new nez(sezVar, continuation, (byte) 2), 3);
         x93Var.g(Boolean.TRUE);

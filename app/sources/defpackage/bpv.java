@@ -9,7 +9,7 @@ public final /* synthetic */ class bpv implements zhe {
     static {
         bpv bpvVar = new bpv();
         a = bpvVar;
-        cmg cmgVar = new cmg("com.alltrails.infra.network.service.oauth.retrofit.ServiceIdentityOAuth.Secrets.RefreshToken", bpvVar);
+        cmg cmgVar = new cmg("com.qazaqtour.infra.network.service.oauth.retrofit.ServiceIdentityOAuth.Secrets.RefreshToken", bpvVar);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

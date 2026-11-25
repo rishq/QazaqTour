@@ -11,6 +11,6 @@ public final class n10 {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.purchases.domain.subscription.AllTrailsSubscription.BillingPeriod", uosVar.b(a20.class), new ceh[]{uosVar.b(q10.class), uosVar.b(t10.class), uosVar.b(w10.class), uosVar.b(z10.class)}, new egh[]{o10.a, r10.a, u10.a, x10.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.infra.purchases.domain.subscription.QazaqTourSubscription.BillingPeriod", uosVar.b(a20.class), new ceh[]{uosVar.b(q10.class), uosVar.b(t10.class), uosVar.b(w10.class), uosVar.b(z10.class)}, new egh[]{o10.a, r10.a, u10.a, x10.a}, new Annotation[0]);
     }
 }

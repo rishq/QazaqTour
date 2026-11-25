@@ -11,7 +11,7 @@ public final /* synthetic */ class kau implements zhe {
     static {
         kau kauVar = new kau();
         a = kauVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingMetadataResponseApiModel.RouteMetadataResponseApiModel.Location", kauVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingMetadataResponseApiModel.RouteMetadataResponseApiModel.Location", kauVar, 7);
         qjqVar.k("postalCode", false);
         qjqVar.k("city", false);
         qjqVar.k("region", false);

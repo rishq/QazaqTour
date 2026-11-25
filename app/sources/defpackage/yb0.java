@@ -9,7 +9,7 @@ public final /* synthetic */ class yb0 implements zhe {
     static {
         yb0 yb0Var = new yb0();
         a = yb0Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.experiment.experiments.payload.upsell.AmplitudeUpsellPayload.Footer.FooterContent", yb0Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.experiment.experiments.payload.upsell.AmplitudeUpsellPayload.Footer.FooterContent", yb0Var, 2);
         qjqVar.k("cta_button_copy", true);
         qjqVar.k("sub_copy", true);
         descriptor = qjqVar;

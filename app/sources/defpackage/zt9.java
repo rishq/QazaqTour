@@ -8,7 +8,7 @@ import android.view.View;
 import androidx.core.content.FileProvider;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.model.MapIdentifier;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.File;
 import java.io.Serializable;
@@ -217,7 +217,7 @@ public final class zt9 implements i9e {
     }
 
     public static Object N(zt9 zt9Var, Bitmap bitmap, et3 et3Var, lwx lwxVar) {
-        return zt9Var.M(bitmap, et3Var, d6e.i(System.currentTimeMillis(), "alltrails_"), lwxVar);
+        return zt9Var.M(bitmap, et3Var, d6e.i(System.currentTimeMillis(), "qazaqtour_"), lwxVar);
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */
@@ -677,7 +677,7 @@ public final class zt9 implements i9e {
             ect r11 = defpackage.gct.c     // Catch: java.lang.Throwable -> L9f
             long r6 = java.lang.System.currentTimeMillis()     // Catch: java.lang.Throwable -> L9f
             java.lang.StringBuilder r11 = new java.lang.StringBuilder     // Catch: java.lang.Throwable -> L9f
-            java.lang.String r2 = "alltrails_"
+            java.lang.String r2 = "qazaqtour_"
             r11.<init>(r2)     // Catch: java.lang.Throwable -> L9f
             r11.append(r6)     // Catch: java.lang.Throwable -> L9f
             java.lang.String r11 = r11.toString()     // Catch: java.lang.Throwable -> L9f
@@ -1056,7 +1056,7 @@ public final class zt9 implements i9e {
         if (thB != null) {
             return new fct(thB);
         }
-        return FileProvider.c((Context) this.g, "com.alltrails.alltrails.provider", (File) objA);
+        return FileProvider.c((Context) this.g, "com.qazaqtour.qazaqtour.provider", (File) objA);
     }
 
     /* JADX WARN: Code duplicated, block: B:33:0x0122 A[Catch: all -> 0x01ef, TRY_LEAVE, TryCatch #6 {all -> 0x01ef, blocks: (B:31:0x011c, B:33:0x0122), top: B:78:0x011c }] */

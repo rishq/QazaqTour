@@ -50,7 +50,7 @@ public final class da {
         sbW.append(this.e);
         sbW.append(", metric=");
         sbW.append(this.f);
-        sbW.append(", oneTap=null, packageName=com.alltrails.alltrails, referralCode=null, sig=null, subscribed=");
+        sbW.append(", oneTap=null, packageName=com.qazaqtour.qazaqtour, referralCode=null, sig=null, subscribed=");
         sbW.append(this.g);
         sbW.append(", zip=null)");
         return sbW.toString();

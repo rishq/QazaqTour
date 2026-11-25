@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.StartActivity;
+import com.qazaqtour.qazaqtour.StartActivity;
 import com.mapbox.maps.ImageStretches;
 import io.ktor.server.application.RouteScopedPluginBuilder;
 import io.ktor.server.http.content.StaticContentConfig;

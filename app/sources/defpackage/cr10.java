@@ -9,7 +9,7 @@ public final /* synthetic */ class cr10 implements zhe {
     static {
         cr10 cr10Var = new cr10();
         a = cr10Var;
-        cmg cmgVar = new cmg("com.alltrails.infra.auth.alltrails.data.UserAuth.UserRemoteId", cr10Var);
+        cmg cmgVar = new cmg("com.qazaqtour.infra.auth.qazaqtour.data.UserAuth.UserRemoteId", cr10Var);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

@@ -5,7 +5,7 @@ import android.content.Context;
 import android.media.MediaExtractor;
 import android.media.MediaMetadataRetriever;
 import android.os.Parcel;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.userleap.internal.data.ReplayRequest;
 import java.io.DataOutputStream;
 import java.io.IOException;
@@ -233,15 +233,15 @@ public final class xpu implements gw6, tvg, ah20, nj30, es30, uh60, zh40, ai40, 
                     string.getClass();
                     break;
                 case 9:
-                    string = context.getString(R.string.mod_upsell_error_alltrails_description);
+                    string = context.getString(R.string.mod_upsell_error_qazaqtour_description);
                     string.getClass();
                     break;
                 case 10:
-                    string = context.getString(R.string.mod_upsell_error_alltrails_description);
+                    string = context.getString(R.string.mod_upsell_error_qazaqtour_description);
                     string.getClass();
                     break;
                 case 11:
-                    string = context.getString(R.string.mod_upsell_error_alltrails_description);
+                    string = context.getString(R.string.mod_upsell_error_qazaqtour_description);
                     string.getClass();
                     break;
                 default:
@@ -256,11 +256,11 @@ public final class xpu implements gw6, tvg, ah20, nj30, es30, uh60, zh40, ai40, 
         }
         if (sqrVar instanceof mqr) {
             String string6 = context.getString(R.string.pro_upsell_error_purchasing_dialog_title);
-            return new qi10(string6, sh5.p(context, R.string.pro_upsell_error_from_alltrails_server, string6));
+            return new qi10(string6, sh5.p(context, R.string.pro_upsell_error_from_qazaqtour_server, string6));
         }
         if (sqrVar instanceof nqr) {
             String string7 = context.getString(R.string.pro_upsell_error_purchasing_dialog_title);
-            return new qi10(string7, sh5.p(context, R.string.pro_upsell_error_from_alltrails_server, string7));
+            return new qi10(string7, sh5.p(context, R.string.pro_upsell_error_from_qazaqtour_server, string7));
         }
         if (sqrVar instanceof iqr) {
             String string8 = context.getString(R.string.pro_upsell_error_purchasing_dialog_title);
@@ -271,8 +271,8 @@ public final class xpu implements gw6, tvg, ah20, nj30, es30, uh60, zh40, ai40, 
             return new qi10(string9, sh5.p(context, R.string.upsell_error_upsell_shown_by_mistake, string9));
         }
         if (sqrVar instanceof gqr) {
-            String string10 = context.getString(R.string.mod_upsell_error_alltrails_title);
-            return new qi10(string10, sh5.p(context, R.string.mod_upsell_error_alltrails_description, string10));
+            String string10 = context.getString(R.string.mod_upsell_error_qazaqtour_title);
+            return new qi10(string10, sh5.p(context, R.string.mod_upsell_error_qazaqtour_description, string10));
         }
         if (sqrVar instanceof jqr) {
             String string11 = context.getString(R.string.pro_upsell_error_purchasing_dialog_title);

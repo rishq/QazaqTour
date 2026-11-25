@@ -5,7 +5,7 @@ package defpackage;
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
 public final class kvb {
-    public static final kvb AllTrailsSort;
+    public static final kvb QazaqTourSort;
     public static final kvb Closest;
     public static final kvb MostPopular;
     public static final kvb NewlyAdded;
@@ -14,8 +14,8 @@ public final class kvb {
     public static final /* synthetic */ yra c;
 
     static {
-        kvb kvbVar = new kvb("AllTrailsSort", 0);
-        AllTrailsSort = kvbVar;
+        kvb kvbVar = new kvb("QazaqTourSort", 0);
+        QazaqTourSort = kvbVar;
         kvb kvbVar2 = new kvb("MostPopular", 1);
         MostPopular = kvbVar2;
         kvb kvbVar3 = new kvb("Closest", 2);

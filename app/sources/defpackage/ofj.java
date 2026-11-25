@@ -8,8 +8,8 @@ import android.text.Spanned;
 import android.text.style.ForegroundColorSpan;
 import android.text.style.TextAppearanceSpan;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.app.AllTrailsApplication;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.app.QazaqTourApplication;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -87,8 +87,8 @@ public final class ofj implements sg5, g, oqw, mc20, nup, i42, l42, cp2 {
                     return u1sVar2;
                 }
                 Context applicationContext = context.getApplicationContext();
-                AllTrailsApplication allTrailsApplication = applicationContext instanceof AllTrailsApplication ? (AllTrailsApplication) applicationContext : null;
-                u1s u1sVarB = allTrailsApplication != null ? allTrailsApplication.h : oy2.B(context);
+                QazaqTourApplication qazaqtourApplication = applicationContext instanceof QazaqTourApplication ? (QazaqTourApplication) applicationContext : null;
+                u1s u1sVarB = qazaqtourApplication != null ? qazaqtourApplication.h : oy2.B(context);
                 f = u1sVarB;
                 return u1sVarB;
             } catch (Throwable th) {
@@ -423,7 +423,7 @@ public final class ofj implements sg5, g, oqw, mc20, nup, i42, l42, cp2 {
                     spannableStringBuilder = new SpannableString(((eox) goxVar).a);
                 } else if (goxVar instanceof fox) {
                     SpannableStringBuilder spannableStringBuilder3 = new SpannableStringBuilder(((fox) goxVar).a());
-                    spannableStringBuilder3.setSpan(new TextAppearanceSpan(context) { // from class: com.alltrails.alltrails.ui.contentlist.components.util.SubtitleBuilder$buildSecondaryText$1$1
+                    spannableStringBuilder3.setSpan(new TextAppearanceSpan(context) { // from class: com.qazaqtour.qazaqtour.ui.contentlist.components.util.SubtitleBuilder$buildSecondaryText$1$1
                     }, 0, spannableStringBuilder3.length(), 17);
                     spannableStringBuilder = new SpannableStringBuilder(spannableStringBuilder3);
                 } else {
@@ -431,7 +431,7 @@ public final class ofj implements sg5, g, oqw, mc20, nup, i42, l42, cp2 {
                         box boxVar = (box) goxVar;
                         spannableStringBuilder2 = new SpannableStringBuilder(boxVar.a());
                         spannableStringBuilder2.setSpan(new uvw((byte) 2, boxVar, function1), 0, spannableStringBuilder2.length(), 17);
-                        spannableStringBuilder2.setSpan(new TextAppearanceSpan(context) { // from class: com.alltrails.alltrails.ui.contentlist.components.util.SubtitleBuilder$buildClickableTrail$1$2
+                        spannableStringBuilder2.setSpan(new TextAppearanceSpan(context) { // from class: com.qazaqtour.qazaqtour.ui.contentlist.components.util.SubtitleBuilder$buildClickableTrail$1$2
                         }, 0, spannableStringBuilder2.length(), 17);
                     } else {
                         byte b = 1;
@@ -473,7 +473,7 @@ public final class ofj implements sg5, g, oqw, mc20, nup, i42, l42, cp2 {
         if (num2 != null) {
             final int iIntValue = num2.intValue();
             SpannableStringBuilder spannableStringBuilder5 = new SpannableStringBuilder(str);
-            spannableStringBuilder5.setSpan(new TextAppearanceSpan(context, iIntValue) { // from class: com.alltrails.alltrails.ui.contentlist.components.util.SubtitleBuilder$buildSeparator$1$1$1
+            spannableStringBuilder5.setSpan(new TextAppearanceSpan(context, iIntValue) { // from class: com.qazaqtour.qazaqtour.ui.contentlist.components.util.SubtitleBuilder$buildSeparator$1$1$1
             }, 0, str.length(), 17);
             charSequence = spannableStringBuilder5;
         }

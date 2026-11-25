@@ -9,7 +9,7 @@ public final /* synthetic */ class rlx implements zhe {
     static {
         rlx rlxVar = new rlx();
         a = rlxVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.SubscriptionManagementScreen.RetentionOffer", rlxVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.SubscriptionManagementScreen.RetentionOffer", rlxVar, 1);
         qjqVar.k("renewalOffer", false);
         descriptor = qjqVar;
     }

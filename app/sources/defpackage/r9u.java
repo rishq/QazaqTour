@@ -11,7 +11,7 @@ public final /* synthetic */ class r9u implements zhe {
     static {
         r9u r9uVar = new r9u();
         a = r9uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutingMetadataRequestApiModel", r9uVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutingMetadataRequestApiModel", r9uVar, 2);
         qjqVar.k("routes", false);
         qjqVar.k("activityUid", false);
         descriptor = qjqVar;

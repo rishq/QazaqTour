@@ -8,7 +8,7 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import androidx.compose.ui.node.Owner;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.util.internal.shaded.org.jctools.util.Pow2;
 import java.util.WeakHashMap;
 import kotlin.Unit;

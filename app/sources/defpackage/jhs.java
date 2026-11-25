@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.recordingdetail.recordingsaveflow.RecordingSaveFlowFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.recordingsaveflow.RecordingSaveFlowFragment;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

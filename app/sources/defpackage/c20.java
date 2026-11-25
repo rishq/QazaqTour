@@ -11,7 +11,7 @@ public final /* synthetic */ class c20 implements zhe {
     static {
         c20 c20Var = new c20();
         a = c20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.AllTrailsSubscription.DiscountOffer", c20Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.QazaqTourSubscription.DiscountOffer", c20Var, 5);
         qjqVar.k("productId", false);
         qjqVar.k("basePlan", false);
         qjqVar.k("discountPricingDetails", false);

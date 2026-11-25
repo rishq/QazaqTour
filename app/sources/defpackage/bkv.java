@@ -1,12 +1,12 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes4.dex */
 public final class bkv implements kkv {
     public static final bkv a = new bkv();
-    public static final pa9 b = new pa9(R.drawable.coros_alltrails);
+    public static final pa9 b = new pa9(R.drawable.coros_qazaqtour);
     public static final zjv c = new zjv(R.string.connect);
 
     @Override // defpackage.kkv

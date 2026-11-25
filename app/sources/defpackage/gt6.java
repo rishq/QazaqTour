@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListFragment;
 import com.google.android.material.textfield.TextInputEditText;
 import kotlin.Pair;
 import kotlin.Unit;

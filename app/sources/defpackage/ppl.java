@@ -66,15 +66,15 @@ public abstract class ppl extends FrameLayout implements m0l {
         this.A = false;
         this.B = 0;
         LayoutInflater.from(context).inflate(getItemLayoutResId(), (ViewGroup) this, true);
-        this.j = (FrameLayout) findViewById(com.alltrails.alltrails.R.id.navigation_bar_item_icon_container);
-        this.k = findViewById(com.alltrails.alltrails.R.id.navigation_bar_item_active_indicator_view);
-        ImageView imageView = (ImageView) findViewById(com.alltrails.alltrails.R.id.navigation_bar_item_icon_view);
+        this.j = (FrameLayout) findViewById(com.qazaqtour.qazaqtour.R.id.navigation_bar_item_icon_container);
+        this.k = findViewById(com.qazaqtour.qazaqtour.R.id.navigation_bar_item_active_indicator_view);
+        ImageView imageView = (ImageView) findViewById(com.qazaqtour.qazaqtour.R.id.navigation_bar_item_icon_view);
         this.l = imageView;
-        ViewGroup viewGroup = (ViewGroup) findViewById(com.alltrails.alltrails.R.id.navigation_bar_item_labels_group);
+        ViewGroup viewGroup = (ViewGroup) findViewById(com.qazaqtour.qazaqtour.R.id.navigation_bar_item_labels_group);
         this.m = viewGroup;
-        TextView textView = (TextView) findViewById(com.alltrails.alltrails.R.id.navigation_bar_item_small_label_view);
+        TextView textView = (TextView) findViewById(com.qazaqtour.qazaqtour.R.id.navigation_bar_item_small_label_view);
         this.n = textView;
-        TextView textView2 = (TextView) findViewById(com.alltrails.alltrails.R.id.navigation_bar_item_large_label_view);
+        TextView textView2 = (TextView) findViewById(com.qazaqtour.qazaqtour.R.id.navigation_bar_item_large_label_view);
         this.o = textView2;
         setBackgroundResource(getItemBackgroundResId());
         this.c = getResources().getDimensionPixelSize(getItemDefaultMarginResId());
@@ -223,7 +223,7 @@ public abstract class ppl extends FrameLayout implements m0l {
     }
 
     public int getItemBackgroundResId() {
-        return com.alltrails.alltrails.R.drawable.mtrl_navigation_bar_item_background;
+        return com.qazaqtour.qazaqtour.R.drawable.mtrl_navigation_bar_item_background;
     }
 
     @Override // defpackage.m0l
@@ -232,7 +232,7 @@ public abstract class ppl extends FrameLayout implements m0l {
     }
 
     public int getItemDefaultMarginResId() {
-        return com.alltrails.alltrails.R.dimen.mtrl_navigation_bar_item_default_margin;
+        return com.qazaqtour.qazaqtour.R.dimen.mtrl_navigation_bar_item_default_margin;
     }
 
     public abstract int getItemLayoutResId();
@@ -282,7 +282,7 @@ public abstract class ppl extends FrameLayout implements m0l {
             accessibilityNodeInfo.setClickable(false);
             accessibilityNodeInfo.removeAction((AccessibilityNodeInfo.AccessibilityAction) v7.g.a);
         }
-        accessibilityNodeInfo.getExtras().putCharSequence("AccessibilityNodeInfo.roleDescription", getResources().getString(com.alltrails.alltrails.R.string.item_view_role_description));
+        accessibilityNodeInfo.getExtras().putCharSequence("AccessibilityNodeInfo.roleDescription", getResources().getString(com.qazaqtour.qazaqtour.R.string.item_view_role_description));
     }
 
     @Override // android.view.View
@@ -378,8 +378,8 @@ public abstract class ppl extends FrameLayout implements m0l {
                 this.u.setInterpolator(hzg.S(getContext(), ve1.b));
                 ValueAnimator valueAnimator2 = this.u;
                 Context context = getContext();
-                int integer = getResources().getInteger(com.alltrails.alltrails.R.integer.material_motion_duration_long_1);
-                TypedValue typedValueV0 = bb20.v0(com.alltrails.alltrails.R.attr.motionDurationLong1, context);
+                int integer = getResources().getInteger(com.qazaqtour.qazaqtour.R.integer.material_motion_duration_long_1);
+                TypedValue typedValueV0 = bb20.v0(com.qazaqtour.qazaqtour.R.attr.motionDurationLong1, context);
                 if (typedValueV0 != null && typedValueV0.type == 16) {
                     integer = typedValueV0.data;
                 }

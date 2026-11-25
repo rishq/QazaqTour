@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.db.database.user.UserDatabase;
+import com.qazaqtour.infra.db.database.user.UserDatabase;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.Set;

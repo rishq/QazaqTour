@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.parks.downloads.worker.ParkImagePreCacheWorker;
+import com.qazaqtour.infra.parks.downloads.worker.ParkImagePreCacheWorker;
 import java.io.Serializable;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;

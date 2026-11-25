@@ -11,7 +11,7 @@ public final /* synthetic */ class adw implements zhe {
     static {
         adw adwVar = new adw();
         a = adwVar;
-        qjq qjqVar = new qjq("com.alltrails.vendor.amplitude.management.api.models.data.SimpleVariantItem", adwVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.vendor.amplitude.management.api.models.data.SimpleVariantItem", adwVar, 1);
         qjqVar.k(Action.KEY_ATTRIBUTE, false);
         descriptor = qjqVar;
     }

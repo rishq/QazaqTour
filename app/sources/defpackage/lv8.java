@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.user.profile.ProfileActivity;
+import com.qazaqtour.qazaqtour.ui.user.profile.ProfileActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

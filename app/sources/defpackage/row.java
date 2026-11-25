@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
 import java.util.Set;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -116,14 +116,14 @@ public final /* synthetic */ class row implements Function2 {
                     boolean zJ5 = wceVar.j(objK);
                     Object objO4 = wceVar.o0();
                     if (zJ5 || objO4 == obj3) {
-                        objO4 = new nu00(1, objK, b020.class, "selectSortStrategy", "selectSortStrategy(Lcom/alltrails/feature/saved/ui/viewstate/UserListDetailsSortStrategy;)V", 0, (byte) 17);
+                        objO4 = new nu00(1, objK, b020.class, "selectSortStrategy", "selectSortStrategy(Lcom/qazaqtour/feature/saved/ui/viewstate/UserListDetailsSortStrategy;)V", 0, (byte) 17);
                         wceVar.R0(objO4);
                     }
                     dfh dfhVar5 = (dfh) objO4;
                     boolean zJ6 = wceVar.j(userContentListActivity);
                     Object objO5 = wceVar.o0();
                     if (zJ6 || objO5 == obj3) {
-                        Object nu00Var = new nu00(1, userContentListActivity, UserContentListActivity.class, "navigateToMapDetails", "navigateToMapDetails(Lcom/alltrails/feature/saved/ui/viewstate/UserListItemViewState$Map;)V", 0, (byte) 18);
+                        Object nu00Var = new nu00(1, userContentListActivity, UserContentListActivity.class, "navigateToMapDetails", "navigateToMapDetails(Lcom/qazaqtour/feature/saved/ui/viewstate/UserListItemViewState$Map;)V", 0, (byte) 18);
                         wceVar.R0(nu00Var);
                         objO5 = nu00Var;
                     }
@@ -131,7 +131,7 @@ public final /* synthetic */ class row implements Function2 {
                     boolean zJ7 = wceVar.j(userContentListActivity);
                     Object objO6 = wceVar.o0();
                     if (zJ7 || objO6 == obj3) {
-                        Object nu00Var2 = new nu00(1, userContentListActivity, UserContentListActivity.class, "navigateToActivityDetails", "navigateToActivityDetails(Lcom/alltrails/feature/saved/ui/viewstate/UserListItemViewState$Recording;)V", 0, (byte) 19);
+                        Object nu00Var2 = new nu00(1, userContentListActivity, UserContentListActivity.class, "navigateToActivityDetails", "navigateToActivityDetails(Lcom/qazaqtour/feature/saved/ui/viewstate/UserListItemViewState$Recording;)V", 0, (byte) 19);
                         wceVar.R0(nu00Var2);
                         objO6 = nu00Var2;
                     }
@@ -181,7 +181,7 @@ public final /* synthetic */ class row implements Function2 {
                     boolean zJ13 = wceVar.j(objK5);
                     Object objO12 = wceVar.o0();
                     if (zJ13 || objO12 == obj3) {
-                        objO12 = new mtw(2, objK5, b020.class, "onHighlightView", "onHighlightView(Lcom/alltrails/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, (byte) 8);
+                        objO12 = new mtw(2, objK5, b020.class, "onHighlightView", "onHighlightView(Lcom/qazaqtour/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, (byte) 8);
                         wceVar.R0(objO12);
                     }
                     dfh dfhVar13 = (dfh) objO12;
@@ -189,7 +189,7 @@ public final /* synthetic */ class row implements Function2 {
                     boolean zJ14 = wceVar.j(objK6);
                     Object objO13 = wceVar.o0();
                     if (zJ14 || objO13 == obj3) {
-                        objO13 = new mtw(2, objK6, b020.class, "onHighlightClick", "onHighlightClick(Lcom/alltrails/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, (byte) 9);
+                        objO13 = new mtw(2, objK6, b020.class, "onHighlightClick", "onHighlightClick(Lcom/qazaqtour/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, (byte) 9);
                         wceVar.R0(objO13);
                     }
                     dfh dfhVar14 = (dfh) objO13;
@@ -197,7 +197,7 @@ public final /* synthetic */ class row implements Function2 {
                     boolean zJ15 = wceVar.j(objK7);
                     Object objO14 = wceVar.o0();
                     if (zJ15 || objO14 == obj3) {
-                        objO14 = new mtw(2, objK7, b020.class, "dismissHighlight", "dismissHighlight(Lcom/alltrails/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, (byte) 10);
+                        objO14 = new mtw(2, objK7, b020.class, "dismissHighlight", "dismissHighlight(Lcom/qazaqtour/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, (byte) 10);
                         wceVar.R0(objO14);
                     }
                     dfh dfhVar15 = (dfh) objO14;
@@ -237,7 +237,7 @@ public final /* synthetic */ class row implements Function2 {
                     boolean zJ20 = wceVar.j(objK12);
                     Object objO19 = wceVar.o0();
                     if (zJ20 || objO19 == obj3) {
-                        objO19 = new nu00(1, objK12, b020.class, "onCompletionIconClick", "onCompletionIconClick(Lcom/alltrails/feature/saved/ui/viewstate/UserListItemViewState$Trail;)V", 0, (byte) 16);
+                        objO19 = new nu00(1, objK12, b020.class, "onCompletionIconClick", "onCompletionIconClick(Lcom/qazaqtour/feature/saved/ui/viewstate/UserListItemViewState$Trail;)V", 0, (byte) 16);
                         wceVar.R0(objO19);
                     }
                     dfh dfhVar20 = (dfh) objO19;

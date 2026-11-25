@@ -1,6 +1,6 @@
 package io.ktor.http;
 
-import com.alltrails.alltrails.apiclient.IsUnauthorizedAlltrailsRequestUseCase;
+import com.qazaqtour.qazaqtour.apiclient.IsUnauthorizedQazaqTourRequestUseCase;
 import defpackage.jz4;
 import defpackage.rjk;
 import java.util.LinkedHashMap;
@@ -41,7 +41,7 @@ public final /* data */ class HttpStatusCode implements Comparable<HttpStatusCod
     private static final HttpStatusCode TemporaryRedirect = new HttpStatusCode(307, "Temporary Redirect");
     private static final HttpStatusCode PermanentRedirect = new HttpStatusCode(308, "Permanent Redirect");
     private static final HttpStatusCode BadRequest = new HttpStatusCode(400, "Bad Request");
-    private static final HttpStatusCode Unauthorized = new HttpStatusCode(IsUnauthorizedAlltrailsRequestUseCase.UnauthorizedResponseCode, "Unauthorized");
+    private static final HttpStatusCode Unauthorized = new HttpStatusCode(IsUnauthorizedQazaqTourRequestUseCase.UnauthorizedResponseCode, "Unauthorized");
     private static final HttpStatusCode PaymentRequired = new HttpStatusCode(402, "Payment Required");
     private static final HttpStatusCode Forbidden = new HttpStatusCode(403, "Forbidden");
     private static final HttpStatusCode NotFound = new HttpStatusCode(404, "Not Found");

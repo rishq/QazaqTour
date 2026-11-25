@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.CalorieInfoFragment;
+import com.qazaqtour.qazaqtour.ui.user.CalorieInfoFragment;
 import io.ktor.http.cio.CIOHeaders;
 import io.ktor.util.CaseInsensitiveMap;
 import io.ktor.util.CaseInsensitiveString;

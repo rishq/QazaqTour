@@ -6,7 +6,7 @@ import android.widget.FrameLayout;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import io.netty.handler.codec.http.HttpConstants;
 import java.time.format.DateTimeFormatter;
@@ -755,7 +755,7 @@ public abstract class omm {
                             boolean zH14 = wceVar3.h(ugmVar5);
                             Object objO30 = wceVar3.o0();
                             if (zH14 || objO30 == pk5Var4) {
-                                objO30 = new gmm(2, ugmVar5, ugm.class, "onLayerMenuClick", "onLayerMenuClick(Lcom/alltrails/alltrails/ui/map/mapviewcontrols/bottomsheet/mapoptions/MapOptionsArgs$InitialTab;Z)V", 0);
+                                objO30 = new gmm(2, ugmVar5, ugm.class, "onLayerMenuClick", "onLayerMenuClick(Lcom/qazaqtour/qazaqtour/ui/map/mapviewcontrols/bottomsheet/mapoptions/MapOptionsArgs$InitialTab;Z)V", 0);
                                 ugmVar2 = ugmVar5;
                                 wceVar3.R0(objO30);
                             } else {
@@ -778,7 +778,7 @@ public abstract class omm {
                             boolean zJ2 = wceVar3.j(aumVar3);
                             Object objO31 = wceVar3.o0();
                             if (zJ2 || objO31 == pk5Var4) {
-                                objO31 = new ijm(1, aumVar3, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 3);
+                                objO31 = new ijm(1, aumVar3, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 3);
                                 wceVar3.R0(objO31);
                             }
                             dfh dfhVar2 = (dfh) objO31;
@@ -1037,7 +1037,7 @@ public abstract class omm {
                                                                             boolean zJ5 = wceVar5.j(aumVar7);
                                                                             Object objO40 = wceVar5.o0();
                                                                             if (zJ5 || objO40 == pk5Var5) {
-                                                                                objO40 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 10);
+                                                                                objO40 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 10);
                                                                                 wceVar5.R0(objO40);
                                                                             }
                                                                             r9j.f(bsVar, z4tVar, (Function1) ((dfh) objO40), wceVar5, i13 & 14);
@@ -1092,7 +1092,7 @@ public abstract class omm {
                                                                                         Object objO43 = wceVar5.o0();
                                                                                         if (zJ6 || objO43 == pk5Var5) {
                                                                                             aumVar6 = aumVar7;
-                                                                                            objO43 = new ijm(1, aumVar6, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 11);
+                                                                                            objO43 = new ijm(1, aumVar6, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 11);
                                                                                             wceVar5.R0(objO43);
                                                                                         } else {
                                                                                             aumVar6 = aumVar7;
@@ -1106,7 +1106,7 @@ public abstract class omm {
                                                                                         boolean zJ7 = wceVar5.j(aumVar7);
                                                                                         Object objO44 = wceVar5.o0();
                                                                                         if (zJ7 || objO44 == pk5Var5) {
-                                                                                            objO44 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 5);
+                                                                                            objO44 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 5);
                                                                                             wceVar5.R0(objO44);
                                                                                         }
                                                                                         s9j.b(bsVar, npmVar6, jomVar4, p1aVar2, t6mVar4, (Function1) ((dfh) objO44), null, wceVar5, i14 & 14, 32);
@@ -1139,7 +1139,7 @@ public abstract class omm {
                                                                                             boolean zJ9 = wceVar5.j(aumVar7);
                                                                                             Object objO46 = wceVar5.o0();
                                                                                             if (zJ9 || objO46 == pk5Var5) {
-                                                                                                objO46 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 7);
+                                                                                                objO46 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 7);
                                                                                                 wceVar5.R0(objO46);
                                                                                             }
                                                                                             Function1 function13 = (Function1) ((dfh) objO46);
@@ -1174,7 +1174,7 @@ public abstract class omm {
                                                                                             boolean zJ12 = wceVar5.j(aumVar7);
                                                                                             Object objO49 = wceVar5.o0();
                                                                                             if (zJ12 || objO49 == pk5Var5) {
-                                                                                                objO49 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 9);
+                                                                                                objO49 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 9);
                                                                                                 wceVar5.R0(objO49);
                                                                                             }
                                                                                             Function1 function15 = (Function1) ((dfh) objO49);
@@ -1535,7 +1535,7 @@ public abstract class omm {
                                                                         boolean zJ5 = wceVar5.j(aumVar8);
                                                                         Object objO40 = wceVar5.o0();
                                                                         if (zJ5 || objO40 == pk5Var5) {
-                                                                            objO40 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 10);
+                                                                            objO40 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 10);
                                                                             wceVar5.R0(objO40);
                                                                         }
                                                                         r9j.f(bsVar, z4tVar, (Function1) ((dfh) objO40), wceVar5, i13 & 14);
@@ -1590,7 +1590,7 @@ public abstract class omm {
                                                                                     Object objO43 = wceVar5.o0();
                                                                                     if (zJ6 || objO43 == pk5Var5) {
                                                                                         aumVar7 = aumVar8;
-                                                                                        objO43 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 11);
+                                                                                        objO43 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 11);
                                                                                         wceVar5.R0(objO43);
                                                                                     } else {
                                                                                         aumVar7 = aumVar8;
@@ -1604,7 +1604,7 @@ public abstract class omm {
                                                                                     boolean zJ7 = wceVar5.j(aumVar8);
                                                                                     Object objO44 = wceVar5.o0();
                                                                                     if (zJ7 || objO44 == pk5Var5) {
-                                                                                        objO44 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 5);
+                                                                                        objO44 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 5);
                                                                                         wceVar5.R0(objO44);
                                                                                     }
                                                                                     s9j.b(bsVar, npmVar9, jomVar5, p1aVar2, t6mVar4, (Function1) ((dfh) objO44), null, wceVar5, i14 & 14, 32);
@@ -1637,7 +1637,7 @@ public abstract class omm {
                                                                                         boolean zJ9 = wceVar5.j(aumVar8);
                                                                                         Object objO46 = wceVar5.o0();
                                                                                         if (zJ9 || objO46 == pk5Var5) {
-                                                                                            objO46 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 7);
+                                                                                            objO46 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 7);
                                                                                             wceVar5.R0(objO46);
                                                                                         }
                                                                                         Function1 function19 = (Function1) ((dfh) objO46);
@@ -1672,7 +1672,7 @@ public abstract class omm {
                                                                                         boolean zJ12 = wceVar5.j(aumVar8);
                                                                                         Object objO49 = wceVar5.o0();
                                                                                         if (zJ12 || objO49 == pk5Var5) {
-                                                                                            objO49 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 9);
+                                                                                            objO49 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 9);
                                                                                             wceVar5.R0(objO49);
                                                                                         }
                                                                                         Function1 function111 = (Function1) ((dfh) objO49);
@@ -2303,7 +2303,7 @@ public abstract class omm {
                         boolean zH19 = wceVar3.h(ugmVar5);
                         Object objO30 = wceVar3.o0();
                         if (zH19 || objO30 == pk5Var4) {
-                            objO30 = new gmm(2, ugmVar5, ugm.class, "onLayerMenuClick", "onLayerMenuClick(Lcom/alltrails/alltrails/ui/map/mapviewcontrols/bottomsheet/mapoptions/MapOptionsArgs$InitialTab;Z)V", 0);
+                            objO30 = new gmm(2, ugmVar5, ugm.class, "onLayerMenuClick", "onLayerMenuClick(Lcom/qazaqtour/qazaqtour/ui/map/mapviewcontrols/bottomsheet/mapoptions/MapOptionsArgs$InitialTab;Z)V", 0);
                             ugmVar2 = ugmVar5;
                             wceVar3.R0(objO30);
                         } else {
@@ -2326,7 +2326,7 @@ public abstract class omm {
                         boolean zJ2 = wceVar3.j(aumVar3);
                         Object objO31 = wceVar3.o0();
                         if (zJ2 || objO31 == pk5Var4) {
-                            objO31 = new ijm(1, aumVar3, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 3);
+                            objO31 = new ijm(1, aumVar3, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 3);
                             wceVar3.R0(objO31);
                         }
                         dfh dfhVar2 = (dfh) objO31;
@@ -2585,7 +2585,7 @@ public abstract class omm {
                                                                         boolean zJ5 = wceVar5.j(aumVar8);
                                                                         Object objO40 = wceVar5.o0();
                                                                         if (zJ5 || objO40 == pk5Var5) {
-                                                                            objO40 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 10);
+                                                                            objO40 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 10);
                                                                             wceVar5.R0(objO40);
                                                                         }
                                                                         r9j.f(bsVar, z4tVar, (Function1) ((dfh) objO40), wceVar5, i13 & 14);
@@ -2640,7 +2640,7 @@ public abstract class omm {
                                                                                     Object objO43 = wceVar5.o0();
                                                                                     if (zJ6 || objO43 == pk5Var5) {
                                                                                         aumVar7 = aumVar8;
-                                                                                        objO43 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 11);
+                                                                                        objO43 = new ijm(1, aumVar7, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 11);
                                                                                         wceVar5.R0(objO43);
                                                                                     } else {
                                                                                         aumVar7 = aumVar8;
@@ -2654,7 +2654,7 @@ public abstract class omm {
                                                                                     boolean zJ7 = wceVar5.j(aumVar8);
                                                                                     Object objO44 = wceVar5.o0();
                                                                                     if (zJ7 || objO44 == pk5Var5) {
-                                                                                        objO44 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 5);
+                                                                                        objO44 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 5);
                                                                                         wceVar5.R0(objO44);
                                                                                     }
                                                                                     s9j.b(bsVar, npmVar9, jomVar5, p1aVar2, t6mVar4, (Function1) ((dfh) objO44), null, wceVar5, i14 & 14, 32);
@@ -2687,7 +2687,7 @@ public abstract class omm {
                                                                                         boolean zJ9 = wceVar5.j(aumVar8);
                                                                                         Object objO46 = wceVar5.o0();
                                                                                         if (zJ9 || objO46 == pk5Var5) {
-                                                                                            objO46 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 7);
+                                                                                            objO46 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 7);
                                                                                             wceVar5.R0(objO46);
                                                                                         }
                                                                                         Function1 function19 = (Function1) ((dfh) objO46);
@@ -2722,7 +2722,7 @@ public abstract class omm {
                                                                                         boolean zJ12 = wceVar5.j(aumVar8);
                                                                                         Object objO49 = wceVar5.o0();
                                                                                         if (zJ12 || objO49 == pk5Var5) {
-                                                                                            objO49 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 9);
+                                                                                            objO49 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 9);
                                                                                             wceVar5.R0(objO49);
                                                                                         }
                                                                                         Function1 function111 = (Function1) ((dfh) objO49);
@@ -3083,7 +3083,7 @@ public abstract class omm {
                                                                     boolean zJ5 = wceVar5.j(aumVar9);
                                                                     Object objO40 = wceVar5.o0();
                                                                     if (zJ5 || objO40 == pk5Var5) {
-                                                                        objO40 = new ijm(1, aumVar9, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 10);
+                                                                        objO40 = new ijm(1, aumVar9, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 10);
                                                                         wceVar5.R0(objO40);
                                                                     }
                                                                     r9j.f(bsVar, z4tVar, (Function1) ((dfh) objO40), wceVar5, i13 & 14);
@@ -3138,7 +3138,7 @@ public abstract class omm {
                                                                                 Object objO43 = wceVar5.o0();
                                                                                 if (zJ6 || objO43 == pk5Var5) {
                                                                                     aumVar8 = aumVar9;
-                                                                                    objO43 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 11);
+                                                                                    objO43 = new ijm(1, aumVar8, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 11);
                                                                                     wceVar5.R0(objO43);
                                                                                 } else {
                                                                                     aumVar8 = aumVar9;
@@ -3152,7 +3152,7 @@ public abstract class omm {
                                                                                 boolean zJ7 = wceVar5.j(aumVar9);
                                                                                 Object objO44 = wceVar5.o0();
                                                                                 if (zJ7 || objO44 == pk5Var5) {
-                                                                                    objO44 = new ijm(1, aumVar9, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 5);
+                                                                                    objO44 = new ijm(1, aumVar9, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 5);
                                                                                     wceVar5.R0(objO44);
                                                                                 }
                                                                                 s9j.b(bsVar, npmVar12, jomVar6, p1aVar2, t6mVar4, (Function1) ((dfh) objO44), null, wceVar5, i14 & 14, 32);
@@ -3185,7 +3185,7 @@ public abstract class omm {
                                                                                     boolean zJ9 = wceVar5.j(aumVar9);
                                                                                     Object objO46 = wceVar5.o0();
                                                                                     if (zJ9 || objO46 == pk5Var5) {
-                                                                                        objO46 = new ijm(1, aumVar9, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 7);
+                                                                                        objO46 = new ijm(1, aumVar9, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 7);
                                                                                         wceVar5.R0(objO46);
                                                                                     }
                                                                                     Function1 function115 = (Function1) ((dfh) objO46);
@@ -3220,7 +3220,7 @@ public abstract class omm {
                                                                                     boolean zJ12 = wceVar5.j(aumVar9);
                                                                                     Object objO49 = wceVar5.o0();
                                                                                     if (zJ12 || objO49 == pk5Var5) {
-                                                                                        objO49 = new ijm(1, aumVar9, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 9);
+                                                                                        objO49 = new ijm(1, aumVar9, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 9);
                                                                                         wceVar5.R0(objO49);
                                                                                     }
                                                                                     Function1 function117 = (Function1) ((dfh) objO49);

@@ -4,14 +4,14 @@ import android.app.Activity;
 import android.content.Context;
 import android.location.Location;
 import android.view.SurfaceView;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.EndpointGetMaps;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
-import com.alltrails.alltrails.ui.content.ListId;
-import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
-import com.alltrails.model.MapIdentifier;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.EndpointGetMaps;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.qazaqtour.ui.content.ListId;
+import com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView;
+import com.qazaqtour.model.MapIdentifier;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
 import com.mapbox.maps.MapView;
 import io.ktor.server.application.ServerConfigBuilder;
 import io.ktor.server.engine.EmbeddedServerKt;
@@ -435,7 +435,7 @@ public final /* synthetic */ class ai implements Function1 {
                                 s16Var = null;
                             } else {
                                 owmVar = owmVar2;
-                                s16Var = new s16(d26Var.getConnection().getUser().getRemoteId(), a36VarQ, new jv1(2, (w56) vhiVar.d, w56.class, "executeSuggestionConnectionUpdate", "executeSuggestionConnectionUpdate(Lcom/alltrails/alltrails/community/connections/model/ConnectionActionDetails;Lcom/alltrails/alltrails/util/analytics/AnalyticsEnumerations$CommunityConnectActionLocationValues;)V", 0, (byte) 12), (ft4) vhiVar.f, l8iVar, (wic) vhiVar.g, r24 == true ? 1 : 0, owmVar, 128);
+                                s16Var = new s16(d26Var.getConnection().getUser().getRemoteId(), a36VarQ, new jv1(2, (w56) vhiVar.d, w56.class, "executeSuggestionConnectionUpdate", "executeSuggestionConnectionUpdate(Lcom/qazaqtour/qazaqtour/community/connections/model/ConnectionActionDetails;Lcom/qazaqtour/qazaqtour/util/analytics/AnalyticsEnumerations$CommunityConnectActionLocationValues;)V", 0, (byte) 12), (ft4) vhiVar.f, l8iVar, (wic) vhiVar.g, r24 == true ? 1 : 0, owmVar, 128);
                             }
                             l8i l8iVar2 = l8iVar;
                             if (s16Var != null) {
@@ -674,7 +674,7 @@ public final /* synthetic */ class ai implements Function1 {
             case 9:
                 du6 du6Var = (du6) obj5;
                 String str8 = (String) obj4;
-                com.alltrails.invalid.localmunity.service.privacy.a aVar = (com.alltrails.invalid.localmunity.service.privacy.a) obj3;
+                com.qazaqtour.invalid.localmunity.service.privacy.a aVar = (com.qazaqtour.invalid.localmunity.service.privacy.a) obj3;
                 Pair pair = (Pair) obj;
                 h220 h220Var = (h220) pair.b;
                 fy10 fy10Var = (fy10) pair.c;

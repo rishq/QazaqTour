@@ -12,23 +12,23 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.y;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.IAllTrailsMapCreationService;
-import com.alltrails.alltrails.ui.activityMap.ActivityMapActivity;
-import com.alltrails.alltrails.ui.ads.InterstitialAdActivity;
-import com.alltrails.alltrails.ui.ads.InterstitialAdConfig;
-import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
-import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
-import com.alltrails.alltrails.ui.guides.GuideActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.navigator.listdetails.ListDetailsFragment;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsActivity;
-import com.alltrails.alltrails.ui.settings.facebookconnection.FacebookConnectionFragment;
-import com.alltrails.alltrails.ui.user.editprofile.EditProfileFragment;
-import com.alltrails.alltrails.ui.user.reviews.FirstPartyReviewsFragment;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
-import com.alltrails.inspiration.content.ui.InspirationalContentActivity;
-import com.alltrails.shared.custom.route.gallery.ui.b;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourMapCreationService;
+import com.qazaqtour.qazaqtour.ui.activityMap.ActivityMapActivity;
+import com.qazaqtour.qazaqtour.ui.ads.InterstitialAdActivity;
+import com.qazaqtour.qazaqtour.ui.ads.InterstitialAdConfig;
+import com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity;
+import com.qazaqtour.qazaqtour.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.guides.GuideActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.navigator.listdetails.ListDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsActivity;
+import com.qazaqtour.qazaqtour.ui.settings.facebookconnection.FacebookConnectionFragment;
+import com.qazaqtour.qazaqtour.ui.user.editprofile.EditProfileFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.FirstPartyReviewsFragment;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.inspiration.content.ui.InspirationalContentActivity;
+import com.qazaqtour.shared.custom.route.gallery.ui.b;
 import com.google.gson.Gson;
 import com.mapbox.maps.MapView;
 import io.netty.handler.codec.http.HttpConstants;
@@ -988,7 +988,7 @@ public final class rx7 implements dor {
             case 2:
                 fv5 fv5Var = az7Var.b;
                 p28 p28Var2 = az7Var.d;
-                return e00.y(fv5Var, (s9) p28Var.V2.get(), (bov) p28Var.Sb.get(), (yza) p28Var.y4.get(), (ofy) p28Var.c3.get(), (xu7) p28Var.h3.get(), (pyx) p28Var.g4.get(), (hue) az7Var.f.get(), (fue) az7Var.g.get(), new xu6((IAllTrailsMapCreationService) p28Var2.v5.get(), (s9) p28Var2.V2.get(), (su6) p28Var2.h3.get(), (sfk) p28Var2.E5.get(), (tfj) p28Var2.D2.get()), new ko40((IAllTrailsMapCreationService) p28Var2.v5.get(), (sfk) p28Var2.E5.get(), (tfj) p28Var2.D2.get()), (doe) az7Var.h.get(), new ga6());
+                return e00.y(fv5Var, (s9) p28Var.V2.get(), (bov) p28Var.Sb.get(), (yza) p28Var.y4.get(), (ofy) p28Var.c3.get(), (xu7) p28Var.h3.get(), (pyx) p28Var.g4.get(), (hue) az7Var.f.get(), (fue) az7Var.g.get(), new xu6((IQazaqTourMapCreationService) p28Var2.v5.get(), (s9) p28Var2.V2.get(), (su6) p28Var2.h3.get(), (sfk) p28Var2.E5.get(), (tfj) p28Var2.D2.get()), new ko40((IQazaqTourMapCreationService) p28Var2.v5.get(), (sfk) p28Var2.E5.get(), (tfj) p28Var2.D2.get()), (doe) az7Var.h.get(), new ga6());
             case 3:
                 dwx dwxVar = p28Var.n;
                 hue hueVar = (hue) az7Var.e.get();
@@ -1439,7 +1439,7 @@ public final class rx7 implements dor {
                 pl1VarA.g(myr.class, ((dor) ey7Var.h).get());
                 pl1VarA.g(hb30.class, ((dor) ey7Var.i).get());
                 pl1VarA.g(s5t.class, ((dor) ey7Var.j).get());
-                pl1VarA.g(com.alltrails.alltrails.ui.trail.flyovers.ui.b.class, ((dor) ey7Var.r).get());
+                pl1VarA.g(com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b.class, ((dor) ey7Var.r).get());
                 return new aqu(pl1VarA.d(true));
             case 1:
                 return new nz7(this, (byte) 0);
@@ -1479,7 +1479,7 @@ public final class rx7 implements dor {
         byte b = this.c;
         switch (b) {
             case 0:
-                return new aqu(xfg.h(com.alltrails.alltrails.ui.trail.flyovers.ui.b.class, (y62) oz7Var.j.get()));
+                return new aqu(xfg.h(com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b.class, (y62) oz7Var.j.get()));
             case 1:
                 return new vx7(this, (byte) 4);
             case 2:
@@ -2303,8 +2303,8 @@ public final class rx7 implements dor {
                 n030 n030Var = new n030();
                 n030Var.b = k1dVar;
                 p0c p0cVar = (p0c) p28Var.h3.get();
-                xu6 xu6Var = new xu6((IAllTrailsMapCreationService) p28Var4.v5.get(), (s9) p28Var4.V2.get(), (su6) p28Var4.h3.get(), (sfk) p28Var4.E5.get(), (tfj) p28Var4.D2.get());
-                ko40 ko40Var = new ko40((IAllTrailsMapCreationService) p28Var4.v5.get(), (sfk) p28Var4.E5.get(), (tfj) p28Var4.D2.get());
+                xu6 xu6Var = new xu6((IQazaqTourMapCreationService) p28Var4.v5.get(), (s9) p28Var4.V2.get(), (su6) p28Var4.h3.get(), (sfk) p28Var4.E5.get(), (tfj) p28Var4.D2.get());
+                ko40 ko40Var = new ko40((IQazaqTourMapCreationService) p28Var4.v5.get(), (sfk) p28Var4.E5.get(), (tfj) p28Var4.D2.get());
                 g2k g2kVar = new g2k((k98) p28Var4.o3.get(), (tfj) p28Var4.D2.get());
                 xim ximVar = new xim((hgc) p28Var4.r3.get(), (byte) 4);
                 k3l k3lVar = new k3l(p28Var4.F1(), p28Var4.m0(), (ofy) p28Var4.c3.get(), (g4y) p28Var4.I3.get(), new l9y((ozq) p28Var4.u3.get(), (byte) 1), (io6) p28Var4.l3.get());
@@ -2951,13 +2951,13 @@ public final class rx7 implements dor {
                         return new xx7(p28Var, zx7Var, b5);
                     case 10:
                         e3o e3oVar = zx7Var.b;
-                        AllTrailsSettingsActivity allTrailsSettingsActivity = zx7Var.c;
+                        QazaqTourSettingsActivity qazaqtourSettingsActivity = zx7Var.c;
                         arh arhVar = (arh) zx7Var.o.get();
                         z340 z340Var = new z340(new op((ozq) zx7Var.d.u3.get()), b4);
                         arhVar.getClass();
-                        y supportFragmentManager = allTrailsSettingsActivity.getSupportFragmentManager();
+                        y supportFragmentManager = qazaqtourSettingsActivity.getSupportFragmentManager();
                         supportFragmentManager.getClass();
-                        return new mvv(allTrailsSettingsActivity, supportFragmentManager, arhVar, z340Var);
+                        return new mvv(qazaqtourSettingsActivity, supportFragmentManager, arhVar, z340Var);
                     case 11:
                         e3o e3oVar2 = zx7Var.b;
                         p3a p3aVar = (p3a) p28Var.Kc.get();

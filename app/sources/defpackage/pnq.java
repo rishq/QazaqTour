@@ -37,7 +37,7 @@ public final class pnq implements qnq {
     public final String toString() {
         StringBuilder sb = new StringBuilder("TrailsNearby(nearbyTrails=");
         sb.append(this.a);
-        sb.append(", showAllTrails=");
+        sb.append(", showQazaqTour=");
         sb.append(this.b);
         sb.append(", includeTopDivider=");
         return u.m(")", sb, this.c);

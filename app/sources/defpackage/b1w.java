@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.sync.task.SyncTaskWorker;
-import com.alltrails.infra.map.area.download.AreaDownloadWorker;
+import com.qazaqtour.qazaqtour.sync.task.SyncTaskWorker;
+import com.qazaqtour.infra.map.area.download.AreaDownloadWorker;
 import com.mapbox.geojson.Point;
 import java.io.File;
 import java.util.Set;

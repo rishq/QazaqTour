@@ -39,7 +39,7 @@
                 android:nestedScrollingEnabled="true"
                 app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
         </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
-        <com.alltrails.snackbar.SnackbarView
+        <com.qazaqtour.snackbar.SnackbarView
             android:gravity="center"
             android:id="@+id/errorSnackbar"
             android:visibility="invisible"

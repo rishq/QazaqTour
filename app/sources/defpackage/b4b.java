@@ -12,7 +12,7 @@ public final /* synthetic */ class b4b implements zhe {
     static {
         b4b b4bVar = new b4b();
         a = b4bVar;
-        qjq qjqVar = new qjq("com.alltrails.vendor.amplitude.management.api.models.domain.ExperimentDetails", b4bVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.vendor.amplitude.management.api.models.domain.ExperimentDetails", b4bVar, 7);
         qjqVar.k(Action.KEY_ATTRIBUTE, false);
         qjqVar.k("name", false);
         qjqVar.k("description", false);

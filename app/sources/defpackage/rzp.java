@@ -9,7 +9,7 @@ public final /* synthetic */ class rzp implements zhe {
     static {
         rzp rzpVar = new rzp();
         a = rzpVar;
-        qjq qjqVar = new qjq("com.alltrails.permits.data.model.PermitNotificationRequestApiModel", rzpVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.permits.data.model.PermitNotificationRequestApiModel", rzpVar, 3);
         qjqVar.k("permitId", false);
         qjqVar.k("tripDate", false);
         qjqVar.k("added_from_trail_id", false);

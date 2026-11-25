@@ -7,7 +7,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
 import android.view.animation.DecelerateInterpolator;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.userleap.internal.ui.SprigNestedScrollView;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

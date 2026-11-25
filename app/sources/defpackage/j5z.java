@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.trail.reviews.TrailAddReviewFragment;
-import com.alltrails.alltrails.ui.waypoints.bottomsheet.WaypointListBottomSheetFragment;
-import com.alltrails.feature.trip.assistant.ui.TripAssistantActivity;
+import com.qazaqtour.qazaqtour.ui.trail.reviews.TrailAddReviewFragment;
+import com.qazaqtour.qazaqtour.ui.waypoints.bottomsheet.WaypointListBottomSheetFragment;
+import com.qazaqtour.feature.trip.assistant.ui.TripAssistantActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

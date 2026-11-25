@@ -4,19 +4,19 @@ import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.alltrails.ui.parkdownloadeducation.ParkDownloadEducationActivity;
-import com.alltrails.alltrails.ui.parks.ParkActivity;
-import com.alltrails.alltrails.ui.parks.ParkActivityNavigationBehavior;
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.model.filter.AroundPointFilter;
-import com.alltrails.model.filter.BoundingBoxFilter;
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.LocationFilter;
-import com.alltrails.parks.download.ui.education.navigation.ParkDownloadEducationFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.parkdownloadeducation.ParkDownloadEducationActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivityNavigationBehavior;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.model.filter.AroundPointFilter;
+import com.qazaqtour.model.filter.BoundingBoxFilter;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.LocationFilter;
+import com.qazaqtour.parks.download.ui.education.navigation.ParkDownloadEducationFragment;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.collections.a;
@@ -194,14 +194,14 @@ public final class ocb extends lwx implements Function2 {
                             q3c q3cVarW2 = exploreFragment.W();
                             q3cVarW2.d.I4(new ohb(q3cVarW2, b2));
                             int i = ParkActivity.L;
-                            exploreFragment.startActivity(com.alltrails.alltrails.ui.parks.a.a(context2, ((j230) k230Var).a, null, null, 12));
+                            exploreFragment.startActivity(com.qazaqtour.qazaqtour.ui.parks.a.a(context2, ((j230) k230Var).a, null, null, 12));
                         }
                     } else if ((k230Var instanceof i230) && (context = exploreFragment.getContext()) != null) {
                         dgh[] dghVarArr6 = ExploreFragment.O;
                         q3c q3cVarW3 = exploreFragment.W();
                         q3cVarW3.d.I4(new ohb(q3cVarW3, b2));
                         int i2 = ParkActivity.L;
-                        exploreFragment.startActivity(com.alltrails.alltrails.ui.parks.a.a(context, ((i230) k230Var).a, null, ParkActivityNavigationBehavior.WelcomeToParkAutoDownload.b, 4));
+                        exploreFragment.startActivity(com.qazaqtour.qazaqtour.ui.parks.a.a(context, ((i230) k230Var).a, null, ParkActivityNavigationBehavior.WelcomeToParkAutoDownload.b, 4));
                     }
                 }
                 return Unit.a;
@@ -404,7 +404,7 @@ public final class ocb extends lwx implements Function2 {
                         if (vzbVar instanceof tzb) {
                             long j3 = ((tzb) vzbVar).a;
                             int i3 = ParkActivity.L;
-                            ybbVar.invoke(com.alltrails.alltrails.ui.parks.a.a((Context) acbVar3.invoke(), j3, null, null, 12));
+                            ybbVar.invoke(com.qazaqtour.qazaqtour.ui.parks.a.a((Context) acbVar3.invoke(), j3, null, null, 12));
                         } else if (vzbVar instanceof uzb) {
                             uzb uzbVar = (uzb) vzbVar;
                             vrb vrbVar = uzbVar.a;

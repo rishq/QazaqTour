@@ -2,12 +2,12 @@ package defpackage;
 
 import android.os.Bundle;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.BasePhotoUploadFragment;
-import com.alltrails.invalid.localponent.ProgressDialogFragment;
-import com.alltrails.alltrails.ui.BaseFragment;
-import com.alltrails.alltrails.ui.map.BaseMapPhotoUploadFragment;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.alltrails.ui.sharing.BaseShareFragment;
+import com.qazaqtour.qazaqtour.BasePhotoUploadFragment;
+import com.qazaqtour.invalid.localponent.ProgressDialogFragment;
+import com.qazaqtour.qazaqtour.ui.BaseFragment;
+import com.qazaqtour.qazaqtour.ui.map.BaseMapPhotoUploadFragment;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.BaseShareFragment;
 import java.io.File;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -27,7 +27,7 @@ public final /* synthetic */ class m00 implements r96 {
         Object obj2 = this.c;
         switch (b) {
             case 0:
-                ss4 ss4Var = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var = QazaqTourSettingsFragment.J1;
                 ((i00) obj2).invoke(obj);
                 break;
             case 1:

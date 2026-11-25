@@ -109,8 +109,8 @@
             "type": "vector"
         }
     },
-    "sprite": "mapbox://sprites/alltrails/cjpbskuvg2f622smu19gk59y7/2b2lakcypittxyppaklsao892",
-    "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf",
+    "sprite": "mapbox://sprites/qazaqtour/cjpbskuvg2f622smu19gk59y7/2b2lakcypittxyppaklsao892",
+    "glyphs": "mapbox://fonts/qazaqtour/{fontstack}/{range}.pbf",
     "layers": [
         {
             "id": "background",
@@ -14043,7 +14043,7 @@
     "created": "2018-12-05T23:16:47.103Z",
     "modified": "2024-02-05T19:20:41.826Z",
     "id": "cjpbskuvg2f622smu19gk59y7",
-    "owner": "alltrails",
+    "owner": "qazaqtour",
     "visibility": "private",
     "protected": true,
     "draft": false

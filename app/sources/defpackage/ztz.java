@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.ui.hiketogether.HikeTogetherEventActivity;
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.hiketogether.HikeTogetherEventActivity;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.internal.Intrinsics;

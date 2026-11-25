@@ -11,7 +11,7 @@ public final /* synthetic */ class vc20 implements zhe {
     static {
         vc20 vc20Var = new vc20();
         a = vc20Var;
-        qjq qjqVar = new qjq("com.alltrails.vendor.amplitude.management.api.models.domain.VariantDetails", vc20Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.vendor.amplitude.management.api.models.domain.VariantDetails", vc20Var, 5);
         qjqVar.k(Action.KEY_ATTRIBUTE, false);
         qjqVar.k("name", false);
         qjqVar.k("rolloutWeight", false);

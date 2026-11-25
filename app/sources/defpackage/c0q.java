@@ -9,7 +9,7 @@ public final /* synthetic */ class c0q implements zhe {
     static {
         c0q c0qVar = new c0q();
         a = c0qVar;
-        qjq qjqVar = new qjq("com.alltrails.permits.data.model.PermitPeriodApiModel", c0qVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.permits.data.model.PermitPeriodApiModel", c0qVar, 4);
         qjqVar.k("id", true);
         qjqVar.k("name", true);
         qjqVar.k("availabilityType", true);

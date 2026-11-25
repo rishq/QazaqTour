@@ -508,10 +508,10 @@ public final class pm implements add {
             r0 = r18
             r1 = r20
             java.lang.Object r2 = r0.e
-            com.alltrails.alltrails.ui.navigator.NavigatorAction$FromDeepLink$MapLoaded r2 = (com.alltrails.alltrails.ui.navigator.NavigatorAction$FromDeepLink.MapLoaded) r2
+            com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$FromDeepLink$MapLoaded r2 = (com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$FromDeepLink.MapLoaded) r2
             long r2 = r2.b
             java.lang.Object r4 = r0.d
-            com.alltrails.alltrails.ui.navigator.a r4 = (com.alltrails.alltrails.ui.navigator.a) r4
+            com.qazaqtour.qazaqtour.ui.navigator.a r4 = (com.qazaqtour.qazaqtour.ui.navigator.a) r4
             boolean r5 = r1 instanceof defpackage.hem
             if (r5 == 0) goto L21
             r5 = r1
@@ -611,7 +611,7 @@ public final class pm implements add {
             r0 = r17
             r1 = r19
             java.lang.Object r2 = r0.d
-            com.alltrails.alltrails.ui.navigator.a r2 = (com.alltrails.alltrails.ui.navigator.a) r2
+            com.qazaqtour.qazaqtour.ui.navigator.a r2 = (com.qazaqtour.qazaqtour.ui.navigator.a) r2
             boolean r3 = r1 instanceof defpackage.lem
             if (r3 == 0) goto L1b
             r3 = r1
@@ -654,7 +654,7 @@ public final class pm implements add {
             sm2 r5 = (defpackage.sm2) r5
             r7s r5 = r2.o
             java.lang.Object r0 = r0.e
-            com.alltrails.alltrails.ui.navigator.NavigatorAction$FromDeepLink$TrailLoaded r0 = (com.alltrails.alltrails.ui.navigator.NavigatorAction$FromDeepLink.TrailLoaded) r0
+            com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$FromDeepLink$TrailLoaded r0 = (com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$FromDeepLink.TrailLoaded) r0
             long r9 = r0.b
             sgm r0 = defpackage.sgm.DEEPLINK
             tew r0 = r5.r(r9, r0)

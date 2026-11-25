@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
 import java.util.List;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

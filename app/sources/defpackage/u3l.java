@@ -9,7 +9,7 @@ public final /* synthetic */ class u3l implements zhe {
     static {
         u3l u3lVar = new u3l();
         a = u3lVar;
-        cmg cmgVar = new cmg("com.alltrails.base.units.Miles", u3lVar);
+        cmg cmgVar = new cmg("com.qazaqtour.base.units.Miles", u3lVar);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

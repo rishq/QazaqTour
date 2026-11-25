@@ -39,7 +39,7 @@ public final class la5 extends bl20 implements a6x, hxa {
         this.k = e6xVarO;
         m4w m4wVarC = cn1.c(1, 0, null, 6);
         this.l = m4wVarC;
-        sb60 sb60Var = new sb60(new ft4(1, this, la5.class, "onCommentSummaryUpdated", "onCommentSummaryUpdated(Lcom/alltrails/alltrails/community/reactions/model/comments/CommentSummary;)V", 0, (byte) 6));
+        sb60 sb60Var = new sb60(new ft4(1, this, la5.class, "onCommentSummaryUpdated", "onCommentSummaryUpdated(Lcom/qazaqtour/qazaqtour/community/reactions/model/comments/CommentSummary;)V", 0, (byte) 6));
         this.m = sb60Var;
         e6x e6xVarO2 = al6.O(jaa.b);
         this.o = e6xVarO2;

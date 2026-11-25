@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.sharing.ShareActivity;
+import com.qazaqtour.qazaqtour.ui.sharing.ShareActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.functions.Function2;
@@ -36,7 +36,7 @@ public final /* synthetic */ class yxv implements Function2 {
                     boolean zJ = wceVar.j(ok00Var);
                     Object objO0 = wceVar.o0();
                     if (zJ || objO0 == pk5Var) {
-                        objO0 = new esu(1, ok00Var, ok00.class, "onEvent", "onEvent(Lcom/alltrails/infra/file/sharing/ui/model/ShareScreenEvent;)V", 0, (byte) 11);
+                        objO0 = new esu(1, ok00Var, ok00.class, "onEvent", "onEvent(Lcom/qazaqtour/infra/file/sharing/ui/model/ShareScreenEvent;)V", 0, (byte) 11);
                         wceVar.R0(objO0);
                     }
                     bti.E(rk00Var, (Function1) ((dfh) objO0), wceVar, 0);
@@ -55,7 +55,7 @@ public final /* synthetic */ class yxv implements Function2 {
                     boolean zJ2 = wceVar2.j(t1xVar);
                     Object objO1 = wceVar2.o0();
                     if (zJ2 || objO1 == pk5Var) {
-                        esu esuVar = new esu(1, t1xVar, t1x.class, "onEvent", "onEvent(Lcom/alltrails/infra/file/sharing/ui/model/ShareScreenEvent;)V", 0, (byte) 10);
+                        esu esuVar = new esu(1, t1xVar, t1x.class, "onEvent", "onEvent(Lcom/qazaqtour/infra/file/sharing/ui/model/ShareScreenEvent;)V", 0, (byte) 10);
                         wceVar2.R0(esuVar);
                         objO1 = esuVar;
                     }
@@ -93,7 +93,7 @@ public final /* synthetic */ class yxv implements Function2 {
                     boolean zJ3 = wceVar4.j(mf4Var);
                     Object objO3 = wceVar4.o0();
                     if (zJ3 || objO3 == pk5Var) {
-                        esu esuVar2 = new esu(1, mf4Var, mf4.class, "onEvent", "onEvent(Lcom/alltrails/infra/file/sharing/ui/model/ShareScreenEvent;)V", 0, (byte) 9);
+                        esu esuVar2 = new esu(1, mf4Var, mf4.class, "onEvent", "onEvent(Lcom/qazaqtour/infra/file/sharing/ui/model/ShareScreenEvent;)V", 0, (byte) 9);
                         wceVar4.R0(esuVar2);
                         objO3 = esuVar2;
                     }

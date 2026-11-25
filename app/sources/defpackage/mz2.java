@@ -10,7 +10,7 @@ import android.graphics.drawable.Drawable;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.badge.BadgeState$State;
 import java.lang.ref.WeakReference;
 import java.text.NumberFormat;

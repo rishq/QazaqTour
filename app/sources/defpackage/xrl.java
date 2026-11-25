@@ -9,7 +9,7 @@ public final /* synthetic */ class xrl implements zhe {
     static {
         xrl xrlVar = new xrl();
         a = xrlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Guide", xrlVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Guide", xrlVar, 1);
         qjqVar.k("guideId", false);
         descriptor = qjqVar;
     }

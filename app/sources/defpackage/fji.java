@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.list.bottomsheet.ListItemIncompatiblePrivacyLevelDialog;
+import com.qazaqtour.qazaqtour.ui.list.bottomsheet.ListItemIncompatiblePrivacyLevelDialog;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

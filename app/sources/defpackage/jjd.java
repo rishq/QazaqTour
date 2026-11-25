@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
+import com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

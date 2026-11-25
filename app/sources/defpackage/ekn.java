@@ -9,7 +9,7 @@ public final /* synthetic */ class ekn implements zhe {
     static {
         ekn eknVar = new ekn();
         a = eknVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiReportRequest", eknVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiReportRequest", eknVar, 3);
         qjqVar.k("isCorrect", false);
         qjqVar.k("reasonSelected", false);
         qjqVar.k("comment", false);

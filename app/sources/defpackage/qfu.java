@@ -4,7 +4,7 @@ import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.util.Base64;
 import android.util.Log;
-import com.alltrails.alltrails.StartActivity;
+import com.qazaqtour.qazaqtour.StartActivity;
 import com.google.android.gms.tasks.Task;
 import com.google.firebase.datatransport.TransportRegistrar;
 import java.io.File;

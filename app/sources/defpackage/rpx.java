@@ -19,6 +19,6 @@ public final class rpx {
         this.b = (TextView) view.findViewById(R.id.text2);
         this.c = (ImageView) view.findViewById(R.id.icon1);
         this.d = (ImageView) view.findViewById(R.id.icon2);
-        this.e = (ImageView) view.findViewById(com.alltrails.alltrails.R.id.edit_query);
+        this.e = (ImageView) view.findViewById(com.qazaqtour.qazaqtour.R.id.edit_query);
     }
 }

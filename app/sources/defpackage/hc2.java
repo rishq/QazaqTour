@@ -8,7 +8,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.MapView;
 import com.mapbox.maps.geofencing.MapGeofencingConsent;
 import com.mapbox.maps.plugin.attribution.generated.AttributionSettings;

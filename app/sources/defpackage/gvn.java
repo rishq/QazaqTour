@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.observations.ObservationsActivity;
+import com.qazaqtour.qazaqtour.ui.observations.ObservationsActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

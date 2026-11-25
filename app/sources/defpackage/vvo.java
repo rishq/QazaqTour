@@ -68,7 +68,7 @@ public final class vvo extends lwx implements Function2 {
             defpackage.hzg.W(r15)
             gwo r15 = r14.k
             zoe r15 = r15.a
-            com.alltrails.shared.premium.upsell.ui.embedded.MembershipBenefitsCardUpsell$Type r2 = new com.alltrails.shared.premium.upsell.ui.embedded.MembershipBenefitsCardUpsell$Type
+            com.qazaqtour.shared.premium.upsell.ui.embedded.MembershipBenefitsCardUpsell$Type r2 = new com.qazaqtour.shared.premium.upsell.ui.embedded.MembershipBenefitsCardUpsell$Type
             ivk r6 = new ivk
             vuo r7 = r14.l
             nnx r8 = r7.a

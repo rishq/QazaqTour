@@ -22,7 +22,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             style="?attr/denaliHeading300"/>
-        <com.alltrails.denali.view.DenaliButtonFlatMedium
+        <com.qazaqtour.denali.view.DenaliButtonFlatMedium
             android:id="@+id/viewAllLink"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

@@ -84,12 +84,12 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/locationText"
             app:layout_constraintVertical_chainStyle="packed">
-            <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+            <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
                 android:id="@+id/primaryButton"
                 android:tag="binding_5"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"/>
-            <com.alltrails.denali.view.DenaliButtonDefaultMedium
+            <com.qazaqtour.denali.view.DenaliButtonDefaultMedium
                 android:id="@+id/secondaryButton"
                 android:tag="binding_6"
                 android:layout_width="match_parent"

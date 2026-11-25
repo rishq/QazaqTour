@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
 import io.ktor.client.plugins.UserAgentConfig;
 import io.ktor.client.plugins.UserAgentKt;
 import io.ktor.client.plugins.api.ClientPluginBuilder;

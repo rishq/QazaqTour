@@ -12,7 +12,7 @@ public final /* synthetic */ class b420 implements zhe {
     static {
         b420 b420Var = new b420();
         a = b420Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.UserPetsResponse", b420Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.UserPetsResponse", b420Var, 1);
         qjqVar.k("pets", true);
         descriptor = qjqVar;
     }

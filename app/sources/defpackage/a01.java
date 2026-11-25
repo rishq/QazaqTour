@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import com.mapbox.maps.InteractionContext;
 import com.mapbox.maps.interactions.FeaturesetFeature;
 import io.netty.handler.codec.http.HttpConstants;

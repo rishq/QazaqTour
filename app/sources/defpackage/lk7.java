@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
 import io.ktor.server.application.Application;
 import io.ktor.server.engine.EmbeddedServer;
 import java.io.File;

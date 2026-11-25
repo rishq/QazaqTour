@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import kotlin.coroutines.Continuation;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -40,7 +40,7 @@ public final class hlq extends rjl {
             z = false;
         }
         onx.Companion.getClass();
-        return new gg10(inx.e(nnxVar) ? R.string.peak_welcome_intro_header : R.string.plus_welcome_intro_header, nnxVar.equals(lnx.INSTANCE) ? R.raw.anim_alltrails_peak_welcome : R.raw.anim_alltrails_plus_welcome, false, z);
+        return new gg10(inx.e(nnxVar) ? R.string.peak_welcome_intro_header : R.string.plus_welcome_intro_header, nnxVar.equals(lnx.INSTANCE) ? R.raw.anim_qazaqtour_peak_welcome : R.raw.anim_qazaqtour_plus_welcome, false, z);
     }
 
     @Override // defpackage.rjl

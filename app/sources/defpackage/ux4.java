@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.model.MapIdentifier;
-import com.alltrails.shared.premium.upsell.ui.embedded.k;
+import com.qazaqtour.model.MapIdentifier;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.k;
 import java.util.Set;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

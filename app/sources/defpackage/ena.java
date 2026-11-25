@@ -9,7 +9,7 @@ public final /* synthetic */ class ena implements zhe {
     static {
         ena enaVar = new ena();
         a = enaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.oauth.retrofit.EndpointUpdateMe.Request", enaVar, 14);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.oauth.retrofit.EndpointUpdateMe.Request", enaVar, 14);
         qjqVar.k("first_name", true);
         qjqVar.k("last_name", true);
         qjqVar.k("email", true);

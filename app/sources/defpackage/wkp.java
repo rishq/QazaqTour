@@ -11,7 +11,7 @@ public final /* synthetic */ class wkp implements zhe {
     static {
         wkp wkpVar = new wkp();
         a = wkpVar;
-        qjq qjqVar = new qjq("com.alltrails.parks.passport.data.model.ParkStampItemApiResponse", wkpVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.parks.passport.data.model.ParkStampItemApiResponse", wkpVar, 6);
         qjqVar.k("parkId", true);
         qjqVar.k("parkName", true);
         qjqVar.k("assetName", true);

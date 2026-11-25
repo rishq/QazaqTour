@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.shared.offline.ui.smartdownloads.SmartDownloadActivity;
+import com.qazaqtour.shared.offline.ui.smartdownloads.SmartDownloadActivity;
 import io.ktor.server.application.ApplicationCall;
 import io.ktor.server.application.PluginBuilder;
 import io.ktor.server.engine.ShutDownUrl;

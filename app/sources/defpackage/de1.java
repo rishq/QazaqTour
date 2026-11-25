@@ -9,7 +9,7 @@ import android.graphics.Matrix;
 import android.graphics.Paint;
 import android.graphics.RectF;
 import android.graphics.drawable.BitmapDrawable;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 import io.ktor.server.engine.DefaultUncaughtExceptionHandler;
 import java.io.File;

@@ -46,7 +46,7 @@ public final class mbw implements oj8 {
         linkedHashMap.put("last", new ri8(oi8Var, "The last name for the new account (optional)", true));
         Unit unit2 = Unit.a;
         this.f = sjk.m(linkedHashMap);
-        this.g = a.c("alltrails://automation/signup?email=tester@invalid.local&password=test&first_name=Test&last_name=User");
+        this.g = a.c("qazaqtour://automation/signup?email=tester@invalid.local&password=test&first_name=Test&last_name=User");
     }
 
     public static String d(int i) {

@@ -19,8 +19,8 @@ jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 un0[
 /* JADX INFO: loaded from: classes3.dex */
 public final class un0 {
     Unknown("unknown"),
-    AlltrailsFeatures("alltrails features"),
-    AlltrailsPromos("alltrails promos"),
+    QazaqTourFeatures("qazaqtour features"),
+    QazaqTourPromos("qazaqtour promos"),
     Comments("comments"),
     LifelineReminders("lifeline reminders"),
     Likes("likes"),

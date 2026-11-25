@@ -36,7 +36,7 @@ public final class lmz {
 
     public static qw0 c(v710 v710Var) {
         if (v710Var instanceof q710) {
-            return qw0.AlltrailsSort;
+            return qw0.QazaqTourSort;
         }
         if (v710Var instanceof t710) {
             return qw0.NewestFirst;

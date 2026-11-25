@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.res.Resources;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.gson.JsonObject;
 import com.mapbox.geojson.Feature;
 import com.mapbox.geojson.Point;
@@ -133,7 +133,7 @@ public final class g9q extends hev implements nuj {
         al5Var.d();
         xak xakVar = this.g;
         al5Var.a(cn1.k0(xakVar.a(), null, null, new f3v(this, (byte) 1), 3));
-        al5Var.a(cn1.k0(xakVar.b, new ftu((byte) 11), null, new m79(1, this, hev.class, "handleSelectionRequest", "handleSelectionRequest(Lcom/alltrails/alltrails/ui/map/util/mapevents/MapSelection;)V", 0, (byte) 4), 2));
+        al5Var.a(cn1.k0(xakVar.b, new ftu((byte) 11), null, new m79(1, this, hev.class, "handleSelectionRequest", "handleSelectionRequest(Lcom/qazaqtour/qazaqtour/ui/map/util/mapevents/MapSelection;)V", 0, (byte) 4), 2));
         f9q f9qVar = f9q.PHOTO;
         rtj rtjVar = this.f;
         cn3.n(style, f9qVar.fullId(rtjVar), R.drawable.ic_map_track_photo_default, resources, ms9.MAP_MARKER_SELECTED);

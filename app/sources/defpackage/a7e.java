@@ -11,7 +11,7 @@ public final /* synthetic */ class a7e implements zhe {
     static {
         a7e a7eVar = new a7e();
         a = a7eVar;
-        qjq qjqVar = new qjq("alltrails.kmp.model.location.GPSLocation", a7eVar, 8);
+        qjq qjqVar = new qjq("qazaqtour.kmp.model.location.GPSLocation", a7eVar, 8);
         qjqVar.k("location", false);
         qjqVar.k("timestamp", false);
         qjqVar.k("horizontalAccuracy", false);

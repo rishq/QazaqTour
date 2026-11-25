@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.recordingshare.RecordingShareFragment;
+import com.qazaqtour.qazaqtour.ui.recordingshare.RecordingShareFragment;
 import com.mapbox.common.HttpHeaders;
 import java.util.ArrayList;
 import java.util.List;

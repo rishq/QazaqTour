@@ -9,7 +9,7 @@ public final /* synthetic */ class cau implements zhe {
     static {
         cau cauVar = new cau();
         a = cauVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingMetadataResponseApiModel.Metadata", cauVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingMetadataResponseApiModel.Metadata", cauVar, 6);
         qjqVar.k("elevationGain", false);
         qjqVar.k("elevationLoss", false);
         qjqVar.k("elevationMin", false);

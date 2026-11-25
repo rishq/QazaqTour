@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.Arrays;
 import java.util.List;
 
@@ -14,11 +14,11 @@ public abstract class h39 {
     public static final kqd e;
 
     static {
-        uat uatVarA = hzg.a(R.font.alltrailsaeonik_regular, grd.c);
+        uat uatVarA = hzg.a(R.font.qazaqtouraeonik_regular, grd.c);
         a = uatVarA;
-        uat uatVarA2 = hzg.a(R.font.alltrailsaeonik_medium, grd.d);
+        uat uatVarA2 = hzg.a(R.font.qazaqtouraeonik_medium, grd.d);
         b = uatVarA2;
-        uat uatVarA3 = hzg.a(R.font.alltrailsaeonik_semibold, grd.e);
+        uat uatVarA3 = hzg.a(R.font.qazaqtouraeonik_semibold, grd.e);
         c = uatVarA3;
         List listAsList = Arrays.asList(uatVarA, uatVarA2, uatVarA3);
         listAsList.getClass();

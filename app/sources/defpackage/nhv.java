@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.user.reviews.selfreviews.SelfReviewsFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.selfreviews.SelfReviewsFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.db.database.user.UserDatabase;
+import com.qazaqtour.infra.db.database.user.UserDatabase;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Iterator;

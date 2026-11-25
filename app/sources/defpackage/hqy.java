@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import android.os.Bundle;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.user.reviews.ThirdPartyReviewsFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.user.reviews.ThirdPartyReviewsFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;

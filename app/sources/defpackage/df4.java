@@ -11,7 +11,7 @@ public final /* synthetic */ class df4 implements zhe {
     static {
         df4 df4Var = new df4();
         a = df4Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.ChallengePageMetaDto", df4Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.ChallengePageMetaDto", df4Var, 3);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("challengeInfo", true);
         qjqVar.k("challenge", true);

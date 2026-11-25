@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.model.filter.Filter;
 import com.mapbox.maps.CameraChangedCoalesced;
 import com.mapbox.maps.CameraChangedCoalescedCallback;
 import com.mapbox.maps.debugoptions.DebugOptionsController;

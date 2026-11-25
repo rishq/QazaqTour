@@ -9,7 +9,7 @@ public final /* synthetic */ class w6p implements zhe {
     static {
         w6p w6pVar = new w6p();
         a = w6pVar;
-        qjq qjqVar = new qjq("com.alltrails.parks.passport.data.model.ParkCenterResponse", w6pVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.parks.passport.data.model.ParkCenterResponse", w6pVar, 2);
         qjqVar.k("lat", false);
         qjqVar.k("lng", false);
         descriptor = qjqVar;

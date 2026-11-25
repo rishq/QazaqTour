@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.settings.advanced.AdvancedSettingsFragment;
-import com.alltrails.crop.recording.ui.CropRecordingActivity;
-import com.alltrails.infra.map.area.download.AreaDownloadWorker;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.AdvancedSettingsFragment;
+import com.qazaqtour.crop.recording.ui.CropRecordingActivity;
+import com.qazaqtour.infra.map.area.download.AreaDownloadWorker;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
@@ -37,7 +37,7 @@ public final class gw extends lwx implements Function2 {
         /*
             r10 = this;
             java.lang.Object r0 = r10.k
-            com.alltrails.crop.recording.ui.CropRecordingActivity r0 = (com.alltrails.crop.recording.ui.CropRecordingActivity) r0
+            com.qazaqtour.crop.recording.ui.CropRecordingActivity r0 = (com.qazaqtour.crop.recording.ui.CropRecordingActivity) r0
             java.lang.Object r1 = r10.j
             to6 r1 = (defpackage.to6) r1
             vo6 r2 = defpackage.vo6.COROUTINE_SUSPENDED
@@ -64,7 +64,7 @@ public final class gw extends lwx implements Function2 {
             goto L49
         L2a:
             defpackage.hzg.W(r11)
-            int r11 = com.alltrails.crop.recording.ui.CropRecordingActivity.i
+            int r11 = com.qazaqtour.crop.recording.ui.CropRecordingActivity.i
             uad r11 = r0.s()
             v9d r11 = r11.c
             e6x r11 = r11.a
@@ -77,18 +77,18 @@ public final class gw extends lwx implements Function2 {
             if (r11 != r2) goto L49
             goto L7d
         L49:
-            int r11 = com.alltrails.crop.recording.ui.CropRecordingActivity.i
+            int r11 = com.qazaqtour.crop.recording.ui.CropRecordingActivity.i
             uad r11 = r0.s()
             r9d r11 = r11.d
             e6x r11 = r11.c
-            long r8 = com.alltrails.crop.recording.ui.CropRecordingActivity.h
+            long r8 = com.qazaqtour.crop.recording.ui.CropRecordingActivity.h
             r10.j = r6
             r10.i = r7
             java.lang.Object r11 = defpackage.aij.S(r11, r8, r1, r10)
             if (r11 != r2) goto L60
             goto L7d
         L60:
-            int r11 = com.alltrails.crop.recording.ui.CropRecordingActivity.i
+            int r11 = com.qazaqtour.crop.recording.ui.CropRecordingActivity.i
             g7 r11 = r0.f
             java.lang.Object r11 = r11.getValue()
             uy6 r11 = (defpackage.uy6) r11

@@ -9,7 +9,7 @@ public final /* synthetic */ class nu1 implements zhe {
     static {
         nu1 nu1Var = new nu1();
         a = nu1Var;
-        qjq qjqVar = new qjq("com.alltrails.landmark.lens.data.model.ArFinderLandmarkResponseApiModel.Poi", nu1Var, 9);
+        qjq qjqVar = new qjq("com.qazaqtour.landmark.lens.data.model.ArFinderLandmarkResponseApiModel.Poi", nu1Var, 9);
         qjqVar.k("id", false);
         qjqVar.k("name", false);
         qjqVar.k("elevation", false);

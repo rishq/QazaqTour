@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.shared.offline.ui.smartdownloads.SmartDownloadActivity;
+import com.qazaqtour.shared.offline.ui.smartdownloads.SmartDownloadActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

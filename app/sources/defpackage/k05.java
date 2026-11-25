@@ -10,7 +10,7 @@ import android.util.AttributeSet;
 import android.util.StateSet;
 import android.util.TypedValue;
 import android.util.Xml;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.io.IOException;
 import java.lang.reflect.Array;
 import org.xmlpull.v1.XmlPullParser;

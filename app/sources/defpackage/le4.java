@@ -11,7 +11,7 @@ public final /* synthetic */ class le4 implements zhe {
     static {
         le4 le4Var = new le4();
         a = le4Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.challenges.data.responses.ChallengeMetadataApiResponse.SponsorDto", le4Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.challenges.data.responses.ChallengeMetadataApiResponse.SponsorDto", le4Var, 4);
         qjqVar.k(ContentType.Text.TYPE, true);
         qjqVar.k("sponsorName", true);
         qjqVar.k("publishDateText", true);

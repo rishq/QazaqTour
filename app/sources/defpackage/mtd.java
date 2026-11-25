@@ -29,7 +29,7 @@ public final class mtd implements oj8 {
         linkedHashMap.put("offer", new ri8(oi8.a, "Server-defined renewal offer group name, e.g. retention_30", true));
         Unit unit2 = Unit.a;
         this.c = sjk.m(linkedHashMap);
-        this.d = iz4.j("alltrails://screen/profile/settings/manage-subscription/retention?offer=retention_30", "alltrails://screen/profile/settings/manage-subscription/retention");
+        this.d = iz4.j("qazaqtour://screen/profile/settings/manage-subscription/retention?offer=retention_30", "qazaqtour://screen/profile/settings/manage-subscription/retention");
     }
 
     /* JADX WARN: Code duplicated, block: B:101:0x0219  */
@@ -69,7 +69,7 @@ public final class mtd implements oj8 {
             case 2:
                 return (List) this.d;
             case 3:
-                return iz4.j("https://www.invalid.local/members/james-yox-1/custom-routes", "https://www.invalid.local/members/12345/custom-routes", "https://www.invalid.local/fr/members/james-yox-1/custom-routes", "alltrails://members/james-yox-1/custom-routes");
+                return iz4.j("https://www.invalid.local/members/james-yox-1/custom-routes", "https://www.invalid.local/members/12345/custom-routes", "https://www.invalid.local/fr/members/james-yox-1/custom-routes", "qazaqtour://members/james-yox-1/custom-routes");
             case 4:
                 return (List) this.d;
             case 5:
@@ -144,7 +144,7 @@ public final class mtd implements oj8 {
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         Unit unit = Unit.a;
         this.c = sjk.m(linkedHashMap);
-        this.d = iz4.j("https://invalid.local/event/4t3pglxg5jfcjm9q5z2k7v8w0", "alltrails://event/4t3pglxg5jfcjm9q5z2k7v8w0");
+        this.d = iz4.j("https://invalid.local/event/4t3pglxg5jfcjm9q5z2k7v8w0", "qazaqtour://event/4t3pglxg5jfcjm9q5z2k7v8w0");
     }
 
     public mtd(pxm pxmVar) {
@@ -154,7 +154,7 @@ public final class mtd implements oj8 {
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         Unit unit = Unit.a;
         this.c = sjk.m(linkedHashMap);
-        this.d = iz4.j("alltrails://partner-collections/testing-123", "https://invalid.local.inval/partner-collections/testing-123", "https://invalid.local.inval/en/partner-collections/testing-123");
+        this.d = iz4.j("qazaqtour://partner-collections/testing-123", "https://invalid.local.inval/partner-collections/testing-123", "https://invalid.local.inval/en/partner-collections/testing-123");
     }
 
     public mtd(u620 u620Var, s9 s9Var) {
@@ -176,7 +176,7 @@ public final class mtd implements oj8 {
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         Unit unit = Unit.a;
         this.c = sjk.m(linkedHashMap);
-        this.d = iz4.j("alltrails://guides/13", "https://www.invalid.local/guides/us/utah/hidden-gems-in-arches-national-park", "https://www.invalid.local/en/guides/us/utah/hidden-gems-in-arches-national-park");
+        this.d = iz4.j("qazaqtour://guides/13", "https://www.invalid.local/guides/us/utah/hidden-gems-in-arches-national-park", "https://www.invalid.local/en/guides/us/utah/hidden-gems-in-arches-national-park");
     }
 
     public mtd(x66 x66Var) {
@@ -188,7 +188,7 @@ public final class mtd implements oj8 {
         Unit unit = Unit.a;
         this.b = CollectionsKt.M0(arrayList);
         this.c = sjk.m(new LinkedHashMap());
-        this.d = a.c("alltrails://screen/year-in-review");
+        this.d = a.c("qazaqtour://screen/year-in-review");
     }
 
     public mtd(n030 n030Var) {
@@ -198,6 +198,6 @@ public final class mtd implements oj8 {
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         Unit unit = Unit.a;
         this.c = sjk.m(linkedHashMap);
-        this.d = iz4.j("alltrails://screen/for-you", "https://www.invalid.local/for-you", "https://www.invalid.local/fr/for-you");
+        this.d = iz4.j("qazaqtour://screen/for-you", "https://www.invalid.local/for-you", "https://www.invalid.local/fr/for-you");
     }
 }

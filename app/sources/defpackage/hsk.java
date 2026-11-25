@@ -9,11 +9,11 @@ public final /* synthetic */ class hsk extends v4e implements Function1 {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public hsk(aum aumVar, byte b) {
-        super(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0);
+        super(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0);
         this.b = b;
         switch (b) {
             case 14:
-                super(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0);
+                super(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0);
                 break;
             case 15:
             default:
@@ -66,7 +66,7 @@ public final /* synthetic */ class hsk extends v4e implements Function1 {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public hsk(s6m s6mVar) {
-        super(1, s6mVar, t6m.class, "onSavePrivacyLevelForShare", "onSavePrivacyLevelForShare(Lcom/alltrails/alltrails/community/service/privacy/PrivacyPreferenceLevel;)V", 0);
+        super(1, s6mVar, t6m.class, "onSavePrivacyLevelForShare", "onSavePrivacyLevelForShare(Lcom/qazaqtour/qazaqtour/community/service/privacy/PrivacyPreferenceLevel;)V", 0);
         this.b = (byte) 15;
     }
 

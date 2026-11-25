@@ -3,7 +3,7 @@ package defpackage;
 import android.view.View;
 import android.widget.ImageButton;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.github.chrisbanes.photoview.PhotoView;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

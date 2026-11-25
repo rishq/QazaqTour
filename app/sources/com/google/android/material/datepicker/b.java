@@ -2,7 +2,7 @@ package com.google.android.material.datepicker;
 
 import android.os.Parcelable;
 import android.text.TextUtils;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.textfield.TextInputLayout;
 import defpackage.d660;
 import defpackage.npy;

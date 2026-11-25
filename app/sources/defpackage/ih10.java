@@ -1,10 +1,10 @@
 package defpackage;
 
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.contentlist.collablists.invite.InviteInformationModalDialog;
-import com.alltrails.alltrails.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.invite.InviteInformationModalDialog;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 import kotlin.jvm.internal.Intrinsics;

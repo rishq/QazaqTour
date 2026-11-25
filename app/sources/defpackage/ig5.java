@@ -14,7 +14,7 @@ import androidx.fragment.app.y;
 import androidx.media3.exoplayer.ExoPlaybackException;
 import androidx.work.CoroutineWorker;
 import androidx.work.impl.workers.ConstraintTrackingWorker;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 import com.facebook.login.DeviceAuthDialog;
 import java.util.ArrayList;
 import java.util.Iterator;

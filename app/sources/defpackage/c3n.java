@@ -1,9 +1,9 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
-import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;
-import com.alltrails.infra.deeplink.navtypes.ResultEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.LogbookEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.ResultEntryPoint;
 import java.lang.annotation.Annotation;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -23,13 +23,13 @@ public final /* synthetic */ class c3n implements Function0 {
             case 0:
                 return new a52(gdx.a, (byte) 0);
             case 1:
-                return nie.v("com.alltrails.byot.data.nigel.model.NigelTaskStateApiModel", i3n.values(), new String[]{"pending", "running", "completed", "failed"}, new Annotation[][]{null, null, null, null});
+                return nie.v("com.qazaqtour.byot.data.nigel.model.NigelTaskStateApiModel", i3n.values(), new String[]{"pending", "running", "completed", "failed"}, new Annotation[][]{null, null, null, null});
             case 2:
                 return new a52(dln.a, (byte) 0);
             case 3:
                 return cln.Companion.serializer();
             case 4:
-                return nie.v("com.alltrails.observations.data.models.ObservationApiResponse.Status", cln.values(), new String[]{"A", "P"}, new Annotation[][]{null, null});
+                return nie.v("com.qazaqtour.observations.data.models.ObservationApiResponse.Status", cln.values(), new String[]{"A", "P"}, new Annotation[][]{null, null});
             case 5:
                 return new a52(skn.a, (byte) 0);
             case 6:
@@ -46,11 +46,11 @@ public final /* synthetic */ class c3n implements Function0 {
                 return new a52(kkn.a, (byte) 0);
             case 12:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.ObservationsDestination", uosVar.b(ywn.class), new ceh[]{uosVar.b(mwn.class), uosVar.b(own.class), uosVar.b(rwn.class), uosVar.b(uwn.class), uosVar.b(xwn.class)}, new egh[]{kwn.a, new mgn("com.alltrails.infra.deeplink.navtypes.ObservationsDestination.Education", own.INSTANCE, new Annotation[0]), pwn.a, swn.a, vwn.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.ObservationsDestination", uosVar.b(ywn.class), new ceh[]{uosVar.b(mwn.class), uosVar.b(own.class), uosVar.b(rwn.class), uosVar.b(uwn.class), uosVar.b(xwn.class)}, new egh[]{kwn.a, new mgn("com.qazaqtour.infra.deeplink.navtypes.ObservationsDestination.Education", own.INSTANCE, new Annotation[0]), pwn.a, swn.a, vwn.a}, new Annotation[0]);
             case 13:
                 return CameraEntryPoint.Companion.serializer();
             case 14:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.ObservationsDestination.Education", own.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.ObservationsDestination.Education", own.INSTANCE, new Annotation[0]);
             case 15:
                 return LogbookEntryPoint.Companion.serializer();
             case 16:
@@ -62,9 +62,9 @@ public final /* synthetic */ class c3n implements Function0 {
             case 19:
                 return 1;
             case 20:
-                return new mgn("com.alltrails.outdoor.lens.domain.navigation.destination.OutdoorLensDestination.Landmark", ndo.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.outdoor.lens.domain.navigation.destination.OutdoorLensDestination.Landmark", ndo.INSTANCE, new Annotation[0]);
             case 21:
-                return new mgn("com.alltrails.outdoor.lens.domain.navigation.destination.OutdoorLensDestination.Observations", odo.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.outdoor.lens.domain.navigation.destination.OutdoorLensDestination.Observations", odo.INSTANCE, new Annotation[0]);
             case 22:
                 return new a52(yfo.a, (byte) 0);
             case 23:
@@ -79,7 +79,7 @@ public final /* synthetic */ class c3n implements Function0 {
                 return new a52(dqo.a, (byte) 0);
             case ct10.MARKETINGLANGUAGE_FIELD_NUMBER /* 28 */:
                 uos uosVar2 = tos.a;
-                return new v1v("com.alltrails.overlays.data.model.OverlaysMetadataResponse.Legend", uosVar2.b(zpo.class), new ceh[]{uosVar2.b(upo.class), uosVar2.b(ypo.class)}, new egh[]{spo.a, wpo.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.overlays.data.model.OverlaysMetadataResponse.Legend", uosVar2.b(zpo.class), new ceh[]{uosVar2.b(upo.class), uosVar2.b(ypo.class)}, new egh[]{spo.a, wpo.a}, new Annotation[0]);
             default:
                 return new a52(gdx.a, (byte) 0);
         }

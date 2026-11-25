@@ -2,14 +2,14 @@ package defpackage;
 
 import android.media.AudioAttributes;
 import android.speech.tts.TextToSpeech;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
-import com.alltrails.alltrails.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
-import com.alltrails.growth.plus.upsell.ui.modular.ProUpgradeActivity;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.onboarding.ui.welcome.PlusWelcomeFragment;
-import com.alltrails.snackbar.SnackbarView;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditActivity;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ProUpgradeActivity;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.onboarding.ui.welcome.PlusWelcomeFragment;
+import com.qazaqtour.snackbar.SnackbarView;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -626,7 +626,7 @@ public final class bio extends lwx implements Function2 {
                         xst xstVar = x3sVar.e;
                         long jLongValue = l2.longValue();
                         this.i = true;
-                        objB2 = ((gtt) xstVar).b(jLongValue, ttt.AllTrailsSort.getRequestParam(), 1, 30, this);
+                        objB2 = ((gtt) xstVar).b(jLongValue, ttt.QazaqTourSort.getRequestParam(), 1, 30, this);
                         if (objB2 == vo6Var20) {
                             return vo6Var20;
                         }

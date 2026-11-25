@@ -12,7 +12,7 @@ public final /* synthetic */ class oda implements zhe {
     static {
         oda odaVar = new oda();
         a = odaVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.service.EndpointFallFoliageStyle.FallFoliageStyleResponse", odaVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.service.EndpointFallFoliageStyle.FallFoliageStyleResponse", odaVar, 3);
         qjqVar.k(RtspHeaders.Values.LAYERS, true);
         qjqVar.k("schema", true);
         qjqVar.k("sources", true);

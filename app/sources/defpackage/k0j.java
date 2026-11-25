@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;
@@ -39,9 +39,9 @@ public final class k0j extends lwx implements Function2 {
         o0j o0jVar = this.i;
         if (b == 0) {
             hzg.W(obj);
-            IAllTrailsService iAllTrailsService = o0jVar.a;
+            IQazaqTourService iQazaqTourService = o0jVar.a;
             this.h = (byte) 1;
-            obj = iAllTrailsService.getListBySlugSuspend(this.j, this);
+            obj = iQazaqTourService.getListBySlugSuspend(this.j, this);
             if (obj != vo6Var) {
             }
         }

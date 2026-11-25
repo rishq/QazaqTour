@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
 import com.mapbox.bindgen.Expected;
 import com.mapbox.common.TileRegion;
 import com.mapbox.common.TileRegionsCallback;

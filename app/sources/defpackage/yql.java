@@ -9,7 +9,7 @@ public final /* synthetic */ class yql implements zhe {
     static {
         yql yqlVar = new yql();
         a = yqlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Challenge", yqlVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Challenge", yqlVar, 3);
         qjqVar.k("challengeId", false);
         qjqVar.k("shouldAutoJoin", false);
         qjqVar.k("shouldShare", false);

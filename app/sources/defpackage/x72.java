@@ -2,7 +2,7 @@ package defpackage;
 
 import android.hardware.Sensor;
 import android.hardware.SensorManager;
-import com.alltrails.alltrails.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.parks.b;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;
 import kotlin.coroutines.Continuation;

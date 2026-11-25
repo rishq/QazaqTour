@@ -11,7 +11,7 @@ import android.view.ViewGroup;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.MapView;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -1401,7 +1401,7 @@ public abstract class e9j {
                         boolean zJ2 = wceVar2.j(a2kVar2);
                         Object objO2 = wceVar2.o0();
                         if (zJ2 || objO2 == pk5Var2) {
-                            aaj aajVar = new aaj(1, a2kVar2, a2k.class, "onEndContentClick", "onEndContentClick(Lcom/alltrails/infra/ui/compose/map/layer/menu/component/layermenuitem/EndContentType;)V", 0, (byte) 18);
+                            aaj aajVar = new aaj(1, a2kVar2, a2k.class, "onEndContentClick", "onEndContentClick(Lcom/qazaqtour/infra/ui/compose/map/layer/menu/component/layermenuitem/EndContentType;)V", 0, (byte) 18);
                             wceVar2.R0(aajVar);
                             objO2 = aajVar;
                         }
@@ -1417,7 +1417,7 @@ public abstract class e9j {
                         boolean zJ4 = wceVar2.j(a2kVar2);
                         Object objO4 = wceVar2.o0();
                         if (zJ4 || objO4 == pk5Var2) {
-                            aaj aajVar3 = new aaj(1, a2kVar2, a2k.class, "onConditionSelected", "onConditionSelected(Lcom/alltrails/infra/ui/compose/map/layer/menu/component/options/BaseConditionsOption;)V", 0, (byte) 20);
+                            aaj aajVar3 = new aaj(1, a2kVar2, a2k.class, "onConditionSelected", "onConditionSelected(Lcom/qazaqtour/infra/ui/compose/map/layer/menu/component/options/BaseConditionsOption;)V", 0, (byte) 20);
                             wceVar2.R0(aajVar3);
                             objO4 = aajVar3;
                         }
@@ -1441,7 +1441,7 @@ public abstract class e9j {
                         boolean zJ7 = wceVar2.j(a2kVar2);
                         Object objO7 = wceVar2.o0();
                         if (zJ7 || objO7 == pk5Var2) {
-                            aaj aajVar4 = new aaj(1, a2kVar2, a2k.class, "onAlertClick", "onAlertClick(Lcom/alltrails/infra/ui/compose/map/layer/menu/component/ComponentExistsInOtherDownloads$AlertType;)V", 0, (byte) 21);
+                            aaj aajVar4 = new aaj(1, a2kVar2, a2k.class, "onAlertClick", "onAlertClick(Lcom/qazaqtour/infra/ui/compose/map/layer/menu/component/ComponentExistsInOtherDownloads$AlertType;)V", 0, (byte) 21);
                             wceVar2.R0(aajVar4);
                             objO7 = aajVar4;
                         }

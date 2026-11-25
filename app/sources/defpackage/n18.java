@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.list.bottomsheet.SaveToListBottomSheetFragment;
-import com.alltrails.onboarding.ui.education.PlusEducationHubActivity;
-import com.alltrails.onboarding.ui.welcome.PlusWelcomeFragment;
+import com.qazaqtour.qazaqtour.ui.list.bottomsheet.SaveToListBottomSheetFragment;
+import com.qazaqtour.onboarding.ui.education.PlusEducationHubActivity;
+import com.qazaqtour.onboarding.ui.welcome.PlusWelcomeFragment;
 import dagger.android.support.a;
 import io.netty.handler.codec.http.HttpConstants;
 

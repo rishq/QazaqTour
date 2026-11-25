@@ -11,7 +11,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import io.netty.handler.codec.http.HttpConstants;
@@ -2247,27 +2247,27 @@ public abstract class nw4 {
             ect ectVar = gct.c;
             switch (str.hashCode()) {
                 case -1256037238:
-                    if (str.equals("urn:alltrails:collaboration:alerts:invitation-expired")) {
+                    if (str.equals("urn:qazaqtour:collaboration:alerts:invitation-expired")) {
                         return ay.INVITATION_EXPIRED;
                     }
                     break;
                 case -969507814:
-                    if (str.equals("urn:alltrails:collaboration:alerts:items-removed")) {
+                    if (str.equals("urn:qazaqtour:collaboration:alerts:items-removed")) {
                         return ay.ITEMS_REMOVED;
                     }
                     break;
                 case -100940445:
-                    if (str.equals("urn:alltrails:collaboration:alerts:full-list")) {
+                    if (str.equals("urn:qazaqtour:collaboration:alerts:full-list")) {
                         return ay.FULL_LIST;
                     }
                     break;
                 case -26773470:
-                    if (str.equals("urn:alltrails:collaboration:alerts:ownership-transfer")) {
+                    if (str.equals("urn:qazaqtour:collaboration:alerts:ownership-transfer")) {
                         return ay.OWNERSHIP_TRANSFER;
                     }
                     break;
                 case 1422995554:
-                    if (str.equals("urn:alltrails:collaboration:alerts:joined")) {
+                    if (str.equals("urn:qazaqtour:collaboration:alerts:joined")) {
                         return ay.JOINED;
                     }
                     break;

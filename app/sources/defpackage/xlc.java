@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import java.util.UUID;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

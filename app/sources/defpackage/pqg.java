@@ -2,10 +2,10 @@ package defpackage;
 
 import android.content.res.Resources;
 import android.location.Location;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.record.telemetry.RecordingTelemetryFragment;
-import com.alltrails.infra.deeplink.navtypes.ResultEntryPoint;
-import com.alltrails.shared.flexmap.android.models.FlexMapPadding$Dp;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.record.telemetry.RecordingTelemetryFragment;
+import com.qazaqtour.infra.deeplink.navtypes.ResultEntryPoint;
+import com.qazaqtour.shared.flexmap.android.models.FlexMapPadding$Dp;
 import io.ktor.sse.ServerSentEventKt;
 import java.util.ArrayList;
 import java.util.Collection;

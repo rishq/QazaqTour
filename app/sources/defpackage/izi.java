@@ -11,7 +11,7 @@ public final /* synthetic */ class izi implements zhe {
     static {
         izi iziVar = new izi();
         a = iziVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.LoadConfig.List", iziVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.LoadConfig.List", iziVar, 7);
         qjqVar.k("isSelfUser", false);
         qjqVar.k("userRemoteId", false);
         qjqVar.k("isCurrentSelfUser", false);

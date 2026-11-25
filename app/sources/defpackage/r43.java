@@ -9,8 +9,8 @@ public final /* synthetic */ class r43 implements zhe {
     static {
         r43 r43Var = new r43();
         a = r43Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.experiment.experiments.payload.BaseMapStyleIds", r43Var, 2);
-        qjqVar.k("alltrails-base", false);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.experiment.experiments.payload.BaseMapStyleIds", r43Var, 2);
+        qjqVar.k("qazaqtour-base", false);
         qjqVar.k("satellite", false);
         descriptor = qjqVar;
     }

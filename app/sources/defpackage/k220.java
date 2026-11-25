@@ -2,7 +2,7 @@ package defpackage;
 
 import androidx.compose.foundation.b;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
 

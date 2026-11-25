@@ -9,7 +9,7 @@ public final /* synthetic */ class sua implements zhe {
     static {
         sua suaVar = new sua();
         a = suaVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.EstimatedTimeDto", suaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.EstimatedTimeDto", suaVar, 2);
         qjqVar.k("value", true);
         qjqVar.k("unit", true);
         descriptor = qjqVar;

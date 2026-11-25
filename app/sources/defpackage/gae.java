@@ -2,7 +2,7 @@ package defpackage;
 
 import androidx.compose.foundation.b;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
@@ -54,7 +54,7 @@ public final /* synthetic */ class gae implements a4e {
                     boolean zJ = wceVar.j(z9eVar);
                     Object objO0 = wceVar.o0();
                     if (zJ || objO0 == pk5Var) {
-                        objO0 = new rud(1, z9eVar, z9e.class, "onTrailDetailsButtonClick", "onTrailDetailsButtonClick(Lcom/alltrails/gallery/ui/highlights/model/HighlightItemViewState;)V", 0, (byte) 12);
+                        objO0 = new rud(1, z9eVar, z9e.class, "onTrailDetailsButtonClick", "onTrailDetailsButtonClick(Lcom/qazaqtour/gallery/ui/highlights/model/HighlightItemViewState;)V", 0, (byte) 12);
                         wceVar.R0(objO0);
                     }
                     dfh dfhVar = (dfh) objO0;
@@ -92,7 +92,7 @@ public final /* synthetic */ class gae implements a4e {
                     boolean zJ2 = wceVar2.j(z9eVar2);
                     Object objO2 = wceVar2.o0();
                     if (zJ2 || objO2 == pk5Var) {
-                        sxn sxnVar = new sxn(1, z9eVar2, z9e.class, "onTrailDetailsButtonClick", "onTrailDetailsButtonClick(Lcom/alltrails/gallery/ui/highlights/model/HighlightItemViewState;)V", 0, (byte) 14);
+                        sxn sxnVar = new sxn(1, z9eVar2, z9e.class, "onTrailDetailsButtonClick", "onTrailDetailsButtonClick(Lcom/qazaqtour/gallery/ui/highlights/model/HighlightItemViewState;)V", 0, (byte) 14);
                         wceVar2.R0(sxnVar);
                         objO2 = sxnVar;
                     }
@@ -131,7 +131,7 @@ public final /* synthetic */ class gae implements a4e {
                     boolean zJ3 = wceVar3.j(z9eVar3);
                     Object objO4 = wceVar3.o0();
                     if (zJ3 || objO4 == pk5Var) {
-                        objO4 = new sxn(1, z9eVar3, z9e.class, "onTrailDetailsButtonClick", "onTrailDetailsButtonClick(Lcom/alltrails/gallery/ui/highlights/model/HighlightItemViewState;)V", 0, (byte) 22);
+                        objO4 = new sxn(1, z9eVar3, z9e.class, "onTrailDetailsButtonClick", "onTrailDetailsButtonClick(Lcom/qazaqtour/gallery/ui/highlights/model/HighlightItemViewState;)V", 0, (byte) 22);
                         wceVar3.R0(objO4);
                     }
                     dfh dfhVar2 = (dfh) objO4;

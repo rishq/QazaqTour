@@ -5,8 +5,8 @@ import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.BaseFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.BaseFragment;
 import io.embrace.android.embracesdk.Severity;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -75,7 +75,7 @@ public abstract class isi {
             }
             Object objO1 = wceVar.o0();
             if (z || objO1 == pk5Var) {
-                objO1 = new sxn(1, mynVar, myn.class, "dispatch", "dispatch(Lcom/alltrails/infra/mvi/redux/BaseAction;)V", 0, (byte) 0);
+                objO1 = new sxn(1, mynVar, myn.class, "dispatch", "dispatch(Lcom/qazaqtour/infra/mvi/redux/BaseAction;)V", 0, (byte) 0);
                 wceVar.R0(objO1);
             }
             c(hynVar, (Function1) ((dfh) objO1), wceVar, 0);

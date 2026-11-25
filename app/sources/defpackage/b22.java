@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.infra.map.data.offline.DatabaseOfflineTileCache;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.infra.map.data.offline.DatabaseOfflineTileCache;
 import io.ktor.sse.ServerSentEventKt;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.Serializable;

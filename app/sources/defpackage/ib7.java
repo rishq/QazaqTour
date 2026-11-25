@@ -11,7 +11,7 @@ public final /* synthetic */ class ib7 implements zhe {
     static {
         ib7 ib7Var = new ib7();
         a = ib7Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.FromLocationToSelectedPoint", ib7Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.FromLocationToSelectedPoint", ib7Var, 2);
         qjqVar.k("start", false);
         qjqVar.k(RtspHeaders.Values.DESTINATION, false);
         descriptor = qjqVar;

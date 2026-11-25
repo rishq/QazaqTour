@@ -9,7 +9,7 @@ public final /* synthetic */ class j6t implements zhe {
     static {
         j6t j6tVar = new j6t();
         a = j6tVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.promotion.RepositoryPromotion", j6tVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.promotion.RepositoryPromotion", j6tVar, 6);
         qjqVar.k("campaignId", false);
         qjqVar.k("productId", false);
         qjqVar.k("offerId", false);

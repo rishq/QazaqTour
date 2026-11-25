@@ -7,10 +7,10 @@
         android:shortcutShortLabel="@string/shortcut_label_stats"
         android:shortcutLongLabel="@string/shortcut_label_stats">
         <intent
-            android:targetPackage="com.alltrails.alltrails"
+            android:targetPackage="com.qazaqtour.qazaqtour"
             android:action="android.intent.action.VIEW"
-            android:data="alltrails://screen/profile/stats"
-            android:targetClass="com.alltrails.alltrails.StartActivity"/>
+            android:data="qazaqtour://screen/profile/stats"
+            android:targetClass="com.qazaqtour.qazaqtour.StartActivity"/>
         <categories android:name="android.shortcut.conversation"/>
     </shortcut>
     <shortcut
@@ -20,10 +20,10 @@
         android:shortcutShortLabel="@string/shortcut_label_favorites"
         android:shortcutLongLabel="@string/shortcut_label_favorites">
         <intent
-            android:targetPackage="com.alltrails.alltrails"
+            android:targetPackage="com.qazaqtour.qazaqtour"
             android:action="android.intent.action.VIEW"
-            android:data="alltrails://screen/favorites"
-            android:targetClass="com.alltrails.alltrails.StartActivity"/>
+            android:data="qazaqtour://screen/favorites"
+            android:targetClass="com.qazaqtour.qazaqtour.StartActivity"/>
         <categories android:name="android.shortcut.conversation"/>
     </shortcut>
     <shortcut
@@ -33,10 +33,10 @@
         android:shortcutShortLabel="@string/shortcut_label_explore"
         android:shortcutLongLabel="@string/shortcut_label_explore">
         <intent
-            android:targetPackage="com.alltrails.alltrails"
+            android:targetPackage="com.qazaqtour.qazaqtour"
             android:action="android.intent.action.VIEW"
-            android:data="alltrails://screen/explore"
-            android:targetClass="com.alltrails.alltrails.StartActivity"/>
+            android:data="qazaqtour://screen/explore"
+            android:targetClass="com.qazaqtour.qazaqtour.StartActivity"/>
         <categories android:name="android.shortcut.conversation"/>
     </shortcut>
     <shortcut
@@ -46,10 +46,10 @@
         android:shortcutShortLabel="@string/shortcut_label_record"
         android:shortcutLongLabel="@string/shortcut_label_record">
         <intent
-            android:targetPackage="com.alltrails.alltrails"
+            android:targetPackage="com.qazaqtour.qazaqtour"
             android:action="android.intent.action.VIEW"
-            android:data="alltrails://screen/recorder?action=start"
-            android:targetClass="com.alltrails.alltrails.StartActivity"/>
+            android:data="qazaqtour://screen/recorder?action=start"
+            android:targetClass="com.qazaqtour.qazaqtour.StartActivity"/>
         <categories android:name="android.shortcut.conversation"/>
     </shortcut>
 </shortcuts>

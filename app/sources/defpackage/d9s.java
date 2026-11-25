@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.res.Resources;
 import android.util.TypedValue;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailException;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailException;
 import java.io.Serializable;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

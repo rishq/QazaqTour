@@ -11,10 +11,10 @@ import androidx.appcompat.widget.AppCompatSpinner;
 import androidx.appcompat.widget.AppCompatTextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.RecyclerView;
-import com.alltrails.alltrails.R;
-import com.alltrails.bannertoolbar.BannerToolbar;
-import com.alltrails.bannertoolbar.BannerToolbarItemCard;
-import com.alltrails.denali.view.DenaliButtonDefaultMedium;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.bannertoolbar.BannerToolbar;
+import com.qazaqtour.bannertoolbar.BannerToolbarItemCard;
+import com.qazaqtour.denali.view.DenaliButtonDefaultMedium;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */

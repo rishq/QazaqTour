@@ -1,11 +1,11 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.invalid.localmunity.page.CommunityActivity;
-import com.alltrails.cmty.collab.lists.ui.collaboratorsdrawer.CollaboratorsDrawerFragment;
-import com.alltrails.shared.device.integration.ui.settings.ConnectedDeviceSettingsFragment;
+import com.qazaqtour.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.invalid.localmunity.page.CommunityActivity;
+import com.qazaqtour.cmty.collab.lists.ui.collaboratorsdrawer.CollaboratorsDrawerFragment;
+import com.qazaqtour.shared.device.integration.ui.settings.ConnectedDeviceSettingsFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.File;
 import kotlin.Unit;

@@ -6,12 +6,12 @@ import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import androidx.lifecycle.LifecycleDestroyedException;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.navigator.NavigatorAction$RequestSheetAtState;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
-import com.alltrails.alltrails.ui.record.liveshare.LiveShareSettingsFragment;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.navigator.liveshare.ui.LiveShareNoConnectionDialog;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$RequestSheetAtState;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.record.liveshare.LiveShareSettingsFragment;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.navigator.liveshare.ui.LiveShareNoConnectionDialog;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Collection;
@@ -256,7 +256,7 @@ public final class x7m implements add {
                                                 }
                                                 switch (cz0.c[i43VarFromLegacyEquivalent.ordinal()]) {
                                                     case 1:
-                                                        al0Var = al0.Alltrailsv2;
+                                                        al0Var = al0.QazaqTourv2;
                                                         break;
                                                     case 2:
                                                         al0Var = al0.Osm;

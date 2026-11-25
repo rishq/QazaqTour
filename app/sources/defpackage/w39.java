@@ -11,7 +11,7 @@ public final /* synthetic */ class w39 implements zhe {
     static {
         w39 w39Var = new w39();
         a = w39Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.promotion.DeprecatedPromotion", w39Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.promotion.DeprecatedPromotion", w39Var, 4);
         qjqVar.k("campaignId", true);
         qjqVar.k("textExtras", false);
         qjqVar.k("cta", false);

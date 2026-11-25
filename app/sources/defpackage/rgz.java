@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.TrailDetailsRecordingListFragment;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.jvm.functions.Function0;

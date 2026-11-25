@@ -5,11 +5,11 @@ import android.content.Intent;
 import android.net.Uri;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.alltrails.ui.passport.StampBookActivity;
-import com.alltrails.feature.yearinreview.ui.YearInReviewActivity;
-import com.alltrails.ugc.filter.ui.ReportAndBlockPostConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.passport.StampBookActivity;
+import com.qazaqtour.feature.yearinreview.ui.YearInReviewActivity;
+import com.qazaqtour.ugc.filter.ui.ReportAndBlockPostConfirmationDialogFragment;
 import io.netty.handler.codec.http.multipart.HttpPostBodyUtil;
 import kotlin.jvm.internal.Intrinsics;
 

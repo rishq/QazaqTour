@@ -11,7 +11,7 @@ import androidx.compose.runtime.snapshots.SnapshotStateList;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.media3.ui.PlayerView;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.CameraChanged;
 import com.mapbox.maps.CameraChangedCallback;
 import com.mapbox.maps.MapLoadingError;
@@ -140,7 +140,7 @@ public abstract class pgj {
         if (!file.exists() || !file.isDirectory()) {
             return null;
         }
-        File file2 = new File(file, u.k("AllTrails-log-", Build.DEVICE, "-", c.q(hyg.a(), ServerSentEventKt.COLON, "-", false), ".zip"));
+        File file2 = new File(file, u.k("QazaqTour-log-", Build.DEVICE, "-", c.q(hyg.a(), ServerSentEventKt.COLON, "-", false), ".zip"));
         try {
             if (file2.exists()) {
                 file2.delete();
@@ -149,7 +149,7 @@ public abstract class pgj {
             try {
                 try {
                     ZipOutputStream zipOutputStream = new ZipOutputStream(fileOutputStream);
-                    A(iz4.j("tiles.db", "alltrails", "database_content.db", "database_download_progress.db"), context, zipOutputStream);
+                    A(iz4.j("tiles.db", "qazaqtour", "database_content.db", "database_download_progress.db"), context, zipOutputStream);
                     try {
                         zipOutputStream.putNextEntry(new ZipEntry("deviceinfo.txt"));
                         OutputStreamWriter outputStreamWriter = new OutputStreamWriter(zipOutputStream);
@@ -227,11 +227,11 @@ public abstract class pgj {
         }
         File[] fileArrListFiles = file.listFiles();
         vei veiVarB = a.b();
-        File file2 = new File(file, "AllTrails-latest.txt");
+        File file2 = new File(file, "QazaqTour-latest.txt");
         if (file2.exists()) {
             veiVarB.add(file2);
         }
-        File file3 = new File(file, "AllTrails-additional.txt");
+        File file3 = new File(file, "QazaqTour-additional.txt");
         if (file3.exists()) {
             veiVarB.add(file3);
         }
@@ -1851,7 +1851,7 @@ public abstract class pgj {
                     boolean z2 = i3 == 4 || wceVar.j(jrnVar);
                     Object objO1 = wceVar.o0();
                     if (z2 || objO1 == pk5Var2) {
-                        objO1 = new ijm(1, jrnVar, jrn.class, "onReportIssueClick", "onReportIssueClick(Lcom/alltrails/observations/ui/reportissue/model/ObservationIssue;)V", 0, (byte) 20);
+                        objO1 = new ijm(1, jrnVar, jrn.class, "onReportIssueClick", "onReportIssueClick(Lcom/qazaqtour/observations/ui/reportissue/model/ObservationIssue;)V", 0, (byte) 20);
                         wceVar.R0(objO1);
                     }
                     egj.h((i2 >> 3) & 14, wceVar, function0, (Function1) ((dfh) objO1));
@@ -13460,7 +13460,7 @@ public abstract class pgj {
                         Object objO4 = wceVar.o0();
                         if (zJ3 || objO4 == pk5Var) {
                             ge30Var4 = ge30Var3;
-                            objO4 = new f820(1, ge30Var4, ge30.class, "onEvent", "onEvent(Lcom/alltrails/feature/yearinreview/ui/model/YearInReviewEvent;)V", 0, (byte) 9);
+                            objO4 = new f820(1, ge30Var4, ge30.class, "onEvent", "onEvent(Lcom/qazaqtour/feature/yearinreview/ui/model/YearInReviewEvent;)V", 0, (byte) 9);
                             wceVar.R0(objO4);
                         } else {
                             ge30Var4 = ge30Var3;

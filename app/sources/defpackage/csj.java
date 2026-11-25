@@ -6,9 +6,9 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.map.MapDownloadIndicatorView;
-import com.alltrails.magicimagepager.MagicImagePager;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.map.MapDownloadIndicatorView;
+import com.qazaqtour.magicimagepager.MagicImagePager;
 import com.google.android.material.card.MaterialCardView;
 import kotlin.text.StringsKt;
 

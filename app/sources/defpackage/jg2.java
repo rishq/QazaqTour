@@ -2,11 +2,11 @@ package defpackage;
 
 import android.content.Intent;
 import androidx.fragment.app.q;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
-import com.alltrails.alltrails.ui.sharing.BaseShareFragment;
-import com.alltrails.denali.compose.dialog.ComposeToastHost;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.BaseShareFragment;
+import com.qazaqtour.denali.compose.dialog.ComposeToastHost;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import kotlin.Unit;
 import kotlin.collections.a;
 import kotlin.coroutines.Continuation;

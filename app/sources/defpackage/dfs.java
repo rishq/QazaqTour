@@ -2,7 +2,7 @@ package defpackage;
 
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.joran.action.Action;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import java.io.Serializable;
 import java.util.ArrayList;

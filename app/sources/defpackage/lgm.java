@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.app.Activity;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
@@ -116,7 +116,7 @@ public abstract class lgm {
             boolean z7 = ((i3 & 57344) == 16384 || wceVar.j(ipoVar)) ? true : z3;
             Object objO1 = wceVar.o0();
             if (z7 || objO1 == pk5Var) {
-                objO1 = new hsk(1, ipoVar, ipo.class, "onOverlayEvent", "onOverlayEvent(Lcom/alltrails/overlays/ui/OverlayUiEvent;)V", 0, (byte) 23);
+                objO1 = new hsk(1, ipoVar, ipo.class, "onOverlayEvent", "onOverlayEvent(Lcom/qazaqtour/overlays/ui/OverlayUiEvent;)V", 0, (byte) 23);
                 wceVar.R0(objO1);
             }
             w2lVar.V0(3072, wceVar, tfgVar, null, (Function1) ((dfh) objO1));
@@ -130,7 +130,7 @@ public abstract class lgm {
             }
             Object objO2 = wceVar.o0();
             if (z3 || objO2 == pk5Var) {
-                objO2 = new hsk(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 24);
+                objO2 = new hsk(1, aumVar, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 24);
                 wceVar.R0(objO2);
             }
             chj.h(a210Var, c5tVar, eqmVar, (Function1) ((dfh) objO2), fk3.a.a(l7lVar, jy9.j), wceVar, 0);

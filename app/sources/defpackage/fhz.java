@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.content.res.Resources;
 import android.view.View;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import java.util.ArrayList;
 import java.util.List;

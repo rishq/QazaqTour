@@ -9,7 +9,7 @@ public final /* synthetic */ class ngx implements zhe {
     static {
         ngx ngxVar = new ngx();
         a = ngxVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.subscription.mgmt.ui.SubManagementRoute.ReiManagement", ngxVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.subscription.mgmt.ui.SubManagementRoute.ReiManagement", ngxVar, 1);
         qjqVar.k("initialRoute", false);
         descriptor = qjqVar;
     }

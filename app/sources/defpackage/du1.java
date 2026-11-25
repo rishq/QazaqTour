@@ -9,7 +9,7 @@ public final /* synthetic */ class du1 implements zhe {
     static {
         du1 du1Var = new du1();
         a = du1Var;
-        qjq qjqVar = new qjq("com.alltrails.landmark.lens.data.model.ArFinderLandmarkResponseApiModel.BoundingBox", du1Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.landmark.lens.data.model.ArFinderLandmarkResponseApiModel.BoundingBox", du1Var, 4);
         qjqVar.k("northWest", false);
         qjqVar.k("southEast", false);
         qjqVar.k("northEast", false);

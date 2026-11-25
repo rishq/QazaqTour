@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.LogbookEntryPoint;
 import com.mapbox.common.TileStore;
 import com.mapbox.maps.MapView;
 import io.netty.handler.codec.rtsp.RtspHeaders;

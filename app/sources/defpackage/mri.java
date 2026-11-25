@@ -13,7 +13,7 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.spi.CallerData;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.MapInitOptions;
 import com.mapbox.maps.MapView;
 import io.ktor.utils.io.ByteChannelKt;

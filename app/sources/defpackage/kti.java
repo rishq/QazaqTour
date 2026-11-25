@@ -5,10 +5,10 @@ import android.app.PendingIntent;
 import android.app.TaskStackBuilder;
 import android.content.Context;
 import android.content.Intent;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.track.recorder.LiveShareNotificationService;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.navigator.NavigatorActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.track.recorder.LiveShareNotificationService;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorActivity;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes.dex */
@@ -27,7 +27,7 @@ public final class kti {
             d8nVar.i(b(false));
             d8nVar.z(System.currentTimeMillis());
             d8nVar.s(1);
-            d8nVar.v(R.drawable.alltrails_notification_icon);
+            d8nVar.v(R.drawable.qazaqtour_notification_icon);
             d8nVar.k(context.getString(R.string.live_share_notification_before_end_time_title));
             d8nVar.j(context.getString(R.string.live_share_notification_before_end_time_content, str));
             d8nVar.b(new z7n(0, context.getString(R.string.live_share_notification_before_end_time_button), b(true)));
@@ -44,7 +44,7 @@ public final class kti {
         d8nVar2.i(b(false));
         d8nVar2.z(System.currentTimeMillis());
         d8nVar2.s(1);
-        d8nVar2.v(R.drawable.alltrails_notification_icon);
+        d8nVar2.v(R.drawable.qazaqtour_notification_icon);
         d8nVar2.k(context.getString(R.string.live_share_notification_after_end_time_title));
         d8nVar2.j(context.getString(R.string.live_share_notification_after_end_time_content, str));
         d8nVar2.b(new z7n(0, context.getString(R.string.live_share_notification_after_end_time_button), b(true)));

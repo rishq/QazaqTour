@@ -9,7 +9,7 @@ public final /* synthetic */ class osl implements zhe {
     static {
         osl oslVar = new osl();
         a = oslVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Park", oslVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Park", oslVar, 1);
         qjqVar.k("identifier", false);
         descriptor = qjqVar;
     }

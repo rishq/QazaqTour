@@ -11,7 +11,7 @@ public final /* synthetic */ class wba implements zhe {
     static {
         wba wbaVar = new wba();
         a = wbaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.video.EndpointAttachMapVideo.Response.Video", wbaVar, 16);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.video.EndpointAttachMapVideo.Response.Video", wbaVar, 16);
         qjqVar.k("id", false);
         qjqVar.k("uploadId", false);
         qjqVar.k("status", false);

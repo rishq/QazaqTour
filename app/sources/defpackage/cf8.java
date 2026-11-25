@@ -59,9 +59,9 @@ public final class cf8 implements Application.ActivityLifecycleCallbacks {
             }
             ye8 ye8Var = new ye8(activity);
             ye8Var.setViewCompositionStrategy(vlf.w);
-            ye8Var.setTag(com.alltrails.alltrails.R.id.view_tree_lifecycle_owner, activity instanceof l8i ? (l8i) activity : null);
-            ye8Var.setTag(com.alltrails.alltrails.R.id.view_tree_view_model_store_owner, activity instanceof ol20 ? (ol20) activity : null);
-            ye8Var.setTag(com.alltrails.alltrails.R.id.view_tree_saved_state_registry_owner, activity instanceof iqu ? (iqu) activity : null);
+            ye8Var.setTag(com.qazaqtour.qazaqtour.R.id.view_tree_lifecycle_owner, activity instanceof l8i ? (l8i) activity : null);
+            ye8Var.setTag(com.qazaqtour.qazaqtour.R.id.view_tree_view_model_store_owner, activity instanceof ol20 ? (ol20) activity : null);
+            ye8Var.setTag(com.qazaqtour.qazaqtour.R.id.view_tree_saved_state_registry_owner, activity instanceof iqu ? (iqu) activity : null);
             ye8Var.setTranslationZ(10000.0f);
             ye8Var.setDrawerOpenAccessor(new b97((byte) 26));
             ye8Var.setUpdatePosition(new xb8((byte) 21));

@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.net.Uri;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.observations.ObservationsActivity;
+import com.qazaqtour.qazaqtour.ui.observations.ObservationsActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
@@ -94,7 +94,7 @@ public final /* synthetic */ class ivn implements Function2 {
                             Object objO2 = wceVar2.o0();
                             if (zJ || objO2 == pk5Var) {
                                 h44Var = h44Var2;
-                                ijm ijmVar = new ijm(1, observationsActivity2, ObservationsActivity.class, "downloadTrail", "downloadTrail(Lcom/alltrails/model/MapIdentifier;)V", 0, (byte) 24);
+                                ijm ijmVar = new ijm(1, observationsActivity2, ObservationsActivity.class, "downloadTrail", "downloadTrail(Lcom/qazaqtour/model/MapIdentifier;)V", 0, (byte) 24);
                                 wceVar2.R0(ijmVar);
                                 objO2 = ijmVar;
                             } else {

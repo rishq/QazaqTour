@@ -9,7 +9,7 @@ public final /* synthetic */ class cp implements zhe {
     static {
         cp cpVar = new cp();
         a = cpVar;
-        qjq qjqVar = new qjq("com.alltrails.vendor.ada.AdaChatbotTokenService.Response", cpVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.vendor.ada.AdaChatbotTokenService.Response", cpVar, 1);
         qjqVar.k("token", false);
         descriptor = qjqVar;
     }

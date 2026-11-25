@@ -3,11 +3,11 @@ package defpackage;
 import android.content.Context;
 import android.os.Bundle;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
-import com.alltrails.shared.premium.upsell.ui.embedded.j;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.j;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.Arrays;
 import java.util.List;
@@ -99,7 +99,7 @@ public final /* synthetic */ class y3s implements Function2 {
                     boolean zJ2 = wceVar3.j(dfsVarE0);
                     Object objO2 = wceVar3.o0();
                     if (zJ2 || objO2 == pk5Var) {
-                        wyp wypVar = new wyp(1, dfsVarE0, dfs.class, "onRemoveVideoClick", "onRemoveVideoClick(Lcom/alltrails/recording/detail/ui/video/ActivityVideoItemViewState;)V", 0, (byte) 18);
+                        wyp wypVar = new wyp(1, dfsVarE0, dfs.class, "onRemoveVideoClick", "onRemoveVideoClick(Lcom/qazaqtour/recording/detail/ui/video/ActivityVideoItemViewState;)V", 0, (byte) 18);
                         wceVar3.R0(wypVar);
                         objO2 = wypVar;
                     }
@@ -348,7 +348,7 @@ public final /* synthetic */ class y3s implements Function2 {
                         boolean zJ9 = wceVar10.j(blvVar);
                         Object objO10 = wceVar10.o0();
                         if (zJ9 || objO10 == pk5Var) {
-                            jsn jsnVar = new jsn(0, blvVar, blv.class, "onInitiateGarminAuth", "onInitiateGarminAuth-TOexAKM(Lcom/alltrails/base/ids/AlltrailsIdentity$Map$CanonicalId;Lcom/alltrails/base/ids/AlltrailsIdentity$Trail$CanonicalId;)V", 0, (byte) 12);
+                            jsn jsnVar = new jsn(0, blvVar, blv.class, "onInitiateGarminAuth", "onInitiateGarminAuth-TOexAKM(Lcom/qazaqtour/base/ids/QazaqTourIdentity$Map$CanonicalId;Lcom/qazaqtour/base/ids/QazaqTourIdentity$Trail$CanonicalId;)V", 0, (byte) 12);
                             wceVar10.R0(jsnVar);
                             objO10 = jsnVar;
                         }

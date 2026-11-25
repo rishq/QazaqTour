@@ -11,7 +11,7 @@ public final /* synthetic */ class v8v implements zhe {
     static {
         v8v v8vVar = new v8v();
         a = v8vVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.SectionEventPropertiesDto", v8vVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.SectionEventPropertiesDto", v8vVar, 6);
         qjqVar.k("sectionType", true);
         qjqVar.k("sectionIndex", true);
         qjqVar.k("detailedSectionType", true);

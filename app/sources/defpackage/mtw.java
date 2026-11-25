@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.trail.reviews.TrailAddReviewFragment;
+import com.qazaqtour.qazaqtour.ui.trail.reviews.TrailAddReviewFragment;
 import com.mapbox.bindgen.Value;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
@@ -16,11 +16,11 @@ public final /* synthetic */ class mtw extends v4e implements Function2 {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public mtw(TrailAddReviewFragment trailAddReviewFragment, byte b) {
-        super(2, trailAddReviewFragment, TrailAddReviewFragment.class, "updateActivityTags", "updateActivityTags(Lcom/alltrails/alltrails/ui/recordingdetail/horizontaltags/HorizontalTagItem;Z)V", 0);
+        super(2, trailAddReviewFragment, TrailAddReviewFragment.class, "updateActivityTags", "updateActivityTags(Lcom/qazaqtour/qazaqtour/ui/recordingdetail/horizontaltags/HorizontalTagItem;Z)V", 0);
         this.b = b;
         switch (b) {
             case 5:
-                super(2, trailAddReviewFragment, TrailAddReviewFragment.class, "updateConditionTags", "updateConditionTags(Lcom/alltrails/alltrails/ui/recordingdetail/horizontaltags/HorizontalTagItem;Z)V", 0);
+                super(2, trailAddReviewFragment, TrailAddReviewFragment.class, "updateConditionTags", "updateConditionTags(Lcom/qazaqtour/qazaqtour/ui/recordingdetail/horizontaltags/HorizontalTagItem;Z)V", 0);
                 break;
             default:
                 break;
@@ -130,7 +130,7 @@ public final /* synthetic */ class mtw extends v4e implements Function2 {
                 b020Var.getClass();
                 String strA = tos.a.b(nhiVar.getClass()).A();
                 if (strA != null && b020Var.D.add(strA)) {
-                    b020Var.J6(nhiVar, iIntValue, new q31(3, b020Var.p, rhi.class, "logViewed", "logViewed-J1-UV3M(JLcom/alltrails/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, (byte) 14));
+                    b020Var.J6(nhiVar, iIntValue, new q31(3, b020Var.p, rhi.class, "logViewed", "logViewed-J1-UV3M(JLcom/qazaqtour/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, (byte) 14));
                 }
                 return Unit.a;
             case 9:
@@ -139,7 +139,7 @@ public final /* synthetic */ class mtw extends v4e implements Function2 {
                 nhiVar2.getClass();
                 b020 b020Var2 = (b020) this.receiver;
                 b020Var2.getClass();
-                b020Var2.J6(nhiVar2, iIntValue2, new q31(3, b020Var2.p, rhi.class, "logTapped", "logTapped-J1-UV3M(JLcom/alltrails/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, HttpConstants.CR));
+                b020Var2.J6(nhiVar2, iIntValue2, new q31(3, b020Var2.p, rhi.class, "logTapped", "logTapped-J1-UV3M(JLcom/qazaqtour/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, HttpConstants.CR));
                 if (nhiVar2 instanceof lhi) {
                     ln1.f0(a930.G(b020Var2), null, null, new qs00((Object) b020Var2, (Object) ((lhi) nhiVar2).c, continuation, (byte) 20), 3);
                 } else {
@@ -158,7 +158,7 @@ public final /* synthetic */ class mtw extends v4e implements Function2 {
                 nhiVar3.getClass();
                 b020 b020Var3 = (b020) this.receiver;
                 b020Var3.getClass();
-                b020Var3.J6(nhiVar3, iIntValue3, new q31(3, b020Var3.p, rhi.class, "logDismissed", "logDismissed-J1-UV3M(JLcom/alltrails/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, (byte) 12));
+                b020Var3.J6(nhiVar3, iIntValue3, new q31(3, b020Var3.p, rhi.class, "logDismissed", "logDismissed-J1-UV3M(JLcom/qazaqtour/feature/saved/ui/viewstate/ListHighlightViewState;I)V", 0, (byte) 12));
                 ln1.f0(a930.G(b020Var3), null, null, new qs00((Object) b020Var3, (Object) nhiVar3, continuation, (byte) 18), 3);
                 return Unit.a;
         }

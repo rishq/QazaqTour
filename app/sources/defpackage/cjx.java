@@ -88,7 +88,7 @@ public final class cjx {
             }
             str = (String) ((ghl) objM).c((d0r) this.c.getValue());
         } catch (IOException e2) {
-            tfj.k(ofyVar.a(), "SubscriptionCacheDelegate", "error getting cached AllTrailsSubscription map", e2, null, null, 24);
+            tfj.k(ofyVar.a(), "SubscriptionCacheDelegate", "error getting cached QazaqTourSubscription map", e2, null, null, 24);
             str = null;
         }
         if (str == null) {
@@ -189,7 +189,7 @@ public final class cjx {
                 hzg.W(obj);
             }
         } catch (IOException e2) {
-            tfj.k(ofyVar.a(), "SubscriptionCacheDelegate", "error invalidating AllTrailsSubscription map cache", e2, null, null, 24);
+            tfj.k(ofyVar.a(), "SubscriptionCacheDelegate", "error invalidating QazaqTourSubscription map cache", e2, null, null, 24);
         }
         return Unit.a;
     }

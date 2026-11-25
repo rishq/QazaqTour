@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import android.net.Uri;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.http.ContentDisposition;
 import java.util.ArrayList;
 import java.util.Iterator;

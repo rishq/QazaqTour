@@ -9,7 +9,7 @@ public final /* synthetic */ class dea implements zhe {
     static {
         dea deaVar = new dea();
         a = deaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.garmin.retrofit.EndpointGarminCourses.Response", deaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.garmin.retrofit.EndpointGarminCourses.Response", deaVar, 1);
         qjqVar.k("courseId", false);
         descriptor = qjqVar;
     }

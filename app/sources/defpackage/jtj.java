@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.model.MapIdentifier;
 import java.util.List;
 import java.util.Map;
 

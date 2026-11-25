@@ -8,7 +8,7 @@ public final class ek8 {
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
     /* JADX WARN: Code restructure failed: missing block: B:17:0x002b, code lost:
     
-        if (r2.equals("alltrails") == false) goto L29;
+        if (r2.equals("qazaqtour") == false) goto L29;
      */
     /* JADX WARN: Code restructure failed: missing block: B:20:0x0034, code lost:
     
@@ -29,7 +29,7 @@ public final class ek8 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:28:0x0053, code lost:
     
-        if (r2.equals("alltrailsalpha") == false) goto L29;
+        if (r2.equals("qazaqtouralpha") == false) goto L29;
      */
     /* JADX WARN: Code restructure failed: missing block: B:30:0x0056, code lost:
     
@@ -73,7 +73,7 @@ public final class ek8 {
         L24:
             goto L55
         L25:
-            java.lang.String r1 = "alltrails"
+            java.lang.String r1 = "qazaqtour"
             boolean r1 = r2.equals(r1)
             if (r1 != 0) goto L56
             goto L55
@@ -94,7 +94,7 @@ public final class ek8 {
             r0.<init>(r4)
             return r0
         L4d:
-            java.lang.String r1 = "alltrailsalpha"
+            java.lang.String r1 = "qazaqtouralpha"
             boolean r1 = r2.equals(r1)
             if (r1 != 0) goto L56
         L55:

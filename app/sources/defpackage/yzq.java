@@ -2,7 +2,7 @@ package defpackage;
 
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.lang.ref.WeakReference;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

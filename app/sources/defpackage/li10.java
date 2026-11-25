@@ -12,7 +12,7 @@ public final /* synthetic */ class li10 implements zhe {
     static {
         li10 li10Var = new li10();
         a = li10Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.UpsellAlert.PurchaseError.CrossPlatform", li10Var, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.PurchaseError.CrossPlatform", li10Var, 6);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k(ContentType.Message.TYPE, false);
         qjqVar.k("primaryCta", false);

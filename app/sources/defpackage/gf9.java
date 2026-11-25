@@ -11,7 +11,7 @@ public final /* synthetic */ class gf9 implements zhe {
     static {
         gf9 gf9Var = new gf9();
         a = gf9Var;
-        qjq qjqVar = new qjq("com.alltrails.reviews.domain.DifficultyChips", gf9Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.reviews.domain.DifficultyChips", gf9Var, 4);
         qjqVar.k("easy", false);
         qjqVar.k("moderate", false);
         qjqVar.k("hard", false);

@@ -4,7 +4,7 @@
     app:startDestination="@+id/fullscreen_home">
     <fragment
         android:label="FlyoverFragment"
-        android:name="com.alltrails.alltrails.ui.trail.flyovers.ui.FlyoverFragment"
+        android:name="com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.FlyoverFragment"
         android:id="@+id/flyoverFragment">
         <argument
             android:name="trailId"
@@ -20,7 +20,7 @@
             app:argType="string"/>
     </fragment>
     <fragment
-        android:name="com.alltrails.alltrails.ui.FullscreenHomeFragment"
+        android:name="com.qazaqtour.qazaqtour.ui.FullscreenHomeFragment"
         android:id="@+id/fullscreen_home">
         <action
             android:id="@+id/action_placeholder_to_flyoverFragment"

@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.LocationFilter;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.LocationFilter;
 import java.util.List;
 import kotlin.collections.CollectionsKt;
 import kotlin.collections.a;

@@ -2,10 +2,10 @@ package defpackage;
 
 import android.content.Context;
 import android.widget.Toast;
-import com.alltrails.alltrails.ui.contentlist.collablists.invite.InviteInformationModalDialog;
-import com.alltrails.alltrails.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Other;
-import com.alltrails.greylock.infra.environment.a;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.invite.InviteInformationModalDialog;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Other;
+import com.qazaqtour.greylock.infra.environment.a;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

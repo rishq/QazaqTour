@@ -9,7 +9,7 @@ public final /* synthetic */ class ki1 implements zhe {
     static {
         ki1 ki1Var = new ki1();
         a = ki1Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.subscription.ApiCoupon", ki1Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.subscription.ApiCoupon", ki1Var, 4);
         qjqVar.k("code", false);
         qjqVar.k("discountPercentage", true);
         qjqVar.k("discountSource", true);

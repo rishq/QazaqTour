@@ -120,7 +120,7 @@
             app:layout_constraintStart_toEndOf="@+id/trailMiniCardImage"
             app:layout_constraintTop_toBottomOf="@+id/trailMiniCardDifficultyAndRating"
             style="?attr/denaliText100Secondary"/>
-        <com.alltrails.alltrails.ui.map.MapDownloadIndicatorView
+        <com.qazaqtour.qazaqtour.ui.map.MapDownloadIndicatorView
             android:id="@+id/trailMiniCardDownloadIcon"
             android:background="?attr/selectableItemBackground"
             android:padding="@dimen/mini_card_save_icon_padding"
@@ -132,7 +132,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/trailMiniCardLocation"
             style="?attr/mapDownloadIndicator"/>
-        <com.alltrails.denali.view.DenaliLinkPrimarySmall
+        <com.qazaqtour.denali.view.DenaliLinkPrimarySmall
             android:id="@+id/trailMiniCardCloseButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

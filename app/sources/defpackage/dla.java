@@ -11,7 +11,7 @@ public final /* synthetic */ class dla implements zhe {
     static {
         dla dlaVar = new dla();
         a = dlaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide.StatList.ValuePart", dlaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide.StatList.ValuePart", dlaVar, 2);
         qjqVar.k(ContentType.Text.TYPE, false);
         qjqVar.k("role", true);
         descriptor = qjqVar;

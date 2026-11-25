@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.waypoints.bottomsheet.WaypointListBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.waypoints.bottomsheet.WaypointListBottomSheetFragment;
 import java.util.concurrent.atomic.AtomicReference;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

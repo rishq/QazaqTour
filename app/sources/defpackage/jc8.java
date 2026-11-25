@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import android.graphics.DashPathEffect;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Iterator;

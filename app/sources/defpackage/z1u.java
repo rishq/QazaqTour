@@ -11,7 +11,7 @@ public final /* synthetic */ class z1u implements zhe {
     static {
         z1u z1uVar = new z1u();
         a = z1uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutePhotoTourRequestApiModel.Route", z1uVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutePhotoTourRequestApiModel.Route", z1uVar, 1);
         qjqVar.k("paths", false);
         descriptor = qjqVar;
     }

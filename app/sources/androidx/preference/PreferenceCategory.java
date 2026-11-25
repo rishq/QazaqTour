@@ -2,7 +2,7 @@ package androidx.preference;
 
 import android.content.Context;
 import android.util.AttributeSet;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.b0r;
 import defpackage.koy;
 

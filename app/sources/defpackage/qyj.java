@@ -3,10 +3,10 @@ package defpackage;
 import android.content.Context;
 import android.os.Bundle;
 import android.widget.FrameLayout;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.navigator.NavigatorAction$RequestSheetAtState;
-import com.alltrails.growth.plus.upsell.ui.modular.ModularUpsellFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorAction$RequestSheetAtState;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ModularUpsellFragment;
 import io.ktor.http.ContentType;
 import io.ktor.http.MimesKt;
 import io.ktor.http.cio.MultipartEvent;
@@ -295,7 +295,7 @@ public final /* synthetic */ class qyj implements Function1 {
                 uqlVar.r.l(null);
                 return Unit.a;
             case 20:
-                com.alltrails.alltrails.ui.navigator.a aVar = (com.alltrails.alltrails.ui.navigator.a) obj2;
+                com.qazaqtour.qazaqtour.ui.navigator.a aVar = (com.qazaqtour.qazaqtour.ui.navigator.a) obj2;
                 b40 b40Var3 = (b40) obj;
                 aVar.b7(b40Var3.getLocalId());
                 aVar.e2 = b40Var3.getBounds();

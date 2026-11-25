@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
-import com.alltrails.model.filter.FilterKt;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.model.filter.FilterKt;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

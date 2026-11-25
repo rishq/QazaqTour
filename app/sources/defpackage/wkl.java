@@ -9,7 +9,7 @@ public final /* synthetic */ class wkl implements zhe {
     static {
         wkl wklVar = new wkl();
         a = wklVar;
-        qjq qjqVar = new qjq("com.alltrails.parks.passport.data.model.NationalParkVisitApiRequest", wklVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.parks.passport.data.model.NationalParkVisitApiRequest", wklVar, 2);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);
         descriptor = qjqVar;

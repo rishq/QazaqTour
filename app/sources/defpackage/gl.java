@@ -3,11 +3,11 @@ package defpackage;
 import android.content.Context;
 import android.graphics.Rect;
 import android.view.ScrollCaptureSession;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.invalid.localmunity.page.CommunityActivity;
-import com.alltrails.alltrails.ui.homepage.c;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.cmty.collab.lists.ui.collaboratorsdrawer.CollaboratorsDrawerFragment;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.invalid.localmunity.page.CommunityActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.cmty.collab.lists.ui.collaboratorsdrawer.CollaboratorsDrawerFragment;
 import com.mapbox.maps.MapboxMap;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.function.Consumer;
@@ -211,7 +211,7 @@ public final class gl extends lwx implements Function2 {
                 boolean z2 = this.i;
                 if (!z2) {
                     hzg.W(obj);
-                    e0 e0Var2 = new e0((nfd) obj3, continuation, (AllTrailsSettingsFragment) obj2, b2);
+                    e0 e0Var2 = new e0((nfd) obj3, continuation, (QazaqTourSettingsFragment) obj2, b2);
                     this.i = true;
                     if (e78.Q((l8i) ((un8) this.j).c, (k7i) obj4, e0Var2, this) == vo6Var2) {
                         return vo6Var2;

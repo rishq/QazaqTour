@@ -3,7 +3,7 @@
     android:tag="layout/trails_flyover_fragment_main_0"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
-    <com.alltrails.alltrails.ui.flyover.FlyoverAnimationView
+    <com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView
         android:id="@+id/flyoverAnimationView"
         android:layout_width="0dp"
         android:layout_height="0dp"
@@ -42,7 +42,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"/>
-    <com.alltrails.trails.ui.flyoverroutedetails.FlyoverRouteDetailsComponent
+    <com.qazaqtour.trails.ui.flyoverroutedetails.FlyoverRouteDetailsComponent
         android:id="@+id/flyover_route_details"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -53,7 +53,7 @@
         app:layout_constraintTop_toTopOf="parent"
         app:trail_component_flyover_route_titleElevationGain="@string/fragment_user_stats_elevation_gain_label"
         app:trail_component_flyover_route_titleTrailLength="@string/stats_length"/>
-    <com.alltrails.trails.ui.playpause.PlayPauseComponent
+    <com.qazaqtour.trails.ui.playpause.PlayPauseComponent
         android:id="@+id/play_pause_card"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

@@ -8,7 +8,7 @@ import android.telephony.CellInfoGsm;
 import android.telephony.CellInfoLte;
 import android.telephony.TelephonyManager;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.sync.workmanager.liveshare.LiveShareSendMissedDataWorker;
+import com.qazaqtour.qazaqtour.sync.workmanager.liveshare.LiveShareSendMissedDataWorker;
 import com.google.gson.Gson;
 import java.time.Duration;
 import java.time.Instant;

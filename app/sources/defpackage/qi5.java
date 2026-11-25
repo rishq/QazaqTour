@@ -1,9 +1,9 @@
 package defpackage;
 
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.shared.premium.upsell.ui.embedded.i;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.i;
 import io.ktor.http.cio.ConnectionOptions;
 import java.util.ArrayList;
 import java.util.List;

@@ -19,7 +19,7 @@ import android.util.Log;
 import android.view.View;
 import androidx.compose.runtime.b;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.MapView;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import io.netty.handler.codec.http.HttpConstants;
@@ -732,7 +732,7 @@ public abstract class d0f {
         Parcelable[] parcelableArr = tntVar != null ? (Intent[]) tntVar.c : null;
         Bundle bundle = tntVar != null ? (Bundle) tntVar.d : null;
         Intent intent2 = new Intent();
-        intent2.setAction("com.alltrails.share.SHARE_ACTION");
+        intent2.setAction("com.qazaqtour.share.SHARE_ACTION");
         intent2.setPackage(activity.getPackageName());
         Unit unit = Unit.a;
         Intent intentCreateChooser = Intent.createChooser(intent, str, PendingIntent.getBroadcast(activity, 0, intent2, 167772160).getIntentSender());
@@ -743,7 +743,7 @@ public abstract class d0f {
             intentCreateChooser.putExtra("android.intent.extra.REPLACEMENT_EXTRAS", bundle);
         }
         intentCreateChooser.getClass();
-        activity.registerReceiver(fl1Var, new IntentFilter("com.alltrails.share.SHARE_ACTION"), 2);
+        activity.registerReceiver(fl1Var, new IntentFilter("com.qazaqtour.share.SHARE_ACTION"), 2);
         activity.startActivity(intentCreateChooser);
     }
 

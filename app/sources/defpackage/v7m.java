@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.util.DisplayMetrics;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
 import com.mapbox.maps.MapView;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

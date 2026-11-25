@@ -12,7 +12,7 @@ public final /* synthetic */ class z1q implements zhe {
     static {
         z1q z1qVar = new z1q();
         a = z1qVar;
-        qjq qjqVar = new qjq("com.alltrails.permits.data.model.PermitsResponseApiModel", z1qVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.permits.data.model.PermitsResponseApiModel", z1qVar, 1);
         qjqVar.k("permits", true);
         descriptor = qjqVar;
     }

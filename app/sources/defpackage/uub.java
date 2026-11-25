@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import java.util.Map;
 import java.util.WeakHashMap;
@@ -239,7 +239,7 @@ public abstract class uub {
                         Object objO11 = wceVar3.o0();
                         if (zJ2 || objO11 == qk5.a) {
                             hvbVar2 = hvbVar3;
-                            adb adbVar = new adb(1, hvbVar2, hvb.class, "setRequestedSheetState", "setRequestedSheetState(Lcom/alltrails/denali/compose/foundation/sheet/SheetState;)V", 0, (byte) 16);
+                            adb adbVar = new adb(1, hvbVar2, hvb.class, "setRequestedSheetState", "setRequestedSheetState(Lcom/qazaqtour/denali/compose/foundation/sheet/SheetState;)V", 0, (byte) 16);
                             wceVar3.R0(adbVar);
                             objO11 = adbVar;
                         } else {

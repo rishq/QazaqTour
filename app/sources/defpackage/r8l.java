@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.growth.plus.upsell.ui.modular.ModularUpsellFragment;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ModularUpsellFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

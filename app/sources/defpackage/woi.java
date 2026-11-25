@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.rpc.ErrorCollection;
+import com.qazaqtour.model.rpc.ErrorCollection;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

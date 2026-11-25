@@ -5,7 +5,7 @@ import android.os.Build;
 import android.view.View;
 import android.view.WindowInsets;
 import android.view.animation.Interpolator;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.Objects;
 import java.util.WeakHashMap;
 

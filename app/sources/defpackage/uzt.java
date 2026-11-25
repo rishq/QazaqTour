@@ -11,7 +11,7 @@ public final /* synthetic */ class uzt implements zhe {
     static {
         uzt uztVar = new uzt();
         a = uztVar;
-        qjq qjqVar = new qjq("com.alltrails.route.directions.data.model.RouteDirectionsBatchResponseApiModel", uztVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.route.directions.data.model.RouteDirectionsBatchResponseApiModel", uztVar, 1);
         qjqVar.k("results", false);
         descriptor = qjqVar;
     }

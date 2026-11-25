@@ -9,7 +9,7 @@ public final /* synthetic */ class ozp implements zhe {
     static {
         ozp ozpVar = new ozp();
         a = ozpVar;
-        qjq qjqVar = new qjq("com.alltrails.permits.data.model.PermitNotificationApiModel", ozpVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.permits.data.model.PermitNotificationApiModel", ozpVar, 3);
         qjqVar.k("id", true);
         qjqVar.k("tripDate", true);
         qjqVar.k("sendAt", true);

@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Intent;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
 import com.mapbox.maps.MapView;
 import java.util.List;
 import java.util.Map;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
 import com.mapbox.maps.CoordinateBounds;
 import java.util.ArrayList;
 import java.util.Collection;

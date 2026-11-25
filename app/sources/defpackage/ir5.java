@@ -8,7 +8,7 @@ import androidx.media3.common.a;
 import androidx.preference.ListPreference;
 import androidx.preference.Preference;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.zxing.WriterException;
 import java.lang.reflect.Array;
 import java.nio.charset.Charset;

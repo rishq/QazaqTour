@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

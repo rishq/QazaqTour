@@ -9,7 +9,7 @@ public final /* synthetic */ class hkn implements zhe {
     static {
         hkn hknVar = new hkn();
         a = hknVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiRequest", hknVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiRequest", hknVar, 6);
         qjqVar.k("latitude", true);
         qjqVar.k("longitude", true);
         qjqVar.k("elevation", true);

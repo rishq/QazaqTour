@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
 import java.lang.annotation.Annotation;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -28,16 +28,16 @@ public final /* synthetic */ class b97 implements Function0 {
                 return new a52(c1u.a, (byte) 0);
             case 4:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction", uosVar.b(cc7.class), new ceh[]{uosVar.b(cb7.class), uosVar.b(gb7.class), uosVar.b(hb7.class), uosVar.b(kb7.class), uosVar.b(nb7.class), uosVar.b(ob7.class), uosVar.b(rb7.class), uosVar.b(ub7.class), uosVar.b(xb7.class), uosVar.b(bc7.class)}, new egh[]{ab7.a, eb7.a, new mgn("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.DirectToPreview", hb7.INSTANCE, new Annotation[0]), ib7.a, lb7.a, new mgn("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.None", ob7.INSTANCE, new Annotation[0]), pb7.a, sb7.a, vb7.a, zb7.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction", uosVar.b(cc7.class), new ceh[]{uosVar.b(cb7.class), uosVar.b(gb7.class), uosVar.b(hb7.class), uosVar.b(kb7.class), uosVar.b(nb7.class), uosVar.b(ob7.class), uosVar.b(rb7.class), uosVar.b(ub7.class), uosVar.b(xb7.class), uosVar.b(bc7.class)}, new egh[]{ab7.a, eb7.a, new mgn("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.DirectToPreview", hb7.INSTANCE, new Annotation[0]), ib7.a, lb7.a, new mgn("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.None", ob7.INSTANCE, new Annotation[0]), pb7.a, sb7.a, vb7.a, zb7.a}, new Annotation[0]);
             case 5:
                 uos uosVar2 = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith", uosVar2.b(yb7.class), new ceh[]{uosVar2.b(cb7.class), uosVar2.b(gb7.class), uosVar2.b(hb7.class), uosVar2.b(kb7.class), uosVar2.b(nb7.class), uosVar2.b(ob7.class), uosVar2.b(rb7.class), uosVar2.b(ub7.class), uosVar2.b(xb7.class)}, new egh[]{ab7.a, eb7.a, new mgn("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.DirectToPreview", hb7.INSTANCE, new Annotation[0]), ib7.a, lb7.a, new mgn("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.None", ob7.INSTANCE, new Annotation[0]), pb7.a, sb7.a, vb7.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith", uosVar2.b(yb7.class), new ceh[]{uosVar2.b(cb7.class), uosVar2.b(gb7.class), uosVar2.b(hb7.class), uosVar2.b(kb7.class), uosVar2.b(nb7.class), uosVar2.b(ob7.class), uosVar2.b(rb7.class), uosVar2.b(ub7.class), uosVar2.b(xb7.class)}, new egh[]{ab7.a, eb7.a, new mgn("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.DirectToPreview", hb7.INSTANCE, new Annotation[0]), ib7.a, lb7.a, new mgn("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.None", ob7.INSTANCE, new Annotation[0]), pb7.a, sb7.a, vb7.a}, new Annotation[0]);
             case 6:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.DirectToPreview", hb7.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.DirectToPreview", hb7.INSTANCE, new Annotation[0]);
             case 7:
                 return new a52(ojj.a, (byte) 0);
             case 8:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.None", ob7.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.CustomRouteEditorAction.InitWith.None", ob7.INSTANCE, new Annotation[0]);
             case 9:
                 return new a52(tie.a, (byte) 0);
             case 10:
@@ -47,9 +47,9 @@ public final /* synthetic */ class b97 implements Function0 {
                 int i2 = CustomRouteEditorActivity.z;
                 return Unit.a;
             case 12:
-                return new mgn("com.alltrails.byot.domain.navigation.destination.CustomRouteEditorDestination.EditorMap", nf7.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.byot.domain.navigation.destination.CustomRouteEditorDestination.EditorMap", nf7.INSTANCE, new Annotation[0]);
             case 13:
-                return new mgn("com.alltrails.byot.domain.navigation.destination.CustomRouteEditorDestination.FullScreenPoiImage", of7.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.byot.domain.navigation.destination.CustomRouteEditorDestination.FullScreenPoiImage", of7.INSTANCE, new Annotation[0]);
             case 14:
                 return Unit.a;
             case 15:
@@ -89,7 +89,7 @@ public final /* synthetic */ class b97 implements Function0 {
             default:
                 y39[] y39VarArrValues = y39.values();
                 y39VarArrValues.getClass();
-                return new ydi(new esa("com.alltrails.infra.purchases.data.promotion.DeprecatedPromotion.Content", y39VarArrValues), gdx.a);
+                return new ydi(new esa("com.qazaqtour.infra.purchases.data.promotion.DeprecatedPromotion.Content", y39VarArrValues), gdx.a);
         }
     }
 }

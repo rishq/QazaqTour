@@ -13,7 +13,7 @@ public final /* synthetic */ class efx implements zhe {
     static {
         efx efxVar = new efx();
         a = efxVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.parser.StyleJson", efxVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.parser.StyleJson", efxVar, 3);
         qjqVar.k("sources", false);
         qjqVar.k(RtspHeaders.Values.LAYERS, false);
         qjqVar.k("featuresets", true);

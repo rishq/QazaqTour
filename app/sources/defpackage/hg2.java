@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
 import java.io.Serializable;
 import java.util.ArrayList;
 import kotlin.Unit;
@@ -79,7 +79,7 @@ public final /* synthetic */ class hg2 implements Function2 {
                     boolean zJ3 = wceVar.j(zpkVar2);
                     Object objO2 = wceVar.o0();
                     if (zJ3 || objO2 == pk5Var) {
-                        objO2 = new z0(1, zpkVar2, zpk.class, "onThirdPartyAuthClicked", "onThirdPartyAuthClicked(Lcom/alltrails/infra/auth/domain/AuthenticationMethod$ThirdParty;)V", 0, (byte) 17);
+                        objO2 = new z0(1, zpkVar2, zpk.class, "onThirdPartyAuthClicked", "onThirdPartyAuthClicked(Lcom/qazaqtour/infra/auth/domain/AuthenticationMethod$ThirdParty;)V", 0, (byte) 17);
                         wceVar.R0(objO2);
                     }
                     dfh dfhVar4 = (dfh) objO2;

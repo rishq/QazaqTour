@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.record.liveshare.LiveShareSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.record.liveshare.LiveShareSettingsFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

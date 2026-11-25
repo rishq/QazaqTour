@@ -117,7 +117,7 @@ public final /* synthetic */ class qz5 implements Function2 {
                         Object objO1 = wceVar.o0();
                         if (zJ || objO1 == pk5Var) {
                             f = 1.0f;
-                            sfsVar = new sfs(1, a2kVar2, a2k.class, "onAlertClick", "onAlertClick(Lcom/alltrails/infra/ui/compose/map/layer/menu/component/ComponentExistsInOtherDownloads$AlertType;)V", 0, (byte) 4);
+                            sfsVar = new sfs(1, a2kVar2, a2k.class, "onAlertClick", "onAlertClick(Lcom/qazaqtour/infra/ui/compose/map/layer/menu/component/ComponentExistsInOtherDownloads$AlertType;)V", 0, (byte) 4);
                             a2kVar = a2kVar2;
                             wceVar.R0(sfsVar);
                         } else {

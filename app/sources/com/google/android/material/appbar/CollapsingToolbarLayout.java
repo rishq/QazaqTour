@@ -23,7 +23,7 @@ import android.view.ViewParent;
 import android.view.animation.AnimationUtils;
 import android.widget.FrameLayout;
 import androidx.appcompat.widget.Toolbar;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.az4;
 import defpackage.bz4;
 import defpackage.cz4;

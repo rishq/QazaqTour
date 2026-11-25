@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.Iterator;
 import java.util.LinkedHashMap;

@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.res.Resources;
-import com.alltrails.alltrails.StartActivity;
+import com.qazaqtour.qazaqtour.StartActivity;
 import io.ktor.http.LinkHeader;
 import java.util.ArrayList;
 import java.util.List;

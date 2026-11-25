@@ -9,7 +9,7 @@ public final /* synthetic */ class bkn implements zhe {
     static {
         bkn bknVar = new bkn();
         a = bknVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiLocation", bknVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiLocation", bknVar, 2);
         qjqVar.k("latitude", true);
         qjqVar.k("longitude", true);
         descriptor = qjqVar;

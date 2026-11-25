@@ -10,8 +10,8 @@ import android.os.LocaleList;
 import android.util.SparseArray;
 import androidx.media3.common.a;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
 import com.google.android.gms.internal.ads.zzbqr;
 import com.google.android.gms.internal.ads.zzdwr;
 import com.google.android.gms.internal.ads.zzebk;
@@ -702,7 +702,7 @@ public final class tnt implements t5e, OnCompleteListener, es30, nz30, up40, zt4
         }
         Throwable thB = gct.b(objA);
         if (thB == null) {
-            return new xew((com.alltrails.invalid.localmunity.service.feed.models.a) objA);
+            return new xew((com.qazaqtour.invalid.localmunity.service.feed.models.a) objA);
         }
         y.i("SingleFeedPostRepository", "Problem loading single feed post", thB);
         return wew.a;

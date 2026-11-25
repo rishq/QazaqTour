@@ -9,7 +9,7 @@ public final /* synthetic */ class ggx implements zhe {
     static {
         ggx ggxVar = new ggx();
         a = ggxVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.subscription.mgmt.ui.SubManagementRoute.Base", ggxVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.subscription.mgmt.ui.SubManagementRoute.Base", ggxVar, 1);
         qjqVar.k("deeplinkRetentionOffer", true);
         descriptor = qjqVar;
     }

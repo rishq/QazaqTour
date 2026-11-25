@@ -45,7 +45,7 @@ public final class ProjectConfigImpl implements ProjectConfig {
     @Override // io.embrace.android.embracesdk.internal.config.instrumented.schema.ProjectConfig
     public /* bridge */ String getPackageName() {
         ProjectConfig.DefaultImpls.getPackageName(this);
-        return "com.alltrails.alltrails";
+        return "com.qazaqtour.qazaqtour";
     }
 
     @Override // io.embrace.android.embracesdk.internal.config.instrumented.schema.ProjectConfig

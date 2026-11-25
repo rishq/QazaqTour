@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.shared.premium.upsell.ui.embedded.a;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.a;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import java.io.IOException;
 import java.util.ArrayList;
 import kotlin.Unit;

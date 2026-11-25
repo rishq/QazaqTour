@@ -103,15 +103,15 @@ public class NavigationView extends yxu {
     public NavigationView(Context context, AttributeSet attributeSet) {
         ?? r2;
         ?? r3;
-        Context contextF0 = j740.f0(context, attributeSet, com.alltrails.alltrails.R.attr.navigationViewStyle, com.alltrails.alltrails.R.style.Widget_Design_NavigationView);
-        super(contextF0, attributeSet, com.alltrails.alltrails.R.attr.navigationViewStyle);
+        Context contextF0 = j740.f0(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.navigationViewStyle, com.qazaqtour.qazaqtour.R.style.Widget_Design_NavigationView);
+        super(contextF0, attributeSet, com.qazaqtour.qazaqtour.R.attr.navigationViewStyle);
         this.d = new Rect();
         this.e = true;
         this.f = true;
-        isg.s(contextF0, attributeSet, com.alltrails.alltrails.R.attr.navigationViewStyle, com.alltrails.alltrails.R.style.Widget_Design_ScrimInsetsFrameLayout);
+        isg.s(contextF0, attributeSet, com.qazaqtour.qazaqtour.R.attr.navigationViewStyle, com.qazaqtour.qazaqtour.R.style.Widget_Design_ScrimInsetsFrameLayout);
         int[] iArr = uvr.I;
-        isg.t(contextF0, attributeSet, iArr, com.alltrails.alltrails.R.attr.navigationViewStyle, com.alltrails.alltrails.R.style.Widget_Design_ScrimInsetsFrameLayout, new int[0]);
-        TypedArray typedArrayObtainStyledAttributes = contextF0.obtainStyledAttributes(attributeSet, iArr, com.alltrails.alltrails.R.attr.navigationViewStyle, com.alltrails.alltrails.R.style.Widget_Design_ScrimInsetsFrameLayout);
+        isg.t(contextF0, attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.navigationViewStyle, com.qazaqtour.qazaqtour.R.style.Widget_Design_ScrimInsetsFrameLayout, new int[0]);
+        TypedArray typedArrayObtainStyledAttributes = contextF0.obtainStyledAttributes(attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.navigationViewStyle, com.qazaqtour.qazaqtour.R.style.Widget_Design_ScrimInsetsFrameLayout);
         this.b = typedArrayObtainStyledAttributes.getDrawable(0);
         typedArrayObtainStyledAttributes.recycle();
         setWillNotDraw(true);
@@ -129,7 +129,7 @@ public class NavigationView extends yxu {
         Context context2 = getContext();
         kvl kvlVar = new kvl(context2);
         this.g = kvlVar;
-        c9j c9jVarP = isg.P(context2, attributeSet, uvr.G, com.alltrails.alltrails.R.attr.navigationViewStyle, com.alltrails.alltrails.R.style.Widget_Design_NavigationView, new int[0]);
+        c9j c9jVarP = isg.P(context2, attributeSet, uvr.G, com.qazaqtour.qazaqtour.R.attr.navigationViewStyle, com.qazaqtour.qazaqtour.R.style.Widget_Design_NavigationView, new int[0]);
         TypedArray typedArray = (TypedArray) c9jVarP.d;
         if (typedArray.hasValue(1)) {
             setBackground(c9jVarP.m(1));
@@ -137,7 +137,7 @@ public class NavigationView extends yxu {
         this.p = typedArray.getDimensionPixelSize(7, 0);
         this.o = typedArray.getInt(0, 0);
         if (getBackground() == null || (getBackground() instanceof ColorDrawable)) {
-            swv swvVarA = swv.c(context2, attributeSet, com.alltrails.alltrails.R.attr.navigationViewStyle, com.alltrails.alltrails.R.style.Widget_Design_NavigationView).a();
+            swv swvVarA = swv.c(context2, attributeSet, com.qazaqtour.qazaqtour.R.attr.navigationViewStyle, com.qazaqtour.qazaqtour.R.style.Widget_Design_NavigationView).a();
             Drawable background = getBackground();
             bmk bmkVar = new bmk(swvVarA);
             if (background instanceof ColorDrawable) {
@@ -222,7 +222,7 @@ public class NavigationView extends yxu {
         uvlVar.i(r2);
         kvlVar.b(uvlVar, kvlVar.a);
         if (uvlVar.b == null) {
-            NavigationMenuView navigationMenuView2 = (NavigationMenuView) uvlVar.g.inflate(com.alltrails.alltrails.R.layout.design_navigation_menu, this, (boolean) r2);
+            NavigationMenuView navigationMenuView2 = (NavigationMenuView) uvlVar.g.inflate(com.qazaqtour.qazaqtour.R.layout.design_navigation_menu, this, (boolean) r2);
             uvlVar.b = navigationMenuView2;
             navigationMenuView2.setAccessibilityDelegateCompat(new rvl(uvlVar, uvlVar.b));
             if (uvlVar.f == null) {
@@ -232,7 +232,7 @@ public class NavigationView extends yxu {
             if (i != -1) {
                 uvlVar.b.setOverScrollMode(i);
             }
-            uvlVar.c = (LinearLayout) uvlVar.g.inflate(com.alltrails.alltrails.R.layout.design_navigation_item_header, (ViewGroup) uvlVar.b, false);
+            uvlVar.c = (LinearLayout) uvlVar.g.inflate(com.qazaqtour.qazaqtour.R.layout.design_navigation_item_header, (ViewGroup) uvlVar.b, false);
             uvlVar.b.setAdapter(uvlVar.f);
         }
         addView(uvlVar.b);
@@ -278,7 +278,7 @@ public class NavigationView extends yxu {
             return null;
         }
         ColorStateList colorStateListV = szr.v(typedValue.resourceId, getContext());
-        if (!getContext().getTheme().resolveAttribute(com.alltrails.alltrails.R.attr.colorPrimary, typedValue, true)) {
+        if (!getContext().getTheme().resolveAttribute(com.qazaqtour.qazaqtour.R.attr.colorPrimary, typedValue, true)) {
             return null;
         }
         int i2 = typedValue.data;

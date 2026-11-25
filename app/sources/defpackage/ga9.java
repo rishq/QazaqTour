@@ -3,7 +3,7 @@ package defpackage;
 import android.os.Environment;
 import android.os.StatFs;
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.ui.record.dialog.EnableNotificationsDialog;
+import com.qazaqtour.qazaqtour.ui.record.dialog.EnableNotificationsDialog;
 import io.embrace.android.embracesdk.internal.api.delegate.NoopEmbraceInternalInterface;
 import io.embrace.android.embracesdk.internal.api.delegate.NoopFlutterInternalInterface;
 import io.embrace.android.embracesdk.internal.api.delegate.NoopReactNativeInternalInterface;
@@ -28,9 +28,9 @@ public final /* synthetic */ class ga9 implements Function0 {
             case 0:
                 return Long.valueOf(new StatFs(Environment.getDataDirectory().getPath()).getTotalBytes());
             case 1:
-                return new mgn("com.alltrails.shared.device.integration.ui.settings.DeviceSettingsDestination.DeviceDetails", tb9.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.device.integration.ui.settings.DeviceSettingsDestination.DeviceDetails", tb9.INSTANCE, new Annotation[0]);
             case 2:
-                return new mgn("com.alltrails.shared.device.integration.ui.settings.DeviceSettingsDestination.DeviceSelection", ub9.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.device.integration.ui.settings.DeviceSettingsDestination.DeviceSelection", ub9.INSTANCE, new Annotation[0]);
             case 3:
                 return Unit.a;
             case 4:

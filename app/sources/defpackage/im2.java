@@ -11,7 +11,7 @@ public final class im2 {
         }
         int iHashCode = str.hashCode();
         if (iHashCode == -997434386) {
-            if (str.equals("ALLTRAILS")) {
+            if (str.equals("QAZAQTOUR")) {
                 return jm2.a;
             }
             return null;

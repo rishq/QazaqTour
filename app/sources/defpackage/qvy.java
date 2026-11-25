@@ -8,7 +8,7 @@ import android.util.SparseArray;
 import android.view.View;
 import android.webkit.WebView;
 import androidx.viewpager2.widget.ViewPager2;
-import com.alltrails.alltrails.ui.photo.TrackDetailsPhotoFragment;
+import com.qazaqtour.qazaqtour.ui.photo.TrackDetailsPhotoFragment;
 import com.google.android.gms.internal.ads.zzbud;
 import com.google.android.gms.internal.ads.zzden;
 import com.google.android.gms.internal.ads.zzdwr;

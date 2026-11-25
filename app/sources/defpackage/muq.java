@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.res.Resources;
 import android.os.HandlerThread;
-import com.alltrails.alltrails.ui.map.util.mapelementcontrollers.InvalidConfigurationException;
+import com.qazaqtour.qazaqtour.ui.map.util.mapelementcontrollers.InvalidConfigurationException;
 import com.google.gson.JsonObject;
 import com.mapbox.geojson.BoundingBox;
 import com.mapbox.geojson.Feature;
@@ -445,10 +445,10 @@ public final class muq implements gzj, nuj {
                             }
                         }
                     } else {
-                        strP = "osm-alltrails-lines-private";
-                        if (Intrinsics.f(((StyleObjectInfo) it2.next()).getId(), "osm-alltrails-lines-private")) {
+                        strP = "osm-qazaqtour-lines-private";
+                        if (Intrinsics.f(((StyleObjectInfo) it2.next()).getId(), "osm-qazaqtour-lines-private")) {
                             if (rtjVar == rtj.Recording) {
-                                strP = "osm-alltrails-lines-private-name-labels";
+                                strP = "osm-qazaqtour-lines-private-name-labels";
                             }
                         }
                     }

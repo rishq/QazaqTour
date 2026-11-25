@@ -12,11 +12,11 @@ import android.view.Menu;
 import android.view.MenuItem;
 import android.view.ViewGroup;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
-import com.alltrails.alltrails.ui.contentlist.collablists.invite.InviteInformationModalDialog;
-import com.alltrails.alltrails.ui.navigator.overflowmenu.settings.SettingsFragment;
-import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.invite.InviteInformationModalDialog;
+import com.qazaqtour.qazaqtour.ui.navigator.overflowmenu.settings.SettingsFragment;
+import com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.IOException;
@@ -805,14 +805,14 @@ public class tb60 implements vb60, qc, b24, ih8, p61, tl6, t5e {
         Object obj2 = this.c;
         switch (b) {
             case 20:
-                AllTrailsWearableListenerService allTrailsWearableListenerService = (AllTrailsWearableListenerService) obj;
+                QazaqTourWearableListenerService qazaqtourWearableListenerService = (QazaqTourWearableListenerService) obj;
                 p28 p28Var = (p28) obj2;
-                allTrailsWearableListenerService.j = new p9b((hz0) p28Var.T2.get(), (a7s) ((dor) this.d).get());
-                allTrailsWearableListenerService.k = (qdz) p28Var.R7.get();
-                allTrailsWearableListenerService.l = (hm2) p28Var.k3.get();
-                allTrailsWearableListenerService.m = (to6) p28Var.L2.get();
-                allTrailsWearableListenerService.n = (odz) p28Var.qc.get();
-                allTrailsWearableListenerService.o = new nu50(p28Var.c.b, s);
+                qazaqtourWearableListenerService.j = new p9b((hz0) p28Var.T2.get(), (a7s) ((dor) this.d).get());
+                qazaqtourWearableListenerService.k = (qdz) p28Var.R7.get();
+                qazaqtourWearableListenerService.l = (hm2) p28Var.k3.get();
+                qazaqtourWearableListenerService.m = (to6) p28Var.L2.get();
+                qazaqtourWearableListenerService.n = (odz) p28Var.qc.get();
+                qazaqtourWearableListenerService.o = new nu50(p28Var.c.b, s);
                 break;
             case 21:
                 LocalFeedSearchFragment localFeedSearchFragment = (LocalFeedSearchFragment) obj;

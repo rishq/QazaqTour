@@ -9,7 +9,7 @@
         </domain>
         <trust-anchors>
             <certificates src="system"/>
-            <certificates src="@raw/alltrails_cert_expires_8_22_2025"/>
+            <certificates src="@raw/qazaqtour_cert_expires_8_22_2025"/>
         </trust-anchors>
     </domain-config>
     <domain-config cleartextTrafficPermitted="true">

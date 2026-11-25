@@ -12,7 +12,7 @@ public final /* synthetic */ class n6u implements zhe {
     static {
         n6u n6uVar = new n6u();
         a = n6uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.RouteSummaryResultApiModel.ItemApiModel", n6uVar, 8);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.RouteSummaryResultApiModel.ItemApiModel", n6uVar, 8);
         qjqVar.k("summary", true);
         qjqVar.k("concerns", true);
         qjqVar.k("stopping_point", true);

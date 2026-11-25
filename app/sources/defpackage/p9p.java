@@ -6,7 +6,7 @@ import kotlin.Unit;
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
 public final class p9p implements m9p {
-    public static final al0 d = t2j.d0(y50.AllTrails);
+    public static final al0 d = t2j.d0(y50.QazaqTour);
     public final hz0 a;
     public final kx50 b;
     public final ybp c;

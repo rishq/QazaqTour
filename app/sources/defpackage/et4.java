@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
-import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

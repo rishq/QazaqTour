@@ -2,12 +2,12 @@ package defpackage;
 
 import android.view.View;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.explore.a;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.explore.a;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.model.MapIdentifier;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

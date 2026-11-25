@@ -26,11 +26,11 @@ public final class dwe {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public java.lang.Object a(com.alltrails.infra.plus.upsell.domain.UpsellTrigger r10, defpackage.yk6 r11) {
+    public java.lang.Object a(com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger r10, defpackage.yk6 r11) {
         /*
             Method dump skipped, instruction units count: 323
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.dwe.a(com.alltrails.infra.plus.upsell.domain.UpsellTrigger, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.dwe.a(com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger, yk6):java.lang.Object");
     }
 }

@@ -9,7 +9,7 @@ public final /* synthetic */ class jln implements zhe {
     static {
         jln jlnVar = new jln();
         a = jlnVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiResponse.Trail", jlnVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiResponse.Trail", jlnVar, 5);
         qjqVar.k("trailId", true);
         qjqVar.k("name", true);
         qjqVar.k("rating", true);

@@ -10,7 +10,7 @@ import android.net.ConnectivityManager;
 import android.os.Build;
 import android.os.PowerManager;
 import android.os.Process;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.common.GoogleApiAvailability;
 import java.io.File;
 import java.util.List;

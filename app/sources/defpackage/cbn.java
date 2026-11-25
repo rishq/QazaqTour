@@ -9,7 +9,7 @@ import android.text.style.TextAppearanceSpan;
 import android.view.View;
 import android.widget.TextView;
 import androidx.databinding.DataBinderMapperImpl;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;

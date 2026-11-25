@@ -9,7 +9,7 @@ public final /* synthetic */ class fu1 implements zhe {
     static {
         fu1 fu1Var = new fu1();
         a = fu1Var;
-        qjq qjqVar = new qjq("com.alltrails.landmark.lens.data.model.ArFinderLandmarkResponseApiModel.BoundingBox.Location", fu1Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.landmark.lens.data.model.ArFinderLandmarkResponseApiModel.BoundingBox.Location", fu1Var, 2);
         qjqVar.k("lat", false);
         qjqVar.k("lng", false);
         descriptor = qjqVar;

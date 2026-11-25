@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.outdoor.lens.ui.OutdoorLensActivity;
+import com.qazaqtour.outdoor.lens.ui.OutdoorLensActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 import kotlin.jvm.internal.Intrinsics;

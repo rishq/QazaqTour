@@ -11,7 +11,7 @@ public final /* synthetic */ class k9u implements zhe {
     static {
         k9u k9uVar = new k9u();
         a = k9uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingMapMatchResponseApiModel.MapMatchedRoute", k9uVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingMapMatchResponseApiModel.MapMatchedRoute", k9uVar, 2);
         qjqVar.k("paths", true);
         qjqVar.k("error", true);
         descriptor = qjqVar;

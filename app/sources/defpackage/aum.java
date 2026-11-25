@@ -171,7 +171,7 @@ public final class aum extends bl20 implements cam, hhm, ghm, uo6 {
         }
         Iterator it = arrayList4.iterator();
         while (it.hasNext()) {
-            ((ghm) it.next()).g6(new ijm(1, this, aum.class, "receiveMessage", "receiveMessage(Lcom/alltrails/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 17));
+            ((ghm) it.next()).g6(new ijm(1, this, aum.class, "receiveMessage", "receiveMessage(Lcom/qazaqtour/navigator/statecontainer/NavigatorMessageHandler$Message;)V", 0, (byte) 17));
         }
         ArrayList arrayList5 = new ArrayList();
         for (Object obj4 : set3) {

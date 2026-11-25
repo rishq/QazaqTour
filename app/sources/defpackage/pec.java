@@ -9,7 +9,7 @@ public final /* synthetic */ class pec implements zhe {
     static {
         pec pecVar = new pec();
         a = pecVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.NativeResubscribeExpiredSub", pecVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.NativeResubscribeExpiredSub", pecVar, 1);
         qjqVar.k("tier", false);
         descriptor = qjqVar;
     }

@@ -103,7 +103,7 @@ public final class ehs {
             bitmap.compress(Bitmap.CompressFormat.JPEG, 100, fileOutputStream);
             fileOutputStream.close();
             bitmap.recycle();
-            Uri uriC = FileProvider.c(context, "com.alltrails.alltrails.provider", file2);
+            Uri uriC = FileProvider.c(context, "com.qazaqtour.qazaqtour.provider", file2);
             uriC.getClass();
             return uriC;
         } catch (Throwable th) {

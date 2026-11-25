@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
 import java.lang.annotation.Annotation;
 import java.util.List;
 import java.util.UUID;
@@ -28,7 +28,7 @@ public final /* synthetic */ class vpo implements Function0 {
             case 2:
                 return new a52(zpo.Companion.serializer(), (byte) 0);
             case 3:
-                return nie.v("com.alltrails.overlays.data.model.OverlaysMetadataResponse.OverlaysMetadataResponseItem.Type", fqo.values(), new String[]{"temperature", "precipitation_intensity", "snow_depth", "heatmap", "surface_type"}, new Annotation[][]{null, null, null, null, null});
+                return nie.v("com.qazaqtour.overlays.data.model.OverlaysMetadataResponse.OverlaysMetadataResponseItem.Type", fqo.values(), new String[]{"temperature", "precipitation_intensity", "snow_depth", "heatmap", "surface_type"}, new Annotation[][]{null, null, null, null, null});
             case 4:
                 return new a52(o9h.a, (byte) 0);
             case 5:
@@ -38,7 +38,7 @@ public final /* synthetic */ class vpo implements Function0 {
             case 7:
                 return new a52(cib.a, (byte) 0);
             case 8:
-                return new mgn("com.alltrails.shared.page.ui.data.dto.PageUiSectionDto.Unknown", qxo.INSTANCE, new Annotation[]{new kb0((byte) 4)});
+                return new mgn("com.qazaqtour.shared.page.ui.data.dto.PageUiSectionDto.Unknown", qxo.INSTANCE, new Annotation[]{new kb0((byte) 4)});
             case 9:
                 return Long.valueOf(UUID.randomUUID().getLeastSignificantBits());
             case 10:
@@ -48,7 +48,7 @@ public final /* synthetic */ class vpo implements Function0 {
                 e1jVar.getClass();
                 return new nso(h1j.REFRESH, listC, 0, 0, e1jVar, null);
             case 11:
-                return nie.v("com.alltrails.shared.page.ui.data.dto.ParagraphColorDto", i2p.values(), new String[]{"primary", "secondary"}, new Annotation[][]{null, null});
+                return nie.v("com.qazaqtour.shared.page.ui.data.dto.ParagraphColorDto", i2p.values(), new String[]{"primary", "secondary"}, new Annotation[][]{null, null});
             case 12:
                 int i = ParkActivity.L;
                 return Unit.a;

@@ -16,7 +16,7 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.manager.AuthenticationManager$UserData;
+import com.qazaqtour.qazaqtour.manager.AuthenticationManager$UserData;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import java.io.Serializable;

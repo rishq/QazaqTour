@@ -9,7 +9,7 @@ public final /* synthetic */ class iyp implements zhe {
     static {
         iyp iypVar = new iyp();
         a = iypVar;
-        qjq qjqVar = new qjq("com.alltrails.permits.data.model.PermitFeesAndCancellationsApiModel", iypVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.permits.data.model.PermitFeesAndCancellationsApiModel", iypVar, 4);
         qjqVar.k("feePolicy", true);
         qjqVar.k("cancellationPolicy", true);
         qjqVar.k("noShowPolicy", true);

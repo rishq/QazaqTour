@@ -3,15 +3,15 @@ package defpackage;
 import android.view.inputmethod.InputMethodManager;
 import androidx.appcompat.widget.Toolbar;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
-import com.alltrails.alltrails.ui.navigator.a;
-import com.alltrails.alltrails.ui.parks.b;
-import com.alltrails.model.filter.BoundingBoxFilter;
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.FilterKt;
-import com.alltrails.model.filter.LocationFilter;
-import com.alltrails.ugc.filter.ui.ReportAndBlockPostConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.parks.b;
+import com.qazaqtour.model.filter.BoundingBoxFilter;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.FilterKt;
+import com.qazaqtour.model.filter.LocationFilter;
+import com.qazaqtour.ugc.filter.ui.ReportAndBlockPostConfirmationDialogFragment;
 import com.google.android.material.textfield.TextInputEditText;
 import java.time.Instant;
 import java.time.ZoneId;
@@ -384,7 +384,7 @@ public final /* synthetic */ class y61 extends xp implements Function2 {
                                     Intrinsics.l("analyticsLogger");
                                     throw null;
                                 }
-                                ofwVar2.c(ofwVar2.a((com.alltrails.invalid.localmunity.service.feed.models.a) kyiVar.a), q15Var2);
+                                ofwVar2.c(ofwVar2.a((com.qazaqtour.invalid.localmunity.service.feed.models.a) kyiVar.a), q15Var2);
                             }
                         }
                     } else if (fa5Var instanceof x95) {
@@ -414,7 +414,7 @@ public final /* synthetic */ class y61 extends xp implements Function2 {
                                     Intrinsics.l("analyticsLogger");
                                     throw null;
                                 }
-                                com.alltrails.invalid.localmunity.service.feed.models.a aVar = (com.alltrails.invalid.localmunity.service.feed.models.a) kyiVar2.a;
+                                com.qazaqtour.invalid.localmunity.service.feed.models.a aVar = (com.qazaqtour.invalid.localmunity.service.feed.models.a) kyiVar2.a;
                                 q15Var3.getClass();
                                 ofwVar4.b(ofwVar4.a(aVar), q15Var3);
                             }

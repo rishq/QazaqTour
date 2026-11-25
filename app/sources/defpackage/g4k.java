@@ -1,11 +1,11 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.d;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.d;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.model.MapIdentifier;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
@@ -274,7 +274,7 @@ public final class g4k extends bl20 implements a2k, z1k, a6x {
             }
             switch (cz0.c[i43VarA.ordinal()]) {
                 case 1:
-                    al0Var = al0.Alltrailsv2;
+                    al0Var = al0.QazaqTourv2;
                     break;
                 case 2:
                     al0Var = al0.Osm;

@@ -12,7 +12,7 @@ public final /* synthetic */ class hy00 implements zhe {
     static {
         hy00 hy00Var = new hy00();
         a = hy00Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.trip.assistant.data.model.TripPlannerTaskResponse.Completed.Error.ErrorDetail", hy00Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.trip.assistant.data.model.TripPlannerTaskResponse.Completed.Error.ErrorDetail", hy00Var, 2);
         qjqVar.k(LinkHeader.Parameters.Type, true);
         qjqVar.k(ContentType.Message.TYPE, true);
         descriptor = qjqVar;

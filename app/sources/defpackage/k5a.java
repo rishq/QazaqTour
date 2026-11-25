@@ -2,8 +2,8 @@ package defpackage;
 
 import android.graphics.Bitmap;
 import android.net.Uri;
-import com.alltrails.ui.alerts.compose.UiAlertDialogFragment;
-import com.alltrails.ui.alerts.domain.UiAlert$Parameters;
+import com.qazaqtour.ui.alerts.compose.UiAlertDialogFragment;
+import com.qazaqtour.ui.alerts.domain.UiAlert$Parameters;
 import io.ktor.server.application.ServerConfigBuilder;
 import io.ktor.server.application.hooks.MonitoringEvent;
 import io.ktor.server.engine.EmbeddedServerKt;

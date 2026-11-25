@@ -9,7 +9,7 @@ public final /* synthetic */ class adc implements zhe {
     static {
         adc adcVar = new adc();
         a = adcVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.UpgradeCancelledSub", adcVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.UpgradeCancelledSub", adcVar, 1);
         qjqVar.k("tier", false);
         descriptor = qjqVar;
     }

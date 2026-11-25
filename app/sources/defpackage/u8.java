@@ -2,15 +2,15 @@ package defpackage;
 
 import android.os.Bundle;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.activityMap.ActivityMapActivity;
-import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
-import com.alltrails.alltrails.ui.list.bottomsheet.SaveToListBottomSheetFragment;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.alltrails.ui.sharing.BaseShareFragment;
-import com.alltrails.ar.finder.ui.ArFinderPermissionFragment;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
-import com.alltrails.infra.map.area.download.AreaDownloadWorker;
-import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
+import com.qazaqtour.qazaqtour.ui.activityMap.ActivityMapActivity;
+import com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity;
+import com.qazaqtour.qazaqtour.ui.list.bottomsheet.SaveToListBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.BaseShareFragment;
+import com.qazaqtour.ar.finder.ui.ArFinderPermissionFragment;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.infra.map.area.download.AreaDownloadWorker;
+import com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService;
 import io.ktor.server.engine.BaseApplicationRequest;
 import io.ktor.server.engine.BaseApplicationResponse;
 import java.util.ArrayList;
@@ -89,16 +89,16 @@ public final /* synthetic */ class u8 implements Function0 {
                 k530.f("Missing parkId");
                 return null;
             case 10:
-                ss4 ss4Var = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var = QazaqTourSettingsFragment.J1;
                 ((j00) obj).invoke();
                 return Unit.a;
             case 11:
-                ((hvp) obj).e("Finished clearing AllTrails tile layer cache");
+                ((hvp) obj).e("Finished clearing QazaqTour tile layer cache");
                 return Unit.a;
             case 12:
-                AllTrailsWearableListenerService allTrailsWearableListenerService = (AllTrailsWearableListenerService) obj;
-                int i2 = AllTrailsWearableListenerService.r;
-                return new te40(allTrailsWearableListenerService, null, j740.m, tx20.b, j1f.c);
+                QazaqTourWearableListenerService qazaqtourWearableListenerService = (QazaqTourWearableListenerService) obj;
+                int i2 = QazaqTourWearableListenerService.r;
+                return new te40(qazaqtourWearableListenerService, null, j740.m, tx20.b, j1f.c);
             case 13:
                 hzg.y((r81) obj);
                 return Unit.a;

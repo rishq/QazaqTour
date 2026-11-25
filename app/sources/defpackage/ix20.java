@@ -9,7 +9,7 @@ public final /* synthetic */ class ix20 implements zhe {
     static {
         ix20 ix20Var = new ix20();
         a = ix20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaTrailAttribute", ix20Var, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaTrailAttribute", ix20Var, 6);
         qjqVar.k("attributeType", false);
         qjqVar.k("trailRowId", true);
         qjqVar.k("uid", true);

@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.snackbar.SnackbarView;
+import com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.snackbar.SnackbarView;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

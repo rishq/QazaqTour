@@ -12,7 +12,7 @@ public final /* synthetic */ class ub0 implements zhe {
     static {
         ub0 ub0Var = new ub0();
         a = ub0Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.experiment.experiments.payload.upsell.AmplitudeUpsellPayload", ub0Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.experiment.experiments.payload.upsell.AmplitudeUpsellPayload", ub0Var, 2);
         qjqVar.k("components", true);
         qjqVar.k("footer", true);
         descriptor = qjqVar;

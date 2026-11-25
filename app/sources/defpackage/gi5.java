@@ -4,7 +4,7 @@ import android.content.Context;
 import android.text.format.DateFormat;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import kotlin.Unit;
@@ -517,7 +517,7 @@ public final /* synthetic */ class gi5 implements Function2 {
                 int iIntValue29 = ((Integer) obj2).intValue();
                 wce wceVar29 = (wce) rk5Var29;
                 if (wceVar29.t0(1 & iIntValue29, (iIntValue29 & 3) != 2)) {
-                    oo3.h(cn3.o0(R.drawable.alltrails_wordmark_neon_24, wceVar29, 0), null, phw.g(l7lVar, 19.0f), null, null, 0.0f, null, wceVar29, 440, SyslogConstants.LOG_CLOCK);
+                    oo3.h(cn3.o0(R.drawable.qazaqtour_wordmark_neon_24, wceVar29, 0), null, phw.g(l7lVar, 19.0f), null, null, 0.0f, null, wceVar29, 440, SyslogConstants.LOG_CLOCK);
                 } else {
                     wceVar29.w0();
                 }

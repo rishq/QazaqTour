@@ -11,7 +11,7 @@ public final /* synthetic */ class tea implements zhe {
     static {
         tea teaVar = new tea();
         a = teaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.feature.gating.data.previews.EndpointGetFeaturePreviewToken.Response", teaVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.feature.gating.data.previews.EndpointGetFeaturePreviewToken.Response", teaVar, 3);
         qjqVar.k("feature_entitlements_token", false);
         qjqVar.k("expires_at", false);
         qjqVar.k("preview_feature_entitlements", false);

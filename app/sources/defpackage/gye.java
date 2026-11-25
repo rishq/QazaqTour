@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
@@ -82,7 +82,7 @@ public final class gye implements bye {
             boolean r8 = r8.booleanValue()
             if (r8 == 0) goto L57
             zxe r5 = new zxe
-            com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Behavioral r6 = com.alltrails.infra.plus.upsell.domain.UpsellTrigger.Behavioral.SingleTrailViewedMultipleTimes
+            com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Behavioral r6 = com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger.Behavioral.SingleTrailViewedMultipleTimes
             r5.<init>(r6)
             return r5
         L57:
@@ -98,7 +98,7 @@ public final class gye implements bye {
             boolean r5 = r8.booleanValue()
             if (r5 == 0) goto L74
             zxe r5 = new zxe
-            com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Behavioral r6 = com.alltrails.infra.plus.upsell.domain.UpsellTrigger.Behavioral.MultipleDistinctTrailsViewed
+            com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Behavioral r6 = com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger.Behavioral.MultipleDistinctTrailsViewed
             r5.<init>(r6)
             return r5
         L74:

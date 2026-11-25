@@ -9,7 +9,7 @@ public final /* synthetic */ class wdw implements zhe {
     static {
         wdw wdwVar = new wdw();
         a = wdwVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.SingleCommunityFeedPostFragmentLaunchConfiguration.ByUrl", wdwVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.SingleCommunityFeedPostFragmentLaunchConfiguration.ByUrl", wdwVar, 4);
         qjqVar.k("analyticsPost", false);
         qjqVar.k("showKeyboard", false);
         qjqVar.k("initialScrollPosition", false);

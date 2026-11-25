@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsAuthenticationService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourAuthenticationService;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -58,7 +58,7 @@ public final class csk extends lwx implements Function2 {
             public final void f(ihn ihnVar) {
                 hvp hvpVar = new hvp("AuthenticationWorker", "loginWithGoogle");
                 pg2 pg2Var2 = pg2Var;
-                IAllTrailsAuthenticationService.GoogleLoginRequest googleLoginRequest = new IAllTrailsAuthenticationService.GoogleLoginRequest(str, d, d2, z, boolValueOf, pg2Var2.a, strC, null, pg2Var2.b, 128, null);
+                IQazaqTourAuthenticationService.GoogleLoginRequest googleLoginRequest = new IQazaqTourAuthenticationService.GoogleLoginRequest(str, d, d2, z, boolValueOf, pg2Var2.a, strC, null, pg2Var2.b, 128, null);
                 en2 en2Var2 = en2Var;
                 en2Var2.b.b();
                 en2Var2.h.a(cn1.k0(ln1.l0(en2Var2.a.loginWithGoogle(googleLoginRequest)), new wm2(hvpVar, ihnVar, (byte) 0), null, new xm2(hvpVar, en2Var2, ihnVar, (byte) 0), 2));

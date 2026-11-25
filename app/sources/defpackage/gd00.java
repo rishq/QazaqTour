@@ -14,7 +14,7 @@ public final /* synthetic */ class gd00 implements zhe {
     static {
         gd00 gd00Var = new gd00();
         a = gd00Var;
-        qjq qjqVar = new qjq("com.alltrails.permits.data.model.TrailPermitApiModel", gd00Var, 17);
+        qjq qjqVar = new qjq("com.qazaqtour.permits.data.model.TrailPermitApiModel", gd00Var, 17);
         qjqVar.k("id", true);
         qjqVar.k("name", true);
         qjqVar.k("permitName", true);

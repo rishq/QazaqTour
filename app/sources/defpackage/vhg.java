@@ -9,7 +9,7 @@ public final /* synthetic */ class vhg implements zhe {
     static {
         vhg vhgVar = new vhg();
         a = vhgVar;
-        cmg cmgVar = new cmg("com.alltrails.base.units.Inches", vhgVar);
+        cmg cmgVar = new cmg("com.qazaqtour.base.units.Inches", vhgVar);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

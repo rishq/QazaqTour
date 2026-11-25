@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.model.rpc.Error;
-import com.alltrails.model.rpc.ErrorCollection;
-import com.alltrails.model.rpc.response.ThirdPartyAuthResponse;
-import com.alltrails.model.rpc.response.UserCollectionResponse;
+import com.qazaqtour.model.rpc.Error;
+import com.qazaqtour.model.rpc.ErrorCollection;
+import com.qazaqtour.model.rpc.response.ThirdPartyAuthResponse;
+import com.qazaqtour.model.rpc.response.UserCollectionResponse;
 import java.util.HashMap;
 import java.util.List;
 import kotlin.Unit;

@@ -291,13 +291,13 @@ public abstract class c4z {
                 wceVar.x();
                 objO1 = wceVar.o0();
                 if (objO1 == pk5Var) {
-                    objO1 = new ylx(1, y3zVar2, y3z.class, "onTooltipViewed", "onTooltipViewed(Lcom/alltrails/shared/tooltips/domain/Tooltip;)V", 0, (byte) 14);
+                    objO1 = new ylx(1, y3zVar2, y3z.class, "onTooltipViewed", "onTooltipViewed(Lcom/qazaqtour/shared/tooltips/domain/Tooltip;)V", 0, (byte) 14);
                     wceVar.R0(objO1);
                 }
                 Function1 function5 = (Function1) ((dfh) objO1);
                 objO2 = wceVar.o0();
                 if (objO2 == pk5Var) {
-                    objO2 = new ylx(1, y3zVar, y3z.class, "onTooltipDismissed", "onTooltipDismissed(Lcom/alltrails/shared/tooltips/domain/Tooltip;)V", 0, HttpConstants.CR);
+                    objO2 = new ylx(1, y3zVar, y3z.class, "onTooltipDismissed", "onTooltipDismissed(Lcom/qazaqtour/shared/tooltips/domain/Tooltip;)V", 0, HttpConstants.CR);
                     wceVar.R0(objO2);
                 }
                 Function1 function6 = (Function1) ((dfh) objO2);
@@ -416,13 +416,13 @@ public abstract class c4z {
             wceVar.x();
             objO1 = wceVar.o0();
             if (objO1 == pk5Var) {
-                objO1 = new ylx(1, y3zVar2, y3z.class, "onTooltipViewed", "onTooltipViewed(Lcom/alltrails/shared/tooltips/domain/Tooltip;)V", 0, (byte) 14);
+                objO1 = new ylx(1, y3zVar2, y3z.class, "onTooltipViewed", "onTooltipViewed(Lcom/qazaqtour/shared/tooltips/domain/Tooltip;)V", 0, (byte) 14);
                 wceVar.R0(objO1);
             }
             Function1 function7 = (Function1) ((dfh) objO1);
             objO2 = wceVar.o0();
             if (objO2 == pk5Var) {
-                objO2 = new ylx(1, y3zVar, y3z.class, "onTooltipDismissed", "onTooltipDismissed(Lcom/alltrails/shared/tooltips/domain/Tooltip;)V", 0, HttpConstants.CR);
+                objO2 = new ylx(1, y3zVar, y3z.class, "onTooltipDismissed", "onTooltipDismissed(Lcom/qazaqtour/shared/tooltips/domain/Tooltip;)V", 0, HttpConstants.CR);
                 wceVar.R0(objO2);
             }
             Function1 function8 = (Function1) ((dfh) objO2);

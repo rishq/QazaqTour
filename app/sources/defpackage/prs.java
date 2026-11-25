@@ -9,6 +9,6 @@ public final class prs {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.purchases.domain.rei.ReiDiscountOffer", uosVar.b(wrs.class), new ceh[]{uosVar.b(ors.class), uosVar.b(srs.class), uosVar.b(vrs.class)}, new egh[]{mrs.a, qrs.a, trs.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.infra.purchases.domain.rei.ReiDiscountOffer", uosVar.b(wrs.class), new ceh[]{uosVar.b(ors.class), uosVar.b(srs.class), uosVar.b(vrs.class)}, new egh[]{mrs.a, qrs.a, trs.a}, new Annotation[0]);
     }
 }

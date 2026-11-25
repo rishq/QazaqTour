@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.trail.flyovers.ui.b;
+import com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

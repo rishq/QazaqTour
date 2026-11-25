@@ -2,7 +2,7 @@ package defpackage;
 
 import android.graphics.Bitmap;
 import android.view.View;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.geojson.Point;
 import io.ktor.client.plugins.sse.BuildersKt;
 import io.ktor.client.plugins.sse.SSEConfig;

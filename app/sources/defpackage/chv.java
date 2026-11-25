@@ -11,7 +11,7 @@ public final /* synthetic */ class chv implements zhe {
     static {
         chv chvVar = new chv();
         a = chvVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.parser.SelectorJson", chvVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.parser.SelectorJson", chvVar, 1);
         qjqVar.k("properties", true);
         descriptor = qjqVar;
     }

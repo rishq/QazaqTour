@@ -11,7 +11,7 @@ public final /* synthetic */ class juc implements zhe {
     static {
         juc jucVar = new juc();
         a = jucVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.FetchTaggedPetsResponse.UserResponse", jucVar, 17);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.FetchTaggedPetsResponse.UserResponse", jucVar, 17);
         qjqVar.k("id", true);
         qjqVar.k("private", true);
         qjqVar.k("username", true);

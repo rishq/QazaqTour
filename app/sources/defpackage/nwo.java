@@ -12,7 +12,7 @@ public final /* synthetic */ class nwo implements zhe {
     static {
         nwo nwoVar = new nwo();
         a = nwoVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.PageUiEnvelopeDto", nwoVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.PageUiEnvelopeDto", nwoVar, 2);
         qjqVar.k("meta", true);
         qjqVar.k("sections", true);
         descriptor = qjqVar;

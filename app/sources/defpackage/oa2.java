@@ -3,7 +3,7 @@ package defpackage;
 import android.hardware.camera2.CaptureRequest;
 import android.media.Image;
 import android.media.ImageWriter;
-import com.alltrails.alltrails.ui.dialog.AttributeSelectionDialog;
+import com.qazaqtour.qazaqtour.ui.dialog.AttributeSelectionDialog;
 import java.util.ArrayList;
 import java.util.NoSuchElementException;
 import java.util.concurrent.atomic.AtomicBoolean;

@@ -6,8 +6,8 @@ import android.util.Size;
 import android.view.View;
 import androidx.viewpager2.widget.ViewPager2;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.app.AllTrailsApplication;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.app.QazaqTourApplication;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
 import com.bumptech.glide.load.resource.bitmap.DefaultImageHeaderParser$Reader$EndOfFileException;
 import com.google.android.material.appbar.AppBarLayout;
 import io.netty.handler.codec.http.HttpConstants;
@@ -340,7 +340,7 @@ public class owm implements x3o, z0s, yx4, yzg, rn8, sp00, d5n, p4e, qwp, lq10, 
 
     /* JADX WARN: Multi-variable type inference failed */
     public p28 d0() {
-        rp1 rp1Var = new rp1((AllTrailsApplication) this.c);
+        rp1 rp1Var = new rp1((QazaqTourApplication) this.c);
         gsv gsvVar = new gsv((byte) 22);
         jy9 jy9Var = new jy9((byte) 23);
         byte b = 24;

@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.ComponentName;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.ui.guides.GuidesLandingPageActivity;
+import com.qazaqtour.qazaqtour.ui.guides.GuidesLandingPageActivity;
 import java.lang.annotation.Annotation;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;

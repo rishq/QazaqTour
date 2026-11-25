@@ -2,7 +2,7 @@ package defpackage;
 
 import android.app.Activity;
 import ch.qos.logback.classic.Level;
-import com.alltrails.onboarding.ui.welcome.PlusWelcomeActivity;
+import com.qazaqtour.onboarding.ui.welcome.PlusWelcomeActivity;
 import java.time.Instant;
 import java.time.ZoneId;
 import kotlin.Unit;

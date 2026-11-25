@@ -11,7 +11,7 @@ public final /* synthetic */ class afa implements zhe {
     static {
         afa afaVar = new afa();
         a = afaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.video.EndpointGetMapVideos.Response", afaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.video.EndpointGetMapVideos.Response", afaVar, 1);
         qjqVar.k("mapVideos", false);
         descriptor = qjqVar;
     }

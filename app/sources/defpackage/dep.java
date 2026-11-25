@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import android.view.View;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.infra.permissions.android.PermissionPrePromptDialog;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.infra.permissions.android.PermissionPrePromptDialog;
 import io.ktor.server.http.content.SinglePageApplicationKt;
 import io.ktor.server.http.content.StaticContentResolutionKt;
 import java.io.File;

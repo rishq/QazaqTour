@@ -2,7 +2,7 @@ package defpackage;
 
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.collections.a;
 import kotlin.coroutines.Continuation;

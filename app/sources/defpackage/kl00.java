@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
 import java.nio.ByteBuffer;
 import java.util.ArrayList;
 import java.util.Collection;
@@ -27,10 +27,10 @@ public final /* synthetic */ class kl00 implements uin, ifw, dsy {
     public void c(qew qewVar) {
         ll00 ll00Var = (ll00) this.b;
         v710 v710Var = (v710) this.d;
-        IAllTrailsService iAllTrailsService = ll00Var.b;
+        IQazaqTourService iQazaqTourService = ll00Var.b;
         String str = v710Var.b;
         long j = this.c;
-        qgn<MapCollectionResponse> trailRecordingsBySortTypeByPage = iAllTrailsService.getTrailRecordingsBySortTypeByPage(j, "shallow", str, this.e);
+        qgn<MapCollectionResponse> trailRecordingsBySortTypeByPage = iQazaqTourService.getTrailRecordingsBySortTypeByPage(j, "shallow", str, this.e);
         byte b = 2;
         ozz ozzVar = new ozz(new gl00(b), (byte) 6);
         trailRecordingsBySortTypeByPage.getClass();

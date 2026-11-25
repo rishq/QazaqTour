@@ -1,9 +1,9 @@
 package defpackage;
 
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.hybrid.ExploreOfflineDialog;
-import com.alltrails.alltrails.ui.record.dialog.EnableNotificationsDialog;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.ExploreOfflineDialog;
+import com.qazaqtour.qazaqtour.ui.record.dialog.EnableNotificationsDialog;
 import java.util.concurrent.CancellationException;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

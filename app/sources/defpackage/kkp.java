@@ -37,7 +37,7 @@ public final class kkp implements qkp {
         sb.append(this.a);
         sb.append(", trailCards=");
         sb.append(this.b);
-        sb.append(", isShowAllTrailsAvailable=");
+        sb.append(", isShowQazaqTourAvailable=");
         return u.m(")", sb, this.c);
     }
 }

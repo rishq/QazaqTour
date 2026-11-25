@@ -114,7 +114,7 @@
                     android:layout_height="wrap_content"
                     style="?attr/denaliEditTextLong"/>
             </com.google.android.material.textfield.TextInputLayout>
-            <com.alltrails.privacylineitem.PrivacyLineItem
+            <com.qazaqtour.privacylineitem.PrivacyLineItem
                 android:id="@+id/privacyLevel"
                 android:tag="binding_10"
                 android:layout_width="match_parent"
@@ -127,7 +127,7 @@
                 android:layout_marginTop="@dimen/recording_edit_lower_divider_top_space"
                 android:layout_marginHorizontal="@dimen/space_24"
                 style="?attr/denaliDividerStartEnd"/>
-            <com.alltrails.denali.view.DenaliButtonDestructiveMedium
+            <com.qazaqtour.denali.view.DenaliButtonDestructiveMedium
                 android:id="@+id/deleteActivity"
                 android:tag="binding_11"
                 android:layout_width="match_parent"
@@ -144,7 +144,7 @@
         android:layout_height="wrap_content"
         android:elevation="@dimen/standard_elevation"
         app:layout_constraintBottom_toBottomOf="parent">
-        <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+        <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
             android:tag="binding_12"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

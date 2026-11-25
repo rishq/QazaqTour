@@ -21,6 +21,6 @@ public final class c46 extends g46 {
     }
 
     public final String toString() {
-        return d6e.j(this.b, "FriendsOnAllTrailsConfig(userRemoteId=", ")");
+        return d6e.j(this.b, "FriendsOnQazaqTourConfig(userRemoteId=", ")");
     }
 }

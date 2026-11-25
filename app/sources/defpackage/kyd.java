@@ -3,9 +3,9 @@ package defpackage;
 import android.view.View;
 import android.widget.TextView;
 import androidx.recyclerview.widget.RecyclerView;
-import com.alltrails.denali.view.DenaliButtonPrimaryMedium;
-import com.alltrails.denali.view.DenaliLinkPrimaryMedium;
-import com.alltrails.denali.view.DenaliLinkPrimarySmall;
+import com.qazaqtour.denali.view.DenaliButtonPrimaryMedium;
+import com.qazaqtour.denali.view.DenaliLinkPrimaryMedium;
+import com.qazaqtour.denali.view.DenaliLinkPrimarySmall;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */

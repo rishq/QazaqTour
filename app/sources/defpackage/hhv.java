@@ -66,7 +66,7 @@ public final class hhv extends lwx implements Function2 {
             defpackage.hzg.W(r7)
             jhv r7 = r6.k
             zoe r2 = r7.j
-            com.alltrails.shared.premium.upsell.ui.embedded.EmbeddedUpsell$SelfManaged r7 = r7.i
+            com.qazaqtour.shared.premium.upsell.ui.embedded.EmbeddedUpsell$SelfManaged r7 = r7.i
             r6.j = r5
             r6.h = r0
             r6.i = r4

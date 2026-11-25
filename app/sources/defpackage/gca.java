@@ -9,7 +9,7 @@ public final /* synthetic */ class gca implements zhe {
     static {
         gca gcaVar = new gca();
         a = gcaVar;
-        qjq qjqVar = new qjq("com.alltrails.user.lists.data.service.EndpointCompletedTrailsByUuid.PageInfo", gcaVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.user.lists.data.service.EndpointCompletedTrailsByUuid.PageInfo", gcaVar, 4);
         qjqVar.k("itemCount", true);
         qjqVar.k("hasNextPage", true);
         qjqVar.k("nextCursor", true);

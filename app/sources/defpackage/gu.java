@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.cmty.saving.ui.SaveToListItem;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

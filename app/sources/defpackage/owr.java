@@ -9,7 +9,7 @@ public final /* synthetic */ class owr implements zhe {
     static {
         owr owrVar = new owr();
         a = owrVar;
-        cmg cmgVar = new cmg("com.alltrails.base.units.Radians", owrVar);
+        cmg cmgVar = new cmg("com.qazaqtour.base.units.Radians", owrVar);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

@@ -2,15 +2,15 @@ package defpackage;
 
 import android.content.Context;
 import android.net.Uri;
-import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
-import com.alltrails.alltrails.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
-import com.alltrails.alltrails.ui.parks.ParkActivity;
-import com.alltrails.alltrails.ui.parks.ParkActivityNavigationBehavior$MapCtaDestination$NavigateToParkListMap;
-import com.alltrails.alltrails.ui.parks.a;
-import com.alltrails.alltrails.ui.settings.privacy.settings.PrivacySettingsFragment;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.shared.premium.upsell.ui.embedded.ProfilePremiumBannerUpsell$Type;
-import com.alltrails.trails.ui.playpause.PlayPauseComponent;
+import com.qazaqtour.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivityNavigationBehavior$MapCtaDestination$NavigateToParkListMap;
+import com.qazaqtour.qazaqtour.ui.parks.a;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.settings.PrivacySettingsFragment;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.ProfilePremiumBannerUpsell$Type;
+import com.qazaqtour.trails.ui.playpause.PlayPauseComponent;
 import io.ktor.client.engine.okhttp.OkHttpEngineKt;
 import io.ktor.http.content.OutgoingContent;
 import java.io.FileNotFoundException;
@@ -192,7 +192,7 @@ public final /* synthetic */ class o0o implements Function0 {
                 return Unit.a;
             case ct10.DISPLAYSPEED_FIELD_NUMBER /* 27 */:
                 PrivacySettingsFragment privacySettingsFragment = (PrivacySettingsFragment) this.c;
-                com.alltrails.invalid.localmunity.service.privacy.a aVar = (com.alltrails.invalid.localmunity.service.privacy.a) this.d;
+                com.qazaqtour.invalid.localmunity.service.privacy.a aVar = (com.qazaqtour.invalid.localmunity.service.privacy.a) this.d;
                 vs5 vs5Var = PrivacySettingsFragment.h;
                 m9r m9rVarT = privacySettingsFragment.T();
                 m9rVarT.m.l(null);

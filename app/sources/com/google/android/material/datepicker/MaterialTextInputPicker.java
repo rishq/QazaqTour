@@ -9,7 +9,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.EditText;
 import ch.qos.logback.core.rolling.helper.DateTokenConverter;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.textfield.TextInputLayout;
 import defpackage.da20;
 import defpackage.sew;

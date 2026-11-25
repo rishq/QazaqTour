@@ -1,11 +1,11 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
-import com.alltrails.alltrails.sync.workmanager.liveshare.LiveShareSendMissedDataWorker;
-import com.alltrails.alltrails.ui.ads.InterstitialAdActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
-import com.alltrails.alltrails.ui.record.liveshare.LiveShareSettingsFragment;
+import com.qazaqtour.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
+import com.qazaqtour.qazaqtour.sync.workmanager.liveshare.LiveShareSendMissedDataWorker;
+import com.qazaqtour.qazaqtour.ui.ads.InterstitialAdActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.record.liveshare.LiveShareSettingsFragment;
 import com.google.android.material.timepicker.MaterialTimePicker;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;

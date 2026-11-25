@@ -11,7 +11,7 @@ import androidx.fragment.app.FragmentContainerView;
 import androidx.media3.common.ParserException;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.plugin.DistanceUnits;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -721,7 +721,7 @@ public abstract class gn1 {
         int i4 = i3 | 3072;
         if (wceVar.t0(i4 & 1, (i4 & 1171) != 1170)) {
             boolean z = r2mVar instanceof n2m;
-            com.alltrails.shared.premium.upsell.ui.embedded.e eVar = com.alltrails.shared.premium.upsell.ui.embedded.e.a;
+            com.qazaqtour.shared.premium.upsell.ui.embedded.e eVar = com.qazaqtour.shared.premium.upsell.ui.embedded.e.a;
             l7l l7lVar = l7l.b;
             if (z) {
                 wceVar.F0(-1402738747);

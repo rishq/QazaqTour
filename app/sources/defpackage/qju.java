@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import kotlin.Unit;
 import kotlin.collections.a;
 import kotlin.jvm.functions.Function0;

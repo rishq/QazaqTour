@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;

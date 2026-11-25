@@ -13,7 +13,7 @@ public final class utq {
 
             {
                 eghVar.getClass();
-                qjq qjqVar = new qjq("alltrails.kmp.model.polyline.Polyline", this, 1);
+                qjq qjqVar = new qjq("qazaqtour.kmp.model.polyline.Polyline", this, 1);
                 qjqVar.k("locations", false);
                 this.descriptor = qjqVar;
                 this.a = eghVar;

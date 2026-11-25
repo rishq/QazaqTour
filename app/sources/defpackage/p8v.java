@@ -2,9 +2,9 @@ package defpackage;
 
 import android.app.Activity;
 import android.net.Uri;
-import com.alltrails.alltrails.ui.parks.ParkActivity;
-import com.alltrails.alltrails.ui.parks.a;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.parks.a;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import java.util.Iterator;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.internal.Intrinsics;

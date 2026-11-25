@@ -1,8 +1,8 @@
-$adb = Join-Path $env:LOCALAPPDATA 'Android\Sdk\platform-tools\adb.exe'
+﻿$adb = Join-Path $env:LOCALAPPDATA 'Android\Sdk\platform-tools\adb.exe'
 $files = @('base.apk', 'split_config.arm64_v8a.apk', 'split_config.xxhdpi.apk')
 $total = ($files | ForEach-Object { (Get-Item $_).Length } | Measure-Object -Sum).Sum
 
-& $adb shell 'pm uninstall com.alltrails.alltrails' | Out-Null
+& $adb shell 'pm uninstall com.qazaqtour.qazaqtour' | Out-Null
 foreach ($f in $files) {
     & $adb push $f ("/data/local/tmp/$f") | Out-Null
 }
@@ -18,3 +18,4 @@ foreach ($f in $files) {
 }
 
 & $adb shell "pm install-commit $sid"
+

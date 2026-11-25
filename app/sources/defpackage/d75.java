@@ -4,8 +4,8 @@ import android.view.View;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.viewpager2.widget.ViewPager2;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliTabLayout;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliTabLayout;
 import com.google.android.material.appbar.AppBarLayout;
 import kotlin.jvm.functions.Function0;
 

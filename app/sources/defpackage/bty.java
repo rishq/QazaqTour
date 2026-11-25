@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.res.Resources;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.text.CharsKt;
 
@@ -19,8 +19,8 @@ public abstract class bty {
     }
 
     public static String b(Resources resources, String str) {
-        if ("alltrails".equals(str) || "alltrailsv2_vector".equals(str)) {
-            return resources.getString(R.string.tile_type_alltrails_title);
+        if ("qazaqtour".equals(str) || "qazaqtourv2_vector".equals(str)) {
+            return resources.getString(R.string.tile_type_qazaqtour_title);
         }
         if ("road_vector".equals(str)) {
             return resources.getString(R.string.tile_type_map_title);

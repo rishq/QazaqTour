@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.rpc.response.SyncStatusResponse;
+import com.qazaqtour.model.rpc.response.SyncStatusResponse;
 import java.util.Iterator;
 import java.util.TimeZone;
 import kotlin.Unit;

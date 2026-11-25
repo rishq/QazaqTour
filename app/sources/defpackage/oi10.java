@@ -12,7 +12,7 @@ public final /* synthetic */ class oi10 implements zhe {
     static {
         oi10 oi10Var = new oi10();
         a = oi10Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.UpsellAlert.PurchaseError.General", oi10Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.UpsellAlert.PurchaseError.General", oi10Var, 2);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k(ContentType.Message.TYPE, false);
         descriptor = qjqVar;

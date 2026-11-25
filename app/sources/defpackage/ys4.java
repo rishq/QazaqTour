@@ -1,12 +1,12 @@
 package defpackage;
 
 import co.datadome.sdk.DataDomeInterceptor;
-import com.alltrails.alltrails.apiclient.ConfigInformationServiceRequestInterceptor;
-import com.alltrails.alltrails.apiclient.DeviceInformationServiceRequestInterceptor;
-import com.alltrails.alltrails.apiclient.HttpClientName;
-import com.alltrails.alltrails.apiclient.NetworkLoggingInterceptor;
-import com.alltrails.alltrails.apiclient.NetworkUsageEventListener;
-import com.alltrails.alltrails.apiclient.RequestHeaderInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.ConfigInformationServiceRequestInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.DeviceInformationServiceRequestInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.HttpClientName;
+import com.qazaqtour.qazaqtour.apiclient.NetworkLoggingInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.NetworkUsageEventListener;
+import com.qazaqtour.qazaqtour.apiclient.RequestHeaderInterceptor;
 import java.util.ArrayList;
 import java.util.concurrent.TimeUnit;
 import kotlin.Unit;

@@ -11,7 +11,7 @@ public final /* synthetic */ class p2u implements zhe {
     static {
         p2u p2uVar = new p2u();
         a = p2uVar;
-        qjq qjqVar = new qjq("com.alltrails.custom.route.details.data.model.response.RoutePhotosCarouselResponseApiModel", p2uVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.custom.route.details.data.model.response.RoutePhotosCarouselResponseApiModel", p2uVar, 2);
         qjqVar.k("photos", false);
         qjqVar.k("metadata", false);
         descriptor = qjqVar;

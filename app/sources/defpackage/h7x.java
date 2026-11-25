@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.explore.TrailDetailsActivity;
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.explore.TrailDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.InputStream;
 import java.util.ArrayList;

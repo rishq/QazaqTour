@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

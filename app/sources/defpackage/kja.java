@@ -11,7 +11,7 @@ public final /* synthetic */ class kja implements zhe {
     static {
         kja kjaVar = new kja();
         a = kjaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActive.Response.EntryCard", kjaVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActive.Response.EntryCard", kjaVar, 7);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k("subtitle", false);
         qjqVar.k("ctaLabel", false);

@@ -12,7 +12,7 @@ public final /* synthetic */ class d330 implements zhe {
     static {
         d330 d330Var = new d330();
         a = d330Var;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.WidgetsApiModel.Temperature", d330Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.WidgetsApiModel.Temperature", d330Var, 4);
         qjqVar.k("day", false);
         qjqVar.k("highTemperature", false);
         qjqVar.k("lowTemperature", false);

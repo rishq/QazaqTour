@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.invalid.localponent.RatingView;
+import com.qazaqtour.invalid.localponent.RatingView;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 

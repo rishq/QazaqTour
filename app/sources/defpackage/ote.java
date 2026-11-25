@@ -267,7 +267,7 @@ public final class ote {
                     k530.a();
                     return null;
                 }
-                r2rVarB = o2r.b(y2r.Companion, "com.alltrails.peak.int", "rei-member-discount-37");
+                r2rVarB = o2r.b(y2r.Companion, "com.qazaqtour.peak.int", "rei-member-discount-37");
             }
             arrayList.add(new vrs(r2rVarB));
         }

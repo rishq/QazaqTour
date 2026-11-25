@@ -5,13 +5,13 @@ import android.os.Build;
 import android.view.View;
 import androidx.compose.runtime.snapshots.SnapshotStateList;
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.alltrails.ui.authentication.AuthActivity;
-import com.alltrails.ar.finder.ui.ArFinderPermissionFragment;
-import com.alltrails.crop.recording.ui.CropRecordingActivity;
-import com.alltrails.infra.map.area.download.AreaDownloadWorker;
-import com.alltrails.navigator.ui.changeroute.ChangeRouteFragment;
-import com.alltrails.outdoor.lens.ui.OutdoorLensActivity;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.qazaqtour.ui.authentication.AuthActivity;
+import com.qazaqtour.ar.finder.ui.ArFinderPermissionFragment;
+import com.qazaqtour.crop.recording.ui.CropRecordingActivity;
+import com.qazaqtour.infra.map.area.download.AreaDownloadWorker;
+import com.qazaqtour.navigator.ui.changeroute.ChangeRouteFragment;
+import com.qazaqtour.outdoor.lens.ui.OutdoorLensActivity;
 import java.time.Duration;
 import java.time.Instant;
 import java.time.temporal.ChronoUnit;
@@ -468,7 +468,7 @@ public final class w8 implements add {
                         tfj.i(ofyVar.a(), "AutoPauseController", "Preference and flag enabled, starting transitions", null, 12);
                         if (!ip2Var.l) {
                             ip2Var.l = true;
-                            z0 z0Var = new z0(1, ip2Var, ip2.class, "onActivityTransitionEvent", "onActivityTransitionEvent(Lcom/alltrails/navigator/recorder/autopause/ActivityTransitionEvent;)V", 0, (byte) 20);
+                            z0 z0Var = new z0(1, ip2Var, ip2.class, "onActivityTransitionEvent", "onActivityTransitionEvent(Lcom/qazaqtour/navigator/recorder/autopause/ActivityTransitionEvent;)V", 0, (byte) 20);
                             a420Var.getClass();
                             a420Var.h.startWith(a420Var.b, new zd00(a420Var, z0Var, b2));
                         }

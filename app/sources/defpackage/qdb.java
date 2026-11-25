@@ -2,10 +2,10 @@ package defpackage;
 
 import android.app.Activity;
 import android.net.Uri;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
-import com.alltrails.greylock.infra.environment.a;
-import com.alltrails.shared.premium.upsell.ui.embedded.ExploreFsaBannerUpsell$Type;
-import com.alltrails.shared.premium.upsell.ui.embedded.b;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.a;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.ExploreFsaBannerUpsell$Type;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.b;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -13,7 +13,7 @@ import kotlin.jvm.functions.Function2;
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes4.dex */
 public final /* synthetic */ class qdb extends v4e implements Function2 {
-    public static final qdb b = new qdb(2, b.class, "onExploreFsaBannerAction", "onExploreFsaBannerAction(Lcom/alltrails/shared/premium/upsell/ui/embedded/infra/FeatureManagedEmbeddedViewModel;Lcom/alltrails/shared/premium/upsell/ui/embedded/ExploreFsaBannerUpsell$Action;)V", 1);
+    public static final qdb b = new qdb(2, b.class, "onExploreFsaBannerAction", "onExploreFsaBannerAction(Lcom/qazaqtour/shared/premium/upsell/ui/embedded/infra/FeatureManagedEmbeddedViewModel;Lcom/qazaqtour/shared/premium/upsell/ui/embedded/ExploreFsaBannerUpsell$Action;)V", 1);
 
     @Override // kotlin.jvm.functions.Function2
     public final Object invoke(Object obj, Object obj2) {

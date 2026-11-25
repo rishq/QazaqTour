@@ -9,7 +9,7 @@ public final /* synthetic */ class gz2 implements zhe {
     static {
         gz2 gz2Var = new gz2();
         a = gz2Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.auth.data.BackupUserAuth", gz2Var, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.auth.data.BackupUserAuth", gz2Var, 6);
         qjqVar.k("authToken", false);
         qjqVar.k("authType", false);
         qjqVar.k("identityServiceAuthToken", false);

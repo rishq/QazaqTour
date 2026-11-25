@@ -9,7 +9,7 @@ public final /* synthetic */ class dga implements zhe {
     static {
         dga dgaVar = new dga();
         a = dgaVar;
-        qjq qjqVar = new qjq("com.alltrails.navigator.data.service.EndpointGetTrailNavigatorModalData.Response", dgaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.data.service.EndpointGetTrailNavigatorModalData.Response", dgaVar, 1);
         qjqVar.k("navModal", false);
         descriptor = qjqVar;
     }

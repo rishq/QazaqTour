@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
-import com.alltrails.shared.custom.route.gallery.ui.b;
+import com.qazaqtour.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
+import com.qazaqtour.shared.custom.route.gallery.ui.b;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function2;

@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.observations.domain.navigation.UploadEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.observations.domain.navigation.UploadEntryPoint;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.navigator.ui.changeroute.ChangeRouteFragment;
+import com.qazaqtour.navigator.ui.changeroute.ChangeRouteFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
@@ -76,7 +76,7 @@ public final /* synthetic */ class gg4 implements Function2 {
                     boolean zJ2 = wceVar3.j(lg4VarT);
                     Object objO2 = wceVar3.o0();
                     if (zJ2 || objO2 == pk5Var) {
-                        objO2 = new jv1(2, lg4VarT, lg4.class, "onTrailMapClicked", "onTrailMapClicked(Lcom/alltrails/navigator/ui/activation/SelectionTrailMapItemIdentifier;Lcom/alltrails/navigator/ui/activation/SectionHeaderType;)V", 0, (byte) 5);
+                        objO2 = new jv1(2, lg4VarT, lg4.class, "onTrailMapClicked", "onTrailMapClicked(Lcom/qazaqtour/navigator/ui/activation/SelectionTrailMapItemIdentifier;Lcom/qazaqtour/navigator/ui/activation/SectionHeaderType;)V", 0, (byte) 5);
                         wceVar3.R0(objO2);
                     }
                     Function2 function2 = (Function2) ((dfh) objO2);
@@ -84,7 +84,7 @@ public final /* synthetic */ class gg4 implements Function2 {
                     boolean zJ3 = wceVar3.j(lg4VarT2);
                     Object objO3 = wceVar3.o0();
                     if (zJ3 || objO3 == pk5Var) {
-                        objO3 = new z0(1, lg4VarT2, lg4.class, "onListItemClicked", "onListItemClicked(Lcom/alltrails/navigator/ui/activation/SelectionListIdentifier;)V", 0, (byte) 27);
+                        objO3 = new z0(1, lg4VarT2, lg4.class, "onListItemClicked", "onListItemClicked(Lcom/qazaqtour/navigator/ui/activation/SelectionListIdentifier;)V", 0, (byte) 27);
                         wceVar3.R0(objO3);
                     }
                     Function1 function3 = (Function1) ((dfh) objO3);
@@ -92,7 +92,7 @@ public final /* synthetic */ class gg4 implements Function2 {
                     boolean zJ4 = wceVar3.j(lg4VarT3);
                     Object objO4 = wceVar3.o0();
                     if (zJ4 || objO4 == pk5Var) {
-                        objO4 = new z0(1, lg4VarT3, lg4.class, "onSectionHeaderClicked", "onSectionHeaderClicked(Lcom/alltrails/navigator/ui/activation/SectionHeaderType;)V", 0, (byte) 28);
+                        objO4 = new z0(1, lg4VarT3, lg4.class, "onSectionHeaderClicked", "onSectionHeaderClicked(Lcom/qazaqtour/navigator/ui/activation/SectionHeaderType;)V", 0, (byte) 28);
                         wceVar3.R0(objO4);
                     }
                     Function1 function4 = (Function1) ((dfh) objO4);

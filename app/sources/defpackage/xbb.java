@@ -4,7 +4,7 @@ import android.content.res.Resources;
 import android.net.ConnectivityManager;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;

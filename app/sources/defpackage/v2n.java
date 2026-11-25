@@ -9,7 +9,7 @@ public final /* synthetic */ class v2n implements zhe {
     static {
         v2n v2nVar = new v2n();
         a = v2nVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.NigelStartTaskApiModel", v2nVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.NigelStartTaskApiModel", v2nVar, 2);
         qjqVar.k("task_id", false);
         qjqVar.k("run_id", true);
         descriptor = qjqVar;

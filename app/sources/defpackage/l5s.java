@@ -11,7 +11,7 @@ public final /* synthetic */ class l5s implements zhe {
     static {
         l5s l5sVar = new l5s();
         a = l5sVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.saved.data.retrofit.RecommendedListsResponse", l5sVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.saved.data.retrofit.RecommendedListsResponse", l5sVar, 1);
         qjqVar.k("lists", false);
         descriptor = qjqVar;
     }

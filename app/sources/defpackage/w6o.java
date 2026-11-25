@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.content.res.Resources;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.content.ListId;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.content.ListId;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 import kotlin.Pair;
 import kotlin.coroutines.Continuation;
 

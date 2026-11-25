@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException;
-import com.alltrails.model.rpc.Error;
-import com.alltrails.model.rpc.ErrorCollection;
-import com.alltrails.model.rpc.response.UserCollectionResponse;
+import com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException;
+import com.qazaqtour.model.rpc.Error;
+import com.qazaqtour.model.rpc.ErrorCollection;
+import com.qazaqtour.model.rpc.response.UserCollectionResponse;
 import com.google.gson.Gson;
 import java.util.List;
 import kotlin.Unit;

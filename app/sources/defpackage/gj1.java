@@ -11,7 +11,7 @@ public final /* synthetic */ class gj1 implements zhe {
     static {
         gj1 gj1Var = new gj1();
         a = gj1Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.renewal.ApiRenewalOffer", gj1Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.renewal.ApiRenewalOffer", gj1Var, 2);
         qjqVar.k(CoreConstants.CONTEXT_SCOPE_VALUE, true);
         qjqVar.k("name", true);
         descriptor = qjqVar;

@@ -14,7 +14,7 @@ public final /* synthetic */ class xqv implements zhe {
     static {
         xqv xqvVar = new xqv();
         a = xqvVar;
-        qjq qjqVar = new qjq("com.alltrails.alltrails.util.telemetry.export.sessionData.SessionDataExport.SessionDataSession.SessionDataLocation", xqvVar, 21);
+        qjq qjqVar = new qjq("com.qazaqtour.qazaqtour.util.telemetry.export.sessionData.SessionDataExport.SessionDataSession.SessionDataLocation", xqvVar, 21);
         qjqVar.k("timestamp", false);
         qjqVar.k("locationTimestamp", false);
         qjqVar.k("latitude", false);

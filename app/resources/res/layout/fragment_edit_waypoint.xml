@@ -53,7 +53,7 @@
                     android:background="?attr/denaliColorBorderSeparator"
                     android:layout_width="match_parent"
                     android:layout_height="1dp"/>
-                <com.alltrails.denali.view.DenaliLinkPrimaryMedium
+                <com.qazaqtour.denali.view.DenaliLinkPrimaryMedium
                     android:textColor="?attr/denaliColorTextError"
                     android:layout_gravity="center"
                     android:id="@+id/edit_waypoint_delete_button"

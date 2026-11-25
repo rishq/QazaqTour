@@ -12,7 +12,7 @@ import android.util.JsonReader;
 import android.view.View;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListActivity;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListActivity;
 import io.ktor.http.ContentDisposition;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;

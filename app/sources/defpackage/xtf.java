@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.rolling.helper.IntegerTokenConverter;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
 import io.ktor.http.ContentType;
 import io.netty.handler.codec.http.multipart.HttpPostBodyUtil;
 import java.time.ZonedDateTime;

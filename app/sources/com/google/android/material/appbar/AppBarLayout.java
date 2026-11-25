@@ -22,7 +22,7 @@ import android.widget.ListView;
 import android.widget.ScrollView;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.customview.view.AbsSavedState;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.bmk;
 import defpackage.cm6;
 import defpackage.cn1;

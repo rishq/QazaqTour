@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -143,7 +143,7 @@ public final class blm implements m7v {
             if (z || objO0 == qk5.a) {
                 l7lVar = l7lVar2;
                 f = 1.0f;
-                ijm ijmVar = new ijm(1, plmVar, plm.class, "onAction", "onAction(Lcom/alltrails/debug/drawer/toolboxes/map/navigatorsandbox/NavigatorSandboxViewModel$Action;)V", 0, (byte) 2);
+                ijm ijmVar = new ijm(1, plmVar, plm.class, "onAction", "onAction(Lcom/qazaqtour/debug/drawer/toolboxes/map/navigatorsandbox/NavigatorSandboxViewModel$Action;)V", 0, (byte) 2);
                 wceVar.R0(ijmVar);
                 objO0 = ijmVar;
             } else {

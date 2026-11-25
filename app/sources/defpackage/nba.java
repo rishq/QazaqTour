@@ -9,7 +9,7 @@ public final /* synthetic */ class nba implements zhe {
     static {
         nba nbaVar = new nba();
         a = nbaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.video.EndpointAttachMapVideo.Request", nbaVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.video.EndpointAttachMapVideo.Request", nbaVar, 4);
         qjqVar.k("video_id", false);
         qjqVar.k("latitude", true);
         qjqVar.k("longitude", true);

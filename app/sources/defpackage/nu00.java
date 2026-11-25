@@ -2,18 +2,18 @@ package defpackage;
 
 import android.content.ComponentName;
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.contentlist.collablists.invite.InviteInformationModalDialog;
-import com.alltrails.alltrails.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig$PrivacyCheck$Invite;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig$PrivacyCheck$Share;
-import com.alltrails.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogFragment;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
-import com.alltrails.model.MapIdentifier;
-import com.alltrails.model.rpc.response.EmailValidationResponse;
-import com.alltrails.ui.alerts.domain.UiAlert$Parameters;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.invite.InviteInformationModalDialog;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig$PrivacyCheck$Invite;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogConfig$PrivacyCheck$Share;
+import com.qazaqtour.cmty.collab.lists.ui.dialog.CollaboratorActionModalDialogFragment;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.model.MapIdentifier;
+import com.qazaqtour.model.rpc.response.EmailValidationResponse;
+import com.qazaqtour.ui.alerts.domain.UiAlert$Parameters;
 import io.netty.handler.codec.http.HttpConstants;
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -32,14 +32,14 @@ public final /* synthetic */ class nu00 extends v4e implements Function1 {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public nu00(UserContentListActivity userContentListActivity, byte b) {
-        super(1, userContentListActivity, UserContentListActivity.class, "newCollaboratorActionDialog", "newCollaboratorActionDialog(Lcom/alltrails/cmty/collab/lists/ui/dialog/CollaboratorActionModalDialogConfig;)Lcom/alltrails/cmty/collab/lists/ui/dialog/CollaboratorActionModalDialogFragment;", 0);
+        super(1, userContentListActivity, UserContentListActivity.class, "newCollaboratorActionDialog", "newCollaboratorActionDialog(Lcom/qazaqtour/cmty/collab/lists/ui/dialog/CollaboratorActionModalDialogConfig;)Lcom/qazaqtour/cmty/collab/lists/ui/dialog/CollaboratorActionModalDialogFragment;", 0);
         this.b = b;
         switch (b) {
             case 12:
-                super(1, userContentListActivity, UserContentListActivity.class, "connectCollaboratorActionDialog", "connectCollaboratorActionDialog(Lcom/alltrails/cmty/collab/lists/ui/dialog/CollaboratorActionModalDialogFragment;)V", 0);
+                super(1, userContentListActivity, UserContentListActivity.class, "connectCollaboratorActionDialog", "connectCollaboratorActionDialog(Lcom/qazaqtour/cmty/collab/lists/ui/dialog/CollaboratorActionModalDialogFragment;)V", 0);
                 break;
             case 13:
-                super(1, userContentListActivity, UserContentListActivity.class, "newInviteInformationDialog", "newInviteInformationDialog-10hbPXQ(J)Lcom/alltrails/alltrails/ui/contentlist/collablists/invite/InviteInformationModalDialog;", 0);
+                super(1, userContentListActivity, UserContentListActivity.class, "newInviteInformationDialog", "newInviteInformationDialog-10hbPXQ(J)Lcom/qazaqtour/qazaqtour/ui/contentlist/collablists/invite/InviteInformationModalDialog;", 0);
                 break;
             default:
                 break;
@@ -606,7 +606,7 @@ public final /* synthetic */ class nu00 extends v4e implements Function1 {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public nu00() {
-        super(1, PrivateContentsInListModalDialog.x, s9r.class, "newInstance", "newInstance(Lcom/alltrails/alltrails/ui/contentlist/collablists/privacy/PrivateContentsInListModalDialog$Parameters;)Lcom/alltrails/alltrails/ui/contentlist/collablists/privacy/PrivateContentsInListModalDialog;", 0);
+        super(1, PrivateContentsInListModalDialog.x, s9r.class, "newInstance", "newInstance(Lcom/qazaqtour/qazaqtour/ui/contentlist/collablists/privacy/PrivateContentsInListModalDialog$Parameters;)Lcom/qazaqtour/qazaqtour/ui/contentlist/collablists/privacy/PrivateContentsInListModalDialog;", 0);
         this.b = (byte) 14;
     }
 

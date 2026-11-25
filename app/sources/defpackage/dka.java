@@ -9,6 +9,6 @@ public final class dka {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide", uosVar.b(nla.class), new ceh[]{uosVar.b(gka.class), uosVar.b(jka.class), uosVar.b(rka.class), uosVar.b(xka.class), uosVar.b(gla.class), uosVar.b(jla.class), uosVar.b(mla.class)}, new egh[]{eka.a, hka.a, mka.a, ska.a, yka.a, hla.a, kla.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide", uosVar.b(nla.class), new ceh[]{uosVar.b(gka.class), uosVar.b(jka.class), uosVar.b(rka.class), uosVar.b(xka.class), uosVar.b(gla.class), uosVar.b(jla.class), uosVar.b(mla.class)}, new egh[]{eka.a, hka.a, mka.a, ska.a, yka.a, hla.a, kla.a}, new Annotation[0]);
     }
 }

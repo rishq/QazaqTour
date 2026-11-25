@@ -9,7 +9,7 @@ public final /* synthetic */ class u8u implements zhe {
     static {
         u8u u8uVar = new u8u();
         a = u8uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingInfoResponseApiModel.CostingOptions.Option", u8uVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingInfoResponseApiModel.CostingOptions.Option", u8uVar, 3);
         qjqVar.k("default", true);
         qjqVar.k("maximum", true);
         qjqVar.k("minimum", true);

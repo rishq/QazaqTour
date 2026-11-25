@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
 import java.util.List;
 import java.util.Map;
 import kotlin.jvm.functions.Function1;

@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.LocationFilter;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.LocationFilter;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Unit;

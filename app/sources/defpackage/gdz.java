@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.track.util.SimpleRecorderContent;
+import com.qazaqtour.qazaqtour.track.util.SimpleRecorderContent;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

@@ -5,7 +5,7 @@ import android.view.View;
 import android.widget.ImageView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.databinding.DataBinderMapperImpl;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.lang.ref.WeakReference;
 import java.util.Arrays;
 import kotlin.Unit;

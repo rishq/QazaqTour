@@ -17,7 +17,7 @@ import android.view.ViewConfiguration;
 import android.view.ViewGroup;
 import android.view.animation.DecelerateInterpolator;
 import android.widget.ListView;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
 import com.google.android.material.appbar.AppBarLayout;
 import defpackage.awm;
 import defpackage.axx;

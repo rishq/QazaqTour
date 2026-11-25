@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.collections.a;
 import kotlin.jvm.functions.Function1;
@@ -37,7 +37,7 @@ public final class oy1 implements m7v {
             }
             Object objO0 = wceVar.o0();
             if (z || objO0 == qk5.a) {
-                objO0 = new z0(1, qy1Var, qy1.class, "onAction", "onAction(Lcom/alltrails/debug/drawer/toolboxes/arfinder/ArFinderToolboxViewModel$Action;)V", 0, (byte) 15);
+                objO0 = new z0(1, qy1Var, qy1.class, "onAction", "onAction(Lcom/qazaqtour/debug/drawer/toolboxes/arfinder/ArFinderToolboxViewModel$Action;)V", 0, (byte) 15);
                 wceVar.R0(objO0);
             }
             ml6.c((Function1) ((dfh) objO0), wceVar, 0);

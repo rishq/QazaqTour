@@ -9,7 +9,7 @@ public final /* synthetic */ class fak implements zhe {
     static {
         fak fakVar = new fak();
         a = fakVar;
-        qjq qjqVar = new qjq("com.alltrails.navigator.sections.data.model.MapSectionApiModel.Location", fakVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.sections.data.model.MapSectionApiModel.Location", fakVar, 2);
         qjqVar.k("location", false);
         qjqVar.k("percentAlongPolyline", false);
         descriptor = qjqVar;

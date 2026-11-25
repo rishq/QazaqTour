@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.navigator.a;
-import com.alltrails.alltrails.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.parks.b;
 import io.netty.handler.codec.http.HttpConstants;
 import java.time.ZonedDateTime;
 import java.util.ArrayList;
@@ -480,10 +480,10 @@ public final class hp2 extends lwx implements Function1 {
                     mf0Var.getClass();
                     wicVar.getClass();
                     wicVar.a.b(new d95(size, String.valueOf(j2), mf0Var, 0L, Double.valueOf(d), strA, String.valueOf(remoteId), String.valueOf(j3), i2));
-                    com.alltrails.invalid.localmunity.service.feed.models.a aVar = nfwVar.h;
-                    if ((aVar instanceof com.alltrails.invalid.localmunity.service.feed.models.a.b ? (com.alltrails.invalid.localmunity.service.feed.models.a.b) aVar : null) != null) {
+                    com.qazaqtour.invalid.localmunity.service.feed.models.a aVar = nfwVar.h;
+                    if ((aVar instanceof com.qazaqtour.invalid.localmunity.service.feed.models.a.b ? (com.qazaqtour.invalid.localmunity.service.feed.models.a.b) aVar : null) != null) {
                         mncVar = mncVar2;
-                        mncVar.i.b(new pc0((Long) null, nfwVar.e, (com.alltrails.invalid.localmunity.service.feed.models.a.b) aVar, mncVar.p, (of0) null, 49));
+                        mncVar.i.b(new pc0((Long) null, nfwVar.e, (com.qazaqtour.invalid.localmunity.service.feed.models.a.b) aVar, mncVar.p, (of0) null, 49));
                     } else {
                         mncVar = mncVar2;
                     }

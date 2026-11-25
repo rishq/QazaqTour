@@ -9,7 +9,7 @@ public final /* synthetic */ class qw20 implements zhe {
     static {
         qw20 qw20Var = new qw20();
         a = qw20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaSimpleAuthUpdate", qw20Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaSimpleAuthUpdate", qw20Var, 1);
         qjqVar.k("isAuthenticated", false);
         descriptor = qjqVar;
     }

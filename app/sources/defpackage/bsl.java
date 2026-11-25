@@ -9,7 +9,7 @@ public final /* synthetic */ class bsl implements zhe {
     static {
         bsl bslVar = new bsl();
         a = bslVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.HikeTogetherEvent", bslVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.HikeTogetherEvent", bslVar, 1);
         qjqVar.k("eventId", false);
         descriptor = qjqVar;
     }

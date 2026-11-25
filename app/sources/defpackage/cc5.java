@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
+import com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView;
 import com.mapbox.bindgen.Value;
 import com.mapbox.geojson.LineString;
 import com.mapbox.maps.LayerPosition;

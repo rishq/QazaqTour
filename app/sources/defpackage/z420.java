@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.request.UpdateProfileRequest;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.request.UpdateProfileRequest;
 import com.google.gson.Gson;
 import java.util.ArrayList;
 
@@ -15,17 +15,17 @@ public final class z420 extends jal {
     public final s9 t;
     public final ba20 u;
     public final yct v;
-    public final IAllTrailsService w;
+    public final IQazaqTourService w;
     public final Gson x;
     public final v78 y;
     public final wxc z;
 
-    public z420(hm2 hm2Var, s9 s9Var, ba20 ba20Var, yct yctVar, IAllTrailsService iAllTrailsService, Gson gson, v78 v78Var, wxc wxcVar, g0r g0rVar, wvh wvhVar, io6 io6Var) {
+    public z420(hm2 hm2Var, s9 s9Var, ba20 ba20Var, yct yctVar, IQazaqTourService iQazaqTourService, Gson gson, v78 v78Var, wxc wxcVar, g0r g0rVar, wvh wvhVar, io6 io6Var) {
         this.s = hm2Var;
         this.t = s9Var;
         this.u = ba20Var;
         this.v = yctVar;
-        this.w = iAllTrailsService;
+        this.w = iQazaqTourService;
         this.x = gson;
         this.y = v78Var;
         this.z = wxcVar;

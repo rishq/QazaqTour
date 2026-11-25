@@ -13,9 +13,9 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.cardview.widget.CardView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.RecyclerView;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliButtonPrimaryMedium;
-import com.alltrails.privacylineitem.PrivacyLineItem;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliButtonPrimaryMedium;
+import com.qazaqtour.privacylineitem.PrivacyLineItem;
 import com.github.chrisbanes.photoview.PhotoView;
 import com.google.android.material.card.MaterialCardView;
 

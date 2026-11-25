@@ -4,7 +4,7 @@ import android.animation.AnimatorSet;
 import android.animation.ValueAnimator;
 import android.view.animation.LinearInterpolator;
 import android.widget.EditText;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.textfield.TextInputLayout;
 import java.util.LinkedHashSet;
 

@@ -9,7 +9,7 @@ public final /* synthetic */ class dec implements zhe {
     static {
         dec decVar = new dec();
         a = decVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.CrossPlatRetentionGeneric", decVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.CrossPlatRetentionGeneric", decVar, 3);
         qjqVar.k("tier", false);
         qjqVar.k("billDate", false);
         qjqVar.k("isWebSubscription", false);

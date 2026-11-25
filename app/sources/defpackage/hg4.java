@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.navigator.ui.changeroute.ChangeRouteFragment;
+import com.qazaqtour.navigator.ui.changeroute.ChangeRouteFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

@@ -18,7 +18,7 @@
             android:layout_height="0dp"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintDimensionRatio="3:2"/>
-        <com.alltrails.magicimagepager.MagicImagePager
+        <com.qazaqtour.magicimagepager.MagicImagePager
             android:id="@+id/trailCardImagePager"
             android:background="?attr/denaliColorBackgroundDisabled"
             android:layout_width="match_parent"
@@ -68,7 +68,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             style="@style/Denali.Icon.Favorite"/>
-        <com.alltrails.alltrails.ui.map.MapDownloadIndicatorView
+        <com.qazaqtour.qazaqtour.ui.map.MapDownloadIndicatorView
             android:id="@+id/trailCardDownloadIcon"
             android:padding="6dp"
             android:layout_width="36dp"

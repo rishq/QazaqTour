@@ -37,8 +37,8 @@ public final class i3r implements oj8 {
             String strB = ji8Var.b(qj10Var.getKey());
             if (strB != null) {
                 try {
-                    String strQ = c.q(ji8Var.d.a(), "alltrailsalpha://", "alltrails://", false);
-                    String strConcat = StringsKt.n0(StringsKt.j0(strQ, "alltrails://", strQ), "&" + qj10Var.getKey() + "=").concat(this.a);
+                    String strQ = c.q(ji8Var.d.a(), "qazaqtouralpha://", "qazaqtour://", false);
+                    String strConcat = StringsKt.n0(StringsKt.j0(strQ, "qazaqtour://", strQ), "&" + qj10Var.getKey() + "=").concat(this.a);
                     MessageDigest messageDigest = MessageDigest.getInstance("MD5");
                     byte[] bytes = strConcat.getBytes(Charsets.UTF_8);
                     bytes.getClass();

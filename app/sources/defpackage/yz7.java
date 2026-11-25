@@ -1,19 +1,19 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.ads.InterstitialAdActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
-import com.alltrails.alltrails.ui.map.util.mapcontrols.MapControlsFragment;
-import com.alltrails.alltrails.ui.navigator.NavigatorActivity;
-import com.alltrails.alltrails.ui.observations.ObservationsActivity;
-import com.alltrails.alltrails.ui.parks.ParkActivity;
-import com.alltrails.alltrails.ui.parks.ParkDetailsActivity;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
-import com.alltrails.alltrails.ui.user.profile.ProfileActivity;
-import com.alltrails.inspiration.content.ui.InspirationalContentActivity;
-import com.alltrails.onboarding.ui.welcome.PlusWelcomeFragment;
-import com.alltrails.outdoor.lens.ui.OutdoorLensActivity;
+import com.qazaqtour.qazaqtour.ui.ads.InterstitialAdActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.map.layermenu.MapLayerMenuSheetFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.mapcontrols.MapControlsFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorActivity;
+import com.qazaqtour.qazaqtour.ui.observations.ObservationsActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkActivity;
+import com.qazaqtour.qazaqtour.ui.parks.ParkDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditActivity;
+import com.qazaqtour.qazaqtour.ui.user.profile.ProfileActivity;
+import com.qazaqtour.inspiration.content.ui.InspirationalContentActivity;
+import com.qazaqtour.onboarding.ui.welcome.PlusWelcomeFragment;
+import com.qazaqtour.outdoor.lens.ui.OutdoorLensActivity;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */

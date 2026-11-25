@@ -7,9 +7,9 @@ import android.view.Surface;
 import androidx.fragment.app.q;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.ui.dialog.ErrorDialog;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.gallery.GalleryPagerFragment;
-import com.alltrails.alltrails.ui.navigator.listdetails.ListDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.dialog.ErrorDialog;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.gallery.GalleryPagerFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.listdetails.ListDetailsFragment;
 import com.google.firebase.perf.network.FirebasePerfUrlConnection;
 import com.mapbox.common.Cancelable;
 import com.mapbox.maps.CameraOptions;
@@ -2946,7 +2946,7 @@ public final class anc implements gpp, d6q, lo20, cm9, t5e {
                 long j3 = j2;
                 List list3 = (List) objE;
                 if (!list3.isEmpty()) {
-                    return new ogk(j3, ((s0k) CollectionsKt.U(list3)).a, y50.AllTrails.getLayerUid(), njk.Zoom0to16);
+                    return new ogk(j3, ((s0k) CollectionsKt.U(list3)).a, y50.QazaqTour.getLayerUid(), njk.Zoom0to16);
                 }
                 tfj.b(((ofy) this.d).a(), "LoadParkMapDownloadRegionKeyUseCase", d6e.i(j3, "No downloaded map tiles found for park "), null, 12);
                 return null;

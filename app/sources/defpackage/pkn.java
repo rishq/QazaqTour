@@ -9,7 +9,7 @@ public final /* synthetic */ class pkn implements zhe {
     static {
         pkn pknVar = new pkn();
         a = pknVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiResponse.Details", pknVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiResponse.Details", pknVar, 4);
         qjqVar.k("trail", true);
         qjqVar.k("location", true);
         qjqVar.k("elevation", true);

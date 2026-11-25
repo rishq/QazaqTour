@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.StartActivity;
+import com.qazaqtour.qazaqtour.StartActivity;
 import io.ktor.http.LinkHeader;
 import java.util.ArrayList;
 import java.util.HashSet;

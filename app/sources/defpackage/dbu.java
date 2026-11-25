@@ -2,7 +2,7 @@ package defpackage;
 
 import android.os.Bundle;
 import android.os.Parcel;
-import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.TrailDetailsRecordingListFragment;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.ExecutorService;

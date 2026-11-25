@@ -9,7 +9,7 @@ public final /* synthetic */ class yla implements zhe {
     static {
         yla ylaVar = new yla();
         a = ylaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.subscription.EndpointResumeRecurlySubscription.Response", ylaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.subscription.EndpointResumeRecurlySubscription.Response", ylaVar, 1);
         qjqVar.k("currentSubscription", false);
         descriptor = qjqVar;
     }

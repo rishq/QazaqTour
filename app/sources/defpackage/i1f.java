@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
 import com.mapbox.bindgen.Expected;
 import com.mapbox.common.EventsServiceResponseCallback;
 import com.mapbox.maps.CameraChanged;

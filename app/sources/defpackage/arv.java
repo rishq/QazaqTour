@@ -12,7 +12,7 @@ public final /* synthetic */ class arv implements zhe {
     static {
         arv arvVar = new arv();
         a = arvVar;
-        qjq qjqVar = new qjq("com.alltrails.alltrails.util.telemetry.export.sessionData.SessionDataExport.SessionDataSession.SessionDataSpan", arvVar, 13);
+        qjq qjqVar = new qjq("com.qazaqtour.qazaqtour.util.telemetry.export.sessionData.SessionDataExport.SessionDataSession.SessionDataSpan", arvVar, 13);
         qjqVar.k("id", false);
         qjqVar.k("spanName", false);
         qjqVar.k("parentID", true);

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -10,14 +10,14 @@ import kotlin.jvm.internal.Intrinsics;
 /* JADX INFO: loaded from: classes3.dex */
 public final class ndm extends lwx implements Function2 {
     public a h;
-    public com.alltrails.invalid.localmunity.service.privacy.a i;
+    public com.qazaqtour.invalid.localmunity.service.privacy.a i;
     public h40 j;
     public byte k;
     public final /* synthetic */ a l;
-    public final /* synthetic */ com.alltrails.invalid.localmunity.service.privacy.a m;
+    public final /* synthetic */ com.qazaqtour.invalid.localmunity.service.privacy.a m;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ndm(a aVar, com.alltrails.invalid.localmunity.service.privacy.a aVar2, Continuation continuation) {
+    public ndm(a aVar, com.qazaqtour.invalid.localmunity.service.privacy.a aVar2, Continuation continuation) {
         super(2, continuation);
         this.l = aVar;
         this.m = aVar2;
@@ -36,7 +36,7 @@ public final class ndm extends lwx implements Function2 {
     /* JADX WARN: Code duplicated, block: B:21:0x005c  */
     @Override // defpackage.x23
     public final Object invokeSuspend(Object obj) {
-        com.alltrails.invalid.localmunity.service.privacy.a aVar;
+        com.qazaqtour.invalid.localmunity.service.privacy.a aVar;
         h40 h40Var;
         a aVar2;
         vo6 vo6Var = vo6.COROUTINE_SUSPENDED;
@@ -63,7 +63,7 @@ public final class ndm extends lwx implements Function2 {
             aVar2 = this.h;
             hzg.W(obj);
         }
-        if (!Intrinsics.f(aVar, com.alltrails.invalid.localmunity.service.privacy.a.Companion.getONLY_ME())) {
+        if (!Intrinsics.f(aVar, com.qazaqtour.invalid.localmunity.service.privacy.a.Companion.getONLY_ME())) {
             mtm mtmVar = new mtm(h40Var);
             dgh[] dghVarArr = a.q2;
             aVar2.L6(mtmVar);
@@ -80,7 +80,7 @@ public final class ndm extends lwx implements Function2 {
             if (aVar3.j.d(h40Var2, aVar, this) != vo6Var) {
                 h40Var = h40Var2;
                 aVar2 = aVar3;
-                if (!Intrinsics.f(aVar, com.alltrails.invalid.localmunity.service.privacy.a.Companion.getONLY_ME())) {
+                if (!Intrinsics.f(aVar, com.qazaqtour.invalid.localmunity.service.privacy.a.Companion.getONLY_ME())) {
                     mtm mtmVar2 = new mtm(h40Var);
                     dgh[] dghVarArr2 = a.q2;
                     aVar2.L6(mtmVar2);

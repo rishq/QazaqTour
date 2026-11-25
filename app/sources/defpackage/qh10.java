@@ -3,14 +3,14 @@ package defpackage;
 import android.graphics.Point;
 import android.os.HandlerThread;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.content.ListId;
-import com.alltrails.alltrails.ui.map.util.mapelementcontrollers.InvalidConfigurationException;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
-import com.alltrails.alltrails.ui.user.profile.photo.UserProfilePhotoFragment;
-import com.alltrails.alltrails.ui.user.stats.v2.UserStatsV2Fragment;
-import com.alltrails.cmty.collab.lists.ui.ListLeaveArguments;
-import com.alltrails.cmty.collab.lists.ui.a;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.ui.content.ListId;
+import com.qazaqtour.qazaqtour.ui.map.util.mapelementcontrollers.InvalidConfigurationException;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.user.profile.photo.UserProfilePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.user.stats.v2.UserStatsV2Fragment;
+import com.qazaqtour.cmty.collab.lists.ui.ListLeaveArguments;
+import com.qazaqtour.cmty.collab.lists.ui.a;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import com.google.firebase.perf.network.FirebasePerfOkHttpClient;
 import com.mapbox.geojson.FeatureCollection;
 import io.netty.handler.codec.http.HttpConstants;
@@ -217,7 +217,7 @@ public final class qh10 extends lwx implements Function2 {
                     while (it.hasNext()) {
                         int i = ap10.a[((wo10) it.next()).ordinal()];
                         if (i == 1) {
-                            tfj.i(ofyVar.a(), "UpsellToolboxViewModel", "Clearing AllTrailsSubscription Cache", null, 12);
+                            tfj.i(ofyVar.a(), "UpsellToolboxViewModel", "Clearing QazaqTourSubscription Cache", null, 12);
                             kp10Var.e.e();
                         } else if (i == 2) {
                             tfj.i(ofyVar.a(), "UpsellToolboxViewModel", "Clearing Plus Promotion Cache", null, 12);

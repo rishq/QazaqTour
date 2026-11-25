@@ -6,15 +6,15 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliButtonAccentSmall;
-import com.alltrails.denali.view.DenaliButtonPrimarySmall;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliButtonAccentSmall;
+import com.qazaqtour.denali.view.DenaliButtonPrimarySmall;
 import com.google.android.gms.ads.admanager.AdManagerAdView;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes4.dex */
 public final /* synthetic */ class ho extends v4e implements y3e {
-    public static final ho b = new ho(3, ejz.class, "inflate", "inflate(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Lcom/alltrails/trails/ui/databinding/TrailComponentAdContentBinding;", 0);
+    public static final ho b = new ho(3, ejz.class, "inflate", "inflate(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Lcom/qazaqtour/trails/ui/databinding/TrailComponentAdContentBinding;", 0);
 
     @Override // defpackage.y3e
     public final Object invoke(Object obj, Object obj2, Object obj3) {

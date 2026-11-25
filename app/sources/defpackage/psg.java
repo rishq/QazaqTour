@@ -11,7 +11,7 @@ import androidx.health.platform.client.proto.l;
 import androidx.health.platform.client.proto.v;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.filament.Camera;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;
 import com.mapbox.bindgen.Value;
@@ -1237,7 +1237,7 @@ public abstract class psg {
                     yfgVar = yfgVar2;
                     pk5Var2 = pk5Var4;
                     i4 = i8;
-                    rud rudVar = new rud(1, a2kVar, a2k.class, "onEndContentClick", "onEndContentClick(Lcom/alltrails/infra/ui/compose/map/layer/menu/component/layermenuitem/EndContentType;)V", 0, (byte) 19);
+                    rud rudVar = new rud(1, a2kVar, a2k.class, "onEndContentClick", "onEndContentClick(Lcom/qazaqtour/infra/ui/compose/map/layer/menu/component/layermenuitem/EndContentType;)V", 0, (byte) 19);
                     wceVar3.R0(rudVar);
                     objO4 = rudVar;
                 } else {

@@ -3,7 +3,7 @@ package defpackage;
 import android.app.Activity;
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.guides.ui.a;
+import com.qazaqtour.guides.ui.a;
 import java.util.List;
 import java.util.Map;
 import kotlin.Unit;
@@ -336,7 +336,7 @@ public final /* synthetic */ class fm implements Function2 {
                     boolean zJ = wceVar7.j(ipoVar);
                     Object objO6 = wceVar7.o0();
                     if (zJ || objO6 == obj3) {
-                        objO6 = new hsk(1, ipoVar, ipo.class, "onOverlayEvent", "onOverlayEvent(Lcom/alltrails/overlays/ui/OverlayUiEvent;)V", 0, (byte) 25);
+                        objO6 = new hsk(1, ipoVar, ipo.class, "onOverlayEvent", "onOverlayEvent(Lcom/qazaqtour/overlays/ui/OverlayUiEvent;)V", 0, (byte) 25);
                         wceVar7.R0(objO6);
                     }
                     z7j.c(lkoVar, function16, (Function1) ((dfh) objO6), function14, function15, wceVar7, 0);
@@ -463,14 +463,14 @@ public final /* synthetic */ class fm implements Function2 {
                     boolean zJ6 = wceVar10.j(jbqVar);
                     Object objO12 = wceVar10.o0();
                     if (zJ6 || objO12 == obj3) {
-                        objO12 = new wyp(1, jbqVar, jbq.class, "onFrameView", "onFrameView(Lcom/alltrails/feature/photostory/ui/PhotoStoryFrameViewState;)V", 0, (byte) 6);
+                        objO12 = new wyp(1, jbqVar, jbq.class, "onFrameView", "onFrameView(Lcom/qazaqtour/feature/photostory/ui/PhotoStoryFrameViewState;)V", 0, (byte) 6);
                         wceVar10.R0(objO12);
                     }
                     Function1 function26 = (Function1) ((dfh) objO12);
                     boolean zJ7 = wceVar10.j(jbqVar);
                     Object objO13 = wceVar10.o0();
                     if (zJ7 || objO13 == obj3) {
-                        objO13 = new wyp(1, jbqVar, jbq.class, "onReportClicked", "onReportClicked(Lcom/alltrails/feature/photostory/ui/PhotoStoryFrameViewState;)V", 0, (byte) 7);
+                        objO13 = new wyp(1, jbqVar, jbq.class, "onReportClicked", "onReportClicked(Lcom/qazaqtour/feature/photostory/ui/PhotoStoryFrameViewState;)V", 0, (byte) 7);
                         wceVar10.R0(objO13);
                     }
                     t2j.m(hbqVar, rdqVar, function22, function23, function24, function25, function26, (Function1) ((dfh) objO13), null, wceVar10, 0);

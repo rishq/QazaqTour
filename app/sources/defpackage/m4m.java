@@ -81,13 +81,13 @@ public final /* synthetic */ class m4m implements Function0 {
             case 16:
                 return Unit.a;
             case 17:
-                return new mgn("com.alltrails.debug.drawer.toolboxes.upsell.NestedScreen.BadgeShowcase", hvm.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.debug.drawer.toolboxes.upsell.NestedScreen.BadgeShowcase", hvm.INSTANCE, new Annotation[0]);
             case 18:
-                return new mgn("com.alltrails.debug.drawer.toolboxes.upsell.NestedScreen.PurchaseSandbox", jvm.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.debug.drawer.toolboxes.upsell.NestedScreen.PurchaseSandbox", jvm.INSTANCE, new Annotation[0]);
             case 19:
-                return new mgn("com.alltrails.debug.drawer.toolboxes.upsell.NestedScreen.ReiMembershipMocking", kvm.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.debug.drawer.toolboxes.upsell.NestedScreen.ReiMembershipMocking", kvm.INSTANCE, new Annotation[0]);
             case 20:
-                return new mgn("com.alltrails.debug.drawer.toolboxes.upsell.NestedScreen.UpsellToolbox", lvm.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.debug.drawer.toolboxes.upsell.NestedScreen.UpsellToolbox", lvm.INSTANCE, new Annotation[0]);
             case 21:
                 return NettyDispatcher.INSTANCE;
             case 22:

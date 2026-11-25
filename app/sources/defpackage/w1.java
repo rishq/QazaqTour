@@ -12,14 +12,14 @@ import androidx.fragment.app.a;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.BasePhotoUploadFragment;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
-import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
-import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
-import com.alltrails.alltrails.ui.photo.BasePhotoFragment;
-import com.alltrails.bannertoolbar.BannerToolbar;
-import com.alltrails.tagcloud.TagCloud;
+import com.qazaqtour.qazaqtour.BasePhotoUploadFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
+import com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity;
+import com.qazaqtour.qazaqtour.ui.map.util.MapDisplayFragment;
+import com.qazaqtour.qazaqtour.ui.photo.BasePhotoFragment;
+import com.qazaqtour.bannertoolbar.BannerToolbar;
+import com.qazaqtour.tagcloud.TagCloud;
 import com.facebook.shimmer.ShimmerFrameLayout;
 import com.google.gson.Gson;
 import io.ktor.http.cio.CIOHeaders;
@@ -201,7 +201,7 @@ public final /* synthetic */ class w1 implements Function1 {
                 if (linkedHashMap == null) {
                     linkedHashMap = new LinkedHashMap();
                 }
-                linkedHashMap.put("glyphs", "mapbox://fonts/alltrails/{fontstack}/{range}.pbf");
+                linkedHashMap.put("glyphs", "mapbox://fonts/qazaqtour/{fontstack}/{range}.pbf");
                 return gson.toJson(linkedHashMap);
             case 20:
                 b6f b6fVar = (b6f) obj2;

@@ -23,7 +23,7 @@
                 android:foreground="?attr/selectableItemBackground"
                 android:scaleType="centerCrop"
                 android:importantForAccessibility="no"/>
-            <com.alltrails.denali.view.DenaliButtonElevatedMedium
+            <com.qazaqtour.denali.view.DenaliButtonElevatedMedium
                 android:layout_gravity="end|bottom"
                 android:id="@+id/expandIcon"
                 android:background="@drawable/trail_details_expand"

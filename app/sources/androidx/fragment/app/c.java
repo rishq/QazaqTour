@@ -7,7 +7,7 @@ import android.content.res.Resources;
 import android.view.ViewGroup;
 import android.view.animation.Animation;
 import android.view.animation.AnimationUtils;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.mww;
 import defpackage.s39;
 import defpackage.uq50;

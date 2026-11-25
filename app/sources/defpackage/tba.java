@@ -11,7 +11,7 @@ public final /* synthetic */ class tba implements zhe {
     static {
         tba tbaVar = new tba();
         a = tbaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.video.EndpointAttachMapVideo.Response.MapVideo", tbaVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.video.EndpointAttachMapVideo.Response.MapVideo", tbaVar, 3);
         qjqVar.k("id", false);
         qjqVar.k("mapId", false);
         qjqVar.k(ContentType.Video.TYPE, false);

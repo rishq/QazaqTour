@@ -11,7 +11,7 @@ public final /* synthetic */ class dh implements zhe {
     static {
         dh dhVar = new dh();
         a = dhVar;
-        qjq qjqVar = new qjq("com.alltrails.challenges.data.response.ActivityChallengeResponse", dhVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.challenges.data.response.ActivityChallengeResponse", dhVar, 1);
         qjqVar.k("challenges", false);
         descriptor = qjqVar;
     }

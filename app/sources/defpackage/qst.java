@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.UUID;
 import kotlin.jvm.functions.Function0;
 
@@ -44,7 +44,7 @@ public final class qst {
         Context context = this.b;
         String string = context.getString(R.string.add_some_reviews);
         String strP = sh5.p(context, R.string.reviews_null_state_message, string);
-        String string2 = context.getString(R.string.explore_alltrails);
+        String string2 = context.getString(R.string.explore_qazaqtour);
         string2.getClass();
         pen penVar = new pen(R.drawable.illustration_denali_dandelion, string, strP, string2, this.e, 0.0f, 80);
         nen nenVar = new nen(new zqi(new pst(this, function0, (byte) 2)));

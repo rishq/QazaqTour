@@ -44,7 +44,7 @@
                     style="?attr/denaliEditTextShort"/>
             </com.google.android.material.textfield.TextInputLayout>
         </LinearLayout>
-        <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+        <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
             android:id="@+id/photoSaveButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

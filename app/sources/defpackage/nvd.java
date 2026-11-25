@@ -22,9 +22,9 @@ public final class nvd extends ek20 {
         SparseIntArray sparseIntArray = new SparseIntArray();
         x = sparseIntArray;
         sparseIntArray.put(R.id.list_container, 1);
-        sparseIntArray.put(com.alltrails.alltrails.R.id.pbLoadingSpinner, 2);
-        sparseIntArray.put(com.alltrails.alltrails.R.id.upsellContainer, 3);
-        sparseIntArray.put(com.alltrails.alltrails.R.id.compose_toast, 4);
+        sparseIntArray.put(com.qazaqtour.qazaqtour.R.id.pbLoadingSpinner, 2);
+        sparseIntArray.put(com.qazaqtour.qazaqtour.R.id.upsellContainer, 3);
+        sparseIntArray.put(com.qazaqtour.qazaqtour.R.id.compose_toast, 4);
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
@@ -41,7 +41,7 @@ public final class nvd extends ek20 {
         this.v = composeView2;
         this.w = -1L;
         ((ConstraintLayout) objArrL[0]).setTag(null);
-        view.setTag(com.alltrails.alltrails.R.id.dataBinding, this);
+        view.setTag(com.qazaqtour.qazaqtour.R.id.dataBinding, this);
         j();
     }
 

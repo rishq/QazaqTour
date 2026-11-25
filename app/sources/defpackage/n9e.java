@@ -3,7 +3,7 @@ package defpackage;
 import android.app.Activity;
 import android.os.Looper;
 import androidx.media3.exoplayer.ExoPlayer;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import io.embrace.android.embracesdk.internal.api.delegate.ReactNativeInternalInterfaceImpl;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

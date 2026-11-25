@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
@@ -179,7 +179,7 @@ public final /* synthetic */ class eu10 implements Function2 {
                             boolean zJ5 = wceVar8.j(jx10VarB2);
                             Object objO4 = wceVar8.o0();
                             if (zJ5 || objO4 == pk5Var) {
-                                nu00 nu00Var = new nu00(1, jx10VarB2, jx10.class, "onMemberBenefitsAction", "onMemberBenefitsAction(Lcom/alltrails/user/profile/ui/MemberBenefitsAction;)V", 0, (byte) 20);
+                                nu00 nu00Var = new nu00(1, jx10VarB2, jx10.class, "onMemberBenefitsAction", "onMemberBenefitsAction(Lcom/qazaqtour/user/profile/ui/MemberBenefitsAction;)V", 0, (byte) 20);
                                 wceVar8.R0(nu00Var);
                                 objO4 = nu00Var;
                             }
@@ -191,7 +191,7 @@ public final /* synthetic */ class eu10 implements Function2 {
                             boolean zJ6 = wceVar8.j(jx10VarB3);
                             Object objO5 = wceVar8.o0();
                             if (zJ6 || objO5 == pk5Var) {
-                                nu00 nu00Var2 = new nu00(1, jx10VarB3, jx10.class, "onMemberBenefitsAction", "onMemberBenefitsAction(Lcom/alltrails/user/profile/ui/MemberBenefitsAction;)V", 0, (byte) 21);
+                                nu00 nu00Var2 = new nu00(1, jx10VarB3, jx10.class, "onMemberBenefitsAction", "onMemberBenefitsAction(Lcom/qazaqtour/user/profile/ui/MemberBenefitsAction;)V", 0, (byte) 21);
                                 wceVar8.R0(nu00Var2);
                                 objO5 = nu00Var2;
                             }

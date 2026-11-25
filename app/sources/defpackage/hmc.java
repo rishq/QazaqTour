@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import java.util.Iterator;
 import java.util.Locale;
 import kotlin.Pair;

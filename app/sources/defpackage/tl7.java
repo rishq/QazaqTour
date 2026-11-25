@@ -399,7 +399,7 @@ public final class tl7 extends lwx implements Function2 {
                     yq7 yq7Var2 = this.j;
                     wgw wgwVar2 = yq7Var2.D;
                     String strC7 = yq7Var2.c7();
-                    ux4 ux4Var2 = new ux4(1, yq7Var2, yq7.class, "buildDraft", "buildDraft()Lcom/alltrails/byot/domain/draft/CustomRouteDraft;", 4, (byte) 3);
+                    ux4 ux4Var2 = new ux4(1, yq7Var2, yq7.class, "buildDraft", "buildDraft()Lcom/qazaqtour/byot/domain/draft/CustomRouteDraft;", 4, (byte) 3);
                     this.i = true;
                     if (wgwVar2.c) {
                         objT = Unit.a;

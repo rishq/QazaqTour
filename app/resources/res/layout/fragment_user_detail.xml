@@ -4,7 +4,7 @@
     android:tag="layout/fragment_user_detail_0"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
-    <com.alltrails.bannertoolbar.BannerToolbar
+    <com.qazaqtour.bannertoolbar.BannerToolbar
         android:id="@+id/toolbar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"

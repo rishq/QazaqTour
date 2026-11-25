@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
 import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;
 
@@ -9,19 +9,19 @@ import kotlin.jvm.internal.Intrinsics;
 public final class lt10 {
     public static final String PRIVACY_PREFERENCE_LEVEL_KEY_NAME = "privacyPreferenceLevel";
     public static final String PRIVACY_PREFERENCE_TYPE_KEY_NAME = "privacyPreferenceType";
-    private final com.alltrails.invalid.localmunity.service.privacy.a privacyPreferenceLevel;
+    private final com.qazaqtour.invalid.localmunity.service.privacy.a privacyPreferenceLevel;
     private final PrivacyPreferenceType privacyPreferenceType;
     public static final a Companion = new a(null);
     private static final String USER_DEFAULT_PRIVACY_LEVEL_TABLE_NAME = "UserDefaultPrivacyLevel";
 
-    public lt10(PrivacyPreferenceType privacyPreferenceType, com.alltrails.invalid.localmunity.service.privacy.a aVar) {
+    public lt10(PrivacyPreferenceType privacyPreferenceType, com.qazaqtour.invalid.localmunity.service.privacy.a aVar) {
         privacyPreferenceType.getClass();
         aVar.getClass();
         this.privacyPreferenceType = privacyPreferenceType;
         this.privacyPreferenceLevel = aVar;
     }
 
-    public static /* synthetic */ lt10 copy$default(lt10 lt10Var, PrivacyPreferenceType privacyPreferenceType, com.alltrails.invalid.localmunity.service.privacy.a aVar, int i, Object obj) {
+    public static /* synthetic */ lt10 copy$default(lt10 lt10Var, PrivacyPreferenceType privacyPreferenceType, com.qazaqtour.invalid.localmunity.service.privacy.a aVar, int i, Object obj) {
         if ((i & 1) != 0) {
             privacyPreferenceType = lt10Var.privacyPreferenceType;
         }
@@ -39,11 +39,11 @@ public final class lt10 {
         return this.privacyPreferenceType;
     }
 
-    public final com.alltrails.invalid.localmunity.service.privacy.a component2() {
+    public final com.qazaqtour.invalid.localmunity.service.privacy.a component2() {
         return this.privacyPreferenceLevel;
     }
 
-    public final lt10 copy(PrivacyPreferenceType privacyPreferenceType, com.alltrails.invalid.localmunity.service.privacy.a aVar) {
+    public final lt10 copy(PrivacyPreferenceType privacyPreferenceType, com.qazaqtour.invalid.localmunity.service.privacy.a aVar) {
         privacyPreferenceType.getClass();
         aVar.getClass();
         return new lt10(privacyPreferenceType, aVar);
@@ -60,7 +60,7 @@ public final class lt10 {
         return Intrinsics.f(this.privacyPreferenceType, lt10Var.privacyPreferenceType) && Intrinsics.f(this.privacyPreferenceLevel, lt10Var.privacyPreferenceLevel);
     }
 
-    public final com.alltrails.invalid.localmunity.service.privacy.a getPrivacyPreferenceLevel() {
+    public final com.qazaqtour.invalid.localmunity.service.privacy.a getPrivacyPreferenceLevel() {
         return this.privacyPreferenceLevel;
     }
 

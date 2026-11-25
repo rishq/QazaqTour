@@ -1,10 +1,10 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.landmarklens.pngtoglb.CreateDemGlbNativeUseCase;
-import com.alltrails.landmarklens.pngtoglb.DownSamplingConfig;
-import com.alltrails.landmarklens.pngtoglb.NativeTile;
-import com.alltrails.landmarklens.pngtoglb.TileSource;
+import com.qazaqtour.landmarklens.pngtoglb.CreateDemGlbNativeUseCase;
+import com.qazaqtour.landmarklens.pngtoglb.DownSamplingConfig;
+import com.qazaqtour.landmarklens.pngtoglb.NativeTile;
+import com.qazaqtour.landmarklens.pngtoglb.TileSource;
 import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.Iterator;

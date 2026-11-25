@@ -9,6 +9,6 @@ public final class p3t {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.report.conditions.ui.navigation.ReportConditionsDestination", uosVar.b(r3t.class), new ceh[]{uosVar.b(q3t.class)}, new egh[]{new mgn("com.alltrails.report.conditions.ui.navigation.ReportConditionsDestination.Conditions", q3t.INSTANCE, new Annotation[0])}, new Annotation[0]);
+        return new v1v("com.qazaqtour.report.conditions.ui.navigation.ReportConditionsDestination", uosVar.b(r3t.class), new ceh[]{uosVar.b(q3t.class)}, new egh[]{new mgn("com.qazaqtour.report.conditions.ui.navigation.ReportConditionsDestination.Conditions", q3t.INSTANCE, new Annotation[0])}, new Annotation[0]);
     }
 }

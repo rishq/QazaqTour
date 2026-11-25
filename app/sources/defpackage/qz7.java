@@ -1,17 +1,17 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
-import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.alltrails.ui.user.profile.feed.UserProfileFeedFragment;
-import com.alltrails.alltrails.ui.user.profile.photo.UserProfilePhotoFragment;
-import com.alltrails.alltrails.ui.user.reviews.FirstPartyReviewsFragment;
-import com.alltrails.alltrails.ui.user.reviews.ThirdPartyReviewsFragment;
-import com.alltrails.alltrails.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
-import com.alltrails.alltrails.ui.user.reviews.selfreviews.SelfReviewsFragment;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
+import com.qazaqtour.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.feed.UserProfileFeedFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.photo.UserProfilePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.FirstPartyReviewsFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.ThirdPartyReviewsFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.selfreviews.SelfReviewsFragment;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */

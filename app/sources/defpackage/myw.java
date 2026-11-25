@@ -11,7 +11,7 @@ public final /* synthetic */ class myw implements zhe {
     static {
         myw mywVar = new myw();
         a = mywVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.SponsorDto", mywVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.SponsorDto", mywVar, 4);
         qjqVar.k(ContentType.Text.TYPE, true);
         qjqVar.k("sponsorName", true);
         qjqVar.k("publishDateText", true);

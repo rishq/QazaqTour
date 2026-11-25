@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
@@ -120,7 +120,7 @@ public final /* synthetic */ class d77 implements Function2 {
                     boolean zJ4 = wceVar2.j(ka7Var);
                     Object objO4 = wceVar2.o0();
                     if (zJ4 || objO4 == pk5Var) {
-                        objO4 = new ft4(1, ka7Var, t77.class, "onSavePrivacyLevelCtaClick", "onSavePrivacyLevelCtaClick(Lcom/alltrails/alltrails/community/service/privacy/PrivacyPreferenceLevel;)V", 0, (byte) 21);
+                        objO4 = new ft4(1, ka7Var, t77.class, "onSavePrivacyLevelCtaClick", "onSavePrivacyLevelCtaClick(Lcom/qazaqtour/qazaqtour/community/service/privacy/PrivacyPreferenceLevel;)V", 0, (byte) 21);
                         wceVar2.R0(objO4);
                     }
                     Function1 function2 = (Function1) ((dfh) objO4);

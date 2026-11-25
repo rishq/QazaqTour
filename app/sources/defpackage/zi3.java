@@ -15,8 +15,8 @@ import android.util.SparseArray;
 import android.view.View;
 import android.widget.FrameLayout;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.c;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 import com.google.android.gms.common.api.Status;
@@ -137,7 +137,7 @@ public abstract class zi3 {
         for (Object obj : list2) {
             String str = ((ResolveInfo) obj).activityInfo.packageName;
             str.getClass();
-            if (x9j.w(str, new CharSequence[]{"com.alltrails"})) {
+            if (x9j.w(str, new CharSequence[]{"com.qazaqtour"})) {
                 arrayList.add(obj);
             }
         }
@@ -158,7 +158,7 @@ public abstract class zi3 {
         for (Object obj2 : setQ0) {
             String str2 = (String) obj2;
             str2.getClass();
-            if (!x9j.w(str2, new CharSequence[]{"com.alltrails"})) {
+            if (!x9j.w(str2, new CharSequence[]{"com.qazaqtour"})) {
                 arrayList4.add(obj2);
             }
         }
@@ -1266,7 +1266,7 @@ public abstract class zi3 {
                 boolean z12 = i13 == 8388608;
                 Object objO11 = wceVar.o0();
                 if (z12 || objO11 == pk5Var2) {
-                    ux4 ux4Var = new ux4(1, q3cVar, q3c.class, "setFilterSheetOpen", "setFilterSheetOpen(ZLcom/alltrails/shared/explore/filters/FilterType;)V", 0, (byte) 5);
+                    ux4 ux4Var = new ux4(1, q3cVar, q3c.class, "setFilterSheetOpen", "setFilterSheetOpen(ZLcom/qazaqtour/shared/explore/filters/FilterType;)V", 0, (byte) 5);
                     wceVar.R0(ux4Var);
                     objO11 = ux4Var;
                 }

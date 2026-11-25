@@ -4,7 +4,7 @@ import android.media.CamcorderProfile;
 import androidx.compose.foundation.b;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.bindgen.Value;
 import com.mapbox.maps.ImageContent;
 import com.mapbox.maps.ImageStretches;

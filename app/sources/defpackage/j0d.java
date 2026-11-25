@@ -2,7 +2,7 @@ package defpackage;
 
 import androidx.compose.runtime.b;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import java.util.WeakHashMap;
 import kotlin.Unit;

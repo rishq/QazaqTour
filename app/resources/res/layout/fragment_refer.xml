@@ -79,7 +79,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/space"
             style="?attr/denaliHeading300"/>
-        <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+        <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
             android:id="@+id/textCopyLink"
             android:tag="binding_2"
             android:layout_width="0dp"
@@ -99,7 +99,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/textCopyLink"/>
-        <com.alltrails.denali.view.DenaliLinkPrimaryMedium
+        <com.qazaqtour.denali.view.DenaliLinkPrimaryMedium
             android:layout_gravity="center_horizontal"
             android:id="@+id/textYourInvites"
             android:tag="binding_3"
@@ -112,7 +112,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/share_target_buttons_recycler_view"/>
-        <com.alltrails.denali.view.DenaliLinkPrimarySmall
+        <com.qazaqtour.denali.view.DenaliLinkPrimarySmall
             android:gravity="center_horizontal"
             android:id="@+id/legalText"
             android:tag="binding_4"

@@ -12,7 +12,7 @@ public final /* synthetic */ class ox00 implements zhe {
     static {
         ox00 ox00Var = new ox00();
         a = ox00Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.trip.assistant.data.model.TripPlannerItinerariesResponse", ox00Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.trip.assistant.data.model.TripPlannerItinerariesResponse", ox00Var, 1);
         qjqVar.k("itineraries", true);
         descriptor = qjqVar;
     }

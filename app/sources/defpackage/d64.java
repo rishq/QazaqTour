@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.content.Intent;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
 import com.google.android.gms.oss.licenses.OssLicensesMenuActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

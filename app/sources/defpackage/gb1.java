@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.alltrails.ui.navigator.a;
-import com.alltrails.alltrails.ui.trail.flyovers.ui.b;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;
@@ -43,7 +43,7 @@ public final class gb1 extends lwx implements Function1 {
             case 7:
                 return new gb1((Function0) obj, continuation, (byte) 7);
             case 8:
-                return new gb1((com.alltrails.alltrails.ui.parks.b) obj, continuation, (byte) 8);
+                return new gb1((com.qazaqtour.qazaqtour.ui.parks.b) obj, continuation, (byte) 8);
             default:
                 return new gb1((jhp) obj, continuation, (byte) 9);
         }
@@ -147,7 +147,7 @@ public final class gb1 extends lwx implements Function1 {
             case 8:
                 vo6 vo6Var9 = vo6.COROUTINE_SUSPENDED;
                 hzg.W(obj);
-                com.alltrails.alltrails.ui.parks.b bVar = (com.alltrails.alltrails.ui.parks.b) obj2;
+                com.qazaqtour.qazaqtour.ui.parks.b bVar = (com.qazaqtour.qazaqtour.ui.parks.b) obj2;
                 String strD6 = bVar.D6();
                 Object value4 = bVar.c.d.b.getValue();
                 nhp nhpVar = value4 instanceof nhp ? (nhp) value4 : null;

@@ -3,7 +3,7 @@ package androidx.preference;
 import android.content.Context;
 import android.util.AttributeSet;
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.koy;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

@@ -9,7 +9,7 @@ public final /* synthetic */ class ih implements zhe {
     static {
         ih ihVar = new ih();
         a = ihVar;
-        qjq qjqVar = new qjq("com.alltrails.challenges.data.response.ActivityChallengeResponseItem.Progress", ihVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.challenges.data.response.ActivityChallengeResponseItem.Progress", ihVar, 2);
         qjqVar.k("current", false);
         qjqVar.k("target", false);
         descriptor = qjqVar;

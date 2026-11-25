@@ -2,10 +2,10 @@ package defpackage;
 
 import android.os.Bundle;
 import androidx.preference.Preference;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.settings.privacy.settings.PrivacySettingsFragment;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.settings.PrivacySettingsFragment;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;
 import com.mapbox.bindgen.Expected;
 import com.mapbox.bindgen.None;
@@ -181,17 +181,17 @@ public final /* synthetic */ class wco implements x3e, StyleLoadedCallback, bzq,
         Object obj = this.c;
         switch (b) {
             case 5:
-                y.a("AllTrailsSettingsFragment", "Advanced settings clicked");
+                y.a("QazaqTourSettingsFragment", "Advanced settings clicked");
                 vzq.a("advanced");
                 ((wzq) obj).a.invoke();
                 break;
             case 6:
-                y.a("AllTrailsSettingsFragment", "Deleting account");
+                y.a("QazaqTourSettingsFragment", "Deleting account");
                 vzq.a("delete_account");
                 ((zv) ((xzq) obj).d).invoke();
                 break;
             default:
-                y.a("AllTrailsSettingsFragment", "Log out clicked");
+                y.a("QazaqTourSettingsFragment", "Log out clicked");
                 vzq.a("logout");
                 ((j00) ((xzq) obj).d).invoke();
                 break;

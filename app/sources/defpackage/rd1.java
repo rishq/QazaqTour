@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.byot.ui.CustomRouteEditorActivity;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.byot.ui.CustomRouteEditorActivity;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.jvm.functions.Function0;

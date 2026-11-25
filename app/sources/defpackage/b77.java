@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.widget.Toast;
-import com.alltrails.alltrails.R;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

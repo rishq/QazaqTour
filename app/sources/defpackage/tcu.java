@@ -12,7 +12,7 @@ public final /* synthetic */ class tcu implements zhe {
     static {
         tcu tcuVar = new tcu();
         a = tcuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingTakeMeThereResponseApiModel", tcuVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingTakeMeThereResponseApiModel", tcuVar, 4);
         qjqVar.k("costings", false);
         qjqVar.k("routes", true);
         qjqVar.k("includeElevation", true);

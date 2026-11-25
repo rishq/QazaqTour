@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.settings.facebookconnection.FacebookConnectionFragment;
+import com.qazaqtour.qazaqtour.ui.settings.facebookconnection.FacebookConnectionFragment;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Unit;

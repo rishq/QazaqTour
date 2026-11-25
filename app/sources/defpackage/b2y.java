@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.jvm.functions.Function1;
 
@@ -37,7 +37,7 @@ public final class b2y implements m7v {
             }
             Object objO0 = wceVar.o0();
             if (z || objO0 == qk5.a) {
-                objO0 = new ylx(1, j2yVar, j2y.class, "onAction", "onAction(Lcom/alltrails/debug/drawer/toolboxes/sync/SyncToolboxViewModel$Action;)V", 0, (byte) 6);
+                objO0 = new ylx(1, j2yVar, j2y.class, "onAction", "onAction(Lcom/qazaqtour/debug/drawer/toolboxes/sync/SyncToolboxViewModel$Action;)V", 0, (byte) 6);
                 wceVar.R0(objO0);
             }
             baj.d(o2yVar, (Function1) ((dfh) objO0), wceVar, 0);

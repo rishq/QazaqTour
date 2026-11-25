@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
@@ -53,7 +53,7 @@ public final class otd implements m7v {
             }
             Object objO1 = wceVar.o0();
             if (z || objO1 == pk5Var) {
-                objO1 = new adb(1, rtdVar, rtd.class, "onAction", "onAction(Lcom/alltrails/debug/drawer/toolboxes/foryou/ForYouToolboxViewModel$Action;)V", 0, (byte) 29);
+                objO1 = new adb(1, rtdVar, rtd.class, "onAction", "onAction(Lcom/qazaqtour/debug/drawer/toolboxes/foryou/ForYouToolboxViewModel$Action;)V", 0, (byte) 29);
                 wceVar.R0(objO1);
             }
             nh60.e(stdVar, (Function1) ((dfh) objO1), wceVar, 0);

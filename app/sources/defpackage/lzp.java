@@ -9,7 +9,7 @@ public final /* synthetic */ class lzp implements zhe {
     static {
         lzp lzpVar = new lzp();
         a = lzpVar;
-        qjq qjqVar = new qjq("com.alltrails.permits.data.model.PermitNeedToKnowApiModel", lzpVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.permits.data.model.PermitNeedToKnowApiModel", lzpVar, 1);
         qjqVar.k("content", true);
         descriptor = qjqVar;
     }

@@ -6,8 +6,8 @@ import android.content.Intent;
 import android.content.pm.ResolveInfo;
 import android.content.pm.ServiceInfo;
 import android.util.Log;
-import com.alltrails.alltrails.apiclient.IsUnauthorizedAlltrailsRequestUseCase;
-import com.alltrails.infra.map.data.offline.DatabaseOfflineTileCache;
+import com.qazaqtour.qazaqtour.apiclient.IsUnauthorizedQazaqTourRequestUseCase;
+import com.qazaqtour.infra.map.data.offline.DatabaseOfflineTileCache;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.util.ArrayDeque;
@@ -112,7 +112,7 @@ public final /* synthetic */ class qq5 implements Callable {
                     i = 402;
                 } catch (SecurityException e2) {
                     Log.e("FirebaseMessaging", "Error while delivering the message to the serviceIntent", e2);
-                    i = IsUnauthorizedAlltrailsRequestUseCase.UnauthorizedResponseCode;
+                    i = IsUnauthorizedQazaqTourRequestUseCase.UnauthorizedResponseCode;
                 }
                 return Integer.valueOf(i);
             case 2:

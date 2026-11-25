@@ -9,7 +9,7 @@ public final /* synthetic */ class mpp implements zhe {
     static {
         mpp mppVar = new mpp();
         a = mppVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.PartnerCollectionEnvelopeDto", mppVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.PartnerCollectionEnvelopeDto", mppVar, 1);
         qjqVar.k("partner_collection", false);
         descriptor = qjqVar;
     }

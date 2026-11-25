@@ -16,7 +16,7 @@ import androidx.fragment.app.q;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.tasks.Task;
 import io.ktor.util.date.GMTDateParser;
 import io.ktor.utils.io.ByteChannelKt;

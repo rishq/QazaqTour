@@ -63,12 +63,12 @@ public class MaterialButton extends pk1 implements Checkable, uxv {
     public int q;
 
     public MaterialButton(Context context, AttributeSet attributeSet, int i) {
-        super(j740.f0(context, attributeSet, i, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Button), attributeSet, i);
+        super(j740.f0(context, attributeSet, i, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Button), attributeSet, i);
         this.f = new LinkedHashSet();
         this.o = false;
         this.p = false;
         Context context2 = getContext();
-        TypedArray typedArrayO = isg.O(context2, attributeSet, uvr.s, i, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Button, new int[0]);
+        TypedArray typedArrayO = isg.O(context2, attributeSet, uvr.s, i, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Button, new int[0]);
         this.n = typedArrayO.getDimensionPixelSize(12, 0);
         int i2 = typedArrayO.getInt(15, -1);
         PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
@@ -77,7 +77,7 @@ public class MaterialButton extends pk1 implements Checkable, uxv {
         this.j = j740.C(getContext(), typedArrayO, 10);
         this.q = typedArrayO.getInteger(11, 1);
         this.k = typedArrayO.getDimensionPixelSize(13, 0);
-        elk elkVar = new elk(this, swv.c(context2, attributeSet, i, com.alltrails.alltrails.R.style.Widget_MaterialComponents_Button).a());
+        elk elkVar = new elk(this, swv.c(context2, attributeSet, i, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_Button).a());
         this.e = elkVar;
         elkVar.c = typedArrayO.getDimensionPixelOffset(1, 0);
         elkVar.d = typedArrayO.getDimensionPixelOffset(2, 0);
@@ -797,7 +797,7 @@ public class MaterialButton extends pk1 implements Checkable, uxv {
     }
 
     public MaterialButton(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, com.alltrails.alltrails.R.attr.materialButtonStyle);
+        this(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.materialButtonStyle);
     }
 
     public MaterialButton(Context context) {

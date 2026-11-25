@@ -28,7 +28,7 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.core.app.NotificationManagerCompat;
 import androidx.core.graphics.drawable.IconCompat;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.ads.internal.offline.buffering.zza;
 import java.io.IOException;
 import java.net.URL;

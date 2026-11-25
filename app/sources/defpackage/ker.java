@@ -9,8 +9,8 @@ import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.core.widget.NestedScrollView;
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 import androidx.viewpager2.widget.ViewPager2;
-import com.alltrails.bannertoolbar.BannerToolbar;
-import com.alltrails.denali.view.DenaliTabLayout;
+import com.qazaqtour.bannertoolbar.BannerToolbar;
+import com.qazaqtour.denali.view.DenaliTabLayout;
 import com.google.android.material.appbar.AppBarLayout;
 import com.google.android.material.appbar.CollapsingToolbarLayout;
 

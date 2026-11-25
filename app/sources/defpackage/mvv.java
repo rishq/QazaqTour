@@ -4,24 +4,24 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.a;
 import androidx.fragment.app.y;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsActivity;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.alltrails.ui.settings.notifications.NotificationSettingsFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsActivity;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.settings.notifications.NotificationSettingsFragment;
 import java.lang.ref.WeakReference;
 import kotlin.Unit;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
 public final class mvv {
-    public final AllTrailsSettingsActivity a;
+    public final QazaqTourSettingsActivity a;
     public final y b;
     public final arh c;
     public final z340 d;
 
-    public mvv(AllTrailsSettingsActivity allTrailsSettingsActivity, y yVar, arh arhVar, z340 z340Var) {
+    public mvv(QazaqTourSettingsActivity qazaqtourSettingsActivity, y yVar, arh arhVar, z340 z340Var) {
         yVar.getClass();
-        this.a = allTrailsSettingsActivity;
+        this.a = qazaqtourSettingsActivity;
         this.b = yVar;
         this.c = arhVar;
         this.d = z340Var;
@@ -73,7 +73,7 @@ public final class mvv {
         ier ierVar = ltlVar.b;
         switch (ierVar == null ? -1 : kvv.a[ierVar.ordinal()]) {
             case -1:
-                ss4 ss4Var = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var = QazaqTourSettingsFragment.J1;
                 hvv hvvVar = hvv.ROOT;
                 ss4Var.getClass();
                 fragmentM = ss4.M(hvvVar);
@@ -83,37 +83,37 @@ public final class mvv {
                 k530.a();
                 return;
             case 1:
-                ss4 ss4Var2 = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var2 = QazaqTourSettingsFragment.J1;
                 hvv hvvVar2 = hvv.PRIVACY;
                 ss4Var2.getClass();
                 fragmentM = ss4.M(hvvVar2);
                 break;
             case 2:
-                ss4 ss4Var3 = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var3 = QazaqTourSettingsFragment.J1;
                 hvv hvvVar3 = hvv.CONNECTED_DEVICE;
                 ss4Var3.getClass();
                 fragmentM = ss4.M(hvvVar3);
                 break;
             case 3:
-                ss4 ss4Var4 = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var4 = QazaqTourSettingsFragment.J1;
                 hvv hvvVar4 = hvv.SUBSCRIPTION_MANAGEMENT;
                 ss4Var4.getClass();
                 fragmentM = ss4.M(hvvVar4);
                 break;
             case 4:
-                ss4 ss4Var5 = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var5 = QazaqTourSettingsFragment.J1;
                 hvv hvvVar5 = hvv.PAYMENT_METHOD;
                 ss4Var5.getClass();
                 fragmentM = ss4.M(hvvVar5);
                 break;
             case 5:
-                ss4 ss4Var6 = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var6 = QazaqTourSettingsFragment.J1;
                 hvv hvvVar6 = hvv.CHAT_WITH_SUPPORT;
                 ss4Var6.getClass();
                 fragmentM = ss4.M(hvvVar6);
                 break;
             case 6:
-                ss4 ss4Var7 = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var7 = QazaqTourSettingsFragment.J1;
                 hvv hvvVar7 = hvv.DELETE_ACCOUNT;
                 ss4Var7.getClass();
                 fragmentM = ss4.M(hvvVar7);
@@ -126,19 +126,19 @@ public final class mvv {
         y yVar = this.b;
         yVar.getClass();
         a aVar = new a(yVar);
-        aVar.n(R.id.full_screen_layout, fragmentM, "AllTrailsSettingsFragment");
+        aVar.n(R.id.full_screen_layout, fragmentM, "QazaqTourSettingsFragment");
         aVar.g();
     }
 
     public final void c() {
         y yVar = this.b;
         if (yVar.K() == 0) {
-            ss4 ss4Var = AllTrailsSettingsFragment.J1;
+            ss4 ss4Var = QazaqTourSettingsFragment.J1;
             hvv hvvVar = hvv.ROOT;
             ss4Var.getClass();
-            AllTrailsSettingsFragment allTrailsSettingsFragmentM = ss4.M(hvvVar);
+            QazaqTourSettingsFragment qazaqtourSettingsFragmentM = ss4.M(hvvVar);
             a aVar = new a(yVar);
-            aVar.n(R.id.full_screen_layout, allTrailsSettingsFragmentM, "AllTrailsSettingsFragment");
+            aVar.n(R.id.full_screen_layout, qazaqtourSettingsFragmentM, "QazaqTourSettingsFragment");
             aVar.g();
         }
     }
@@ -154,10 +154,10 @@ public final class mvv {
     }
 
     public final void e(int i) {
-        AllTrailsSettingsActivity allTrailsSettingsActivity = this.a;
-        xb supportActionBar = allTrailsSettingsActivity.getSupportActionBar();
+        QazaqTourSettingsActivity qazaqtourSettingsActivity = this.a;
+        xb supportActionBar = qazaqtourSettingsActivity.getSupportActionBar();
         if (supportActionBar != null) {
-            supportActionBar.z(allTrailsSettingsActivity.getString(i));
+            supportActionBar.z(qazaqtourSettingsActivity.getString(i));
         }
     }
 }

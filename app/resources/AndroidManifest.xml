@@ -7,7 +7,7 @@
     android:compileSdkVersionCodename="16"
     android:requiredSplitTypes="base__abi,base__density"
     android:splitTypes=""
-    package="com.alltrails.alltrails"
+    package="com.qazaqtour.qazaqtour"
     platformBuildVersionCode="36"
     platformBuildVersionName="16">
     <uses-sdk
@@ -149,16 +149,16 @@
         android:glEsVersion="0x30000"
         android:required="true"/>
     <permission
-        android:name="com.alltrails.alltrails.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:name="com.qazaqtour.qazaqtour.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
         android:protectionLevel="signature"/>
-    <uses-permission android:name="com.alltrails.alltrails.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.qazaqtour.qazaqtour.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO"/>
     <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA"/>
     <application
-        android:theme="@style/DenaliAllTrailsMigration"
+        android:theme="@style/DenaliQazaqTourMigration"
         android:label="@string/app_name"
         android:icon="@mipmap/ic_launcher"
-        android:name="com.alltrails.alltrails.app.AllTrailsApplication"
+        android:name="com.qazaqtour.qazaqtour.app.QazaqTourApplication"
         android:allowBackup="false"
         android:hardwareAccelerated="true"
         android:largeHeap="true"
@@ -173,7 +173,7 @@
         <provider
             android:name="androidx.core.content.FileProvider"
             android:exported="false"
-            android:authorities="com.alltrails.alltrails.provider"
+            android:authorities="com.qazaqtour.qazaqtour.provider"
             android:grantUriPermissions="true">
             <meta-data
                 android:name="android.support.FILE_PROVIDER_PATHS"
@@ -185,7 +185,7 @@
             android:exported="false">
             <intent-filter>
                 <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
-                <category android:name="com.alltrails.alltrails"/>
+                <category android:name="com.qazaqtour.qazaqtour"/>
             </intent-filter>
         </receiver>
         <profileable android:shell="true"/>
@@ -221,10 +221,10 @@
             android:value="true"/>
         <meta-data
             android:name="android.telephony.PROPERTY_SATELLITE_DATA_OPTIMIZED"
-            android:value="com.alltrails.alltrails"/>
+            android:value="com.qazaqtour.qazaqtour"/>
         <activity
             android:theme="@style/StartActivityTheme"
-            android:name="com.alltrails.alltrails.StartActivity"
+            android:name="com.qazaqtour.qazaqtour.StartActivity"
             android:exported="true"
             android:screenOrientation="portrait"
             android:windowBackground="@color/color_text_dark"
@@ -239,7 +239,7 @@
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data android:scheme="@string/deep_linking_scheme"/>
-                <data android:scheme="alltrails"/>
+                <data android:scheme="qazaqtour"/>
             </intent-filter>
             <intent-filter android:autoVerify="true">
                 <action android:name="android.intent.action.VIEW"/>
@@ -359,40 +359,40 @@
                 android:resource="@xml/shortcuts"/>
         </activity>
         <activity
-            android:name="com.alltrails.alltrails.ui.homepage.HomepageActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustNothing"/>
         <activity
-            android:name="com.alltrails.invalid.localmunity.page.CommunityActivity"
+            android:name="com.qazaqtour.invalid.localmunity.page.CommunityActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustNothing"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.navigator.NavigatorActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.navigator.NavigatorActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.saved.SavedActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.saved.SavedActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustNothing"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.foryou.ForYouActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.foryou.ForYouActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustNothing"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.user.profile.ProfileActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.user.profile.ProfileActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustPan"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.hiketogether.HikeTogetherEventActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.hiketogether.HikeTogetherEventActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.settings.AllTrailsSettingsActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsActivity"
             android:exported="false"
             android:screenOrientation="portrait">
             <intent-filter>
@@ -401,22 +401,22 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="com.alltrails.alltrails.ui.user.CalorieInfoActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.user.CalorieInfoActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.map.TrackingSaveTrailSelectionListActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.map.TrackingSaveTrailSelectionListActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.explore.TrailDetailsActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.explore.TrailDetailsActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.trail.reviews.TrailAddReviewActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.trail.reviews.TrailAddReviewActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.photo.PhotoGalleryActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.photo.PhotoGalleryActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.user.stats.v2.UserStatsV2Activity"
+            android:name="com.qazaqtour.qazaqtour.ui.user.stats.v2.UserStatsV2Activity"
             android:exported="false"
             android:screenOrientation="portrait"/>
         <activity
@@ -425,7 +425,7 @@
             android:name="com.google.android.gms.oss.licenses.OssLicensesMenuActivity"/>
         <activity
             android:theme="@style/Denali"
-            android:name="com.alltrails.shared.oauth.garmin.GarminOAuthWebActivity"
+            android:name="com.qazaqtour.shared.oauth.garmin.GarminOAuthWebActivity"
             android:exported="true"
             android:launchMode="singleTask">
             <intent-filter android:autoVerify="true">
@@ -443,7 +443,7 @@
         </activity>
         <activity
             android:theme="@style/Denali"
-            android:name="com.alltrails.infra.oauth2.OAuth2Activity"
+            android:name="com.qazaqtour.infra.oauth2.OAuth2Activity"
             android:exported="true"
             android:launchMode="singleTask">
             <intent-filter android:autoVerify="true">
@@ -461,15 +461,15 @@
             </intent-filter>
         </activity>
         <service
-            android:name="com.alltrails.alltrails.track.service.TrackRecorderService"
+            android:name="com.qazaqtour.qazaqtour.track.service.TrackRecorderService"
             android:exported="false"
             android:foregroundServiceType="location"/>
         <service
-            android:name="com.alltrails.map.data.service.MapLayerDownloadService"
+            android:name="com.qazaqtour.map.data.service.MapLayerDownloadService"
             android:exported="false"
             android:foregroundServiceType="dataSync"/>
         <service
-            android:name="com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService"
+            android:name="com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService"
             android:exported="true">
             <intent-filter>
                 <action android:name="com.google.android.gms.wearable.MESSAGE_RECEIVED"/>
@@ -480,116 +480,116 @@
             </intent-filter>
         </service>
         <activity
-            android:theme="@style/DenaliAllTrailsMigration.Translucent"
-            android:name="com.alltrails.growth.plus.upsell.ui.modular.ProUpgradeActivity"
+            android:theme="@style/DenaliQazaqTourMigration.Translucent"
+            android:name="com.qazaqtour.growth.plus.upsell.ui.modular.ProUpgradeActivity"
             android:launchMode="singleTask"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.onboarding.ui.welcome.PlusWelcomeActivity"
+            android:name="com.qazaqtour.onboarding.ui.welcome.PlusWelcomeActivity"
             android:launchMode="singleTask"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.onboarding.ui.education.PlusEducationHubActivity"
+            android:name="com.qazaqtour.onboarding.ui.education.PlusEducationHubActivity"
             android:exported="false"
             android:launchMode="singleTask"
             android:screenOrientation="portrait"/>
         <activity
             android:label="@string/title_activity_edit_waypoint"
-            android:name="com.alltrails.alltrails.ui.map.EditWaypointActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.map.EditWaypointActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.report.issue.ReportIssueActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.report.issue.ReportIssueActivity"
             android:exported="false"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.photo.TrailPhotoEditActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.photo.TrailPhotoEditActivity"
             android:exported="false"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.sharing.ShareActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.sharing.ShareActivity"
             android:exported="false"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.referral.ReferralActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.referral.ReferralActivity"
             android:exported="false"
             android:screenOrientation="portrait"/>
         <receiver
-            android:name="com.alltrails.alltrails.track.recorder.LiveShareNotificationService"
+            android:name="com.qazaqtour.qazaqtour.track.recorder.LiveShareNotificationService"
             android:exported="false"/>
         <activity
-            android:name="com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity"
+            android:name="com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.trail.recordings.RecordingExtendedListActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.trail.recordings.RecordingExtendedListActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.list.createactivity.CreateListActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity"
             android:screenOrientation="portrait"
             android:configChanges="orientation"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.FullscreenActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.FullscreenActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.recordingshare.RecordingShareActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.recordingshare.RecordingShareActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.memories.ShareMemoriesActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.memories.ShareMemoriesActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.map.mapviewcontrols.gallery.GalleryPagerActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.gallery.GalleryPagerActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.user.editprofile.EditProfileActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.user.editprofile.EditProfileActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.passport.StampBookActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.passport.StampBookActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.authentication.AuthActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.authentication.AuthActivity"
             android:launchMode="singleTask"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize|stateHidden"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.ads.InterstitialAdActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.ads.InterstitialAdActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.feature.subscription.mgmt.ui.SubscriptionManagementActivity"
+            android:name="com.qazaqtour.feature.subscription.mgmt.ui.SubscriptionManagementActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.shared.offline.ui.smartdownloads.SmartDownloadActivity"
+            android:name="com.qazaqtour.shared.offline.ui.smartdownloads.SmartDownloadActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.guides.GuideActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.guides.GuideActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.guides.GuidesLandingPageActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.guides.GuidesLandingPageActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.parks.ParkActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.parks.ParkActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.parkdownloadeducation.ParkDownloadEducationActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.parkdownloadeducation.ParkDownloadEducationActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.parks.ParkDetailsActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.parks.ParkDetailsActivity"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.areas.AreaTrailListActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity"
             android:screenOrientation="portrait"/>
         <activity
             android:theme="@style/Denali.CropImageTheme"
@@ -597,45 +597,45 @@
             android:exported="true"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.util.debugdrawer.ToolboxActivity"
+            android:name="com.qazaqtour.qazaqtour.util.debugdrawer.ToolboxActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.byot.ui.CustomRouteEditorActivity"
+            android:name="com.qazaqtour.byot.ui.CustomRouteEditorActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity"
+            android:name="com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity"
+            android:name="com.qazaqtour.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.observations.ObservationsActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.observations.ObservationsActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.outdoor.lens.ui.OutdoorLensActivity"
+            android:name="com.qazaqtour.outdoor.lens.ui.OutdoorLensActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.report.conditions.ui.ReportConditionsActivity"
+            android:name="com.qazaqtour.report.conditions.ui.ReportConditionsActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.alltrails.ui.activityMap.ActivityMapActivity"
+            android:name="com.qazaqtour.qazaqtour.ui.activityMap.ActivityMapActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.inspiration.content.ui.InspirationalContentActivity"
+            android:name="com.qazaqtour.inspiration.content.ui.InspirationalContentActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"/>
         <service
-            android:name="com.alltrails.braze.AllTrailsBrazeMessagingService"
+            android:name="com.qazaqtour.braze.QazaqTourBrazeMessagingService"
             android:exported="false">
             <intent-filter>
                 <action android:name="com.google.firebase.MESSAGING_EVENT"/>
@@ -650,11 +650,11 @@
         </receiver>
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-7998463377771039~3105109805"/>
+            android:value="ca-app-pub-000000000000000000000000000"/>
         <provider
             android:name="androidx.startup.InitializationProvider"
             android:exported="false"
-            android:authorities="com.alltrails.alltrails.androidx-startup">
+            android:authorities="com.qazaqtour.qazaqtour.androidx-startup">
             <meta-data
                 android:name="com.mapbox.maps.loader.MapboxMapsInitializer"
                 android:value="androidx.startup"/>
@@ -672,22 +672,22 @@
                 android:value="androidx.startup"/>
         </provider>
         <activity
-            android:name="com.alltrails.crop.recording.ui.CropRecordingActivity"
+            android:name="com.qazaqtour.crop.recording.ui.CropRecordingActivity"
             android:exported="false"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.feature.trip.assistant.ui.TripAssistantActivity"
+            android:name="com.qazaqtour.feature.trip.assistant.ui.TripAssistantActivity"
             android:exported="false"
             android:screenOrientation="portrait"/>
         <activity
-            android:name="com.alltrails.feature.yearinreview.ui.YearInReviewActivity"
+            android:name="com.qazaqtour.feature.yearinreview.ui.YearInReviewActivity"
             android:exported="false"/>
         <activity
-            android:name="com.alltrails.feature.sunset.UpgradeRequiredActivity"
+            android:name="com.qazaqtour.feature.sunset.UpgradeRequiredActivity"
             android:exported="false"/>
         <activity
-            android:name="com.alltrails.alltrails.healthconnect.PermissionsRationaleActivity"
+            android:name="com.qazaqtour.qazaqtour.healthconnect.PermissionsRationaleActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="androidx.health.connect.client.action.ACTION_SHOW_PERMISSIONS_RATIONALE"/>
@@ -698,7 +698,7 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="com.alltrails.infra.ui.exoplayer.FullScreenVideoActivity"
+            android:name="com.qazaqtour.infra.ui.exoplayer.FullScreenVideoActivity"
             android:exported="false"
             android:screenOrientation="fullSensor"
             android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation"/>
@@ -709,7 +709,7 @@
         <provider
             android:name="com.canhub.cropper.CropFileProvider"
             android:exported="false"
-            android:authorities="com.alltrails.alltrails.cropper.fileprovider"
+            android:authorities="com.qazaqtour.qazaqtour.cropper.fileprovider"
             android:grantUriPermissions="true">
             <meta-data
                 android:name="android.support.FILE_PROVIDER_PATHS"
@@ -723,7 +723,7 @@
         <provider
             android:name="com.google.android.gms.ads.MobileAdsInitProvider"
             android:exported="false"
-            android:authorities="com.alltrails.alltrails.mobileadsinitprovider"
+            android:authorities="com.qazaqtour.qazaqtour.mobileadsinitprovider"
             android:initOrder="100"/>
         <service
             android:name="com.google.android.gms.ads.AdService"
@@ -914,7 +914,7 @@
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data
                     android:scheme="fbconnect"
-                    android:host="cct.com.alltrails.alltrails"/>
+                    android:host="cct.com.qazaqtour.qazaqtour"/>
             </intent-filter>
         </activity>
         <activity
@@ -1024,14 +1024,14 @@
             android:exported="true"/>
         <meta-data
             android:name="hostAppId"
-            android:value="com.alltrails.alltrails"/>
+            android:value="com.qazaqtour.qazaqtour"/>
         <uses-library
             android:name="android.ext.adservices"
             android:required="false"/>
         <provider
             android:name="com.facebook.internal.FacebookInitProvider"
             android:exported="false"
-            android:authorities="com.alltrails.alltrails.FacebookInitProvider"/>
+            android:authorities="com.qazaqtour.qazaqtour.FacebookInitProvider"/>
         <receiver
             android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
             android:exported="false">
@@ -1078,7 +1078,7 @@
         <provider
             android:name="com.google.firebase.provider.FirebaseInitProvider"
             android:exported="false"
-            android:authorities="com.alltrails.alltrails.firebaseinitprovider"
+            android:authorities="com.qazaqtour.qazaqtour.firebaseinitprovider"
             android:initOrder="100"
             android:directBootAware="true"/>
         <meta-data

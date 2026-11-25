@@ -12,7 +12,7 @@ public final /* synthetic */ class eia implements zhe {
     static {
         eia eiaVar = new eia();
         a = eiaVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.service.EndpointPublicLandsStyle.PublicLandsStyleResponse.Source", eiaVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.service.EndpointPublicLandsStyle.PublicLandsStyleResponse.Source", eiaVar, 4);
         qjqVar.k(LinkHeader.Parameters.Type, false);
         qjqVar.k("tiles", false);
         qjqVar.k("minzoom", false);

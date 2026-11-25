@@ -9,7 +9,7 @@ public final /* synthetic */ class gv3 implements zhe {
     static {
         gv3 gv3Var = new gv3();
         a = gv3Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.subscription.CachedUserSubscriptionData", gv3Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.subscription.CachedUserSubscriptionData", gv3Var, 2);
         qjqVar.k("sinceEpoch", false);
         qjqVar.k("userSubscriptionData", false);
         descriptor = qjqVar;

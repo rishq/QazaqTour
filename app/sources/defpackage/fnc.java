@@ -11,7 +11,7 @@ public final /* synthetic */ class fnc implements zhe {
     static {
         fnc fncVar = new fnc();
         a = fncVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.FeedPostDeepLink.FromNotification", fncVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.FeedPostDeepLink.FromNotification", fncVar, 3);
         qjqVar.k("postId", false);
         qjqVar.k("commentIds", false);
         qjqVar.k("notificationIds", false);

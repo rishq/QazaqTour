@@ -6,7 +6,7 @@ import android.graphics.Rect;
 import android.view.autofill.AutofillManager;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import java.util.Locale;
 import kotlin.Unit;

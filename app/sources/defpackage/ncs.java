@@ -9,7 +9,7 @@ public final /* synthetic */ class ncs implements zhe {
     static {
         ncs ncsVar = new ncs();
         a = ncsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.RecordingDetailIdentifier.byRemoteId", ncsVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.RecordingDetailIdentifier.byRemoteId", ncsVar, 1);
         qjqVar.k("remoteId", false);
         descriptor = qjqVar;
     }

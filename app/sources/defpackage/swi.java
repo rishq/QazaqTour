@@ -15,8 +15,8 @@ import androidx.health.platform.client.proto.f;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
 import ch.qos.logback.core.util.FileSize;
-import com.alltrails.alltrails.R;
-import com.alltrails.map.data.service.MapLayerDownloadService;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.map.data.service.MapLayerDownloadService;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.mapbox.geojson.Point;
@@ -804,7 +804,7 @@ public abstract class swi {
                         objO0 = wceVar.o0();
                         if (!zJ || objO0 == pk5Var3) {
                             w1zVar = w1zVarV;
-                            sxn sxnVar = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 1);
+                            sxn sxnVar = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 1);
                             wceVar.R0(sxnVar);
                             objO0 = sxnVar;
                         } else {
@@ -815,7 +815,7 @@ public abstract class swi {
                         zJ2 = wceVar.j(w1zVar);
                         objO1 = wceVar.o0();
                         if (zJ2 || objO1 == pk5Var3) {
-                            sxn sxnVar2 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 2);
+                            sxn sxnVar2 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 2);
                             wceVar.R0(sxnVar2);
                             objO1 = sxnVar2;
                         }
@@ -824,7 +824,7 @@ public abstract class swi {
                         zJ3 = wceVar.j(w1zVar);
                         objO2 = wceVar.o0();
                         if (zJ3 || objO2 == pk5Var3) {
-                            sxn sxnVar3 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 3);
+                            sxn sxnVar3 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 3);
                             wceVar.R0(sxnVar3);
                             objO2 = sxnVar3;
                         }
@@ -847,12 +847,12 @@ public abstract class swi {
                     objO0 = wceVar.o0();
                     if (zJ) {
                         w1zVar = w1zVarV;
-                        sxn sxnVar4 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 1);
+                        sxn sxnVar4 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 1);
                         wceVar.R0(sxnVar4);
                         objO0 = sxnVar4;
                     } else {
                         w1zVar = w1zVarV;
-                        sxn sxnVar5 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 1);
+                        sxn sxnVar5 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 1);
                         wceVar.R0(sxnVar5);
                         objO0 = sxnVar5;
                     }
@@ -861,11 +861,11 @@ public abstract class swi {
                     zJ2 = wceVar.j(w1zVar);
                     objO1 = wceVar.o0();
                     if (zJ2) {
-                        sxn sxnVar6 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 2);
+                        sxn sxnVar6 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 2);
                         wceVar.R0(sxnVar6);
                         objO1 = sxnVar6;
                     } else {
-                        sxn sxnVar7 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 2);
+                        sxn sxnVar7 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 2);
                         wceVar.R0(sxnVar7);
                         objO1 = sxnVar7;
                     }
@@ -874,11 +874,11 @@ public abstract class swi {
                     zJ3 = wceVar.j(w1zVar);
                     objO2 = wceVar.o0();
                     if (zJ3) {
-                        sxn sxnVar8 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 3);
+                        sxn sxnVar8 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 3);
                         wceVar.R0(sxnVar8);
                         objO2 = sxnVar8;
                     } else {
-                        sxn sxnVar9 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 3);
+                        sxn sxnVar9 = new sxn(1, w1zVar, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 3);
                         wceVar.R0(sxnVar9);
                         objO2 = sxnVar9;
                     }

@@ -138,7 +138,7 @@ public abstract /* synthetic */ class kmz {
         f = iArr6;
         int[] iArr7 = new int[c00.values().length];
         try {
-            iArr7[c00.AllTrails.ordinal()] = 1;
+            iArr7[c00.QazaqTour.ordinal()] = 1;
         } catch (NoSuchFieldError unused29) {
         }
         try {

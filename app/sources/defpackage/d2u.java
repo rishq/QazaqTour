@@ -11,7 +11,7 @@ public final /* synthetic */ class d2u implements zhe {
     static {
         d2u d2uVar = new d2u();
         a = d2uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutePhotoTourResponseApiModel", d2uVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutePhotoTourResponseApiModel", d2uVar, 2);
         qjqVar.k("smoothedElevations", false);
         qjqVar.k("locations", false);
         descriptor = qjqVar;

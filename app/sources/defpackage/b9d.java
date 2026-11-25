@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
-import com.alltrails.shared.flexmap.android.models.FlexMapPadding$Dp;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
+import com.qazaqtour.shared.flexmap.android.models.FlexMapPadding$Dp;
 import java.util.List;
 import kotlin.Unit;
 

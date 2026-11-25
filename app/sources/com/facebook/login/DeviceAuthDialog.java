@@ -19,7 +19,7 @@ import android.widget.Button;
 import android.widget.TextView;
 import androidx.fragment.app.DialogFragment;
 import ch.qos.logback.core.joran.action.Action;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.facebook.AccessToken;
 import com.facebook.FacebookActivity;
 import com.facebook.FacebookException;

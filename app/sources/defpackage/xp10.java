@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.view.ViewGroup;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
 import com.google.android.material.textfield.TextInputEditText;
 import io.ktor.http.Url;
 import io.ktor.websocket.WebSocketExtensionFactory;

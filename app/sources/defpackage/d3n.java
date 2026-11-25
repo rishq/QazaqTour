@@ -11,7 +11,7 @@ public final /* synthetic */ class d3n implements zhe {
     static {
         d3n d3nVar = new d3n();
         a = d3nVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.NigelTaskProgressApiModel", d3nVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.NigelTaskProgressApiModel", d3nVar, 3);
         qjqVar.k("schema_ver", true);
         qjqVar.k("progress_seq", true);
         qjqVar.k("messages", true);

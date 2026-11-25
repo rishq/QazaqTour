@@ -20,7 +20,7 @@ public final /* synthetic */ class te4 implements Function0 {
             case 0:
                 return xe4.Companion.serializer();
             case 1:
-                return nie.v("com.alltrails.shared.challenges.data.responses.ChallengeMetadataApiResponse.UserProgress.ParticipantStatus", xe4.values(), new String[]{"not_joined", "joined", "completed", "left"}, new Annotation[][]{null, null, null, null});
+                return nie.v("com.qazaqtour.shared.challenges.data.responses.ChallengeMetadataApiResponse.UserProgress.ParticipantStatus", xe4.values(), new String[]{"not_joined", "joined", "completed", "left"}, new Annotation[][]{null, null, null, null});
             case 2:
                 return new a52(o9h.a, (byte) 0);
             case 3:
@@ -41,13 +41,13 @@ public final /* synthetic */ class te4 implements Function0 {
                 return Unit.a;
             case 11:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.CommunityTab", uosVar.b(tb5.class), new ceh[]{uosVar.b(nb5.class), uosVar.b(qb5.class), uosVar.b(rb5.class), uosVar.b(sb5.class)}, new egh[]{new mgn("com.alltrails.infra.deeplink.navtypes.CommunityTab.FollowingFeed", nb5.INSTANCE, new Annotation[0]), ob5.a, new mgn("com.alltrails.infra.deeplink.navtypes.CommunityTab.MyPosts", rb5.INSTANCE, new Annotation[0]), new mgn("com.alltrails.infra.deeplink.navtypes.CommunityTab.You", sb5.INSTANCE, new Annotation[0])}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.CommunityTab", uosVar.b(tb5.class), new ceh[]{uosVar.b(nb5.class), uosVar.b(qb5.class), uosVar.b(rb5.class), uosVar.b(sb5.class)}, new egh[]{new mgn("com.qazaqtour.infra.deeplink.navtypes.CommunityTab.FollowingFeed", nb5.INSTANCE, new Annotation[0]), ob5.a, new mgn("com.qazaqtour.infra.deeplink.navtypes.CommunityTab.MyPosts", rb5.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.infra.deeplink.navtypes.CommunityTab.You", sb5.INSTANCE, new Annotation[0])}, new Annotation[0]);
             case 12:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.CommunityTab.FollowingFeed", nb5.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.CommunityTab.FollowingFeed", nb5.INSTANCE, new Annotation[0]);
             case 13:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.CommunityTab.MyPosts", rb5.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.CommunityTab.MyPosts", rb5.INSTANCE, new Annotation[0]);
             case 14:
-                return new mgn("com.alltrails.infra.deeplink.navtypes.CommunityTab.You", sb5.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.infra.deeplink.navtypes.CommunityTab.You", sb5.INSTANCE, new Annotation[0]);
             case 15:
                 return Unit.a;
             case 16:

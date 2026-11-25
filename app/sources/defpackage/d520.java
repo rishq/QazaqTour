@@ -11,7 +11,7 @@ public final /* synthetic */ class d520 implements zhe {
     static {
         d520 d520Var = new d520();
         a = d520Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.coros.integration.data.models.UserResponse", d520Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.coros.integration.data.models.UserResponse", d520Var, 2);
         qjqVar.k("permissions", false);
         qjqVar.k("activityPrivacyDefault", false);
         descriptor = qjqVar;

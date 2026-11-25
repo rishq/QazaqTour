@@ -23,7 +23,7 @@ import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.facebook.FacebookException;
 import com.facebook.FacebookOperationCanceledException;
 import io.ktor.http.LinkHeader;

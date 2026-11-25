@@ -9,7 +9,7 @@ public final /* synthetic */ class dcc implements zhe {
     static {
         dcc dccVar = new dcc();
         a = dccVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.CancelledWebSub", dccVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.CancelledWebSub", dccVar, 1);
         qjqVar.k("updatedSub", false);
         descriptor = qjqVar;
     }

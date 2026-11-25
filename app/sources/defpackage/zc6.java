@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 import com.mapbox.maps.MapView;
 import java.util.ArrayList;
 import java.util.List;

@@ -5,10 +5,10 @@ import android.net.Uri;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.a;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.referral.dashboard.ReferralDashboardFragment;
-import com.alltrails.alltrails.ui.referral.howitworks.ReferralHowItWorksFragment;
-import com.alltrails.alltrails.ui.referral.invite.ReferralInviteFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.referral.dashboard.ReferralDashboardFragment;
+import com.qazaqtour.qazaqtour.ui.referral.howitworks.ReferralHowItWorksFragment;
+import com.qazaqtour.qazaqtour.ui.referral.invite.ReferralInviteFragment;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */

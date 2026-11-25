@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.os.Bundle;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
 import java.util.LinkedHashMap;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

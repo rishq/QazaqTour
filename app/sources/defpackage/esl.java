@@ -9,7 +9,7 @@ public final /* synthetic */ class esl implements zhe {
     static {
         esl eslVar = new esl();
         a = eslVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.InspirationalContent", eslVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.InspirationalContent", eslVar, 3);
         qjqVar.k("source", false);
         qjqVar.k("slug", false);
         qjqVar.k("location", false);

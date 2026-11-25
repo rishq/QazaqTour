@@ -12,13 +12,13 @@ import androidx.compose.runtime.snapshots.SnapshotStateList;
 import androidx.core.content.FileProvider;
 import androidx.fragment.app.q;
 import androidx.recyclerview.widget.RecyclerView;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.alltrails.ui.recordingshare.RecordingShareFragment;
-import com.alltrails.alltrails.worker.exception.MapNotAvailableException;
-import com.alltrails.growth.plus.upsell.ui.modular.ModularUpsellFragment;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
-import com.alltrails.model.rpc.response.SyncStatusResponse;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.recordingshare.RecordingShareFragment;
+import com.qazaqtour.qazaqtour.worker.exception.MapNotAvailableException;
+import com.qazaqtour.growth.plus.upsell.ui.modular.ModularUpsellFragment;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.model.rpc.response.SyncStatusResponse;
 import io.ktor.sse.ServerSentEventKt;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.File;
@@ -86,7 +86,7 @@ public final /* synthetic */ class voi implements Function1 {
         if (!str.equals("copy_link")) {
             if (str.equals("native")) {
                 lie lieVar = (lie) recordingShareFragment.r.getValue();
-                Uri uriC = FileProvider.c(recordingShareFragment.requireContext(), "com.alltrails.alltrails.provider", file);
+                Uri uriC = FileProvider.c(recordingShareFragment.requireContext(), "com.qazaqtour.qazaqtour.provider", file);
                 uriC.getClass();
                 String str2 = (String) recordingShareFragment.c0().g.d();
                 if (str2 == null) {
@@ -94,7 +94,7 @@ public final /* synthetic */ class voi implements Function1 {
                 }
                 B = lieVar.b(uriC, strO, str2);
             } else {
-                Uri uriC2 = FileProvider.c(recordingShareFragment.requireContext(), "com.alltrails.alltrails.provider", file);
+                Uri uriC2 = FileProvider.c(recordingShareFragment.requireContext(), "com.qazaqtour.qazaqtour.provider", file);
                 uriC2.getClass();
                 if (str.equals("sms")) {
                     recordingShareFragment.c0().h.k(Boolean.TRUE);
@@ -508,7 +508,7 @@ public final /* synthetic */ class voi implements Function1 {
                                 boolean zJ2 = wceVar.j(s9lVarT);
                                 Object objO1 = wceVar.o0();
                                 if (zJ2 || objO1 == pk5Var) {
-                                    hsk hskVar = new hsk(1, s9lVarT, s9l.class, "onAction", "onAction(Lcom/alltrails/growth/plus/upsell/ui/modular/presentation/ModularUpsellAction;)V", 0, (byte) 2);
+                                    hsk hskVar = new hsk(1, s9lVarT, s9l.class, "onAction", "onAction(Lcom/qazaqtour/growth/plus/upsell/ui/modular/presentation/ModularUpsellAction;)V", 0, (byte) 2);
                                     wceVar.R0(hskVar);
                                     objO1 = hskVar;
                                 }
@@ -564,7 +564,7 @@ public final /* synthetic */ class voi implements Function1 {
                                 boolean zJ2 = wceVar.j(s9lVarT);
                                 Object objO1 = wceVar.o0();
                                 if (zJ2 || objO1 == pk5Var) {
-                                    hsk hskVar = new hsk(1, s9lVarT, s9l.class, "onAction", "onAction(Lcom/alltrails/growth/plus/upsell/ui/modular/presentation/ModularUpsellAction;)V", 0, (byte) 2);
+                                    hsk hskVar = new hsk(1, s9lVarT, s9l.class, "onAction", "onAction(Lcom/qazaqtour/growth/plus/upsell/ui/modular/presentation/ModularUpsellAction;)V", 0, (byte) 2);
                                     wceVar.R0(hskVar);
                                     objO1 = hskVar;
                                 }

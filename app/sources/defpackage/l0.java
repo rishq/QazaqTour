@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsAuthenticationService;
-import com.alltrails.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
-import com.alltrails.infra.map.area.download.AreaDownloadWorker;
-import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourAuthenticationService;
+import com.qazaqtour.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
+import com.qazaqtour.infra.map.area.download.AreaDownloadWorker;
+import com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.List;
 import kotlin.Unit;
@@ -48,7 +48,7 @@ public final class l0 extends lwx implements Function2 {
             case 7:
                 return new l0((j10) obj2, continuation, (byte) 7);
             case 8:
-                return new l0((AllTrailsWearableListenerService) obj2, continuation, (byte) 8);
+                return new l0((QazaqTourWearableListenerService) obj2, continuation, (byte) 8);
             case 9:
                 return new l0((ka0) obj2, continuation, (byte) 9);
             case 10:
@@ -406,19 +406,19 @@ public final class l0 extends lwx implements Function2 {
                 ln1.f0(a930.G(dl20Var), null, null, new qs00(dl20Var, f10Var, continuation, b6), 3);
                 return Unit.a;
             case 8:
-                AllTrailsWearableListenerService allTrailsWearableListenerService = (AllTrailsWearableListenerService) obj3;
+                QazaqTourWearableListenerService qazaqtourWearableListenerService = (QazaqTourWearableListenerService) obj3;
                 vo6 vo6Var9 = vo6.COROUTINE_SUSPENDED;
                 boolean z10 = this.i;
                 if (!z10) {
                     hzg.W(obj);
-                    odz odzVarH = allTrailsWearableListenerService.h();
-                    hm2 hm2Var = allTrailsWearableListenerService.l;
+                    odz odzVarH = qazaqtourWearableListenerService.h();
+                    hm2 hm2Var = qazaqtourWearableListenerService.l;
                     if (hm2Var == null) {
                         Intrinsics.l("authenticationStatusReader");
                         throw null;
                     }
                     boolean zT = hm2Var.k.t();
-                    hm2 hm2Var2 = allTrailsWearableListenerService.l;
+                    hm2 hm2Var2 = qazaqtourWearableListenerService.l;
                     if (hm2Var2 == null) {
                         Intrinsics.l("authenticationStatusReader");
                         throw null;
@@ -662,9 +662,9 @@ public final class l0 extends lwx implements Function2 {
                         y.e("AuthenticationWorker", "Starting Network Logout");
                         en2 en2Var = (en2) obj3;
                         ect ectVar = gct.c;
-                        IAllTrailsAuthenticationService iAllTrailsAuthenticationService = en2Var.a;
+                        IQazaqTourAuthenticationService iQazaqTourAuthenticationService = en2Var.a;
                         this.i = true;
-                        objLogout = iAllTrailsAuthenticationService.logout(this);
+                        objLogout = iQazaqTourAuthenticationService.logout(this);
                         if (objLogout == vo6Var20) {
                             return vo6Var20;
                         }

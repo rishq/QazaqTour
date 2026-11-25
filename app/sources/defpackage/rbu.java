@@ -13,7 +13,7 @@ public final /* synthetic */ class rbu implements zhe {
     static {
         rbu rbuVar = new rbu();
         a = rbuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutingRouteRequestApiModel", rbuVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutingRouteRequestApiModel", rbuVar, 4);
         qjqVar.k("routingMode", false);
         qjqVar.k("routes", false);
         qjqVar.k("costings", true);

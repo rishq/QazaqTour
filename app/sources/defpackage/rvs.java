@@ -32,7 +32,7 @@ public final class rvs implements oj8 {
         Unit unit = Unit.a;
         this.d = CollectionsKt.M0(arrayList);
         this.e = sjk.m(new LinkedHashMap());
-        this.f = a.c("alltrails://screen/profile/settings/rei");
+        this.f = a.c("qazaqtour://screen/profile/settings/rei");
     }
 
     /* JADX WARN: Code duplicated, block: B:33:0x00cf  */

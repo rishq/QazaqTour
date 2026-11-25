@@ -9,7 +9,7 @@ public final /* synthetic */ class m6q implements zhe {
     static {
         m6q m6qVar = new m6q();
         a = m6qVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.PhotoDto", m6qVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.PhotoDto", m6qVar, 3);
         qjqVar.k("id", true);
         qjqVar.k("thumbHash", true);
         qjqVar.k("user", true);

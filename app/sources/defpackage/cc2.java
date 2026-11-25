@@ -7,7 +7,7 @@ import android.content.Intent;
 import android.content.res.TypedArray;
 import android.net.Uri;
 import android.widget.Toast;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.geofencing.MapGeofencingConsent;
 import com.mapbox.maps.module.MapTelemetry;
 import java.util.List;

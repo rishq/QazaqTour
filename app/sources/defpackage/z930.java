@@ -18,8 +18,8 @@ import android.view.inputmethod.InputConnection;
 import android.widget.EditText;
 import androidx.recyclerview.widget.h;
 import androidx.work.impl.WorkDatabase_Impl;
-import com.alltrails.alltrails.StartActivity;
-import com.alltrails.alltrails.worker.map.MapDownloadException;
+import com.qazaqtour.qazaqtour.StartActivity;
+import com.qazaqtour.qazaqtour.worker.map.MapDownloadException;
 import com.google.android.gms.location.LocationRequest;
 import com.google.firebase.remoteconfig.FirebaseRemoteConfigClientException;
 import com.google.gson.Gson;
@@ -459,12 +459,12 @@ public class z930 implements oe5, tl6, jhx, ocw, jw3, eur, hfw, iys {
         TypedValue typedValue = new TypedValue();
         StartActivity startActivity = (StartActivity) this.c;
         Resources.Theme theme = startActivity.getTheme();
-        theme.resolveAttribute(com.alltrails.alltrails.R.attr.windowSplashScreenBackground, typedValue, true);
-        if (theme.resolveAttribute(com.alltrails.alltrails.R.attr.windowSplashScreenAnimatedIcon, typedValue, true)) {
+        theme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.windowSplashScreenBackground, typedValue, true);
+        if (theme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.windowSplashScreenAnimatedIcon, typedValue, true)) {
             theme.getDrawable(typedValue.resourceId);
         }
-        theme.resolveAttribute(com.alltrails.alltrails.R.attr.splashScreenIconSize, typedValue, true);
-        if (!theme.resolveAttribute(com.alltrails.alltrails.R.attr.postSplashScreenTheme, typedValue, true) || (i = typedValue.resourceId) == 0) {
+        theme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.splashScreenIconSize, typedValue, true);
+        if (!theme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.postSplashScreenTheme, typedValue, true) || (i = typedValue.resourceId) == 0) {
             return;
         }
         startActivity.setTheme(i);

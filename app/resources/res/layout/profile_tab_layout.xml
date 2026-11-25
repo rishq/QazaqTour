@@ -7,7 +7,7 @@
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent">
-        <com.alltrails.bannertoolbar.BannerToolbar
+        <com.qazaqtour.bannertoolbar.BannerToolbar
             android:id="@+id/toolbar"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -40,7 +40,7 @@
                     app:layout_scrollFlags="exitUntilCollapsed|scroll"
                     app:statusBarScrim="?attr/denaliColorBackgroundPrimary"
                     style="?attr/denaliCollapsingToolbarLayoutStyle">
-                    <com.alltrails.alltrails.ui.user.detail.HeaderScrollingConstraintLayout
+                    <com.qazaqtour.qazaqtour.ui.user.detail.HeaderScrollingConstraintLayout
                         android:id="@+id/header_layout_content"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content">
@@ -128,14 +128,14 @@
                             app:layout_constraintEnd_toEndOf="parent"
                             app:layout_constraintStart_toStartOf="parent"
                             app:layout_constraintTop_toBottomOf="@+id/elements_header_stats"/>
-                    </com.alltrails.alltrails.ui.user.detail.HeaderScrollingConstraintLayout>
+                    </com.qazaqtour.qazaqtour.ui.user.detail.HeaderScrollingConstraintLayout>
                 </com.google.android.material.appbar.CollapsingToolbarLayout>
                 <androidx.constraintlayout.widget.ConstraintLayout
                     android:id="@+id/profileTabViewContainer"
                     android:background="?attr/colorPrimarySurface"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content">
-                    <com.alltrails.denali.view.DenaliTabLayout
+                    <com.qazaqtour.denali.view.DenaliTabLayout
                         android:id="@+id/profileTabView"
                         android:visibility="gone"
                         android:layout_width="0dp"

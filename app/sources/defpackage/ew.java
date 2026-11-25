@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.settings.advanced.AdvancedSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.AdvancedSettingsFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

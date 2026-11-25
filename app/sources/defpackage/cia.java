@@ -13,7 +13,7 @@ public final /* synthetic */ class cia implements zhe {
     static {
         cia ciaVar = new cia();
         a = ciaVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.service.EndpointPublicLandsStyle.PublicLandsStyleResponse", ciaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.service.EndpointPublicLandsStyle.PublicLandsStyleResponse", ciaVar, 2);
         qjqVar.k("sources", false);
         qjqVar.k(RtspHeaders.Values.LAYERS, false);
         descriptor = qjqVar;

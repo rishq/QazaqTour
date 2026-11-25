@@ -2,7 +2,7 @@ package defpackage;
 
 import android.net.Uri;
 import androidx.compose.foundation.b;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.ClickInteraction;
 import com.mapbox.maps.InteractionContext;
 import com.mapbox.maps.MapView;

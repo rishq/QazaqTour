@@ -11,7 +11,7 @@ public final /* synthetic */ class guc implements zhe {
     static {
         guc gucVar = new guc();
         a = gucVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.FetchTaggedPetsResponse.UserLocationResponse", gucVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.FetchTaggedPetsResponse.UserLocationResponse", gucVar, 4);
         qjqVar.k("city", true);
         qjqVar.k("regionName", true);
         qjqVar.k("countryName", true);

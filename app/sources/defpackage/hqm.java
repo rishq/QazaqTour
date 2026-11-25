@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.jvm.functions.Function1;
 
@@ -37,7 +37,7 @@ public final class hqm implements m7v {
             }
             Object objO0 = wceVar.o0();
             if (z || objO0 == qk5.a) {
-                objO0 = new ijm(1, drmVar, drm.class, "onAction", "onAction(Lcom/alltrails/debug/drawer/toolboxes/navigator/NavigatorToolboxViewModel$Action;)V", 0, (byte) 15);
+                objO0 = new ijm(1, drmVar, drm.class, "onAction", "onAction(Lcom/qazaqtour/debug/drawer/toolboxes/navigator/NavigatorToolboxViewModel$Action;)V", 0, (byte) 15);
                 wceVar.R0(objO0);
             }
             kqm.a((Function1) ((dfh) objO0), (crm) uhlVarD0.getValue(), wceVar, 0);

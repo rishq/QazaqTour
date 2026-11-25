@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.homepage.c;
+import com.qazaqtour.qazaqtour.ui.homepage.c;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 

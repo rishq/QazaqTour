@@ -9,7 +9,7 @@ public final /* synthetic */ class myp implements zhe {
     static {
         myp mypVar = new myp();
         a = mypVar;
-        qjq qjqVar = new qjq("com.alltrails.permits.data.model.PermitImportantDateApiModel", mypVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.permits.data.model.PermitImportantDateApiModel", mypVar, 3);
         qjqVar.k("description", true);
         qjqVar.k("startDate", true);
         qjqVar.k("endDate", true);

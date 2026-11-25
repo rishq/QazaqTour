@@ -20,7 +20,7 @@ public final /* synthetic */ class x4j implements i4e {
 
     @Override // defpackage.i4e
     public final b4e getFunctionDelegate() {
-        return new v4e(2, this.b, p5j.class, "onSearchResultClicked", "onSearchResultClicked(Lcom/alltrails/shared/search/domain/android/SearchViewItem$Suggestion;I)V", 0);
+        return new v4e(2, this.b, p5j.class, "onSearchResultClicked", "onSearchResultClicked(Lcom/qazaqtour/shared/search/domain/android/SearchViewItem$Suggestion;I)V", 0);
     }
 
     public final int hashCode() {

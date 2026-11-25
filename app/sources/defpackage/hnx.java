@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.infra.plus.upsell.domain.e0;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.e0;
 import java.util.Iterator;
 import java.util.List;
 import kotlin.collections.CollectionsKt;
@@ -413,12 +413,12 @@ public final class hnx implements ymx {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object d(com.alltrails.infra.plus.upsell.domain.UpsellTrigger r9, defpackage.y2r r10, defpackage.yk6 r11) {
+    public final java.lang.Object d(com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger r9, defpackage.y2r r10, defpackage.yk6 r11) {
         /*
             Method dump skipped, instruction units count: 290
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.hnx.d(com.alltrails.infra.plus.upsell.domain.UpsellTrigger, y2r, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.hnx.d(com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger, y2r, yk6):java.lang.Object");
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */

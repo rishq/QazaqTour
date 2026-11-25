@@ -10,7 +10,7 @@ import android.widget.TextView;
 import androidx.compose.runtime.b;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.joran.action.Action;
-import com.alltrails.model.rpc.response.UserCollectionResponse;
+import com.qazaqtour.model.rpc.response.UserCollectionResponse;
 import com.google.firebase.analytics.FirebaseAnalytics;
 import com.mapbox.geojson.Feature;
 import com.mapbox.geojson.FeatureCollection;

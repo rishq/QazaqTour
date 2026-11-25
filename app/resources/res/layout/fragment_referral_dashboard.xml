@@ -69,7 +69,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textTreesPlantedCount"
         style="?attr/denaliHeading400"/>
-    <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+    <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
         android:layout_gravity="center_horizontal"
         android:id="@+id/button_invite_your_friends"
         android:tag="binding_4"

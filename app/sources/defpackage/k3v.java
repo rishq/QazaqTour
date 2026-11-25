@@ -3,7 +3,7 @@ package defpackage;
 import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
-import com.alltrails.alltrails.ui.user.reviews.selfreviews.SelfReviewsFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.selfreviews.SelfReviewsFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Collection;

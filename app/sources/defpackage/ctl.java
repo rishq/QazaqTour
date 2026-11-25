@@ -9,7 +9,7 @@ public final /* synthetic */ class ctl implements zhe {
     static {
         ctl ctlVar = new ctl();
         a = ctlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.RecordingDetail", ctlVar, 10);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.RecordingDetail", ctlVar, 10);
         qjqVar.k("identifier", false);
         qjqVar.k("isFreshRecording", false);
         qjqVar.k("newRecordingName", false);

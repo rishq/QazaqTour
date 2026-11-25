@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.fragment.app.Fragment;
-import com.alltrails.infra.permissions.android.PermissionDialog;
+import com.qazaqtour.infra.permissions.android.PermissionDialog;
 import kotlin.Pair;
 import kotlin.jvm.functions.Function0;
 
@@ -9,12 +9,12 @@ import kotlin.jvm.functions.Function0;
 /* JADX INFO: loaded from: classes3.dex */
 public final class lwp {
     public static xh a(mk1 mk1Var, Function0 function0, Function0 function1) {
-        return new xh("PermissionDialog", mk1Var, new gsn((byte) 27), new sxn(1, PermissionDialog.v, lwp.class, "newInstance", "newInstance(Lcom/alltrails/alltrails/permissions/RationaleDialogContent$Text;)Lcom/alltrails/infra/permissions/android/PermissionDialog;", 0, (byte) 27), new j6f(function0, function1, (byte) 1));
+        return new xh("PermissionDialog", mk1Var, new gsn((byte) 27), new sxn(1, PermissionDialog.v, lwp.class, "newInstance", "newInstance(Lcom/qazaqtour/qazaqtour/permissions/RationaleDialogContent$Text;)Lcom/qazaqtour/infra/permissions/android/PermissionDialog;", 0, (byte) 27), new j6f(function0, function1, (byte) 1));
     }
 
     public static xh b(Fragment fragment, Function0 function0, Function0 function1) {
         fragment.getClass();
-        return new xh("PermissionDialog", fragment, new gsn((byte) 28), new sxn(1, PermissionDialog.v, lwp.class, "newInstance", "newInstance(Lcom/alltrails/alltrails/permissions/RationaleDialogContent$Text;)Lcom/alltrails/infra/permissions/android/PermissionDialog;", 0, (byte) 26), new j6f(function0, function1, (byte) 2));
+        return new xh("PermissionDialog", fragment, new gsn((byte) 28), new sxn(1, PermissionDialog.v, lwp.class, "newInstance", "newInstance(Lcom/qazaqtour/qazaqtour/permissions/RationaleDialogContent$Text;)Lcom/qazaqtour/infra/permissions/android/PermissionDialog;", 0, (byte) 26), new j6f(function0, function1, (byte) 2));
     }
 
     public static PermissionDialog c(vyr vyrVar) {

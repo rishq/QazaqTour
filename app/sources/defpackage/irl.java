@@ -9,7 +9,7 @@ public final /* synthetic */ class irl implements zhe {
     static {
         irl irlVar = new irl();
         a = irlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.CustomDetailsRoute", irlVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.CustomDetailsRoute", irlVar, 4);
         qjqVar.k("mapLocalId", false);
         qjqVar.k("mapRemoteId", false);
         qjqVar.k("loadConfig", false);

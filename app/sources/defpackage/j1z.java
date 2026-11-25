@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.util.debugdrawer.ToolboxActivity;
+import com.qazaqtour.qazaqtour.util.debugdrawer.ToolboxActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

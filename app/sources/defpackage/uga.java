@@ -64,7 +64,7 @@ public interface uga {
 
         /* JADX INFO: renamed from: j, reason: from kotlin metadata */
         @SerializedName("packageName")
-        private final String packageName = "com.alltrails.alltrails";
+        private final String packageName = "com.qazaqtour.qazaqtour";
 
         /* JADX INFO: renamed from: k, reason: from kotlin metadata */
         @SerializedName("referral_code")

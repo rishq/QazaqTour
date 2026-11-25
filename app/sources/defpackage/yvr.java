@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 
 /* JADX INFO: loaded from: classes.dex */
 public abstract class yvr {

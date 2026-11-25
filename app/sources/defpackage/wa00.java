@@ -9,7 +9,7 @@ public final /* synthetic */ class wa00 implements zhe {
     static {
         wa00 wa00Var = new wa00();
         a = wa00Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.TrailListItemDto", wa00Var, 15);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.TrailListItemDto", wa00Var, 15);
         qjqVar.k("trailId", true);
         qjqVar.k("verifiedMapId", true);
         qjqVar.k("name", true);

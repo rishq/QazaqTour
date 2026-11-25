@@ -108,7 +108,7 @@ public final class btn extends lwx implements Function2 {
             r6.<init>(r11)
         L78:
             r15 = r6
-            com.alltrails.model.MapIdentifier r13 = new com.alltrails.model.MapIdentifier
+            com.qazaqtour.model.MapIdentifier r13 = new com.qazaqtour.model.MapIdentifier
             java.lang.Long r14 = new java.lang.Long
             r14.<init>(r7)
             java.lang.Long r2 = new java.lang.Long

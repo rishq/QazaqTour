@@ -2,7 +2,7 @@ package defpackage;
 
 import android.os.SystemClock;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException;
+import com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException;
 import java.time.Instant;
 import java.time.Month;
 import java.time.format.TextStyle;

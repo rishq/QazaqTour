@@ -9,7 +9,7 @@ public final /* synthetic */ class db0 implements zhe {
     static {
         db0 db0Var = new db0();
         a = db0Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.experiment.experiments.payload.locationbatching.AmplitudeLocationBatchingPayload", db0Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.experiment.experiments.payload.locationbatching.AmplitudeLocationBatchingPayload", db0Var, 1);
         qjqVar.k("max_update_interval", false);
         descriptor = qjqVar;
     }

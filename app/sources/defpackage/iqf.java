@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.k;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.k;
 import java.io.File;
 import java.util.List;
 import java.util.Set;
@@ -140,7 +140,7 @@ public final /* synthetic */ class iqf implements Function2 {
                     Object objO0 = wceVar.o0();
                     pk5 pk5Var = qk5.a;
                     if (zJ || objO0 == pk5Var) {
-                        hsk hskVar = new hsk(1, ipoVar, ipo.class, "onOverlayEvent", "onOverlayEvent(Lcom/alltrails/overlays/ui/OverlayUiEvent;)V", 0, (byte) 27);
+                        hsk hskVar = new hsk(1, ipoVar, ipo.class, "onOverlayEvent", "onOverlayEvent(Lcom/qazaqtour/overlays/ui/OverlayUiEvent;)V", 0, (byte) 27);
                         wceVar.R0(hskVar);
                         objO0 = hskVar;
                     }

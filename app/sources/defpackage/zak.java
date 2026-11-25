@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
 import java.io.IOException;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

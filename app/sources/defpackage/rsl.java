@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */
@@ -11,7 +11,7 @@ public final /* synthetic */ class rsl implements zhe {
     static {
         rsl rslVar = new rsl();
         a = rslVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.PremiumUpsell", rslVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.PremiumUpsell", rslVar, 1);
         qjqVar.k("upsellTrigger", false);
         descriptor = qjqVar;
     }

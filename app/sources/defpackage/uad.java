@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.shared.flexmap.android.models.FlexMapPadding$Dp;
+import com.qazaqtour.shared.flexmap.android.models.FlexMapPadding$Dp;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.Set;

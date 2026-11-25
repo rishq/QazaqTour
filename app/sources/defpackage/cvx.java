@@ -12,7 +12,7 @@ public final /* synthetic */ class cvx implements zhe {
     static {
         cvx cvxVar = new cvx();
         a = cvxVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.SurfaceTypesApiModel.SurfaceTypeApiModel", cvxVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.SurfaceTypesApiModel.SurfaceTypeApiModel", cvxVar, 2);
         qjqVar.k("segments", true);
         qjqVar.k("aggregation", false);
         descriptor = qjqVar;

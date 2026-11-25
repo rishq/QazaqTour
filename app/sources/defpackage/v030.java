@@ -1,12 +1,12 @@
 package defpackage;
 
 import android.os.Build;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaAlltrails;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Invalid;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Other;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
-import com.alltrails.greylock.infra.environment.a;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaQazaqTour;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Invalid;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Other;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.a;
 import kotlin.jvm.internal.Intrinsics;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -49,7 +49,7 @@ public final class v030 {
         ws10Var.getClass();
         String strA = ws10Var.a();
         a aVarC = ri1.a.c();
-        if (Intrinsics.f(aVarC, NetworkEnvironment$AlphaAlltrails.INSTANCE) || Intrinsics.f(aVarC, NetworkEnvironment$AlphaMostpaths.INSTANCE)) {
+        if (Intrinsics.f(aVarC, NetworkEnvironment$AlphaQazaqTour.INSTANCE) || Intrinsics.f(aVarC, NetworkEnvironment$AlphaMostpaths.INSTANCE)) {
             str = "1uVTEMqJXNO1ycCqSNk6EYRiPtrme925F7DFntRPfMA";
         } else if (Intrinsics.f(aVarC, NetworkEnvironment$Production.INSTANCE)) {
             str = "UUyjIKRMwm9dKsgSX9dILJo74EfxEEGHjLInD5uOP1Y";

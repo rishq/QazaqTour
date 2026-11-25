@@ -11,7 +11,7 @@ public final /* synthetic */ class nja implements zhe {
     static {
         nja njaVar = new nja();
         a = njaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActive.Response.Image", njaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActive.Response.Image", njaVar, 2);
         qjqVar.k(RtspHeaders.Values.URL, false);
         qjqVar.k("accessibilityLabel", true);
         descriptor = qjqVar;

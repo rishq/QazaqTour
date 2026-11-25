@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import android.content.res.Resources;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;

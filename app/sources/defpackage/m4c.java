@@ -7,7 +7,7 @@ import android.os.Build;
 import android.os.Environment;
 import android.provider.MediaStore;
 import ch.qos.logback.classic.Level;
-import com.alltrails.export.route.data.repository.cleanup.ExportRoutesCleanupWorker;
+import com.qazaqtour.export.route.data.repository.cleanup.ExportRoutesCleanupWorker;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.OutputStream;
@@ -48,13 +48,13 @@ public final class m4c {
             alk alkVarB = Regex.b(new Regex("(.*)\\.(\\w+)"), str);
             int i = 1;
             if (alkVarB == null || (str2 = (String) ((ykk) alkVarB.b()).get(1)) == null) {
-                str2 = "alltrails_exported_route";
+                str2 = "qazaqtour_exported_route";
             }
             if (alkVarB == null || (str3 = (String) ((ykk) alkVarB.b()).get(2)) == null) {
                 str3 = "gpx";
             }
             String strReplace = new Regex("[^_\\w]").replace(new Regex("\\s").replace(str2, "_"), "_");
-            String str4 = new Regex("[\\w|_]+").f(strReplace) ? strReplace : "alltrails_exported_route";
+            String str4 = new Regex("[\\w|_]+").f(strReplace) ? strReplace : "qazaqtour_exported_route";
             File file2 = new File(file, str4 + "." + str3);
             while (file2.exists() && i < 1000) {
                 i++;
@@ -69,7 +69,7 @@ public final class m4c {
                 return null;
             }
             tfj.h(this.f.a(), "ExportRouteRepositoryImpl", "Failed to generate filename, using default", thB, null, null, 24);
-            return new File(file, "alltrails_exported_route.gpx");
+            return new File(file, "qazaqtour_exported_route.gpx");
         }
     }
 

@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.o;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.o;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */
@@ -128,11 +128,11 @@ public final class cy7 implements p61 {
 
     @Override // defpackage.p61
     public final void t(Object obj) {
-        AllTrailsSettingsFragment allTrailsSettingsFragment = (AllTrailsSettingsFragment) obj;
-        allTrailsSettingsFragment.N = (ea2) this.d.get();
+        QazaqTourSettingsFragment qazaqtourSettingsFragment = (QazaqTourSettingsFragment) obj;
+        qazaqtourSettingsFragment.N = (ea2) this.d.get();
         p28 p28Var = this.b;
-        allTrailsSettingsFragment.O = p28Var.h0();
-        allTrailsSettingsFragment.P = new qss((hgc) p28Var.r3.get(), (ozq) p28Var.u3.get());
+        qazaqtourSettingsFragment.O = p28Var.h0();
+        qazaqtourSettingsFragment.P = new qss((hgc) p28Var.r3.get(), (ozq) p28Var.u3.get());
         pl1 pl1VarA = xfg.a(9);
         pl1VarA.g(g5q.class, this.j);
         pl1VarA.g(ihs.class, this.m);
@@ -144,25 +144,25 @@ public final class cy7 implements p61 {
         pl1VarA.g(b9y.class, this.y);
         pl1VarA.g(j10.class, this.z);
         byte b = 1;
-        allTrailsSettingsFragment.Q = new el20(pl1VarA.d(true));
-        allTrailsSettingsFragment.R = (g0r) p28Var.A2.get();
-        allTrailsSettingsFragment.S = (v1k) p28Var.s5.get();
-        allTrailsSettingsFragment.T = (s9) p28Var.V2.get();
-        allTrailsSettingsFragment.U = (j6b) p28Var.r3.get();
-        allTrailsSettingsFragment.V = (ba20) p28Var.U3.get();
-        allTrailsSettingsFragment.W = (lf20) p28Var.f9.get();
-        allTrailsSettingsFragment.X = (hz0) p28Var.T2.get();
-        allTrailsSettingsFragment.Y = new aa9((hz0) p28Var.T2.get(), (byte) 1);
-        allTrailsSettingsFragment.Z = (mvv) this.c.p.get();
-        allTrailsSettingsFragment.i1 = (vyx) p28Var.W3.get();
-        allTrailsSettingsFragment.y1 = il9.a(p28Var.Z8);
-        allTrailsSettingsFragment.z1 = il9.a(this.A);
-        allTrailsSettingsFragment.A1 = new fv5();
-        allTrailsSettingsFragment.B1 = p28Var.G();
-        allTrailsSettingsFragment.C1 = new o();
-        allTrailsSettingsFragment.D1 = new xpu(b);
-        allTrailsSettingsFragment.E1 = (yif) p28Var.y7.get();
-        allTrailsSettingsFragment.F1 = new n640((fp) p28Var.Mc.get(), (bp) p28Var.Nc.get(), (yza) p28Var.y4.get(), (ofy) p28Var.c3.get());
-        allTrailsSettingsFragment.G1 = new t5a((baw) p28Var.S8.get(), new ypu(b), (jlx) this.B.get(), (ghv) this.z1.get(), (wgc) this.A1.get());
+        qazaqtourSettingsFragment.Q = new el20(pl1VarA.d(true));
+        qazaqtourSettingsFragment.R = (g0r) p28Var.A2.get();
+        qazaqtourSettingsFragment.S = (v1k) p28Var.s5.get();
+        qazaqtourSettingsFragment.T = (s9) p28Var.V2.get();
+        qazaqtourSettingsFragment.U = (j6b) p28Var.r3.get();
+        qazaqtourSettingsFragment.V = (ba20) p28Var.U3.get();
+        qazaqtourSettingsFragment.W = (lf20) p28Var.f9.get();
+        qazaqtourSettingsFragment.X = (hz0) p28Var.T2.get();
+        qazaqtourSettingsFragment.Y = new aa9((hz0) p28Var.T2.get(), (byte) 1);
+        qazaqtourSettingsFragment.Z = (mvv) this.c.p.get();
+        qazaqtourSettingsFragment.i1 = (vyx) p28Var.W3.get();
+        qazaqtourSettingsFragment.y1 = il9.a(p28Var.Z8);
+        qazaqtourSettingsFragment.z1 = il9.a(this.A);
+        qazaqtourSettingsFragment.A1 = new fv5();
+        qazaqtourSettingsFragment.B1 = p28Var.G();
+        qazaqtourSettingsFragment.C1 = new o();
+        qazaqtourSettingsFragment.D1 = new xpu(b);
+        qazaqtourSettingsFragment.E1 = (yif) p28Var.y7.get();
+        qazaqtourSettingsFragment.F1 = new n640((fp) p28Var.Mc.get(), (bp) p28Var.Nc.get(), (yza) p28Var.y4.get(), (ofy) p28Var.c3.get());
+        qazaqtourSettingsFragment.G1 = new t5a((baw) p28Var.S8.get(), new ypu(b), (jlx) this.B.get(), (ghv) this.z1.get(), (wgc) this.A1.get());
     }
 }

@@ -3270,11 +3270,11 @@
     <public type="drawable" name="admob_close_button_black_circle_white_cross" id="0x7f0800b9" />
     <public type="drawable" name="admob_close_button_white_circle_black_cross" id="0x7f0800ba" />
     <public type="drawable" name="admob_close_button_white_cross" id="0x7f0800bb" />
-    <public type="drawable" name="alltrails_logo_color_24" id="0x7f0800bd" />
-    <public type="drawable" name="alltrails_logo_color_48" id="0x7f0800be" />
-    <public type="drawable" name="alltrails_logo_mono_24" id="0x7f0800bf" />
-    <public type="drawable" name="alltrails_notification_icon" id="0x7f0800c1" />
-    <public type="drawable" name="alltrails_wordmark_neon_24" id="0x7f0800ca" />
+    <public type="drawable" name="qazaqtour_logo_color_24" id="0x7f0800bd" />
+    <public type="drawable" name="qazaqtour_logo_color_48" id="0x7f0800be" />
+    <public type="drawable" name="qazaqtour_logo_mono_24" id="0x7f0800bf" />
+    <public type="drawable" name="qazaqtour_notification_icon" id="0x7f0800c1" />
+    <public type="drawable" name="qazaqtour_wordmark_neon_24" id="0x7f0800ca" />
     <public type="drawable" name="american_samoa_full_color" id="0x7f0800ce" />
     <public type="drawable" name="american_samoa_monochrome" id="0x7f0800cf" />
     <public type="drawable" name="ar_night_compass_arrow" id="0x7f0800d0" />
@@ -3352,7 +3352,7 @@
     <public type="drawable" name="congaree_full_color" id="0x7f080153" />
     <public type="drawable" name="congaree_monochrome" id="0x7f080154" />
     <public type="drawable" name="contacts_connect_icon" id="0x7f080155" />
-    <public type="drawable" name="coros_alltrails" id="0x7f080156" />
+    <public type="drawable" name="coros_qazaqtour" id="0x7f080156" />
     <public type="drawable" name="coros_icon" id="0x7f080157" />
     <public type="drawable" name="crater_lake_full_color" id="0x7f080159" />
     <public type="drawable" name="crater_lake_monochrome" id="0x7f08015a" />
@@ -3458,7 +3458,7 @@
     <public type="drawable" name="facebook_connect_icon" id="0x7f0801ea" />
     <public type="drawable" name="first_quarter" id="0x7f0801ec" />
     <public type="drawable" name="full_moon" id="0x7f0801f0" />
-    <public type="drawable" name="garmin_alltrails" id="0x7f0801f1" />
+    <public type="drawable" name="garmin_qazaqtour" id="0x7f0801f1" />
     <public type="drawable" name="garmin_icon" id="0x7f0801f2" />
     <public type="drawable" name="gates_of_arctic_full_color" id="0x7f0801f4" />
     <public type="drawable" name="gates_of_arctic_monochrome" id="0x7f0801f5" />
@@ -3499,7 +3499,7 @@
     <public type="drawable" name="ic_activity_select_checked" id="0x7f08021e" />
     <public type="drawable" name="ic_activity_select_unchecked" id="0x7f08021f" />
     <public type="drawable" name="ic_add_photo_plus" id="0x7f080220" />
-    <public type="drawable" name="ic_alltrails_round" id="0x7f080222" />
+    <public type="drawable" name="ic_qazaqtour_round" id="0x7f080222" />
     <public type="drawable" name="ic_arrange_dragger" id="0x7f080223" />
     <public type="drawable" name="ic_arrow_back_24" id="0x7f080224" />
     <public type="drawable" name="ic_arrow_down_24dp" id="0x7f080225" />
@@ -4876,9 +4876,9 @@
     <public type="drawable" name="yosemite_monochrome" id="0x7f080866" />
     <public type="drawable" name="zion_full_color" id="0x7f080867" />
     <public type="drawable" name="zion_monochrome" id="0x7f080868" />
-    <public type="font" name="alltrailsaeonik_medium" id="0x7f090001" />
-    <public type="font" name="alltrailsaeonik_regular" id="0x7f090002" />
-    <public type="font" name="alltrailsaeonik_semibold" id="0x7f090003" />
+    <public type="font" name="qazaqtouraeonik_medium" id="0x7f090001" />
+    <public type="font" name="qazaqtouraeonik_regular" id="0x7f090002" />
+    <public type="font" name="qazaqtouraeonik_semibold" id="0x7f090003" />
     <public type="font" name="roboto_medium_numbers" id="0x7f090012" />
     <public type="id" name="ALT" id="0x7f0a0000" />
     <public type="id" name="BOTTOM_END" id="0x7f0a0001" />
@@ -7082,7 +7082,7 @@
     <public type="layout" name="fragment_edit_waypoint" id="0x7f0d00d2" />
     <public type="layout" name="fragment_error_dialog" id="0x7f0d00d3" />
     <public type="layout" name="fragment_facebook_connection" id="0x7f0d00d4" />
-    <public type="layout" name="fragment_friends_on_alltrails_list" id="0x7f0d00d5" />
+    <public type="layout" name="fragment_friends_on_qazaqtour_list" id="0x7f0d00d5" />
     <public type="layout" name="fragment_gdpr_email_signup" id="0x7f0d00d6" />
     <public type="layout" name="fragment_location_selector" id="0x7f0d00d8" />
     <public type="layout" name="fragment_log_level_picker" id="0x7f0d00d9" />
@@ -7452,10 +7452,10 @@
     <public type="plurals" name="x_from_y_results_content_description" id="0x7f110050" />
     <public type="plurals" name="x_out_of_y" id="0x7f110051" />
     <public type="plurals" name="x_out_of_y_results" id="0x7f110052" />
-    <public type="raw" name="alltrails_cert_expires_8_22_2025" id="0x7f120000" />
-    <public type="raw" name="alltrails_ship_at_settings" id="0x7f120001" />
-    <public type="raw" name="anim_alltrails_peak_welcome" id="0x7f120002" />
-    <public type="raw" name="anim_alltrails_plus_welcome" id="0x7f120003" />
+    <public type="raw" name="qazaqtour_cert_expires_8_22_2025" id="0x7f120000" />
+    <public type="raw" name="qazaqtour_ship_at_settings" id="0x7f120001" />
+    <public type="raw" name="anim_qazaqtour_peak_welcome" id="0x7f120002" />
+    <public type="raw" name="anim_qazaqtour_plus_welcome" id="0x7f120003" />
     <public type="raw" name="anim_referral_dashboard" id="0x7f120004" />
     <public type="raw" name="anim_referral_heart_tree" id="0x7f120005" />
     <public type="raw" name="com_android_billingclient_heterodyne_info" id="0x7f120006" />
@@ -8255,7 +8255,7 @@
     <public type="string" name="delete" id="0x7f130371" />
     <public type="string" name="delete_account" id="0x7f130372" />
     <public type="string" name="delete_account_are_you_sure_you_want_to_delete_your_account" id="0x7f130373" />
-    <public type="string" name="delete_account_note_to_alltrails_subscribers_to_avoid_unwanted_charges" id="0x7f130374" />
+    <public type="string" name="delete_account_note_to_qazaqtour_subscribers_to_avoid_unwanted_charges" id="0x7f130374" />
     <public type="string" name="delete_account_once_your_account_is_deleted_you_cannot_undo_this_change" id="0x7f130375" />
     <public type="string" name="delete_account_this_will_create_an_account_deletion_request" id="0x7f130376" />
     <public type="string" name="delete_account_title_delete_account" id="0x7f130377" />
@@ -8451,7 +8451,7 @@
     <public type="string" name="expandable_text_less_2" id="0x7f130468" />
     <public type="string" name="expandable_text_more" id="0x7f130469" />
     <public type="string" name="expandable_text_more_2" id="0x7f13046a" />
-    <public type="string" name="explore_alltrails" id="0x7f13046c" />
+    <public type="string" name="explore_qazaqtour" id="0x7f13046c" />
     <public type="string" name="explore_clear_filters" id="0x7f13046d" />
     <public type="string" name="explore_error_null_state_body" id="0x7f13046e" />
     <public type="string" name="explore_error_null_state_cta" id="0x7f13046f" />
@@ -9141,7 +9141,7 @@
     <public type="string" name="map_layer_menu_checkbox_group_toast" id="0x7f130836" />
     <public type="string" name="map_layer_menu_heatmap_legend_high" id="0x7f130837" />
     <public type="string" name="map_layer_menu_heatmap_legend_low" id="0x7f130838" />
-    <public type="string" name="map_layer_menu_option_base_layer_alltrails_subtitle" id="0x7f13083b" />
+    <public type="string" name="map_layer_menu_option_base_layer_qazaqtour_subtitle" id="0x7f13083b" />
     <public type="string" name="map_layer_menu_option_base_layer_ign_plan_subtitle" id="0x7f13083c" />
     <public type="string" name="map_layer_menu_option_base_layer_ign_scan25_subtitle" id="0x7f13083d" />
     <public type="string" name="map_layer_menu_option_base_layer_os_gb_subtitle" id="0x7f13083e" />
@@ -9313,8 +9313,8 @@
     <public type="string" name="mod_upsell_default_pricing_trial14free_monthly_offer" id="0x7f130911" />
     <public type="string" name="mod_upsell_default_pricing_trial1mfree_monthly_offer" id="0x7f130912" />
     <public type="string" name="mod_upsell_default_pricing_trial7free_monthly_offer" id="0x7f130913" />
-    <public type="string" name="mod_upsell_error_alltrails_description" id="0x7f130914" />
-    <public type="string" name="mod_upsell_error_alltrails_title" id="0x7f130915" />
+    <public type="string" name="mod_upsell_error_qazaqtour_description" id="0x7f130914" />
+    <public type="string" name="mod_upsell_error_qazaqtour_title" id="0x7f130915" />
     <public type="string" name="mod_upsell_error_cannot_upgrade_existing_cta" id="0x7f130916" />
     <public type="string" name="mod_upsell_error_cannot_upgrade_existing_description" id="0x7f130917" />
     <public type="string" name="mod_upsell_error_cannot_upgrade_existing_dismiss" id="0x7f130918" />
@@ -9670,7 +9670,7 @@
     <public type="string" name="notification_channel_key_product_push_tips_updates" id="0x7f130acc" />
     <public type="string" name="notification_permission_title" id="0x7f130acd" />
     <public type="string" name="notification_settings_header_community" id="0x7f130ace" />
-    <public type="string" name="notification_settings_header_from_alltrails" id="0x7f130acf" />
+    <public type="string" name="notification_settings_header_from_qazaqtour" id="0x7f130acf" />
     <public type="string" name="notification_settings_header_planning" id="0x7f130ad0" />
     <public type="string" name="notification_settings_item_comments" id="0x7f130ad2" />
     <public type="string" name="notification_settings_item_lifeline_reminders" id="0x7f130ad3" />
@@ -10285,7 +10285,7 @@
     <public type="string" name="pro_long_feature_favorite_and_lists" id="0x7f130db2" />
     <public type="string" name="pro_upsell_error_client_already_plus" id="0x7f130dbe" />
     <public type="string" name="pro_upsell_error_client_update_failed" id="0x7f130dbf" />
-    <public type="string" name="pro_upsell_error_from_alltrails_server" id="0x7f130dc0" />
+    <public type="string" name="pro_upsell_error_from_qazaqtour_server" id="0x7f130dc0" />
     <public type="string" name="pro_upsell_error_purchasing" id="0x7f130dc1" />
     <public type="string" name="pro_upsell_error_purchasing_button_dialog" id="0x7f130dc2" />
     <public type="string" name="pro_upsell_error_purchasing_dialog_title" id="0x7f130dc3" />
@@ -11190,7 +11190,7 @@
     <public type="string" name="theres_an_issue_on_our_end" id="0x7f1311cb" />
     <public type="string" name="third_party_feed_null_state_message" id="0x7f1311cc" />
     <public type="string" name="tile_layer_selector_title_plural" id="0x7f1311d1" />
-    <public type="string" name="tile_type_alltrails_title" id="0x7f1311d4" />
+    <public type="string" name="tile_type_qazaqtour_title" id="0x7f1311d4" />
     <public type="string" name="tile_type_ign_plan_title" id="0x7f1311d5" />
     <public type="string" name="tile_type_ign_scan25_title" id="0x7f1311d6" />
     <public type="string" name="tile_type_map_title" id="0x7f1311d7" />
@@ -11327,7 +11327,7 @@
     <public type="string" name="trail_details_verified_completed_dialog_body" id="0x7f1312ac" />
     <public type="string" name="trail_details_verified_completed_dialog_confirm" id="0x7f1312ad" />
     <public type="string" name="trail_details_verified_completed_dialog_header" id="0x7f1312ae" />
-    <public type="string" name="trail_difficulty_alltrails_difficulty" id="0x7f1312af" />
+    <public type="string" name="trail_difficulty_qazaqtour_difficulty" id="0x7f1312af" />
     <public type="string" name="trail_difficulty_button_add_your_rating" id="0x7f1312b0" />
     <public type="string" name="trail_difficulty_button_add_your_rating_failure_message" id="0x7f1312b1" />
     <public type="string" name="trail_difficulty_button_add_your_rating_success_message" id="0x7f1312b3" />
@@ -12047,26 +12047,26 @@
     <public type="style" name="Denali.Toolbar" id="0x7f140244" />
     <public type="style" name="Denali.Toolbar.Collapsing" id="0x7f140245" />
     <public type="style" name="Denali.ToolbarTitleTextAppearance" id="0x7f140246" />
-    <public type="style" name="DenaliAllTrails" id="0x7f140247" />
-    <public type="style" name="DenaliAllTrails.BottomSheetDialogStyle" id="0x7f140248" />
-    <public type="style" name="DenaliAllTrails.BottomSheetDialogTheme" id="0x7f140249" />
-    <public type="style" name="DenaliAllTrails.CustomShapeAppearanceBottomSheetDialog" id="0x7f14024a" />
-    <public type="style" name="DenaliAllTrails.IconButton" id="0x7f14024b" />
-    <public type="style" name="DenaliAllTrails.MapDownloadIndicator" id="0x7f14024c" />
-    <public type="style" name="DenaliAllTrails.MarkerLocation" id="0x7f14024d" />
-    <public type="style" name="DenaliAllTrails.MultiUserAvatar" id="0x7f14024e" />
-    <public type="style" name="DenaliAllTrails.SearchInput" id="0x7f14024f" />
-    <public type="style" name="DenaliAllTrails.SearchInputRound" id="0x7f140250" />
-    <public type="style" name="DenaliAllTrails.SharingSnackbar" id="0x7f140251" />
-    <public type="style" name="DenaliAllTrails.TagCloud" id="0x7f140252" />
-    <public type="style" name="DenaliAllTrails.TagCloud.Chip" id="0x7f140253" />
-    <public type="style" name="DenaliAllTrails.TagCloud.Compact" id="0x7f140254" />
-    <public type="style" name="DenaliAllTrails.TagTextStyle" id="0x7f140255" />
-    <public type="style" name="DenaliAllTrails.TagTextStyle.Compact" id="0x7f140256" />
-    <public type="style" name="DenaliAllTrails.TagTextStyle.Default" id="0x7f140257" />
-    <public type="style" name="DenaliAllTrails.WeatherLabel" id="0x7f140258" />
-    <public type="style" name="DenaliAllTrailsMigration" id="0x7f14025e" />
-    <public type="style" name="DenaliAllTrailsMigration.Translucent" id="0x7f14025f" />
+    <public type="style" name="DenaliQazaqTour" id="0x7f140247" />
+    <public type="style" name="DenaliQazaqTour.BottomSheetDialogStyle" id="0x7f140248" />
+    <public type="style" name="DenaliQazaqTour.BottomSheetDialogTheme" id="0x7f140249" />
+    <public type="style" name="DenaliQazaqTour.CustomShapeAppearanceBottomSheetDialog" id="0x7f14024a" />
+    <public type="style" name="DenaliQazaqTour.IconButton" id="0x7f14024b" />
+    <public type="style" name="DenaliQazaqTour.MapDownloadIndicator" id="0x7f14024c" />
+    <public type="style" name="DenaliQazaqTour.MarkerLocation" id="0x7f14024d" />
+    <public type="style" name="DenaliQazaqTour.MultiUserAvatar" id="0x7f14024e" />
+    <public type="style" name="DenaliQazaqTour.SearchInput" id="0x7f14024f" />
+    <public type="style" name="DenaliQazaqTour.SearchInputRound" id="0x7f140250" />
+    <public type="style" name="DenaliQazaqTour.SharingSnackbar" id="0x7f140251" />
+    <public type="style" name="DenaliQazaqTour.TagCloud" id="0x7f140252" />
+    <public type="style" name="DenaliQazaqTour.TagCloud.Chip" id="0x7f140253" />
+    <public type="style" name="DenaliQazaqTour.TagCloud.Compact" id="0x7f140254" />
+    <public type="style" name="DenaliQazaqTour.TagTextStyle" id="0x7f140255" />
+    <public type="style" name="DenaliQazaqTour.TagTextStyle.Compact" id="0x7f140256" />
+    <public type="style" name="DenaliQazaqTour.TagTextStyle.Default" id="0x7f140257" />
+    <public type="style" name="DenaliQazaqTour.WeatherLabel" id="0x7f140258" />
+    <public type="style" name="DenaliQazaqTourMigration" id="0x7f14025e" />
+    <public type="style" name="DenaliQazaqTourMigration.Translucent" id="0x7f14025f" />
     <public type="style" name="DenaliColors" id="0x7f140260" />
     <public type="style" name="DenaliPreferenceTheme" id="0x7f140261" />
     <public type="style" name="DenaliText" id="0x7f140262" />
@@ -12327,7 +12327,7 @@
     <public type="style" name="ThemeOverlay.MaterialComponents.TimePicker" id="0x7f140497" />
     <public type="style" name="ThemeOverlay.MaterialComponents.TimePicker.Display" id="0x7f140498" />
     <public type="style" name="ThemeOverlay.MaterialComponents.TimePicker.Display.TextInputEditText" id="0x7f140499" />
-    <public type="style" name="ThemeOverlay.MultiUserAvatar.DenaliAllTrails" id="0x7f14049d" />
+    <public type="style" name="ThemeOverlay.MultiUserAvatar.DenaliQazaqTour" id="0x7f14049d" />
     <public type="style" name="ThemeOverlay.MultiUserAvatar.Sample" id="0x7f14049e" />
     <public type="style" name="TopHalfPillFloatingActionButton" id="0x7f1404a0" />
     <public type="style" name="TranslationToggle" id="0x7f1404a2" />

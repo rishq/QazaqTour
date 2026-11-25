@@ -17,7 +17,7 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.fragment.app.y;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.internal.measurement.zzjc$zzb;
 import com.google.android.material.timepicker.MaterialTimePicker;
 import io.netty.handler.codec.http.HttpConstants;
@@ -2154,7 +2154,7 @@ public abstract class ml6 {
             Object objO0 = wceVar.o0();
             if (z || objO0 == qk5.a) {
                 fs6Var2 = fs6Var;
-                ft4 ft4Var = new ft4(1, fs6Var2, fs6.class, "onEvent", "onEvent(Lcom/alltrails/shared/hike/together/ui/CreateHikeTogetherInviteEvent;)V", 0, (byte) 15);
+                ft4 ft4Var = new ft4(1, fs6Var2, fs6.class, "onEvent", "onEvent(Lcom/qazaqtour/shared/hike/together/ui/CreateHikeTogetherInviteEvent;)V", 0, (byte) 15);
                 wceVar.R0(ft4Var);
                 objO0 = ft4Var;
             } else {

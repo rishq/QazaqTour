@@ -119,7 +119,7 @@ public abstract class li30 {
         }
         Context context = compoundButton.getContext();
         context.getClass();
-        Integer numB = b(com.alltrails.alltrails.R.attr.colorControlActivated, context);
+        Integer numB = b(com.qazaqtour.qazaqtour.R.attr.colorControlActivated, context);
         if (numB != null) {
             return numB;
         }

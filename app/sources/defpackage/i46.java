@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.alltrails.ui.user.profile.feed.UserProfileFeedFragment;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.feed.UserProfileFeedFragment;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Unit;

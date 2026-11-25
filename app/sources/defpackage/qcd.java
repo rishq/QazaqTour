@@ -128,8 +128,8 @@ public abstract class qcd {
         arrayList.add(valueAnimatorOfFloat);
         c5q.H(animatorSet, arrayList);
         Context context = floatingActionButton.getContext();
-        int integer = floatingActionButton.getContext().getResources().getInteger(com.alltrails.alltrails.R.integer.material_motion_duration_long_1);
-        TypedValue typedValueV0 = bb20.v0(com.alltrails.alltrails.R.attr.motionDurationLong1, context);
+        int integer = floatingActionButton.getContext().getResources().getInteger(com.qazaqtour.qazaqtour.R.integer.material_motion_duration_long_1);
+        TypedValue typedValueV0 = bb20.v0(com.qazaqtour.qazaqtour.R.attr.motionDurationLong1, context);
         if (typedValueV0 != null && typedValueV0.type == 16) {
             integer = typedValueV0.data;
         }

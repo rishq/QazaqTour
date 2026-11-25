@@ -9,7 +9,7 @@ public final /* synthetic */ class yts implements zhe {
     static {
         yts ytsVar = new yts();
         a = ytsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountInactive.PendingDiscountClaimed", ytsVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountInactive.PendingDiscountClaimed", ytsVar, 4);
         qjqVar.k("memberId", false);
         qjqVar.k("currentSub", false);
         qjqVar.k("pendingDiscount", false);

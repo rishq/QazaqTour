@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.app.Activity;
-import com.alltrails.onboarding.ui.welcome.PlusWelcomeActivity;
+import com.qazaqtour.onboarding.ui.welcome.PlusWelcomeActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

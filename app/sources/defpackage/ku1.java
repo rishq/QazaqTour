@@ -9,7 +9,7 @@ public final /* synthetic */ class ku1 implements zhe {
     static {
         ku1 ku1Var = new ku1();
         a = ku1Var;
-        qjq qjqVar = new qjq("com.alltrails.landmark.lens.data.model.ArFinderLandmarkResponseApiModel.Pagination", ku1Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.landmark.lens.data.model.ArFinderLandmarkResponseApiModel.Pagination", ku1Var, 3);
         qjqVar.k("page", false);
         qjqVar.k("perPage", false);
         qjqVar.k("total", false);

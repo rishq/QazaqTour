@@ -9,7 +9,7 @@ public final /* synthetic */ class frl implements zhe {
     static {
         frl frlVar = new frl();
         a = frlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.CropRecording", frlVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.CropRecording", frlVar, 1);
         qjqVar.k("identifier", false);
         descriptor = qjqVar;
     }

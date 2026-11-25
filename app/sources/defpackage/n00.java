@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.content.DialogInterface;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.alltrails.ui.user.CalorieInfoFragment;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.user.CalorieInfoFragment;
 import java.text.DateFormat;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -18,7 +18,7 @@ public final /* synthetic */ class n00 implements DialogInterface.OnClickListene
     public final void onClick(DialogInterface dialogInterface, int i) {
         switch (this.b) {
             case 0:
-                ss4 ss4Var = AllTrailsSettingsFragment.J1;
+                ss4 ss4Var = QazaqTourSettingsFragment.J1;
                 break;
             case 1:
                 DateFormat dateFormat = CalorieInfoFragment.q;

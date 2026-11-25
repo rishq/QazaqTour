@@ -2,12 +2,12 @@ package defpackage;
 
 import android.content.Context;
 import androidx.fragment.app.Fragment;
-import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
-import com.alltrails.alltrails.ui.observations.ObservationsActivity;
-import com.alltrails.alltrails.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
-import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;
-import com.alltrails.infra.parks.downloads.worker.ParkDownloadContentWorker;
-import com.alltrails.observations.domain.navigation.UploadEntryPoint;
+import com.qazaqtour.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
+import com.qazaqtour.qazaqtour.ui.observations.ObservationsActivity;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
+import com.qazaqtour.infra.deeplink.navtypes.LogbookEntryPoint;
+import com.qazaqtour.infra.parks.downloads.worker.ParkDownloadContentWorker;
+import com.qazaqtour.observations.domain.navigation.UploadEntryPoint;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.HashMap;
 import java.util.LinkedHashSet;

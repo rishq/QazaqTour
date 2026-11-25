@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.infra.ui.compose.material.bottomsheet.legacy.ComposeBottomSheetFragment;
+import com.qazaqtour.infra.ui.compose.material.bottomsheet.legacy.ComposeBottomSheetFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 

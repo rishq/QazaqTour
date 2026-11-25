@@ -1,13 +1,13 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
-import com.alltrails.alltrails.ui.user.editprofile.EditProfileFragment;
-import com.alltrails.infra.db.database.content.DatabaseContent_Impl;
-import com.alltrails.infra.db.database.logging.DatabaseLogging_Impl;
-import com.alltrails.infra.db.database.usercontent.DatabaseUserContent_Impl;
-import com.alltrails.infra.map.data.offline.DatabaseDownloadStatus_Impl;
-import com.alltrails.shared.custom.route.gallery.ui.b;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
+import com.qazaqtour.qazaqtour.ui.user.editprofile.EditProfileFragment;
+import com.qazaqtour.infra.db.database.content.DatabaseContent_Impl;
+import com.qazaqtour.infra.db.database.logging.DatabaseLogging_Impl;
+import com.qazaqtour.infra.db.database.usercontent.DatabaseUserContent_Impl;
+import com.qazaqtour.infra.map.data.offline.DatabaseDownloadStatus_Impl;
+import com.qazaqtour.shared.custom.route.gallery.ui.b;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.UUID;

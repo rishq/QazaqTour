@@ -9,7 +9,7 @@ public final /* synthetic */ class k1u implements zhe {
     static {
         k1u k1uVar = new k1u();
         a = k1uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RouteHeroProfilePhotoTourResponseApiModel", k1uVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RouteHeroProfilePhotoTourResponseApiModel", k1uVar, 2);
         qjqVar.k("profile_photo", false);
         qjqVar.k("count", false);
         descriptor = qjqVar;

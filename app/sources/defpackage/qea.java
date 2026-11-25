@@ -11,7 +11,7 @@ public final /* synthetic */ class qea implements zhe {
     static {
         qea qeaVar = new qea();
         a = qeaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.feature.gating.data.previews.EndpointGetFeaturePreviewToken.Request", qeaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.feature.gating.data.previews.EndpointGetFeaturePreviewToken.Request", qeaVar, 1);
         qjqVar.k("feature_entitlements", false);
         descriptor = qjqVar;
     }

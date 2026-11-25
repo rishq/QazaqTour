@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.invalid.localponent.ProgressDialogFragment;
-import com.alltrails.alltrails.ui.dialog.AttributeSelectionDialog;
-import com.alltrails.alltrails.ui.map.EditWaypointFragment;
+import com.qazaqtour.invalid.localponent.ProgressDialogFragment;
+import com.qazaqtour.qazaqtour.ui.dialog.AttributeSelectionDialog;
+import com.qazaqtour.qazaqtour.ui.map.EditWaypointFragment;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */

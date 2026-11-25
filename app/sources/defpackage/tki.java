@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.content.res.Resources;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.time.format.DateTimeFormatter;
 import java.time.format.FormatStyle;
 import java.util.ArrayList;
@@ -238,7 +238,7 @@ public final class tki extends bl20 implements xji {
             return;
         }
         long j2 = ((uki) ykiVar).a;
-        xef xefVar = new xef(1, this, tki.class, "updateEvent", "updateEvent(Lcom/alltrails/alltrails/ui/contentlist/listmapview/ListMapViewComposeUiEvent;)V", 0, (byte) 24);
+        xef xefVar = new xef(1, this, tki.class, "updateEvent", "updateEvent(Lcom/qazaqtour/qazaqtour/ui/contentlist/listmapview/ListMapViewComposeUiEvent;)V", 0, (byte) 24);
         e6x e6xVar4 = rggVar.k;
         zi ziVar2 = (zi) e6xVar4.getValue();
         Iterator it4 = ziVar2.b.b.iterator();

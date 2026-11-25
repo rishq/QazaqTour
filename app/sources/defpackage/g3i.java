@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.model.rpc.Error;
-import com.alltrails.model.rpc.ErrorCollection;
+import com.qazaqtour.model.rpc.Error;
+import com.qazaqtour.model.rpc.ErrorCollection;
 import java.util.HashMap;
 import java.util.List;
 

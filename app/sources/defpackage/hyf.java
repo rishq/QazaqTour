@@ -110,10 +110,10 @@ public final /* synthetic */ class hyf implements Function1 {
                 return arrayList;
             case 23:
                 if (((Boolean) obj).booleanValue()) {
-                    y.e("AllTrails", "Sending crash results");
+                    y.e("QazaqTour", "Sending crash results");
                     FirebaseCrashlytics.getInstance().sendUnsentReports();
                 } else {
-                    y.e("AllTrails", "No crash reports to send");
+                    y.e("QazaqTour", "No crash reports to send");
                 }
                 return Unit.a;
             case 24:

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -46,13 +46,13 @@ public final class hdm extends lwx implements Function2 {
             r9 = this;
             vo6 r0 = defpackage.vo6.COROUTINE_SUSPENDED
             byte r1 = r9.i
-            com.alltrails.alltrails.ui.navigator.a r3 = r9.j
+            com.qazaqtour.qazaqtour.ui.navigator.a r3 = r9.j
             r2 = 2
             r4 = 1
             if (r1 == 0) goto L1f
             if (r1 == r4) goto L1b
             if (r1 != r2) goto L14
-            com.alltrails.alltrails.ui.navigator.a r3 = r9.h
+            com.qazaqtour.qazaqtour.ui.navigator.a r3 = r9.h
             defpackage.hzg.W(r10)
             goto L48
         L14:
@@ -66,7 +66,7 @@ public final class hdm extends lwx implements Function2 {
         L1f:
             defpackage.hzg.W(r10)
             r9.i = r4
-            dgh[] r10 = com.alltrails.alltrails.ui.navigator.a.q2
+            dgh[] r10 = com.qazaqtour.qazaqtour.ui.navigator.a.q2
             java.lang.Object r10 = r3.Y6(r9)
             if (r10 != r0) goto L2d
             goto L47

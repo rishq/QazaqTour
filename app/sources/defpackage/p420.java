@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.ui.user.profile.photo.UserProfilePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.photo.UserProfilePhotoFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
@@ -64,7 +64,7 @@ public final /* synthetic */ class p420 implements Function0 {
                 lyo lyoVar = new lyo(lifecycle, c8q.g, yufVar, wwpVar, contextRequireContext, new skd(vbh.B(((l8i) obj2).getLifecycle()), l75Var.a, l75Var.b, "Photos"), null, null, 448);
                 Object obj3 = q420Var.get();
                 obj3.getClass();
-                oyo oyoVar = new oyo((l8i) obj3, lyoVar, new cn40(15, new v3q((byte) 4)), new wyp(1, c8qVar, c8q.class, "getNullStateItem", "getNullStateItem(Ljava/lang/Throwable;)Lcom/alltrails/infra/legacy/groupie/Group;", 0, (byte) 5), null);
+                oyo oyoVar = new oyo((l8i) obj3, lyoVar, new cn40(15, new v3q((byte) 4)), new wyp(1, c8qVar, c8q.class, "getNullStateItem", "getNullStateItem(Ljava/lang/Throwable;)Lcom/qazaqtour/infra/legacy/groupie/Group;", 0, (byte) 5), null);
                 b8q b8qVar = new b8q(lyoVar, oyoVar);
                 w7fVar.a(oyoVar);
                 dgh[] dghVarArr = UserProfilePhotoFragment.l;

@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.Iterator;
 import java.util.List;
 import kotlin.Unit;
@@ -327,7 +327,7 @@ public final /* synthetic */ class hi5 implements y3e {
                 ((jdu) obj).getClass();
                 wce wceVar21 = (wce) rk5Var21;
                 if (wceVar21.t0(iIntValue21 & 1, (iIntValue21 & 17) != 16)) {
-                    oo3.h(cn3.o0(R.drawable.ic_alltrails_round, wceVar21, 0), "", phw.r(phw.g(l7lVar, 72.0f), 72.0f), null, null, 0.0f, null, wceVar21, 440, SyslogConstants.LOG_CLOCK);
+                    oo3.h(cn3.o0(R.drawable.ic_qazaqtour_round, wceVar21, 0), "", phw.r(phw.g(l7lVar, 72.0f), 72.0f), null, null, 0.0f, null, wceVar21, 440, SyslogConstants.LOG_CLOCK);
                     oo3.h(cn3.o0(R.drawable.ic_tmobile_round, wceVar21, 0), "", phw.r(phw.g(l7lVar, 72.0f), 72.0f), null, null, 0.0f, null, wceVar21, 440, SyslogConstants.LOG_CLOCK);
                 } else {
                     wceVar21.w0();

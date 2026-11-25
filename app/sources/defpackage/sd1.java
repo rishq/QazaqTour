@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.guides.ui.GuideScreenKey;
+import com.qazaqtour.guides.ui.GuideScreenKey;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

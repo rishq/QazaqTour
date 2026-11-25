@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes4.dex */
@@ -11,7 +11,7 @@ public final /* synthetic */ class jn10 implements zhe {
     static {
         jn10 jn10Var = new jn10();
         a = jn10Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.UpsellResult.Dismissed", jn10Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.UpsellResult.Dismissed", jn10Var, 1);
         qjqVar.k("trigger", false);
         descriptor = qjqVar;
     }

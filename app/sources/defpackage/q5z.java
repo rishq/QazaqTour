@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
@@ -176,17 +176,17 @@ public final class q5z extends bl20 implements y3z {
     /* JADX WARN: Code duplicated, block: B:7:0x001b  */
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX WARN: Type inference failed for: r12v0 */
-    /* JADX WARN: Type inference failed for: r12v1, types: [com.alltrails.shared.tooltips.domain.Tooltip, java.lang.Object] */
+    /* JADX WARN: Type inference failed for: r12v1, types: [com.qazaqtour.shared.tooltips.domain.Tooltip, java.lang.Object] */
     /* JADX WARN: Type inference failed for: r12v10 */
     /* JADX WARN: Type inference failed for: r12v11 */
     /* JADX WARN: Type inference failed for: r12v2 */
-    /* JADX WARN: Type inference failed for: r12v3, types: [com.alltrails.shared.tooltips.domain.Tooltip] */
+    /* JADX WARN: Type inference failed for: r12v3, types: [com.qazaqtour.shared.tooltips.domain.Tooltip] */
     /* JADX WARN: Type inference failed for: r12v4 */
     /* JADX WARN: Type inference failed for: r12v8 */
     /* JADX WARN: Type inference failed for: r12v9 */
     /* JADX WARN: Type inference failed for: r14v1, types: [java.util.List] */
     /* JADX WARN: Type inference failed for: r16v2 */
-    /* JADX WARN: Type inference failed for: r16v3, types: [com.alltrails.shared.tooltips.domain.Tooltip] */
+    /* JADX WARN: Type inference failed for: r16v3, types: [com.qazaqtour.shared.tooltips.domain.Tooltip] */
     /* JADX WARN: Type inference failed for: r16v4 */
     /* JADX WARN: Type inference failed for: r23v0, types: [q5z] */
     /* JADX WARN: Type inference failed for: r25v0, types: [java.util.Map] */

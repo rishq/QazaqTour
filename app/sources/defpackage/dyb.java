@@ -9,7 +9,7 @@ public final /* synthetic */ class dyb implements zhe {
     static {
         dyb dybVar = new dyb();
         a = dybVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.SponsoredListInfo", dybVar, 8);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.SponsoredListInfo", dybVar, 8);
         qjqVar.k("objectID", true);
         qjqVar.k("ID", true);
         qjqVar.k("slug", true);

@@ -14,7 +14,7 @@
         app:fabCustomSize="@dimen/map_custom_fab_size"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        style="@style/DenaliAllTrails.IconButton"/>
+        style="@style/DenaliQazaqTour.IconButton"/>
     <View
         android:id="@+id/splitFabPillSeparator"
         android:background="?attr/denaliColorBorderSeparator"
@@ -35,7 +35,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/map_options_button"
         app:shapeAppearanceOverlay="@style/BottomHalfPillFloatingActionButton"
-        style="@style/DenaliAllTrails.IconButton"/>
+        style="@style/DenaliQazaqTour.IconButton"/>
     <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/overflow_menu"
         android:visibility="invisible"
@@ -47,7 +47,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/map_options_button"
         app:shapeAppearanceOverlay="@style/BottomHalfPillFloatingActionButton"
-        style="@style/DenaliAllTrails.IconButton"/>
+        style="@style/DenaliQazaqTour.IconButton"/>
     <androidx.constraintlayout.widget.Barrier
         android:id="@+id/map_options_barrier"
         android:layout_width="wrap_content"
@@ -65,7 +65,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/map_options_barrier"
         app:tint="@null"
-        style="@style/DenaliAllTrails.IconButton"/>
+        style="@style/DenaliQazaqTour.IconButton"/>
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/centerButtonLayout"
         android:clipChildren="false"
@@ -86,7 +86,7 @@
             app:fabCustomSize="@dimen/map_custom_fab_size"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            style="@style/DenaliAllTrails.IconButton"/>
+            style="@style/DenaliQazaqTour.IconButton"/>
         <TextView
             android:textColor="?attr/denaliColorWhite"
             android:id="@+id/countText"
@@ -103,7 +103,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             style="?attr/denaliText200"/>
-        <com.alltrails.denali.view.DenaliButtonElevatedMedium
+        <com.qazaqtour.denali.view.DenaliButtonElevatedMedium
             android:id="@+id/recenterMapButton"
             android:paddingTop="@dimen/space_16"
             android:paddingBottom="@dimen/space_16"

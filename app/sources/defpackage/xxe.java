@@ -32,6 +32,6 @@ public final class xxe {
     }
 
     public final String toString() {
-        return "AlltrailsMapCanonicalAndRowIds(canonicalId=" + this.a + ", rowId=" + this.b + ")";
+        return "QazaqTourMapCanonicalAndRowIds(canonicalId=" + this.a + ", rowId=" + this.b + ")";
     }
 }

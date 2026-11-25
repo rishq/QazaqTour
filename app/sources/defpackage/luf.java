@@ -2,12 +2,12 @@ package defpackage;
 
 import android.content.Context;
 import androidx.activity.ComponentActivity;
-import com.alltrails.alltrails.ui.explore.TrailDetailsActivity;
-import com.alltrails.alltrails.ui.foryou.ForYouActivity;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.l;
-import com.alltrails.alltrails.util.debugdrawer.ToolboxActivity;
-import com.alltrails.feature.yearinreview.ui.YearInReviewActivity;
-import com.alltrails.infra.ui.exoplayer.FullScreenVideoActivity;
+import com.qazaqtour.qazaqtour.ui.explore.TrailDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.foryou.ForYouActivity;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.l;
+import com.qazaqtour.qazaqtour.util.debugdrawer.ToolboxActivity;
+import com.qazaqtour.feature.yearinreview.ui.YearInReviewActivity;
+import com.qazaqtour.infra.ui.exoplayer.FullScreenVideoActivity;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */

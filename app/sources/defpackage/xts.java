@@ -9,6 +9,6 @@ public final class xts {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountInactive", uosVar.b(bus.class), new ceh[]{uosVar.b(wts.class), uosVar.b(aus.class)}, new egh[]{uts.a, yts.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountInactive", uosVar.b(bus.class), new ceh[]{uosVar.b(wts.class), uosVar.b(aus.class)}, new egh[]{uts.a, yts.a}, new Annotation[0]);
     }
 }

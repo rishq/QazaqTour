@@ -9,7 +9,7 @@ public final /* synthetic */ class lrl implements zhe {
     static {
         lrl lrlVar = new lrl();
         a = lrlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.CustomRouteEditor", lrlVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.CustomRouteEditor", lrlVar, 2);
         qjqVar.k("entryPoint", false);
         qjqVar.k("action", false);
         descriptor = qjqVar;

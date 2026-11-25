@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.res.Resources;
 import android.graphics.Color;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
 import com.mapbox.maps.MapboxLogger;
 import com.mapbox.maps.Style;
 import com.mapbox.maps.StyleObjectInfo;
@@ -81,7 +81,7 @@ public final class z4i extends zb00 {
         long j = this.c;
         if (j > 0) {
             vge vgeVar = this.b;
-            qgn<MapCollectionResponse> trailOverlayTracks = ((IAllTrailsService) vgeVar.c).getTrailOverlayTracks(j);
+            qgn<MapCollectionResponse> trailOverlayTracks = ((IQazaqTourService) vgeVar.c).getTrailOverlayTracks(j);
             mqe mqeVar = new mqe(new ojd(vgeVar, HttpConstants.CR), (byte) 11);
             trailOverlayTracks.getClass();
             vnh vnhVarD0 = ln1.D0(new qin(trailOverlayTracks, mqeVar, (byte) 1).E((q0b) vgeVar.e).w(tvu.e), "HeatmapOverlayMapController", d6e.i(j, "Error creating heatmap overlay for remote trail id: "), null, new gzh(wjeVarQ, (byte) 5), 4);

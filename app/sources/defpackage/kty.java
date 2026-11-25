@@ -3,8 +3,8 @@ package defpackage;
 import android.net.Uri;
 import android.text.TextUtils;
 import android.webkit.MimeTypeMap;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.infra.map.data.offline.DatabaseOfflineTileCache;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.infra.map.data.offline.DatabaseOfflineTileCache;
 import com.mapbox.bindgen.Expected;
 import com.mapbox.maps.StylePack;
 import com.mapbox.maps.StylePackCallback;
@@ -337,7 +337,7 @@ public final /* synthetic */ class kty implements ink, pe5, uin, g5y, ifw, Style
                 oe00 oe00Var = (oe00) obj2;
                 bf00 bf00Var = oe00Var.t;
                 bf00Var.getClass();
-                ehn ehnVarW = bf00Var.a.getPhotos(new IAllTrailsService.IdArrayRequest((List<Long>) obj), syx.a).E(tvu.b).w(tvu.c);
+                ehn ehnVarW = bf00Var.a.getPhotos(new IQazaqTourService.IdArrayRequest((List<Long>) obj), syx.a).E(tvu.b).w(tvu.c);
                 ozz ozzVar = new ozz(oe00Var, (byte) 2);
                 vnh vnhVar = new vnh(new w13(oe00Var, ihnVar, b2), new r8k(ihnVar, (byte) 1), cn1.e);
                 try {

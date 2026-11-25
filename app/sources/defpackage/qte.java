@@ -11,7 +11,7 @@ public final /* synthetic */ class qte implements zhe {
     static {
         qte qteVar = new qte();
         a = qteVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.renewal.GetRenewalOffersCache.CachedRenewalOffer", qteVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.renewal.GetRenewalOffersCache.CachedRenewalOffer", qteVar, 2);
         qjqVar.k("sinceEpoch", false);
         qjqVar.k("renewalOffers", false);
         descriptor = qjqVar;

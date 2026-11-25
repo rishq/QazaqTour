@@ -2,12 +2,12 @@ package defpackage;
 
 import androidx.fragment.app.Fragment;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.record.dialog.EnableNotificationsDialog;
-import com.alltrails.alltrails.ui.user.editprofile.EditProfileActivity;
-import com.alltrails.alltrails.ui.user.reviews.FirstPartyReviewsFragment;
-import com.alltrails.model.rpc.Error;
-import com.alltrails.model.rpc.ErrorCollection;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.record.dialog.EnableNotificationsDialog;
+import com.qazaqtour.qazaqtour.ui.user.editprofile.EditProfileActivity;
+import com.qazaqtour.qazaqtour.ui.user.reviews.FirstPartyReviewsFragment;
+import com.qazaqtour.model.rpc.Error;
+import com.qazaqtour.model.rpc.ErrorCollection;
 import io.ktor.server.engine.ApplicationEngine;
 import io.ktor.server.engine.CommandLineConfig;
 import io.ktor.server.engine.EmbeddedServerKt;

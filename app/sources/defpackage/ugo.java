@@ -2,7 +2,7 @@ package defpackage;
 
 import android.text.format.DateFormat;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.time.DayOfWeek;
 import java.time.Instant;
 import java.time.ZoneId;

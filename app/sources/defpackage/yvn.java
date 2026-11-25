@@ -11,7 +11,7 @@ public final /* synthetic */ class yvn implements zhe {
     static {
         yvn yvnVar = new yvn();
         a = yvnVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationsApiResponse", yvnVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationsApiResponse", yvnVar, 2);
         qjqVar.k("observations", true);
         qjqVar.k("pageInfo", true);
         descriptor = qjqVar;

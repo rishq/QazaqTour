@@ -11,7 +11,7 @@ public final /* synthetic */ class ox10 implements zhe {
     static {
         ox10 ox10Var = new ox10();
         a = ox10Var;
-        qjq qjqVar = new qjq("com.alltrails.feature.hike.together.data.model.UserEventsResponse", ox10Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.hike.together.data.model.UserEventsResponse", ox10Var, 2);
         qjqVar.k("events", true);
         qjqVar.k("pageInfo", true);
         descriptor = qjqVar;

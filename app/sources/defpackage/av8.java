@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.area.download.ui.alert.b;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.area.download.ui.alert.b;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

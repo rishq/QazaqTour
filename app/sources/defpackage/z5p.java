@@ -13,7 +13,7 @@ public final class z5p implements d6p {
 
     public z5p(List list, List list2) {
         njk njkVar = njk.Zoom0to16;
-        y50 y50Var = y50.AllTrails;
+        y50 y50Var = y50.QazaqTour;
         list.getClass();
         njkVar.getClass();
         y50Var.getClass();

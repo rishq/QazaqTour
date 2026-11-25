@@ -9,6 +9,6 @@ public final class e8j {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("alltrails.kmp.model.location.Locatable", uosVar.b(f8j.class), new ceh[]{uosVar.b(c7e.class), uosVar.b(oig.class), uosVar.b(j8j.class)}, new egh[]{a7e.a, mig.a, h8j.a}, new Annotation[0]);
+        return new v1v("qazaqtour.kmp.model.location.Locatable", uosVar.b(f8j.class), new ceh[]{uosVar.b(c7e.class), uosVar.b(oig.class), uosVar.b(j8j.class)}, new egh[]{a7e.a, mig.a, h8j.a}, new Annotation[0]);
     }
 }

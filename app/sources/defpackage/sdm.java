@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.navigator.a;
+import com.qazaqtour.qazaqtour.ui.navigator.a;
 import java.util.LinkedHashMap;
 import java.util.List;
 import kotlin.Unit;

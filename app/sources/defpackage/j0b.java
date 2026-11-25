@@ -4,7 +4,7 @@ import android.animation.ValueAnimator;
 import android.content.Context;
 import android.content.ContextWrapper;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.db.MetadataUpdater$MetadataCountry;
+import com.qazaqtour.qazaqtour.db.MetadataUpdater$MetadataCountry;
 import io.ktor.client.HttpClient;
 import io.ktor.client.HttpClientConfig;
 import io.ktor.client.engine.HttpClientEngineConfig;

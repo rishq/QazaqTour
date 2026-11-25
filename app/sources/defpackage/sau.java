@@ -1,11 +1,11 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.ui.list.bottomsheet.SaveToListBottomSheetFragment;
-import com.alltrails.memories.ui.interop.ShareMemoriesFragment;
-import com.alltrails.saved.area.ui.SavedAreasFragment;
-import com.alltrails.saved.parks.ui.SavedParksFragment;
-import com.alltrails.saved.parks.ui.sort.SavedParksSortFragment;
+import com.qazaqtour.qazaqtour.ui.list.bottomsheet.SaveToListBottomSheetFragment;
+import com.qazaqtour.memories.ui.interop.ShareMemoriesFragment;
+import com.qazaqtour.saved.area.ui.SavedAreasFragment;
+import com.qazaqtour.saved.parks.ui.SavedParksFragment;
+import com.qazaqtour.saved.parks.ui.sort.SavedParksSortFragment;
 import java.util.Set;
 import kotlin.Pair;
 import kotlin.Unit;

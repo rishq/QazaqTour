@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
 import java.util.List;
 import kotlin.Pair;
 import kotlin.jvm.functions.Function1;

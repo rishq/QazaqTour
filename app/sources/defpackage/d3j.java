@@ -8,8 +8,8 @@ import android.webkit.WebView;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.db.database.user.UserDatabase;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.db.database.user.UserDatabase;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import io.netty.handler.codec.http.HttpConstants;
@@ -224,12 +224,12 @@ public abstract class d3j {
                             arrayList.add(new ht10(((hug) it).nextInt(), 40, ofyVar));
                         }
                         hvpVar.e("Migrations constructed");
-                        File databasePath = context.getDatabasePath("alltrails");
+                        File databasePath = context.getDatabasePath("qazaqtour");
                         byte b3 = 0;
                         if (!databasePath.exists()) {
                             hvpVar.e("Collections.emptyMap()DB does not exist, copying template to " + databasePath);
                             try {
-                                InputStream inputStreamOpen = context.getAssets().open(String.format("databases/alltrails", Arrays.copyOf(new Object[0], 0)));
+                                InputStream inputStreamOpen = context.getAssets().open(String.format("databases/qazaqtour", Arrays.copyOf(new Object[0], 0)));
                                 inputStreamOpen.getClass();
                                 FileOutputStream fileOutputStream = new FileOutputStream(databasePath);
                                 a930.x(inputStreamOpen, fileOutputStream);
@@ -240,7 +240,7 @@ public abstract class d3j {
                             }
                             hvpVar.e("Template copy complete");
                         }
-                        yut yutVarB = bb20.B(context, UserDatabase.class, "alltrails");
+                        yut yutVarB = bb20.B(context, UserDatabase.class, "qazaqtour");
                         avt avtVar = avt.WRITE_AHEAD_LOGGING;
                         avtVar.getClass();
                         yutVarB.j = avtVar;

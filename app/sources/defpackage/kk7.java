@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView;
 import com.mapbox.maps.Style;
 import java.util.List;
 import java.util.Map;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.denali.compose.dialog.ComposeHostBottomSheetDialogFragment;
+import com.qazaqtour.denali.compose.dialog.ComposeHostBottomSheetDialogFragment;
 import java.lang.ref.WeakReference;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;

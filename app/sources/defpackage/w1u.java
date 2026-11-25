@@ -9,7 +9,7 @@ public final /* synthetic */ class w1u implements zhe {
     static {
         w1u w1uVar = new w1u();
         a = w1uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutePhotoTourRequestApiModel.Path", w1uVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutePhotoTourRequestApiModel.Path", w1uVar, 1);
         qjqVar.k("polyline", false);
         descriptor = qjqVar;
     }

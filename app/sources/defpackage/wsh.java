@@ -11,7 +11,7 @@ public final /* synthetic */ class wsh implements zhe {
     static {
         wsh wshVar = new wsh();
         a = wshVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.parser.LayerJson", wshVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.parser.LayerJson", wshVar, 3);
         qjqVar.k(LinkHeader.Parameters.Type, false);
         qjqVar.k("source-layer", false);
         qjqVar.k("paint", true);

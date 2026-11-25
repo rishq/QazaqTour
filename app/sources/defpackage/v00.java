@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -11,32 +11,32 @@ public final class v00 extends lwx implements Function2 {
     public final /* synthetic */ byte h;
     public boolean i;
     public final /* synthetic */ ycd j;
-    public final /* synthetic */ AllTrailsSettingsFragment k;
+    public final /* synthetic */ QazaqTourSettingsFragment k;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ v00(ycd ycdVar, Continuation continuation, AllTrailsSettingsFragment allTrailsSettingsFragment, byte b) {
+    public /* synthetic */ v00(ycd ycdVar, Continuation continuation, QazaqTourSettingsFragment qazaqtourSettingsFragment, byte b) {
         super(2, continuation);
         this.h = b;
         this.j = ycdVar;
-        this.k = allTrailsSettingsFragment;
+        this.k = qazaqtourSettingsFragment;
     }
 
     @Override // defpackage.x23
     public final Continuation create(Object obj, Continuation continuation) {
         byte b = this.h;
-        AllTrailsSettingsFragment allTrailsSettingsFragment = this.k;
+        QazaqTourSettingsFragment qazaqtourSettingsFragment = this.k;
         ycd ycdVar = this.j;
         switch (b) {
             case 0:
-                return new v00(ycdVar, continuation, allTrailsSettingsFragment, (byte) 0);
+                return new v00(ycdVar, continuation, qazaqtourSettingsFragment, (byte) 0);
             case 1:
-                return new v00(ycdVar, continuation, allTrailsSettingsFragment, (byte) 1);
+                return new v00(ycdVar, continuation, qazaqtourSettingsFragment, (byte) 1);
             case 2:
-                return new v00(ycdVar, continuation, allTrailsSettingsFragment, (byte) 2);
+                return new v00(ycdVar, continuation, qazaqtourSettingsFragment, (byte) 2);
             case 3:
-                return new v00(ycdVar, continuation, allTrailsSettingsFragment, (byte) 3);
+                return new v00(ycdVar, continuation, qazaqtourSettingsFragment, (byte) 3);
             default:
-                return new v00(ycdVar, continuation, allTrailsSettingsFragment, (byte) 4);
+                return new v00(ycdVar, continuation, qazaqtourSettingsFragment, (byte) 4);
         }
     }
 
@@ -60,7 +60,7 @@ public final class v00 extends lwx implements Function2 {
     @Override // defpackage.x23
     public final Object invokeSuspend(Object obj) {
         byte b = this.h;
-        AllTrailsSettingsFragment allTrailsSettingsFragment = this.k;
+        QazaqTourSettingsFragment qazaqtourSettingsFragment = this.k;
         ycd ycdVar = this.j;
         byte b2 = 1;
         Continuation continuation = null;
@@ -70,7 +70,7 @@ public final class v00 extends lwx implements Function2 {
                 boolean z = this.i;
                 if (!z) {
                     hzg.W(obj);
-                    u00 u00Var = new u00((byte) 0, allTrailsSettingsFragment, continuation);
+                    u00 u00Var = new u00((byte) 0, qazaqtourSettingsFragment, continuation);
                     this.i = true;
                     if (uq50.r(ycdVar, u00Var, this) == vo6Var) {
                         return vo6Var;
@@ -88,7 +88,7 @@ public final class v00 extends lwx implements Function2 {
                 boolean z2 = this.i;
                 if (!z2) {
                     hzg.W(obj);
-                    u00 u00Var2 = new u00(b2, allTrailsSettingsFragment, continuation);
+                    u00 u00Var2 = new u00(b2, qazaqtourSettingsFragment, continuation);
                     this.i = true;
                     if (uq50.r(ycdVar, u00Var2, this) == vo6Var2) {
                         return vo6Var2;
@@ -106,7 +106,7 @@ public final class v00 extends lwx implements Function2 {
                 boolean z3 = this.i;
                 if (!z3) {
                     hzg.W(obj);
-                    u00 u00Var3 = new u00((byte) 3, allTrailsSettingsFragment, continuation);
+                    u00 u00Var3 = new u00((byte) 3, qazaqtourSettingsFragment, continuation);
                     this.i = true;
                     if (uq50.r(ycdVar, u00Var3, this) == vo6Var3) {
                         return vo6Var3;
@@ -124,7 +124,7 @@ public final class v00 extends lwx implements Function2 {
                 boolean z4 = this.i;
                 if (!z4) {
                     hzg.W(obj);
-                    u00 u00Var4 = new u00((byte) 4, allTrailsSettingsFragment, continuation);
+                    u00 u00Var4 = new u00((byte) 4, qazaqtourSettingsFragment, continuation);
                     this.i = true;
                     if (uq50.r(ycdVar, u00Var4, this) == vo6Var4) {
                         return vo6Var4;
@@ -142,7 +142,7 @@ public final class v00 extends lwx implements Function2 {
                 boolean z5 = this.i;
                 if (!z5) {
                     hzg.W(obj);
-                    u00 u00Var5 = new u00((byte) 5, allTrailsSettingsFragment, continuation);
+                    u00 u00Var5 = new u00((byte) 5, qazaqtourSettingsFragment, continuation);
                     this.i = true;
                     if (uq50.r(ycdVar, u00Var5, this) == vo6Var5) {
                         return vo6Var5;

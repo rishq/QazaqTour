@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import kotlin.jvm.internal.Intrinsics;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -36,7 +36,7 @@ public final class u2m {
             } else if (f3rVar instanceof e3r) {
                 y2rVar = ((e3r) f3rVar).a;
             }
-            return nw4.A(y2rVar, this.e, new hsk(1, sz6.a, sz6.class, "getPrimaryButtonText", "getPrimaryButtonText(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 5), new ibc(bpyVarB, new bpy(R.string.mod_upsell_primary_button_trial_offer)), t2mVar);
+            return nw4.A(y2rVar, this.e, new hsk(1, sz6.a, sz6.class, "getPrimaryButtonText", "getPrimaryButtonText(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 5), new ibc(bpyVarB, new bpy(R.string.mod_upsell_primary_button_trial_offer)), t2mVar);
         }
         return bpyVarB;
     }

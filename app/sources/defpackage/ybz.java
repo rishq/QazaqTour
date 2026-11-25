@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.track.util.MapSmootherWorker;
-import com.alltrails.alltrails.track.util.MapTrackUtil;
+import com.qazaqtour.qazaqtour.track.util.MapSmootherWorker;
+import com.qazaqtour.qazaqtour.track.util.MapTrackUtil;
 import java.util.List;
 import kotlin.Pair;
 import kotlin.Unit;

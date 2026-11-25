@@ -1,11 +1,11 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.ui.guides.GuideActivity;
-import com.alltrails.alltrails.ui.hiketogether.HikeTogetherEventActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.ui.guides.GuideActivity;
+import com.qazaqtour.qazaqtour.ui.hiketogether.HikeTogetherEventActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import io.ktor.client.HttpClientConfig;
 import io.ktor.client.plugins.cache.HttpCacheEntryKt;
 import io.ktor.client.plugins.cache.storage.HttpCacheStorage;
@@ -66,13 +66,13 @@ public final /* synthetic */ class a7f implements Function0 {
         npa npaVar2 = null;
         switch (this.b) {
             case 0:
-                return nie.v("com.alltrails.report.conditions.data.network.GroundReportReportedByType", c7f.values(), new String[]{"public_land_partner"}, new Annotation[][]{null});
+                return nie.v("com.qazaqtour.report.conditions.data.network.GroundReportReportedByType", c7f.values(), new String[]{"public_land_partner"}, new Annotation[][]{null});
             case 1:
                 return j7f.Companion.serializer();
             case 2:
                 return c7f.Companion.serializer();
             case 3:
-                return nie.v("com.alltrails.report.conditions.data.network.GroundReportSource", j7f.values(), new String[]{"ground_report", "ds_ground_report"}, new Annotation[][]{null, null});
+                return nie.v("com.qazaqtour.report.conditions.data.network.GroundReportSource", j7f.values(), new String[]{"ground_report", "ds_ground_report"}, new Annotation[][]{null, null});
             case 4:
                 return new a52(d7f.a, (byte) 0);
             case 5:
@@ -143,7 +143,7 @@ public final /* synthetic */ class a7f implements Function0 {
                     int[] iArr2 = y33.a;
                     switch (iArr2[y50Var.ordinal()]) {
                         case 1:
-                            str = "tile_type_alltrails_title";
+                            str = "tile_type_qazaqtour_title";
                             break;
                         case 2:
                             str = "tile_type_satellite_title";
@@ -182,7 +182,7 @@ public final /* synthetic */ class a7f implements Function0 {
                     String str6 = str;
                     switch (iArr2[y50Var.ordinal()]) {
                         case 1:
-                            str2 = "map_layer_menu_option_base_layer_alltrails_subtitle";
+                            str2 = "map_layer_menu_option_base_layer_qazaqtour_subtitle";
                             break;
                         case 2:
                             str2 = "map_layer_menu_option_base_layer_satellite_subtitle";
@@ -215,7 +215,7 @@ public final /* synthetic */ class a7f implements Function0 {
                     String str7 = str2;
                     switch (iArr2[y50Var.ordinal()]) {
                         case 1:
-                            str3 = "icon_map_layer_alltrails2";
+                            str3 = "icon_map_layer_qazaqtour2";
                             break;
                         case 2:
                             str3 = "icon_map_layer_satellite";

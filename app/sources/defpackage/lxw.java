@@ -11,7 +11,7 @@ public final /* synthetic */ class lxw implements zhe {
     static {
         lxw lxwVar = new lxw();
         a = lxwVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.nigel.model.SplitRouteRequestApiModel", lxwVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.nigel.model.SplitRouteRequestApiModel", lxwVar, 7);
         qjqVar.k("polylines", false);
         qjqVar.k("num_segments", false);
         qjqVar.k("user_prompt", true);

@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.Context;
 import androidx.core.app.NotificationManagerCompat;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.navigator.NavigatorActivity;
-import com.alltrails.infra.db.database.content.DatabaseContent;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorActivity;
+import com.qazaqtour.infra.db.database.content.DatabaseContent;
 import io.netty.handler.codec.http.HttpHeaders;
 import java.util.ArrayList;
 import java.util.regex.Pattern;

@@ -9,7 +9,7 @@ public final /* synthetic */ class y8u implements zhe {
     static {
         y8u y8uVar = new y8u();
         a = y8uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingInfoResponseApiModel.RoutingType", y8uVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingInfoResponseApiModel.RoutingType", y8uVar, 3);
         qjqVar.k("routingMode", false);
         qjqVar.k("name", false);
         qjqVar.k("defaultActivityUid", false);

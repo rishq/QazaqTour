@@ -9,7 +9,7 @@ public final /* synthetic */ class zto implements zhe {
     static {
         zto ztoVar = new zto();
         a = ztoVar;
-        qjq qjqVar = new qjq("com.alltrails.report.conditions.data.network.PageInfo", ztoVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.report.conditions.data.network.PageInfo", ztoVar, 3);
         qjqVar.k("itemCount", true);
         qjqVar.k("hasNextPage", true);
         qjqVar.k("nextCursor", true);

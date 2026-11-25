@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IsUnauthorizedAlltrailsRequestUseCase;
-import com.alltrails.alltrails.apiclient.LogInvalidAuthSessionAnalyticsToEmbraceUseCase;
+import com.qazaqtour.qazaqtour.apiclient.IsUnauthorizedQazaqTourRequestUseCase;
+import com.qazaqtour.qazaqtour.apiclient.LogInvalidAuthSessionAnalyticsToEmbraceUseCase;
 import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.Intrinsics;
 
@@ -11,16 +11,16 @@ public final class a40 implements nvg {
     public final nj2 a;
     public final ofy b;
     public final LogInvalidAuthSessionAnalyticsToEmbraceUseCase c;
-    public final IsUnauthorizedAlltrailsRequestUseCase d;
+    public final IsUnauthorizedQazaqTourRequestUseCase d;
     public final far e;
 
-    public a40(nj2 nj2Var, ofy ofyVar, LogInvalidAuthSessionAnalyticsToEmbraceUseCase logInvalidAuthSessionAnalyticsToEmbraceUseCase, IsUnauthorizedAlltrailsRequestUseCase isUnauthorizedAlltrailsRequestUseCase, far farVar) {
+    public a40(nj2 nj2Var, ofy ofyVar, LogInvalidAuthSessionAnalyticsToEmbraceUseCase logInvalidAuthSessionAnalyticsToEmbraceUseCase, IsUnauthorizedQazaqTourRequestUseCase isUnauthorizedQazaqTourRequestUseCase, far farVar) {
         nj2Var.getClass();
         ofyVar.getClass();
         this.a = nj2Var;
         this.b = ofyVar;
         this.c = logInvalidAuthSessionAnalyticsToEmbraceUseCase;
-        this.d = isUnauthorizedAlltrailsRequestUseCase;
+        this.d = isUnauthorizedQazaqTourRequestUseCase;
         this.e = farVar;
     }
 
@@ -38,13 +38,13 @@ public final class a40 implements nvg {
             LogInvalidAuthSessionAnalyticsToEmbraceUseCase logInvalidAuthSessionAnalyticsToEmbraceUseCase = this.c;
             ofy ofyVar = this.b;
             if (strF != null) {
-                tfj.i(ofyVar.a(), "AlltrailsInvalidAuthSessionCheckInterceptor", "Received x-at-token-invalid header, signaling invalid session state", null, 12);
+                tfj.i(ofyVar.a(), "QazaqTourInvalidAuthSessionCheckInterceptor", "Received x-at-token-invalid header, signaling invalid session state", null, 12);
                 logInvalidAuthSessionAnalyticsToEmbraceUseCase.invoke();
                 nj2Var.b(mj2.Invalid);
                 return kbtVarA;
             }
             if (this.d.invoke(n6tVar, kbtVarA)) {
-                tfj.i(ofyVar.a(), "AlltrailsInvalidAuthSessionCheckInterceptor", "Received unauthorized AllTrails response, signaling invalid session state", null, 12);
+                tfj.i(ofyVar.a(), "QazaqTourInvalidAuthSessionCheckInterceptor", "Received unauthorized QazaqTour response, signaling invalid session state", null, 12);
                 logInvalidAuthSessionAnalyticsToEmbraceUseCase.invoke();
                 nj2Var.b(mj2.Invalid);
             }

@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
-import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.LogbookEntryPoint;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 

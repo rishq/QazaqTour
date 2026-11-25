@@ -9,7 +9,7 @@ public final /* synthetic */ class rm00 implements zhe {
     static {
         rm00 rm00Var = new rm00();
         a = rm00Var;
-        qjq qjqVar = new qjq("com.alltrails.trails.advanced.conditions.data.service.TrailsWeatherConditionsApiModel", rm00Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.trails.advanced.conditions.data.service.TrailsWeatherConditionsApiModel", rm00Var, 5);
         qjqVar.k("trailId", false);
         qjqVar.k("secondsFromUtc", false);
         qjqVar.k("terrain", false);

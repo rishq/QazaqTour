@@ -25,7 +25,7 @@ import android.widget.Scroller;
 import androidx.viewpager.widget.ViewPager$SavedState;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.ui.util.HackyViewPager;
+import com.qazaqtour.qazaqtour.ui.util.HackyViewPager;
 import io.netty.util.internal.shaded.org.jctools.util.Pow2;
 import java.util.ArrayList;
 import java.util.Collections;

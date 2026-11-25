@@ -6,11 +6,11 @@ import android.os.Handler;
 import android.os.Looper;
 import android.view.MenuItem;
 import android.view.View;
-import com.alltrails.alltrails.ui.parks.b;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
-import com.alltrails.alltrails.ui.user.reviews.selfreviews.SelfReviewsFragment;
-import com.alltrails.model.rpc.response.UserCollectionResponse;
+import com.qazaqtour.qazaqtour.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.TrailDetailsRecordingListFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.selfreviews.SelfReviewsFragment;
+import com.qazaqtour.model.rpc.response.UserCollectionResponse;
 import com.google.android.gms.location.ActivityRecognitionResult;
 import com.google.android.gms.location.DetectedActivity;
 import io.netty.handler.codec.http.HttpConstants;
@@ -705,7 +705,7 @@ public final class wxo extends lwx implements Function2 {
                             return vo6Var5;
                         }
                     } else {
-                        ((Function1) obj2).invoke(new Exception() { // from class: com.alltrails.infra.auth.alltrails.usecase.ProcessRefreshedUser$MeRequestFailure
+                        ((Function1) obj2).invoke(new Exception() { // from class: com.qazaqtour.infra.auth.qazaqtour.usecase.ProcessRefreshedUser$MeRequestFailure
                         });
                     }
                 } else {

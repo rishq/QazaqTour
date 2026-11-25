@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.apiclient.GlideResponseInterceptor;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.apiclient.GlideResponseInterceptor;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
 import kotlin.coroutines.Continuation;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

@@ -9,7 +9,7 @@ public final /* synthetic */ class nz0 implements zhe {
     static {
         nz0 nz0Var = new nz0();
         a = nz0Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.AnalyticsPost.Feed", nz0Var, 13);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.AnalyticsPost.Feed", nz0Var, 13);
         qjqVar.k("id", false);
         qjqVar.k("index", false);
         qjqVar.k("numLikes", false);

@@ -9,7 +9,7 @@ public final /* synthetic */ class gtl implements zhe {
     static {
         gtl gtlVar = new gtl();
         a = gtlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Saved", gtlVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Saved", gtlVar, 2);
         qjqVar.k("selectedTab", true);
         qjqVar.k("loadConfig", true);
         descriptor = qjqVar;

@@ -70,7 +70,7 @@ public final class iz0 implements hz0 {
         try {
             y.e("AnalyticsLoggerImpl", sy0Var.c());
         } catch (Throwable th) {
-            y.b("AnalyticsLoggerImpl", "Exception logging event in AllTrails: " + sy0Var, th);
+            y.b("AnalyticsLoggerImpl", "Exception logging event in QazaqTour: " + sy0Var, th);
         }
         Continuation continuation = null;
         try {

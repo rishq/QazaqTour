@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;
@@ -626,7 +626,7 @@ public final class nmx extends bl20 implements a6x {
             String strA = y20Var2.a();
             int i3 = 0;
             Class<nmx> cls = nmx.class;
-            this.e.c(new jxw(0, this, cls, "showLoading", "showLoading()V", i3, (byte) 8), new ylx(1, this, cls, "onPurchaseOutcome", "onPurchaseOutcome(Lcom/alltrails/infra/purchases/domain/purchasemanager/PurchasingDelegate$PurchaseOutcome;)V", i3, (byte) 1));
+            this.e.c(new jxw(0, this, cls, "showLoading", "showLoading()V", i3, (byte) 8), new ylx(1, this, cls, "onPurchaseOutcome", "onPurchaseOutcome(Lcom/qazaqtour/infra/purchases/domain/purchasemanager/PurchasingDelegate$PurchaseOutcome;)V", i3, (byte) 1));
             ceq ceqVar2 = U4().b;
             beq beqVar2 = ceqVar2 instanceof beq ? (beq) ceqVar2 : null;
             if (beqVar2 != null) {

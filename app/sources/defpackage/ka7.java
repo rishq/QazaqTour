@@ -1,9 +1,9 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.custom.route.details.ui.model.CustomRouteDetailsArgs;
-import com.alltrails.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.custom.route.details.ui.model.CustomRouteDetailsArgs;
+import com.qazaqtour.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -437,7 +437,7 @@ public final class ka7 extends bl20 implements t77, v0k, hxa {
         ln1.f0(a930.G(dl20Var), null, null, new qs00((Object) dl20Var, (Object) j97Var, (Continuation) null, (byte) 29), 3);
     }
 
-    public final CustomRoutePhotoTourActivity.CustomRoutePhotoTourArgs H6(d40 d40Var, com.alltrails.shared.custom.route.gallery.ui.a aVar) {
+    public final CustomRoutePhotoTourActivity.CustomRoutePhotoTourArgs H6(d40 d40Var, com.qazaqtour.shared.custom.route.gallery.ui.a aVar) {
         Long lValueOf = Long.valueOf(d40Var.b.a);
         String str = d40Var.a.b;
         r40 r40Var = d40Var.h.b;

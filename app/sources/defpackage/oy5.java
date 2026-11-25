@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.os.Looper;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function0;

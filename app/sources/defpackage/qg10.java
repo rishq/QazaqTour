@@ -9,7 +9,7 @@ public final /* synthetic */ class qg10 implements zhe {
     static {
         qg10 qg10Var = new qg10();
         a = qg10Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.coros.integration.data.models.UploadCourseResponse", qg10Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.coros.integration.data.models.UploadCourseResponse", qg10Var, 1);
         qjqVar.k("routeId", false);
         descriptor = qjqVar;
     }

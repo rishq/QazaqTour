@@ -6,10 +6,10 @@ import android.graphics.Canvas;
 import android.graphics.drawable.BitmapDrawable;
 import android.graphics.drawable.Drawable;
 import android.os.HandlerThread;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.apiclient.adapter.AdaptWaypoints;
-import com.alltrails.model.rpc.response.WaypointCollectionResponse;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.apiclient.adapter.AdaptWaypoints;
+import com.qazaqtour.model.rpc.response.WaypointCollectionResponse;
 import com.google.gson.JsonObject;
 import com.mapbox.geojson.Feature;
 import com.mapbox.geojson.FeatureCollection;
@@ -286,7 +286,7 @@ public final class pt20 extends zb00 implements tzj {
         long j = this.e;
         if (j > 0) {
             tuc tucVar = this.b;
-            qgn<WaypointCollectionResponse> trailOverlayWaypoints = ((IAllTrailsService) tucVar.b).getTrailOverlayWaypoints(j);
+            qgn<WaypointCollectionResponse> trailOverlayWaypoints = ((IQazaqTourService) tucVar.b).getTrailOverlayWaypoints(j);
             mqe mqeVar = new mqe(new ojd(tucVar, (byte) 14), (byte) 12);
             trailOverlayWaypoints.getClass();
             al5Var.a(ln1.D0(new qin(trailOverlayWaypoints, mqeVar, (byte) 1).E((q0b) tucVar.d).w(tvu.e), "WaypointOverlayMapController", d6e.i(j, "Error creating waypoint overlay for remote trail id "), null, new Function1(this) { // from class: ot20

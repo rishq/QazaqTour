@@ -19,7 +19,7 @@ jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 qw0[
 /* JADX INFO: loaded from: classes4.dex */
 public final class qw0 {
     Unknown("unknown"),
-    AlltrailsSort("alltrails sort"),
+    QazaqTourSort("qazaqtour sort"),
     HighestRated("highest rated"),
     LowestRated("lowest rated"),
     NewestFirst("newest first"),

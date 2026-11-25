@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -54,7 +54,7 @@ public final /* synthetic */ class td1 implements y3e {
                     Object objO0 = wceVar.o0();
                     if (zJ || objO0 == pk5Var) {
                         wxsVar = wxsVar2;
-                        z0 z0Var = new z0(1, wxsVar, wxs.class, "onCardClick", "onCardClick(Lcom/alltrails/infra/trails/model/AlltrailsTrail$Identity;)V", 0, (byte) 7);
+                        z0 z0Var = new z0(1, wxsVar, wxs.class, "onCardClick", "onCardClick(Lcom/qazaqtour/infra/trails/model/QazaqTourTrail$Identity;)V", 0, (byte) 7);
                         wceVar.R0(z0Var);
                         objO0 = z0Var;
                     } else {
@@ -64,7 +64,7 @@ public final /* synthetic */ class td1 implements y3e {
                     boolean zJ2 = wceVar.j(wxsVar);
                     Object objO1 = wceVar.o0();
                     if (zJ2 || objO1 == pk5Var) {
-                        objO1 = new z0(1, wxsVar, wxs.class, "onFavoriteIconClick", "onFavoriteIconClick(Lcom/alltrails/infra/trails/model/AlltrailsTrail$Identity;)V", 0, (byte) 8);
+                        objO1 = new z0(1, wxsVar, wxs.class, "onFavoriteIconClick", "onFavoriteIconClick(Lcom/qazaqtour/infra/trails/model/QazaqTourTrail$Identity;)V", 0, (byte) 8);
                         wceVar.R0(objO1);
                     }
                     dfh dfhVar2 = (dfh) objO1;

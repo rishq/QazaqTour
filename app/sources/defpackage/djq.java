@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.StartActivity;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.StartActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

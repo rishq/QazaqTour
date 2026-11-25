@@ -9,7 +9,7 @@ public final /* synthetic */ class cxb implements zhe {
     static {
         cxb cxbVar = new cxb();
         a = cxbVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.request.ExploreSuggestionsRequestApiModel.Location.Center", cxbVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.request.ExploreSuggestionsRequestApiModel.Location.Center", cxbVar, 2);
         qjqVar.k("lat", false);
         qjqVar.k("lng", false);
         descriptor = qjqVar;

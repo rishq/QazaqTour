@@ -9,7 +9,7 @@ public final /* synthetic */ class g920 implements zhe {
     static {
         g920 g920Var = new g920();
         a = g920Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.UserSubscriptionData.OnHold", g920Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.UserSubscriptionData.OnHold", g920Var, 1);
         qjqVar.k("subscriptionPlatform", true);
         descriptor = qjqVar;
     }

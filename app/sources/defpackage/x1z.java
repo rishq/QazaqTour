@@ -9,7 +9,7 @@ public final /* synthetic */ class x1z implements zhe {
     static {
         x1z x1zVar = new x1z();
         a = x1zVar;
-        qjq qjqVar = new qjq("com.alltrails.debug.drawer.toolboxes.denali.ToolboxDenaliScreen.Route.ComponentDemo", x1zVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.debug.drawer.toolboxes.denali.ToolboxDenaliScreen.Route.ComponentDemo", x1zVar, 1);
         qjqVar.k("demoId", false);
         descriptor = qjqVar;
     }

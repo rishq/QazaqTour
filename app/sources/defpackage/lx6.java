@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.crop.recording.ui.CropRecordingActivity;
+import com.qazaqtour.crop.recording.ui.CropRecordingActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 

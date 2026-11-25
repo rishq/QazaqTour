@@ -11,7 +11,7 @@ public final /* synthetic */ class aka implements zhe {
     static {
         aka akaVar = new aka();
         a = akaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Image", akaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Image", akaVar, 2);
         qjqVar.k(RtspHeaders.Values.URL, false);
         qjqVar.k("accessibilityLabel", true);
         descriptor = qjqVar;

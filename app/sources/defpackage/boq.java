@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.icu.text.DecimalFormat;
-import com.alltrails.alltrails.R;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
-import com.alltrails.shared.poi.ui.page.PoiPageType;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.shared.poi.ui.page.PoiPageType;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

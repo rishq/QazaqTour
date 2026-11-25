@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.res.Resources;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.parks.b;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import kotlin.Unit;

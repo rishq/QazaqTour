@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.navigator.liveshare.ui.LiveShareIntroScreen;
+import com.qazaqtour.navigator.liveshare.ui.LiveShareIntroScreen;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function2;

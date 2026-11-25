@@ -9,7 +9,7 @@ public final /* synthetic */ class tr00 implements zhe {
     static {
         tr00 tr00Var = new tr00();
         a = tr00Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.TrendingTrailPhotoDto", tr00Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.TrendingTrailPhotoDto", tr00Var, 3);
         qjqVar.k(a8k.MAP_MARKER_TYPE, true);
         qjqVar.k("trail", true);
         qjqVar.k("attribution", true);

@@ -9,7 +9,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.runtime.snapshots.SnapshotStateList;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.ExtensionUtils;
 import com.mapbox.maps.ImageContent;
 import io.ktor.utils.io.ByteChannelKt;
@@ -4539,7 +4539,7 @@ public abstract class wgj {
                                                 boolean zJ3 = wceVar3.j(e4pVar3);
                                                 Object objO3 = wceVar3.o0();
                                                 if (zJ3 || objO3 == pk5Var) {
-                                                    pgp pgpVar = new pgp(0, e4pVar3, e4p.class, "onShowAllTrailsClick", "onShowAllTrailsClick()V", 0, (byte) 15);
+                                                    pgp pgpVar = new pgp(0, e4pVar3, e4p.class, "onShowQazaqTourClick", "onShowQazaqTourClick()V", 0, (byte) 15);
                                                     wceVar3.R0(pgpVar);
                                                     objO3 = pgpVar;
                                                 }
@@ -4591,7 +4591,7 @@ public abstract class wgj {
                                                         boolean zJ = wceVar3.j(e4pVar4);
                                                         Object objO1 = wceVar3.o0();
                                                         if (zJ || objO1 == pk5Var) {
-                                                            objO1 = new sxn(1, e4pVar4, e4p.class, "onPlanYourVisitLinkClick", "onPlanYourVisitLinkClick(Lcom/alltrails/parks/ui/planyourvisit/PlanYourVisitLinkListItemViewState;)V", 0, (byte) 17);
+                                                            objO1 = new sxn(1, e4pVar4, e4p.class, "onPlanYourVisitLinkClick", "onPlanYourVisitLinkClick(Lcom/qazaqtour/parks/ui/planyourvisit/PlanYourVisitLinkListItemViewState;)V", 0, (byte) 17);
                                                             wceVar3.R0(objO1);
                                                         }
                                                         dfh dfhVar = (dfh) objO1;
@@ -4710,7 +4710,7 @@ public abstract class wgj {
                                                         boolean zJ = wceVar3.j(e4pVar4);
                                                         Object objO1 = wceVar3.o0();
                                                         if (zJ || objO1 == pk5Var) {
-                                                            objO1 = new sxn(1, e4pVar4, e4p.class, "onPlanYourVisitLinkClick", "onPlanYourVisitLinkClick(Lcom/alltrails/parks/ui/planyourvisit/PlanYourVisitLinkListItemViewState;)V", 0, (byte) 17);
+                                                            objO1 = new sxn(1, e4pVar4, e4p.class, "onPlanYourVisitLinkClick", "onPlanYourVisitLinkClick(Lcom/qazaqtour/parks/ui/planyourvisit/PlanYourVisitLinkListItemViewState;)V", 0, (byte) 17);
                                                             wceVar3.R0(objO1);
                                                         }
                                                         dfh dfhVar = (dfh) objO1;
@@ -4836,7 +4836,7 @@ public abstract class wgj {
                                                                 boolean zJ = wceVar3.j(e4pVar4);
                                                                 Object objO1 = wceVar3.o0();
                                                                 if (zJ || objO1 == pk5Var) {
-                                                                    objO1 = new sxn(1, e4pVar4, e4p.class, "onPlanYourVisitLinkClick", "onPlanYourVisitLinkClick(Lcom/alltrails/parks/ui/planyourvisit/PlanYourVisitLinkListItemViewState;)V", 0, (byte) 17);
+                                                                    objO1 = new sxn(1, e4pVar4, e4p.class, "onPlanYourVisitLinkClick", "onPlanYourVisitLinkClick(Lcom/qazaqtour/parks/ui/planyourvisit/PlanYourVisitLinkListItemViewState;)V", 0, (byte) 17);
                                                                     wceVar3.R0(objO1);
                                                                 }
                                                                 dfh dfhVar = (dfh) objO1;

@@ -1,10 +1,10 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.alltrails.ui.settings.advanced.AdvancedSettingsFragment;
-import com.alltrails.onboarding.ui.welcome.PlusWelcomeActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.AdvancedSettingsFragment;
+import com.qazaqtour.onboarding.ui.welcome.PlusWelcomeActivity;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.collections.CollectionsKt;
@@ -17,35 +17,35 @@ import kotlin.jvm.internal.Intrinsics;
 /* JADX INFO: loaded from: classes3.dex */
 public final /* synthetic */ class j00 implements Function0 {
     public final /* synthetic */ byte b;
-    public final /* synthetic */ AllTrailsSettingsFragment c;
+    public final /* synthetic */ QazaqTourSettingsFragment c;
 
-    public /* synthetic */ j00(AllTrailsSettingsFragment allTrailsSettingsFragment, byte b) {
+    public /* synthetic */ j00(QazaqTourSettingsFragment qazaqtourSettingsFragment, byte b) {
         this.b = b;
-        this.c = allTrailsSettingsFragment;
+        this.c = qazaqtourSettingsFragment;
     }
 
     @Override // kotlin.jvm.functions.Function0
     public final Object invoke() {
         byte b = this.b;
         Continuation continuation = null;
-        AllTrailsSettingsFragment allTrailsSettingsFragment = this.c;
+        QazaqTourSettingsFragment qazaqtourSettingsFragment = this.c;
         switch (b) {
             case 0:
-                ss4 ss4Var = AllTrailsSettingsFragment.J1;
-                q activity = allTrailsSettingsFragment.getActivity();
+                ss4 ss4Var = QazaqTourSettingsFragment.J1;
+                q activity = qazaqtourSettingsFragment.getActivity();
                 if (activity != null) {
                     int i = PlusWelcomeActivity.c;
                     activity.startActivity(nv5.t(activity, null));
                 }
                 return Unit.a;
             case 1:
-                ss4 ss4Var2 = AllTrailsSettingsFragment.J1;
-                gow.n(allTrailsSettingsFragment.requireView(), R.string.cannot_send_email_no_application, -1).k();
+                ss4 ss4Var2 = QazaqTourSettingsFragment.J1;
+                gow.n(qazaqtourSettingsFragment.requireView(), R.string.cannot_send_email_no_application, -1).k();
                 return Unit.a;
             case 2:
-                ss4 ss4Var3 = AllTrailsSettingsFragment.J1;
-                allTrailsSettingsFragment.b0().b(new vuv(qs0.Logout));
-                j10 j10VarI0 = allTrailsSettingsFragment.i0();
+                ss4 ss4Var3 = QazaqTourSettingsFragment.J1;
+                qazaqtourSettingsFragment.b0().b(new vuv(qs0.Logout));
+                j10 j10VarI0 = qazaqtourSettingsFragment.i0();
                 pcz pczVar = j10VarI0.e;
                 pdz pdzVar = qdz.a;
                 b9m b9mVar = b9m.NavigatorScreen;
@@ -56,20 +56,20 @@ public final /* synthetic */ class j00 implements Function0 {
                 ln1.f0(a930.G(j10VarI0), j10VarI0.h, null, new e0(j10VarI0, continuation, (byte) 19), 2);
                 return Unit.a;
             case 3:
-                ss4 ss4Var4 = AllTrailsSettingsFragment.J1;
-                allTrailsSettingsFragment.b0().b(new vuv(qs0.Advanced));
-                allTrailsSettingsFragment.g0().d(new AdvancedSettingsFragment(), "AdvancedSettingsFragment");
+                ss4 ss4Var4 = QazaqTourSettingsFragment.J1;
+                qazaqtourSettingsFragment.b0().b(new vuv(qs0.Advanced));
+                qazaqtourSettingsFragment.g0().d(new AdvancedSettingsFragment(), "AdvancedSettingsFragment");
                 return Unit.a;
             case 4:
-                el20 el20Var = allTrailsSettingsFragment.Q;
+                el20 el20Var = qazaqtourSettingsFragment.Q;
                 if (el20Var != null) {
                     return el20Var;
                 }
                 Intrinsics.l("viewModelFactory");
                 throw null;
             case 5:
-                ss4 ss4Var5 = AllTrailsSettingsFragment.J1;
-                pyx pyxVar = allTrailsSettingsFragment.i0().q.b;
+                ss4 ss4Var5 = QazaqTourSettingsFragment.J1;
+                pyx pyxVar = qazaqtourSettingsFragment.i0().q.b;
                 p2y p2yVar = p2y.DebugDrawerSyncToolbox;
                 i1y i1yVar = i1y.LIST;
                 List listC = a.c(i1yVar);
@@ -77,8 +77,8 @@ public final /* synthetic */ class j00 implements Function0 {
                 pyxVar.b(p2yVar, CollectionsKt.s0(listC, nuv.e(i1yVar, i1y.d)));
                 return Unit.a;
             default:
-                ss4 ss4Var6 = AllTrailsSettingsFragment.J1;
-                allTrailsSettingsFragment.a0();
+                ss4 ss4Var6 = QazaqTourSettingsFragment.J1;
+                qazaqtourSettingsFragment.a0();
                 return Unit.a;
         }
     }

@@ -5,10 +5,10 @@ import android.content.Context;
 import android.database.Cursor;
 import android.text.TextUtils;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.db.MetadataUpdater$DataManager;
-import com.alltrails.alltrails.track.util.MapTrackUtil;
-import com.alltrails.infra.db.BaseStartStop;
-import com.alltrails.infra.db.database.user.UserDatabase;
+import com.qazaqtour.qazaqtour.db.MetadataUpdater$DataManager;
+import com.qazaqtour.qazaqtour.track.util.MapTrackUtil;
+import com.qazaqtour.infra.db.BaseStartStop;
+import com.qazaqtour.infra.db.database.user.UserDatabase;
 import com.google.gson.Gson;
 import com.mapbox.common.MapboxServices;
 import io.ktor.http.LinkHeader;
@@ -1217,7 +1217,7 @@ public final class v78 extends BaseStartStop implements we, c30, n92, pa2, lgz, 
         this.z = new rz1(q0eVar3);
     }
 
-    @Override // com.alltrails.alltrails.db.MetadataUpdater$DataManager
+    @Override // com.qazaqtour.qazaqtour.db.MetadataUpdater$DataManager
     public final ggz checkAttributeExists(ggz ggzVar) {
         if (this.I == null) {
             this.I = new HashMap();
@@ -1242,7 +1242,7 @@ public final class v78 extends BaseStartStop implements we, c30, n92, pa2, lgz, 
         return ggzVar;
     }
 
-    @Override // com.alltrails.alltrails.db.MetadataUpdater$DataManager
+    @Override // com.qazaqtour.qazaqtour.db.MetadataUpdater$DataManager
     public final ggz checkAttributeExistsAndIsActiveAndNamedCorrectlyAndOrdered(ggz ggzVar) {
         if (this.I == null) {
             this.I = new HashMap();
@@ -1278,7 +1278,7 @@ public final class v78 extends BaseStartStop implements we, c30, n92, pa2, lgz, 
         return ggzVar;
     }
 
-    @Override // com.alltrails.alltrails.db.MetadataUpdater$DataManager
+    @Override // com.qazaqtour.qazaqtour.db.MetadataUpdater$DataManager
     public final void checkCountriesExist(List list) {
         try {
             this.e.a();
@@ -1368,7 +1368,7 @@ public final class v78 extends BaseStartStop implements we, c30, n92, pa2, lgz, 
         return rz1Var.b.e("trails", sb.toString(), strArr);
     }
 
-    @Override // com.alltrails.alltrails.db.MetadataUpdater$DataManager
+    @Override // com.qazaqtour.qazaqtour.db.MetadataUpdater$DataManager
     public final List getAllTrailAttributeUidsExceptDefault(String str) {
         ArrayList<igz> arrayListD = this.g.d();
         ArrayList arrayList = new ArrayList(arrayListD.size());
@@ -1380,7 +1380,7 @@ public final class v78 extends BaseStartStop implements we, c30, n92, pa2, lgz, 
         return arrayList;
     }
 
-    @Override // com.alltrails.alltrails.track.util.MapTrackUtil.DataManager
+    @Override // com.qazaqtour.qazaqtour.track.util.MapTrackUtil.DataManager
     public final ArrayList getTrackPointLocationsByTrackAndSegmentIds(long j, long j2) {
         rz1 rz1Var = this.w;
         rz1Var.getClass();
@@ -1771,7 +1771,7 @@ public final class v78 extends BaseStartStop implements we, c30, n92, pa2, lgz, 
         return arrayList;
     }
 
-    @Override // com.alltrails.alltrails.db.MetadataUpdater$DataManager
+    @Override // com.qazaqtour.qazaqtour.db.MetadataUpdater$DataManager
     public final void migrateBadTrailAttributes() {
         try {
             this.e.g("UPDATE MapObstacle SET trailAttributeId = (SELECT _id FROM trail_attributes tan WHERE tan.uid = (SELECT uid from trail_attributes ta WHERE ta._id = trailAttributeId) AND tan.type=\"obstacle\" AND tan.active = 1) WHERE EXISTS ( SELECT 1 FROM trail_attributes ta WHERE ta._id = trailAttributeId AND ta.active <> 1)");
@@ -1909,7 +1909,7 @@ public final class v78 extends BaseStartStop implements we, c30, n92, pa2, lgz, 
         return a8kVarG;
     }
 
-    @Override // com.alltrails.alltrails.db.MetadataUpdater$DataManager
+    @Override // com.qazaqtour.qazaqtour.db.MetadataUpdater$DataManager
     public final void updateAttributeActive(ggz.b bVar, String str, boolean z) {
         jgz jgzVar = this.g;
         String strE = jgz.e(bVar);

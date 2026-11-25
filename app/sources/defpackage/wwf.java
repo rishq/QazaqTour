@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Intent;
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

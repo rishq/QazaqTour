@@ -29,7 +29,7 @@ import androidx.recyclerview.widget.e;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
 import ch.qos.logback.core.spi.ComponentTracker;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.facebook.AccessToken;
 import com.facebook.FacebookRequestError;
 import com.google.android.gms.tasks.Tasks;

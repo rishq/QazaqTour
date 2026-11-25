@@ -9,7 +9,7 @@ public final /* synthetic */ class dda implements zhe {
     static {
         dda ddaVar = new dda();
         a = ddaVar;
-        qjq qjqVar = new qjq("com.alltrails.landmark.lens.data.service.EndpointExploreLandmarks.ArFinderLandmarksRequestApiModel.Location", ddaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.landmark.lens.data.service.EndpointExploreLandmarks.ArFinderLandmarksRequestApiModel.Location", ddaVar, 2);
         qjqVar.k("center", false);
         qjqVar.k("maxRadius", false);
         descriptor = qjqVar;

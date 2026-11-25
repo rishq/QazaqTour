@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.location.Location;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.maps.MapView;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;

@@ -12,7 +12,7 @@ public final /* synthetic */ class kr00 implements zhe {
     static {
         kr00 kr00Var = new kr00();
         a = kr00Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.TrendingTopSightPhotosDto", kr00Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.TrendingTopSightPhotosDto", kr00Var, 2);
         qjqVar.k("meta", true);
         qjqVar.k("topSightPhotos", true);
         descriptor = qjqVar;

@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.view.View;
-import com.alltrails.alltrails.ui.explore.TrailDetailsActivity;
-import com.alltrails.alltrails.ui.map.TrackingSaveTrailSelectionListFragment;
-import com.alltrails.alltrails.ui.user.reviews.ThirdPartyReviewsFragment;
+import com.qazaqtour.qazaqtour.ui.explore.TrailDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.map.TrackingSaveTrailSelectionListFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.ThirdPartyReviewsFragment;
 import com.google.android.material.textfield.TextInputEditText;
 import java.io.File;
 import java.util.Arrays;

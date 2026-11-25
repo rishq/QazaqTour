@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.hiketogether.HikeTogetherEventActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.hiketogether.HikeTogetherEventActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.model.MapIdentifier;
 import com.mapbox.bindgen.Value;
 import io.ktor.client.utils.HeadersKt;
 import io.ktor.http.HeadersBuilder;

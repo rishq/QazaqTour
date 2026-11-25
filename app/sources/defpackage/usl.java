@@ -9,7 +9,7 @@ public final /* synthetic */ class usl implements zhe {
     static {
         usl uslVar = new usl();
         a = uslVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Profile", uslVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Profile", uslVar, 4);
         qjqVar.k("userRemoteId", false);
         qjqVar.k("selectedTab", false);
         qjqVar.k("child", false);

@@ -2,7 +2,7 @@ package defpackage;
 
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.user.CalorieInfoFragment;
+import com.qazaqtour.qazaqtour.ui.user.CalorieInfoFragment;
 import java.text.DateFormat;
 import java.util.Calendar;
 import java.util.Date;

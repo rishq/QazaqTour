@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -292,7 +292,7 @@ public final class phc extends io3 {
             lm10Var = null;
         }
         gjk gjkVar = gjk.t;
-        adb adbVar = new adb(1, this.c, h1e.class, "getPricingText", "getPricingText(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 23);
+        adb adbVar = new adb(1, this.c, h1e.class, "getPricingText", "getPricingText(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 23);
         qs qsVar = new qs((Object) this, (Object) xk10Var, continuation, (byte) 24);
         ohcVar2.h = y20Var3;
         ohcVar2.i = y20Var2;

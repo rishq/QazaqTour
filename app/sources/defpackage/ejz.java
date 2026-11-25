@@ -3,8 +3,8 @@ package defpackage;
 import android.view.View;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
-import com.alltrails.denali.view.DenaliButtonAccentSmall;
-import com.alltrails.denali.view.DenaliButtonPrimarySmall;
+import com.qazaqtour.denali.view.DenaliButtonAccentSmall;
+import com.qazaqtour.denali.view.DenaliButtonPrimarySmall;
 import com.google.android.gms.ads.admanager.AdManagerAdView;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

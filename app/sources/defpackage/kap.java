@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.parkdownloadeducation.ParkDownloadEducationActivity;
+import com.qazaqtour.qazaqtour.ui.parkdownloadeducation.ParkDownloadEducationActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

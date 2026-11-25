@@ -15,7 +15,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
-        <com.alltrails.magicimagepager.MagicImagePager
+        <com.qazaqtour.magicimagepager.MagicImagePager
             android:id="@+id/magicImagePager"
             android:background="?attr/denaliColorBackgroundPrimary"
             android:focusable="true"

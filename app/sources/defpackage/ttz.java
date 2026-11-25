@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
 import java.time.LocalDate;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

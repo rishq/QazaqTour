@@ -12,7 +12,7 @@ public final /* synthetic */ class zwb implements zhe {
     static {
         zwb zwbVar = new zwb();
         a = zwbVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.request.ExploreSuggestionsRequestApiModel", zwbVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.request.ExploreSuggestionsRequestApiModel", zwbVar, 7);
         qjqVar.k("query", true);
         qjqVar.k("location", true);
         qjqVar.k("recordTypesToReturn", false);

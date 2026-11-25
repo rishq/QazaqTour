@@ -4,9 +4,9 @@ import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
-import com.alltrails.alltrails.ui.trail.reviews.TrailReviewEditBottomSheet;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.multiuseravatar.HorizontalMultiUserAvatar;
+import com.qazaqtour.qazaqtour.ui.trail.reviews.TrailReviewEditBottomSheet;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.multiuseravatar.HorizontalMultiUserAvatar;
 import com.google.android.gms.location.ActivityRecognition;
 import java.io.File;
 import java.util.ArrayList;
@@ -188,7 +188,7 @@ public final /* synthetic */ class zd00 implements Function1 {
                                     boolean zJ = wceVar.j(uw00Var);
                                     Object objO0 = wceVar.o0();
                                     if (zJ || objO0 == pk5Var) {
-                                        nu00 nu00Var = new nu00(1, uw00Var, cls2, "onHistoryItemClick", "onHistoryItemClick(Lcom/alltrails/feature/trip/assistant/domain/model/TripAssistantHistoryItem;)V", 0, (byte) 3);
+                                        nu00 nu00Var = new nu00(1, uw00Var, cls2, "onHistoryItemClick", "onHistoryItemClick(Lcom/qazaqtour/feature/trip/assistant/domain/model/TripAssistantHistoryItem;)V", 0, (byte) 3);
                                         wceVar.R0(nu00Var);
                                         objO0 = nu00Var;
                                     }
@@ -417,7 +417,7 @@ public final /* synthetic */ class zd00 implements Function1 {
                                     boolean zJ = wceVar.j(uw00Var);
                                     Object objO0 = wceVar.o0();
                                     if (zJ || objO0 == pk5Var) {
-                                        nu00 nu00Var = new nu00(1, uw00Var, cls2, "onHistoryItemClick", "onHistoryItemClick(Lcom/alltrails/feature/trip/assistant/domain/model/TripAssistantHistoryItem;)V", 0, (byte) 3);
+                                        nu00 nu00Var = new nu00(1, uw00Var, cls2, "onHistoryItemClick", "onHistoryItemClick(Lcom/qazaqtour/feature/trip/assistant/domain/model/TripAssistantHistoryItem;)V", 0, (byte) 3);
                                         wceVar.R0(nu00Var);
                                         objO0 = nu00Var;
                                     }
@@ -759,8 +759,8 @@ public final /* synthetic */ class zd00 implements Function1 {
                     qc2 qc2Var = new qc2(a420Var, lazVar, function6);
                     a420Var.e = qc2Var;
                     Context context = a420Var.a;
-                    context.registerReceiver(qc2Var, new IntentFilter("com.alltrails.ACTION_ACTIVITY_RECOGNITION"), 4);
-                    Intent intent = new Intent("com.alltrails.ACTION_ACTIVITY_RECOGNITION").setPackage(context.getPackageName());
+                    context.registerReceiver(qc2Var, new IntentFilter("com.qazaqtour.ACTION_ACTIVITY_RECOGNITION"), 4);
+                    Intent intent = new Intent("com.qazaqtour.ACTION_ACTIVITY_RECOGNITION").setPackage(context.getPackageName());
                     intent.getClass();
                     PendingIntent broadcast = PendingIntent.getBroadcast(context, 5779, intent, 167772160);
                     a420Var.f = broadcast;

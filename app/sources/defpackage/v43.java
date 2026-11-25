@@ -9,7 +9,7 @@ public final /* synthetic */ class v43 implements zhe {
     static {
         v43 v43Var = new v43();
         a = v43Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.experiment.experiments.payload.BaseMapStylesPayload", v43Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.experiment.experiments.payload.BaseMapStylesPayload", v43Var, 2);
         qjqVar.k("alpha", false);
         qjqVar.k("prod", false);
         descriptor = qjqVar;

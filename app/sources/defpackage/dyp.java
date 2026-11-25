@@ -12,7 +12,7 @@ public final /* synthetic */ class dyp implements zhe {
     static {
         dyp dypVar = new dyp();
         a = dypVar;
-        qjq qjqVar = new qjq("com.alltrails.permits.data.model.PermitContactsApiModel", dypVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.permits.data.model.PermitContactsApiModel", dypVar, 2);
         qjqVar.k("phone", true);
         qjqVar.k("addresses", true);
         descriptor = qjqVar;

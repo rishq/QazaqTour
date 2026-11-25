@@ -9,7 +9,7 @@ public final /* synthetic */ class f20 implements zhe {
     static {
         f20 f20Var = new f20();
         a = f20Var;
-        cmg cmgVar = new cmg("com.alltrails.infra.purchases.domain.subscription.AllTrailsSubscription.OfferId", f20Var);
+        cmg cmgVar = new cmg("com.qazaqtour.infra.purchases.domain.subscription.QazaqTourSubscription.OfferId", f20Var);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

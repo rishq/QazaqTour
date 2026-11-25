@@ -9,7 +9,7 @@ public final /* synthetic */ class tbu implements zhe {
     static {
         tbu tbuVar = new tbu();
         a = tbuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.RoutingRouteRequestApiModel.Location", tbuVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.RoutingRouteRequestApiModel.Location", tbuVar, 2);
         qjqVar.k("lat", false);
         qjqVar.k("lng", false);
         descriptor = qjqVar;

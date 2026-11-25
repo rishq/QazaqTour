@@ -2,8 +2,8 @@ package defpackage;
 
 import android.view.View;
 import android.view.ViewParent;
-import com.alltrails.alltrails.R;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
 import io.ktor.http.LinkHeader;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;

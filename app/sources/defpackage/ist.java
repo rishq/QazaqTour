@@ -67,7 +67,7 @@ public final class ist extends bl20 implements h0d {
                         }
                     } else if (bitVar instanceof zht) {
                         zht zhtVar = (zht) bitVar;
-                        objB = zht.b(zhtVar, ecf.r("AllTrailsSort", zhtVar.c));
+                        objB = zht.b(zhtVar, ecf.r("QazaqTourSort", zhtVar.c));
                     } else if (bitVar instanceof ait) {
                         objB = ait.b((ait) bitVar, new or4(1.0f, 5.0f));
                     }

@@ -11,7 +11,7 @@ public final /* synthetic */ class kgo implements zhe {
     static {
         kgo kgoVar = new kgo();
         a = kgoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlayApiModel.TimeStepData", kgoVar, 9);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlayApiModel.TimeStepData", kgoVar, 9);
         qjqVar.k("dataInterval", false);
         qjqVar.k("step", false);
         qjqVar.k("rgbValue", false);

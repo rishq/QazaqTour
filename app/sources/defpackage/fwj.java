@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.util.state.ManualCameraMode$Location;
+import com.qazaqtour.qazaqtour.ui.map.util.state.ManualCameraMode$Location;
 import com.mapbox.geojson.Point;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

@@ -11,7 +11,7 @@ public final /* synthetic */ class uka implements zhe {
     static {
         uka ukaVar = new uka();
         a = ukaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide.StampGrid.Stamp", ukaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response.Slide.StampGrid.Stamp", ukaVar, 1);
         qjqVar.k(ContentType.Image.TYPE, false);
         descriptor = qjqVar;
     }

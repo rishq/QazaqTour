@@ -1,15 +1,15 @@
 package defpackage;
 
 import android.net.ConnectivityManager;
-import com.alltrails.alltrails.ui.ads.InterstitialAdActivity;
-import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
-import com.alltrails.alltrails.ui.guides.GuidesLandingPageActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
-import com.alltrails.alltrails.ui.list.bottomsheet.SaveToListBottomSheetFragment;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
-import com.alltrails.alltrails.ui.map.util.mapcontrols.MapControlsFragment;
-import com.alltrails.alltrails.ui.parks.ParkDetailsActivity;
+import com.qazaqtour.qazaqtour.ui.ads.InterstitialAdActivity;
+import com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity;
+import com.qazaqtour.qazaqtour.ui.guides.GuidesLandingPageActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.list.bottomsheet.SaveToListBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListFragment;
+import com.qazaqtour.qazaqtour.ui.map.util.mapcontrols.MapControlsFragment;
+import com.qazaqtour.qazaqtour.ui.parks.ParkDetailsActivity;
 import dagger.android.support.a;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

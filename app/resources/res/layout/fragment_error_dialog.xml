@@ -12,7 +12,7 @@
         android:layout_marginStart="@dimen/space_16"
         android:layout_marginEnd="@dimen/space_16"
         style="?attr/denaliText300"/>
-    <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+    <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
         android:id="@+id/error_dialog_button_ok"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

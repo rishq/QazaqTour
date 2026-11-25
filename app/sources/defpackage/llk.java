@@ -20,9 +20,9 @@ public final class llk extends AppCompatCheckBox {
     public boolean h;
 
     public llk(Context context, AttributeSet attributeSet) {
-        super(j740.f0(context, attributeSet, com.alltrails.alltrails.R.attr.checkboxStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_CompoundButton_CheckBox), attributeSet, com.alltrails.alltrails.R.attr.checkboxStyle);
+        super(j740.f0(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.checkboxStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_CompoundButton_CheckBox), attributeSet, com.qazaqtour.qazaqtour.R.attr.checkboxStyle);
         Context context2 = getContext();
-        TypedArray typedArrayO = isg.O(context2, attributeSet, uvr.x, com.alltrails.alltrails.R.attr.checkboxStyle, com.alltrails.alltrails.R.style.Widget_MaterialComponents_CompoundButton_CheckBox, new int[0]);
+        TypedArray typedArrayO = isg.O(context2, attributeSet, uvr.x, com.qazaqtour.qazaqtour.R.attr.checkboxStyle, com.qazaqtour.qazaqtour.R.style.Widget_MaterialComponents_CompoundButton_CheckBox, new int[0]);
         if (typedArrayO.hasValue(0)) {
             setButtonTintList(j740.A(context2, typedArrayO, 0));
         }
@@ -36,9 +36,9 @@ public final class llk extends AppCompatCheckBox {
         if (colorStateList != null) {
             return colorStateList;
         }
-        int iY0 = bb20.y0(this, com.alltrails.alltrails.R.attr.colorControlActivated);
-        int iY1 = bb20.y0(this, com.alltrails.alltrails.R.attr.colorSurface);
-        int iY2 = bb20.y0(this, com.alltrails.alltrails.R.attr.colorOnSurface);
+        int iY0 = bb20.y0(this, com.qazaqtour.qazaqtour.R.attr.colorControlActivated);
+        int iY1 = bb20.y0(this, com.qazaqtour.qazaqtour.R.attr.colorSurface);
+        int iY2 = bb20.y0(this, com.qazaqtour.qazaqtour.R.attr.colorOnSurface);
         ColorStateList colorStateList2 = new ColorStateList(i, new int[]{a930.L(iY1, 1.0f, iY0), a930.L(iY1, 0.54f, iY2), a930.L(iY1, 0.38f, iY2), a930.L(iY1, 0.38f, iY2)});
         this.f = colorStateList2;
         return colorStateList2;

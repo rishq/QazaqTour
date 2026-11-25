@@ -9,7 +9,7 @@ public final /* synthetic */ class fx20 implements zhe {
     static {
         fx20 fx20Var = new fx20();
         a = fx20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaTrackRecorderTrail", fx20Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaTrackRecorderTrail", fx20Var, 3);
         qjqVar.k("trailRemoteId", false);
         qjqVar.k("trailName", false);
         qjqVar.k("trailLength", false);

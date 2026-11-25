@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import kotlin.Unit;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -74,12 +74,12 @@ public final class mar implements jar {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object a(com.alltrails.infra.plus.upsell.domain.UpsellTrigger.Behavioral r13, defpackage.yk6 r14) {
+    public final java.lang.Object a(com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger.Behavioral r13, defpackage.yk6 r14) {
         /*
             Method dump skipped, instruction units count: 646
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.mar.a(com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Behavioral, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.mar.a(com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Behavioral, yk6):java.lang.Object");
     }
 
     public final Object b(yk6 yk6Var) {

@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.shared.premium.upsell.ui.embedded.j;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.j;
 import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;

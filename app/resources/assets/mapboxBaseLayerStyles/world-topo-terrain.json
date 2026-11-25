@@ -1,6 +1,6 @@
 {
     "version": 8,
-    "name": "AllTrails World Topo Terrain",
+    "name": "QazaqTour World Topo Terrain",
     "metadata": {
         "mapbox:type": "default",
         "mapbox:origin": "outdoors-v11",
@@ -398,7 +398,7 @@
             "type": "vector"
         }
     },
-    "sprite": "mapbox://sprites/alltrails/ckzr7fv34006314tob4gkya7j/5f5n2ihrcbit29sej8prsied2",
+    "sprite": "mapbox://sprites/qazaqtour/ckzr7fv34006314tob4gkya7j/5f5n2ihrcbit29sej8prsied2",
     "glyphs": "mapbox://fonts/mapbox/{fontstack}/{range}.pbf",
     "layers": [
         {
@@ -13172,7 +13172,7 @@
     "created": "2022-02-17T16:35:47.905Z",
     "modified": "2022-08-25T19:01:51.268Z",
     "id": "ckzr7fv34006314tob4gkya7j",
-    "owner": "alltrails",
+    "owner": "qazaqtour",
     "visibility": "private",
     "protected": true,
     "draft": false

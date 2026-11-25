@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
+import com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
 import java.util.concurrent.CancellationException;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;

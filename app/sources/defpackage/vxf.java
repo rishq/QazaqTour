@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Intent;
 import android.net.Uri;
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

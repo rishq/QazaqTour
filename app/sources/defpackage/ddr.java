@@ -26,7 +26,7 @@ public final class ddr implements oj8 {
         switch (b) {
             case 1:
                 this.b = s9Var;
-                this.c = a.c("alltrails://screen/profile/settings/manage-subscription");
+                this.c = a.c("qazaqtour://screen/profile/settings/manage-subscription");
                 ArrayList arrayList = new ArrayList();
                 List listX = w52.X(new mj8[]{new cj8("screen"), new cj8("profile"), new cj8("settings"), new cj8("manage-subscription")});
                 h18.v(arrayList, listX, listX);
@@ -36,7 +36,7 @@ public final class ddr implements oj8 {
                 break;
             case 2:
                 this.b = s9Var;
-                this.c = a.c("alltrails://screen/profile/settings/payment-method");
+                this.c = a.c("qazaqtour://screen/profile/settings/payment-method");
                 ArrayList arrayList2 = new ArrayList();
                 List listX2 = w52.X(new mj8[]{new cj8("screen"), new cj8("profile"), new cj8("settings"), new cj8("payment-method")});
                 h18.v(arrayList2, listX2, listX2);
@@ -46,7 +46,7 @@ public final class ddr implements oj8 {
                 break;
             case 3:
                 this.b = s9Var;
-                this.c = iz4.j("alltrails://screen/profile/settings/connected-devices", "https://alpha.invalid.local/my/profile/settings/connected-devices");
+                this.c = iz4.j("qazaqtour://screen/profile/settings/connected-devices", "https://alpha.invalid.local/my/profile/settings/connected-devices");
                 this.d = wv7.F(this, new exq((byte) 17));
                 LinkedHashMap linkedHashMap = new LinkedHashMap();
                 Unit unit3 = Unit.a;
@@ -54,7 +54,7 @@ public final class ddr implements oj8 {
                 break;
             case 4:
                 this.b = s9Var;
-                this.c = a.c("alltrails://screen/profile/settings/privacy");
+                this.c = a.c("qazaqtour://screen/profile/settings/privacy");
                 ArrayList arrayList3 = new ArrayList();
                 List listX3 = w52.X(new mj8[]{new cj8("screen"), new cj8("profile"), new cj8("settings"), new cj8("privacy")});
                 h18.v(arrayList3, listX3, listX3);
@@ -64,7 +64,7 @@ public final class ddr implements oj8 {
                 break;
             case 5:
                 this.b = s9Var;
-                this.c = a.c("alltrails://screen/profile/settings");
+                this.c = a.c("qazaqtour://screen/profile/settings");
                 ArrayList arrayList4 = new ArrayList();
                 List listX4 = w52.X(new mj8[]{new cj8("screen"), new cj8("profile"), new cj8("settings")});
                 h18.v(arrayList4, listX4, listX4);
@@ -82,11 +82,11 @@ public final class ddr implements oj8 {
                 LinkedHashMap linkedHashMap2 = new LinkedHashMap();
                 linkedHashMap2.put("action", new ri8(new mi8("edit"), "Will enter the edit profile screen", true));
                 this.e = sjk.m(linkedHashMap2);
-                this.d = iz4.j("alltrails://screen/profile", "alltrails://screen/profile?action=edit");
+                this.d = iz4.j("qazaqtour://screen/profile", "qazaqtour://screen/profile?action=edit");
                 break;
             case 7:
                 this.b = s9Var;
-                this.c = iz4.j("alltrails://screen/profile/photos", "alltrails://screen/profile/reviews", "alltrails://screen/profile/activities", "alltrails://screen/profile/completed");
+                this.c = iz4.j("qazaqtour://screen/profile/photos", "qazaqtour://screen/profile/reviews", "qazaqtour://screen/profile/activities", "qazaqtour://screen/profile/completed");
                 zi8 zi8Var = new zi8();
                 zi8Var.c(new cj8("screen"), new cj8("profile"), aj8.a("tab", iz4.j("photos", "reviews", "activities", "completed")));
                 Unit unit7 = Unit.a;
@@ -115,11 +115,11 @@ public final class ddr implements oj8 {
                 Unit unit11 = Unit.a;
                 this.c = CollectionsKt.M0(arrayList6);
                 this.e = sjk.m(new LinkedHashMap());
-                this.d = a.c("alltrails://screen/profile/referrals");
+                this.d = a.c("qazaqtour://screen/profile/referrals");
                 break;
             case 10:
                 this.b = s9Var;
-                this.c = iz4.j("alltrails://screen/profile/stats", "alltrails://screen/stats", "alltrails://screen/profile/stats/achievement/furthest_distance", "alltrails://screen/profile/stats/achievement/longest_month_streak", "alltrails://screen/profile/stats/achievement/most_time_outside", "alltrails://screen/profile/stats/achievement/highest_point", "alltrails://screen/profile/stats/achievement/most_elevation_gain", "alltrails://screen/profile/stats/achievement/want_more");
+                this.c = iz4.j("qazaqtour://screen/profile/stats", "qazaqtour://screen/stats", "qazaqtour://screen/profile/stats/achievement/furthest_distance", "qazaqtour://screen/profile/stats/achievement/longest_month_streak", "qazaqtour://screen/profile/stats/achievement/most_time_outside", "qazaqtour://screen/profile/stats/achievement/highest_point", "qazaqtour://screen/profile/stats/achievement/most_elevation_gain", "qazaqtour://screen/profile/stats/achievement/want_more");
                 this.d = wv7.F(this, new pu10((byte) 8));
                 LinkedHashMap linkedHashMap5 = new LinkedHashMap();
                 Unit unit12 = Unit.a;
@@ -127,7 +127,7 @@ public final class ddr implements oj8 {
                 break;
             default:
                 this.b = s9Var;
-                this.c = iz4.j("alltrails://screen/profile/following", "alltrails://screen/profile/following?search=true");
+                this.c = iz4.j("qazaqtour://screen/profile/following", "qazaqtour://screen/profile/following?search=true");
                 ArrayList arrayList7 = new ArrayList();
                 List listX7 = w52.X(new mj8[]{new cj8("screen"), new cj8("profile"), new cj8("following")});
                 h18.v(arrayList7, listX7, listX7);

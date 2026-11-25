@@ -57,7 +57,7 @@
         android:paddingEnd="@dimen/space_16"
         android:elevation="6dp"
         app:layout_constraintBottom_toBottomOf="parent">
-        <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+        <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
             android:id="@+id/save_units_button"
             android:tag="binding_3"
             android:layout_width="match_parent"

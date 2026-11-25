@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */
@@ -18,9 +18,9 @@ public final /* synthetic */ class f2b implements vpi, pe5, uin {
     public void d(ee5 ee5Var) {
         z420 z420Var = (z420) this.c;
         hvp hvpVar = new hvp("UserProfileWorker", "updateMe");
-        IAllTrailsService iAllTrailsService = z420Var.w;
+        IQazaqTourService iQazaqTourService = z420Var.w;
         boolean z = this.b;
-        cn1.k0(ln1.l0(z ? iAllTrailsService.me(syx.a) : iAllTrailsService.getMe()), new woi(ee5Var, (byte) 2), null, new u81((Object) z420Var, z, (Object) hvpVar, (Object) ee5Var, (byte) 12), 2);
+        cn1.k0(ln1.l0(z ? iQazaqTourService.me(syx.a) : iQazaqTourService.getMe()), new woi(ee5Var, (byte) 2), null, new u81((Object) z420Var, z, (Object) hvpVar, (Object) ee5Var, (byte) 12), 2);
     }
 
     @Override // defpackage.uin

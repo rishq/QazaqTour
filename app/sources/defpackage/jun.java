@@ -9,7 +9,7 @@ public final /* synthetic */ class jun implements zhe {
     static {
         jun junVar = new jun();
         a = junVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationStatsApiResponse", junVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationStatsApiResponse", junVar, 1);
         qjqVar.k("stats", false);
         descriptor = qjqVar;
     }

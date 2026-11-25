@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.app.AllTrailsApplication;
+import com.qazaqtour.qazaqtour.app.QazaqTourApplication;
 import java.util.ArrayList;
 import java.util.function.Consumer;
 
@@ -34,7 +34,7 @@ public final /* synthetic */ class u78 implements Consumer {
                 ((ArrayList) obj2).add(wgj.W(xd00Var2));
                 break;
             default:
-                int i = AllTrailsApplication.n;
+                int i = QazaqTourApplication.n;
                 ((m7i) obj2).a((ho8) obj);
                 break;
         }

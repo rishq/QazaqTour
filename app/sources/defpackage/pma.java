@@ -9,7 +9,7 @@ public final /* synthetic */ class pma implements zhe {
     static {
         pma pmaVar = new pma();
         a = pmaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.shop.EndpointShopLogin.LoginUrlResponse", pmaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.shop.EndpointShopLogin.LoginUrlResponse", pmaVar, 1);
         qjqVar.k("login_url", false);
         descriptor = qjqVar;
     }

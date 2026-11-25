@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.text.ParseException;
 import java.time.Instant;
 import java.time.ZoneId;

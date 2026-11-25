@@ -9,7 +9,7 @@ public final /* synthetic */ class eul implements zhe {
     static {
         eul eulVar = new eul();
         a = eulVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.TripAssistant", eulVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.TripAssistant", eulVar, 1);
         qjqVar.k("taskId", true);
         descriptor = qjqVar;
     }

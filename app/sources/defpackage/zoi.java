@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.IAllTrailsMapCreationService;
-import com.alltrails.model.rpc.response.TileCacheAreaCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourMapCreationService;
+import com.qazaqtour.model.rpc.response.TileCacheAreaCollectionResponse;
 import java.time.Instant;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
@@ -89,7 +89,7 @@ public final /* synthetic */ class zoi implements pe5 {
                 return;
             default:
                 egk egkVar = (egk) obj;
-                IAllTrailsMapCreationService.TileCacheAreaRequest tileCacheAreaRequest = new IAllTrailsMapCreationService.TileCacheAreaRequest();
+                IQazaqTourMapCreationService.TileCacheAreaRequest tileCacheAreaRequest = new IQazaqTourMapCreationService.TileCacheAreaRequest();
                 tileCacheAreaRequest.tileLayerUid = (String) obj3;
                 tileCacheAreaRequest.boundsPolyline = (String) obj2;
                 qgn<TileCacheAreaCollectionResponse> qgnVarCreateTileCacheArea = egkVar.b.createTileCacheArea(this.c, tileCacheAreaRequest, syx.a);

@@ -9,7 +9,7 @@ public final /* synthetic */ class zw20 implements zhe {
     static {
         zw20 zw20Var = new zw20();
         a = zw20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaTrackRecorderGeoStats", zw20Var, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaTrackRecorderGeoStats", zw20Var, 7);
         qjqVar.k("distanceTotal", false);
         qjqVar.k("timeTotal", false);
         qjqVar.k("timeMoving", false);

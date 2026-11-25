@@ -3,7 +3,7 @@
     android:orientation="vertical"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
-    <com.alltrails.alltrails.ui.util.HackyViewPager
+    <com.qazaqtour.qazaqtour.ui.util.HackyViewPager
         android:gravity="center"
         android:id="@+id/photo_detail_pager"
         android:layout_width="match_parent"

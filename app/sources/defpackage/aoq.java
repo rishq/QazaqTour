@@ -114,7 +114,7 @@ public final class aoq extends lwx implements Function2 {
         L8c:
             r2 = r10
         L8d:
-            com.alltrails.model.MapIdentifier r11 = new com.alltrails.model.MapIdentifier
+            com.qazaqtour.model.MapIdentifier r11 = new com.qazaqtour.model.MapIdentifier
             java.lang.Long r12 = new java.lang.Long
             r12.<init>(r3)
             java.lang.Long r3 = new java.lang.Long

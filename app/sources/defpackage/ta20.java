@@ -14,9 +14,9 @@ import androidx.compose.runtime.snapshots.SnapshotStateList;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.core.content.FileProvider;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
-import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.util.date.GMTDateParser;
 import io.ktor.utils.io.ByteChannelKt;
@@ -2458,7 +2458,7 @@ public abstract class ta20 {
             boolean z2 = i3 == 4 || wceVar2.j(nffVar);
             Object objO1 = wceVar2.o0();
             if (z2 || objO1 == pk5Var) {
-                objO1 = new xef(1, nffVar, nff.class, "onSortSelected", "onSortSelected(Lcom/alltrails/guides/landing/ui/GuidesLandingSortOption;)V", 0, (byte) 0);
+                objO1 = new xef(1, nffVar, nff.class, "onSortSelected", "onSortSelected(Lcom/qazaqtour/guides/landing/ui/GuidesLandingSortOption;)V", 0, (byte) 0);
                 wceVar2.R0(objO1);
             }
             wceVar = wceVar2;

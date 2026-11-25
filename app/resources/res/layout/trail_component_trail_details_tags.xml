@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     style="?attr/denaliShimmerStyle">
-    <com.alltrails.tagcloud.TagCloud
+    <com.qazaqtour.tagcloud.TagCloud
         android:id="@+id/trail_details_activity_tags"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

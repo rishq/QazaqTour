@@ -10,7 +10,7 @@ import android.os.Looper;
 import android.os.RemoteException;
 import android.os.Trace;
 import android.view.Surface;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
 import com.google.android.gms.tasks.Task;
 import com.mapbox.bindgen.Value;
 import com.mapbox.common.SettingsService;

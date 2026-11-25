@@ -9,7 +9,7 @@ public final /* synthetic */ class jqc implements zhe {
     static {
         jqc jqcVar = new jqc();
         a = jqcVar;
-        cmg cmgVar = new cmg("com.alltrails.base.units.Feet", jqcVar);
+        cmg cmgVar = new cmg("com.qazaqtour.base.units.Feet", jqcVar);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

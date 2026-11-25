@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import com.mapbox.bindgen.Value;
 import io.ktor.client.HttpClient;
 import io.ktor.client.request.HttpRequestBuilder;

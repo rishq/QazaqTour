@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.foundation.b;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.geojson.Point;
 import io.netty.handler.codec.http.HttpHeaders;
 import java.util.ArrayList;

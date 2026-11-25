@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
 import com.mapbox.bindgen.Value;
 import com.mapbox.maps.MapboxLogger;
 import com.mapbox.maps.MapboxMap;

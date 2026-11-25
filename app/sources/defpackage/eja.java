@@ -9,7 +9,7 @@ public final /* synthetic */ class eja implements zhe {
     static {
         eja ejaVar = new eja();
         a = ejaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.retention.EndpointRecurlyRenewalClaim.Response", ejaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.retention.EndpointRecurlyRenewalClaim.Response", ejaVar, 1);
         qjqVar.k("currentSubscription", false);
         descriptor = qjqVar;
     }

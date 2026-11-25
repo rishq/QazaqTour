@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.content.ListId;
-import com.alltrails.cmty.collab.lists.ui.ListLeaveArguments;
+import com.qazaqtour.qazaqtour.ui.content.ListId;
+import com.qazaqtour.cmty.collab.lists.ui.ListLeaveArguments;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

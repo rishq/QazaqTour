@@ -9,7 +9,7 @@ public final /* synthetic */ class zxb implements zhe {
     static {
         zxb zxbVar = new zxb();
         a = zxbVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.HighlightResult.HighlightField", zxbVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.HighlightResult.HighlightField", zxbVar, 2);
         qjqVar.k("value", true);
         qjqVar.k("matchLevel", true);
         descriptor = qjqVar;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.stats.v2.UserStatsV2Fragment;
+import com.qazaqtour.qazaqtour.ui.user.stats.v2.UserStatsV2Fragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 

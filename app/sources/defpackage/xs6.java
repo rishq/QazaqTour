@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
-import com.alltrails.cmty.collab.lists.ui.ListLeaveArguments;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListFragment;
+import com.qazaqtour.cmty.collab.lists.ui.ListLeaveArguments;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

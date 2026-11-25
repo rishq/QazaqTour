@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.model.filter.Filter;
 import java.text.NumberFormat;
 import java.util.ArrayList;
 import java.util.List;

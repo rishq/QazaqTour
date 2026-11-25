@@ -9,7 +9,7 @@ public final /* synthetic */ class fgo implements zhe {
     static {
         fgo fgoVar = new fgo();
         a = fgoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlayApiModel.RelatedReview.User.ProfilePhotoHash", fgoVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlayApiModel.RelatedReview.User.ProfilePhotoHash", fgoVar, 2);
         qjqVar.k("id", true);
         qjqVar.k("href", true);
         descriptor = qjqVar;

@@ -11,7 +11,7 @@ public final /* synthetic */ class hgy implements zhe {
     static {
         hgy hgyVar = new hgy();
         a = hgyVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.TerrainApiModel", hgyVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.TerrainApiModel", hgyVar, 5);
         qjqVar.k("trailId", false);
         qjqVar.k("secondsFromUtc", false);
         qjqVar.k("terrainCondition", false);

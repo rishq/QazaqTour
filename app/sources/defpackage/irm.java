@@ -155,7 +155,7 @@ public abstract class irm {
             boolean z15 = (i4 == i5 || wceVar.j(gyiVar2)) ? z9 : false;
             Object objO5 = wceVar.o0();
             if (z15 || objO5 == pk5Var) {
-                ijm ijmVar = new ijm(1, gyiVar2, gyi.class, "onAlertViewed", "onAlertViewed(Lcom/alltrails/navigator/liveshare/ui/braze/LiveShareMessageType;)V", 0, (byte) 16);
+                ijm ijmVar = new ijm(1, gyiVar2, gyi.class, "onAlertViewed", "onAlertViewed(Lcom/qazaqtour/navigator/liveshare/ui/braze/LiveShareMessageType;)V", 0, (byte) 16);
                 wceVar.R0(ijmVar);
                 objO5 = ijmVar;
             }

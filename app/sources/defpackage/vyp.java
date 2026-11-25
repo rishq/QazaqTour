@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.text.TextUtils;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

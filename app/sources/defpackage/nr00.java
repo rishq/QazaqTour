@@ -9,7 +9,7 @@ public final /* synthetic */ class nr00 implements zhe {
     static {
         nr00 nr00Var = new nr00();
         a = nr00Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.TrendingTopSightPhotosEventPropertiesDto", nr00Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.TrendingTopSightPhotosEventPropertiesDto", nr00Var, 3);
         qjqVar.k("pageSlug", true);
         qjqVar.k("photoCount", true);
         qjqVar.k("trailCount", true);

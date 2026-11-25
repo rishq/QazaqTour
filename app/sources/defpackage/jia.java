@@ -9,7 +9,7 @@ public final /* synthetic */ class jia implements zhe {
     static {
         jia jiaVar = new jia();
         a = jiaVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.service.EndpointQuerySuggestions.MetaApiModel", jiaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.service.EndpointQuerySuggestions.MetaApiModel", jiaVar, 1);
         qjqVar.k("count", false);
         descriptor = qjqVar;
     }

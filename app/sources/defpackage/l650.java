@@ -10,7 +10,7 @@ import android.security.NetworkSecurityPolicy;
 import android.util.Log;
 import android.view.View;
 import android.view.ViewGroup;
-import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
+import com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService;
 import com.google.android.gms.ads.internal.client.zze;
 import com.google.android.gms.ads.internal.client.zzfx;
 import com.google.android.gms.appset.AppSetIdInfo;
@@ -434,7 +434,7 @@ public final /* synthetic */ class l650 implements Runnable {
                 a();
                 return;
             default:
-                AllTrailsWearableListenerService allTrailsWearableListenerService = ((xu30) this.d).d;
+                QazaqTourWearableListenerService qazaqtourWearableListenerService = ((xu30) this.d).d;
                 zzgp zzgpVar = (zzgp) this.c;
                 zzgpVar.getClass();
                 String strZ = zzgpVar.Z();
@@ -445,11 +445,11 @@ public final /* synthetic */ class l650 implements Runnable {
                 if (w5qVarT instanceof p5q) {
                     int i3 = f30.b[((p5q) w5qVarT).a.ordinal()];
                     if (i3 == 1) {
-                        ((pcz) allTrailsWearableListenerService.g()).w(b9m.WatchApp);
+                        ((pcz) qazaqtourWearableListenerService.g()).w(b9m.WatchApp);
                         return;
                     }
                     if (i3 == 2) {
-                        ((pcz) allTrailsWearableListenerService.g()).E(b9m.WatchApp);
+                        ((pcz) qazaqtourWearableListenerService.g()).E(b9m.WatchApp);
                         return;
                     }
                     if (i3 != 3) {
@@ -460,7 +460,7 @@ public final /* synthetic */ class l650 implements Runnable {
                             k530.a();
                             return;
                         } else {
-                            qdz qdzVarG = allTrailsWearableListenerService.g();
+                            qdz qdzVarG = qazaqtourWearableListenerService.g();
                             b9m b9mVar = b9m.WatchApp;
                             pcz pczVar = (pcz) qdzVarG;
                             b9mVar.getClass();
@@ -468,7 +468,7 @@ public final /* synthetic */ class l650 implements Runnable {
                             return;
                         }
                     }
-                    qdz qdzVarG2 = allTrailsWearableListenerService.g();
+                    qdz qdzVarG2 = qazaqtourWearableListenerService.g();
                     b9m b9mVar2 = b9m.WatchApp;
                     pcz pczVar2 = (pcz) qdzVarG2;
                     b9mVar2.getClass();
@@ -487,11 +487,11 @@ public final /* synthetic */ class l650 implements Runnable {
                     return;
                 }
                 if (w5qVarT instanceof s5q) {
-                    ((pcz) allTrailsWearableListenerService.g()).E(((s5q) w5qVarT).a);
+                    ((pcz) qazaqtourWearableListenerService.g()).E(((s5q) w5qVarT).a);
                     return;
                 }
                 if (w5qVarT instanceof n5q) {
-                    qdz qdzVarG3 = allTrailsWearableListenerService.g();
+                    qdz qdzVarG3 = qazaqtourWearableListenerService.g();
                     long j3 = ((n5q) w5qVarT).a;
                     pcz pczVar3 = (pcz) qdzVarG3;
                     swf swfVar = pczVar3.p;
@@ -502,7 +502,7 @@ public final /* synthetic */ class l650 implements Runnable {
                     return;
                 }
                 if (w5qVarT instanceof r5q) {
-                    qdz qdzVarG4 = allTrailsWearableListenerService.g();
+                    qdz qdzVarG4 = qazaqtourWearableListenerService.g();
                     rq20 rq20Var = ((r5q) w5qVarT).a;
                     pcz pczVar4 = (pcz) qdzVarG4;
                     tcz tczVar = pczVar4.x;
@@ -530,14 +530,14 @@ public final /* synthetic */ class l650 implements Runnable {
                 }
                 if (!(w5qVarT instanceof l5q)) {
                     if (Intrinsics.f(w5qVarT, o5q.a)) {
-                        odz odzVarH = allTrailsWearableListenerService.h();
+                        odz odzVarH = qazaqtourWearableListenerService.h();
                         ln1.f0(odzVarH.b, odzVarH.c, null, new ea(odzVarH, objArr3 == true ? 1 : 0, (byte) 25), 2);
                         return;
                     }
                     if (Intrinsics.f(w5qVarT, q5q.a)) {
-                        to6 to6Var = allTrailsWearableListenerService.m;
+                        to6 to6Var = qazaqtourWearableListenerService.m;
                         if (to6Var != null) {
-                            ln1.f0(to6Var, null, null, new l0(allTrailsWearableListenerService, objArr2 == true ? 1 : 0, (byte) 8), 3);
+                            ln1.f0(to6Var, null, null, new l0(qazaqtourWearableListenerService, objArr2 == true ? 1 : 0, (byte) 8), 3);
                             return;
                         } else {
                             Intrinsics.l("coroutineScope");
@@ -545,7 +545,7 @@ public final /* synthetic */ class l650 implements Runnable {
                         }
                     }
                     if (Intrinsics.f(w5qVarT, t5q.a)) {
-                        odz odzVarH2 = allTrailsWearableListenerService.h();
+                        odz odzVarH2 = qazaqtourWearableListenerService.h();
                         ln1.f0(odzVarH2.b, odzVarH2.c, null, new c1w(odzVarH2, objArr == true ? 1 : 0, b4), 2);
                         return;
                     } else if (w5qVarT == null) {
@@ -557,7 +557,7 @@ public final /* synthetic */ class l650 implements Runnable {
                     }
                 }
                 l5q l5qVar = (l5q) w5qVarT;
-                p9b p9bVar = allTrailsWearableListenerService.j;
+                p9b p9bVar = qazaqtourWearableListenerService.j;
                 if (p9bVar == null) {
                     Intrinsics.l("logWearAnalyticsMessage");
                     throw null;
@@ -580,7 +580,7 @@ public final /* synthetic */ class l650 implements Runnable {
                             k530.a();
                         }
                         if (l5qVar.equals(v5q.a)) {
-                            odz odzVarH3 = allTrailsWearableListenerService.h();
+                            odz odzVarH3 = qazaqtourWearableListenerService.h();
                             ln1.f0(odzVarH3.b, odzVarH3.c, null, new xcz(odzVarH3, objArr4 == true ? 1 : 0, b), 2);
                             return;
                         } else {
@@ -596,7 +596,7 @@ public final /* synthetic */ class l650 implements Runnable {
                 }
                 ((hz0) p9bVar.c).b(gumVar);
                 if (l5qVar.equals(v5q.a)) {
-                    odz odzVarH4 = allTrailsWearableListenerService.h();
+                    odz odzVarH4 = qazaqtourWearableListenerService.h();
                     ln1.f0(odzVarH4.b, odzVarH4.c, null, new xcz(odzVarH4, objArr4 == true ? 1 : 0, b), 2);
                     return;
                 } else if (l5qVar.equals(u5q.a)) {

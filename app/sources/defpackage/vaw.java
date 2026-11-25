@@ -41,7 +41,7 @@ public final class vaw implements oj8 {
         linkedHashMap.put("password", new ri8(oi8Var, "The password used for logging in", true));
         Unit unit2 = Unit.a;
         this.f = sjk.m(linkedHashMap);
-        this.g = a.c("alltrails://automation/login?email=tester@invalid.local&password=test");
+        this.g = a.c("qazaqtour://automation/login?email=tester@invalid.local&password=test");
     }
 
     /* JADX WARN: Code duplicated, block: B:8:0x0014  */

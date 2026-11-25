@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.res.XmlResourceParser;
 import android.view.View;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.io.IOException;
 import org.xmlpull.v1.XmlPullParserException;
 

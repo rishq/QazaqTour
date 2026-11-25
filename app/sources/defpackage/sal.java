@@ -3,7 +3,7 @@ package defpackage;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.recyclerview.widget.h;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.datepicker.MaterialCalendarGridView;
 import java.util.WeakHashMap;
 

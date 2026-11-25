@@ -17,7 +17,7 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceGroup;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
 import com.google.android.gms.tasks.Tasks;
@@ -387,7 +387,7 @@ public final class phm implements lcg, bzq, jb3, pox, hnk, m78, yzw, cp9, t5e, O
         hzg.W(obj);
         yza yzaVar = (yza) this.d;
         ii1 ii1Var = new ii1(this, j, null, (byte) 19);
-        y61 y61Var = new y61(2, nhm.a, nhm.class, "from", "from(Lcom/alltrails/navigator/data/service/EndpointGetTrailNavigatorModalData$Response;)Lcom/alltrails/navigator/domain/navigatormodal/NavigatorModal;", 4, (byte) 12);
+        y61 y61Var = new y61(2, nhm.a, nhm.class, "from", "from(Lcom/qazaqtour/navigator/data/service/EndpointGetTrailNavigatorModalData$Response;)Lcom/qazaqtour/navigator/domain/navigatormodal/NavigatorModal;", 4, (byte) 12);
         ohmVar2.j = 1;
         Object objA = yzaVar.a(ii1Var, y61Var, ohmVar2);
         return objA == vo6Var ? vo6Var : objA;

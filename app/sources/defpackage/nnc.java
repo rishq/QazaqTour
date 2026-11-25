@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.Context;
 import android.text.Html;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
-import com.alltrails.invalid.localmunity.service.feed.models.b;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.invalid.localmunity.service.feed.models.b;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.client.plugins.HttpRequestRetryConfig;
 import io.ktor.client.plugins.HttpRetryShouldRetryContext;
 import io.ktor.client.request.HttpRequestBuilder;

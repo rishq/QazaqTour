@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.EndpointRetrieveTrailSharableLink;
-import com.alltrails.alltrails.apiclient.EndpointUpdateMapProfilePhoto;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.response.SyncStatusResponse;
+import com.qazaqtour.qazaqtour.apiclient.EndpointRetrieveTrailSharableLink;
+import com.qazaqtour.qazaqtour.apiclient.EndpointUpdateMapProfilePhoto;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.response.SyncStatusResponse;
 import java.util.Arrays;
 import java.util.TimeZone;
 
@@ -40,10 +40,10 @@ public final /* synthetic */ class q8k implements pe5, uin, ifw {
         long remoteId = b40Var.getRemoteId();
         final long j = this.b;
         if (remoteId != 0) {
-            IAllTrailsService iAllTrailsService = t8kVar.t;
+            IQazaqTourService iQazaqTourService = t8kVar.t;
             long remoteId2 = b40Var.getRemoteId();
             final long j2 = this.c;
-            iAllTrailsService.updateMapProfilePhoto(remoteId2, new EndpointUpdateMapProfilePhoto.ProfilePhotoBody(j2)).E(tvu.b).w(tvu.c).b(new vnh(new r96() { // from class: s8k
+            iQazaqTourService.updateMapProfilePhoto(remoteId2, new EndpointUpdateMapProfilePhoto.ProfilePhotoBody(j2)).E(tvu.b).w(tvu.c).b(new vnh(new r96() { // from class: s8k
                 @Override // defpackage.r96
                 public final void accept(Object obj) {
                     kbt kbtVar = ((lbt) obj).a;

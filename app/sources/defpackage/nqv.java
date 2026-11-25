@@ -11,7 +11,7 @@ public final /* synthetic */ class nqv implements zhe {
     static {
         nqv nqvVar = new nqv();
         a = nqvVar;
-        qjq qjqVar = new qjq("com.alltrails.alltrails.util.telemetry.export.sessionData.SessionDataExport.SessionDataProperty", nqvVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.qazaqtour.util.telemetry.export.sessionData.SessionDataExport.SessionDataProperty", nqvVar, 6);
         qjqVar.k("timestamp", false);
         qjqVar.k(Action.KEY_ATTRIBUTE, false);
         qjqVar.k("value", true);

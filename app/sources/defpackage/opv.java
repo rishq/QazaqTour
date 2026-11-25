@@ -11,7 +11,7 @@ import android.util.SparseArray;
 import android.view.ViewGroup;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.rolling.helper.IntegerTokenConverter;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.model.MapIdentifier;
 import com.google.android.gms.ads.internal.overlay.zzc;
 import java.net.URISyntaxException;
 import java.nio.ByteBuffer;

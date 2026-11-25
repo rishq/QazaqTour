@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.outdoor.lens.ui.OutdoorLensActivity;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.outdoor.lens.ui.OutdoorLensActivity;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import io.embrace.android.embracesdk.internal.config.instrumented.schema.NetworkCaptureConfig;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;

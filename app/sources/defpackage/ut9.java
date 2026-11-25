@@ -10,7 +10,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ListAdapter;
 import android.widget.ListView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.util.internal.shaded.org.jctools.util.Pow2;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;

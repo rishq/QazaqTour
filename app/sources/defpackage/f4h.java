@@ -11,7 +11,7 @@ import android.view.ViewConfiguration;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.e;
 import androidx.recyclerview.widget.h;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.WeakHashMap;

@@ -15,9 +15,9 @@ import android.widget.PopupMenu;
 import androidx.compose.foundation.b;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.user.CalorieInfoFragment;
-import com.alltrails.shared.premium.upsell.ui.embedded.TrailDetailsInlineUpsell$Type;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.user.CalorieInfoFragment;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.TrailDetailsInlineUpsell$Type;
 import com.google.android.gms.internal.ads.zzgwz;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -1390,7 +1390,7 @@ public class evg implements jj3, uff, aj6, hfq, tl6, nfy, vs30, tgu {
                     boolean zJ2 = wceVar.j(jhvVar);
                     Object objO1 = wceVar.o0();
                     if (zJ2 || objO1 == pk5Var) {
-                        ux4 ux4Var = new ux4(1, jhvVar, zvz.class, "onTdpInlineAction", "onTdpInlineAction(Lcom/alltrails/shared/premium/upsell/ui/embedded/infra/SelfManagedEmbeddedViewModel;Lcom/alltrails/shared/premium/upsell/ui/embedded/TrailDetailsInlineUpsell$Action;)Lkotlinx/coroutines/Job;", 9, (byte) 18);
+                        ux4 ux4Var = new ux4(1, jhvVar, zvz.class, "onTdpInlineAction", "onTdpInlineAction(Lcom/qazaqtour/shared/premium/upsell/ui/embedded/infra/SelfManagedEmbeddedViewModel;Lcom/qazaqtour/shared/premium/upsell/ui/embedded/TrailDetailsInlineUpsell$Action;)Lkotlinx/coroutines/Job;", 9, (byte) 18);
                         wceVar.R0(ux4Var);
                         objO1 = ux4Var;
                     }

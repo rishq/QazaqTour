@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.net.ConnectivityManager;
-import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
-import com.alltrails.alltrails.ui.map.EditWaypointActivity;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
+import com.qazaqtour.qazaqtour.ui.map.EditWaypointActivity;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */

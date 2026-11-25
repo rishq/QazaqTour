@@ -9,7 +9,7 @@ public final /* synthetic */ class tla implements zhe {
     static {
         tla tlaVar = new tla();
         a = tlaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.renewal.EndpointRenewalOfferPreClaimEligibility.Response", tlaVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.renewal.EndpointRenewalOfferPreClaimEligibility.Response", tlaVar, 1);
         qjqVar.k("eligible", false);
         descriptor = qjqVar;
     }

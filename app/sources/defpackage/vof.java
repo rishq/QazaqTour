@@ -67,7 +67,7 @@ public final class vof extends bl20 {
         uq50.O(new ced(new ced(new w8b(new gvb(g1sVarU, (byte) 27), b4), new wnf(this, continuation, b), (byte) 2), new wnf(this, continuation, b4)), a930.G(this));
         uq50.O(new ced(new w8b(new k85(new nfd(new gvb(g1sVarU, (byte) 26), cedVar, new xnf(3, null)), b4), b4), new h2f(this, continuation, (byte) 5), (byte) 2), a930.G(this));
         uq50.O(new ced(j740.v(new ucb(new vpn(new jnu(cl00Var.g, HttpConstants.CR), (byte) 21), this, (byte) 22)), new hkd((Object) this, continuation, (byte) 28), (byte) 2), a930.G(this));
-        uq50.O(new ced(new w8b(e6xVarO, (byte) 3), new jv1(2, this, vof.class, "fetchPhotos", "fetchPhotos(Lcom/alltrails/trails/ui/heroimagecarousel/HeroImageCarouselViewModel$HeroImageCarouselWrapper;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", 0, (byte) 29), (byte) 2), a930.G(this));
+        uq50.O(new ced(new w8b(e6xVarO, (byte) 3), new jv1(2, this, vof.class, "fetchPhotos", "fetchPhotos(Lcom/qazaqtour/trails/ui/heroimagecarousel/HeroImageCarouselViewModel$HeroImageCarouselWrapper;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", 0, (byte) 29), (byte) 2), a930.G(this));
     }
 
     /* JADX WARN: Code duplicated, block: B:8:0x001a  */

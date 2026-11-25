@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.trails.ui.playpause.PlayPauseComponent;
+import com.qazaqtour.trails.ui.playpause.PlayPauseComponent;
 import java.lang.annotation.Annotation;
 import java.util.HashSet;
 import kotlin.Unit;
@@ -38,7 +38,7 @@ public final /* synthetic */ class ryp implements Function0 {
             case 8:
                 am0[] am0VarArrValues = am0.values();
                 am0VarArrValues.getClass();
-                return new esa("com.alltrails.alltrails.util.analytics.AnalyticsEnumerations.NavigatedFromValues", am0VarArrValues);
+                return new esa("com.qazaqtour.qazaqtour.util.analytics.AnalyticsEnumerations.NavigatedFromValues", am0VarArrValues);
             case 9:
                 pi9 pi9Var = pi9.a;
                 return yn8.b;
@@ -61,7 +61,7 @@ public final /* synthetic */ class ryp implements Function0 {
             case 17:
                 kuq[] kuqVarArrValues = kuq.values();
                 kuqVarArrValues.getClass();
-                return new esa("com.alltrails.byot.domain.draft.PolylineFormatId", kuqVarArrValues);
+                return new esa("com.qazaqtour.byot.domain.draft.PolylineFormatId", kuqVarArrValues);
             case 18:
                 return Unit.a;
             case 19:
@@ -75,7 +75,7 @@ public final /* synthetic */ class ryp implements Function0 {
             case 23:
                 return gir.Companion.serializer();
             case 24:
-                return nie.v("com.alltrails.shared.page.ui.data.dto.ProgressTrackerStateDto", gir.values(), new String[]{"in_progress", "completed"}, new Annotation[][]{null, null});
+                return nie.v("com.qazaqtour.shared.page.ui.data.dto.ProgressTrackerStateDto", gir.values(), new String[]{"in_progress", "completed"}, new Annotation[][]{null, null});
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:
                 return Unit.a;
             case ct10.CITYID_FIELD_NUMBER /* 26 */:

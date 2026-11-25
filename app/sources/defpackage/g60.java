@@ -202,7 +202,7 @@ public final class g60 extends lwx implements Function1 {
                 boolean z = this.i;
                 if (!z) {
                     hzg.W(obj);
-                    tfj.b(((ofy) i60Var.i).a(), "AlltrailsReactiveAuthenticator", "[Reactive Authentication] - Reactive auth refresh succeeded", luv.b(pfj.a), 4);
+                    tfj.b(((ofy) i60Var.i).a(), "QazaqTourReactiveAuthenticator", "[Reactive Authentication] - Reactive auth refresh succeeded", luv.b(pfj.a), 4);
                     this.i = true;
                     if (((ir1) ((v2y) i60Var.k).getValue()).c((m6t) obj2, this) == vo6Var) {
                         return vo6Var;
@@ -741,7 +741,7 @@ public final class g60 extends lwx implements Function1 {
                 hzg.W(obj);
                 wde wdeVar = (wde) obj3;
                 if (!wdeVar.c.a.k.t()) {
-                    tfj.b(wdeVar.e.a(), "GarminDataRepositoryImpl", "Attempting to set/remove garmin token when not logged in to AllTrails", null, 12);
+                    tfj.b(wdeVar.e.a(), "GarminDataRepositoryImpl", "Attempting to set/remove garmin token when not logged in to QazaqTour", null, 12);
                     k530.f("User not logged in");
                     return null;
                 }

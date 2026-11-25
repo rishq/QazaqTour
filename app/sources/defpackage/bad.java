@@ -55,7 +55,7 @@ public final class bad implements m8d {
                     i43.Companion.getClass();
                     i43VarA = g43.a(str);
                     if (i43VarA == null) {
-                        i43VarA = i43.AllTrails;
+                        i43VarA = i43.QazaqTour;
                     }
                 } while (!e6xVar2.k(value3, l4k.a(l4kVar2, i43VarA, false, 2)));
                 return;

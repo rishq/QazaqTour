@@ -11,7 +11,7 @@ public final /* synthetic */ class qr00 implements zhe {
     static {
         qr00 qr00Var = new qr00();
         a = qr00Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.TrendingTopSightPhotosMetaDto", qr00Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.TrendingTopSightPhotosMetaDto", qr00Var, 2);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("eventProperties", true);
         descriptor = qjqVar;

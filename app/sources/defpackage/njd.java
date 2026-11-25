@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
+import com.qazaqtour.qazaqtour.ui.flyover.FlyoverAnimationView;
 import com.mapbox.maps.Style;
 import com.mapbox.maps.StyleObjectInfo;
 import java.util.ArrayList;

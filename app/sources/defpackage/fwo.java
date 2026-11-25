@@ -3,7 +3,7 @@ package defpackage;
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes4.dex */
 public final /* synthetic */ class fwo extends v4e implements a4e {
-    public static final fwo b = new fwo(4, lvo.class, "<init>", "<init>(Ljava/lang/String;Lcom/alltrails/shared/page/ui/domain/model/analytics/SectionEventProperties;Lcom/alltrails/shared/page/ui/domain/model/action/ClickAction;Lcom/alltrails/shared/premium/upsell/ui/banner/CompactPremiumBannerViewState;Lkotlin/jvm/internal/DefaultConstructorMarker;)V", 0);
+    public static final fwo b = new fwo(4, lvo.class, "<init>", "<init>(Ljava/lang/String;Lcom/qazaqtour/shared/page/ui/domain/model/analytics/SectionEventProperties;Lcom/qazaqtour/shared/page/ui/domain/model/action/ClickAction;Lcom/qazaqtour/shared/premium/upsell/ui/banner/CompactPremiumBannerViewState;Lkotlin/jvm/internal/DefaultConstructorMarker;)V", 0);
 
     @Override // defpackage.a4e
     public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4) {

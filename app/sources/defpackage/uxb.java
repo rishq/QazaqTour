@@ -9,7 +9,7 @@ public final /* synthetic */ class uxb implements zhe {
     static {
         uxb uxbVar = new uxb();
         a = uxbVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.GuideInfo", uxbVar, 8);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.GuideInfo", uxbVar, 8);
         qjqVar.k("objectID", true);
         qjqVar.k("ID", true);
         qjqVar.k("slug", true);

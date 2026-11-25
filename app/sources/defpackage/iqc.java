@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.foryou.ForYouActivity;
-import com.alltrails.alltrails.ui.navigator.GetDirectionsToTrailModalDialog;
+import com.qazaqtour.qazaqtour.ui.foryou.ForYouActivity;
+import com.qazaqtour.qazaqtour.ui.navigator.GetDirectionsToTrailModalDialog;
 import io.ktor.client.plugins.HttpRequestRetryConfig;
 import io.ktor.client.plugins.HttpRetryModifyRequestContext;
 import io.ktor.client.request.HttpRequestBuilder;

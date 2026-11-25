@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.alltrails.ui.user.profile.photo.UserProfilePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.photo.UserProfilePhotoFragment;
 import io.ktor.websocket.Frame;
 import io.ktor.websocket.WebSocketDeflateExtension;
 import io.ktor.websocket.WebSocketExtensionHeader;

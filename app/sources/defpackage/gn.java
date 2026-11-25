@@ -7,16 +7,16 @@ import android.net.Uri;
 import android.os.StrictMode;
 import androidx.fragment.app.q;
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab;
-import com.alltrails.invalid.localmunity.page.CommunityActivity;
-import com.alltrails.alltrails.ui.explore.a;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.navigator.NavigatorActivity;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.alltrails.ui.user.profile.ProfileActivity;
-import com.alltrails.inspiration.content.ui.InspirationalContentActivity;
-import com.alltrails.shared.poi.ui.PoiSelectionSource$Navigator$DeepLink;
+import com.qazaqtour.invalid.localmunity.feedpages.tabs.CommunityTab;
+import com.qazaqtour.invalid.localmunity.page.CommunityActivity;
+import com.qazaqtour.qazaqtour.ui.explore.a;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.ui.user.profile.ProfileActivity;
+import com.qazaqtour.inspiration.content.ui.InspirationalContentActivity;
+import com.qazaqtour.shared.poi.ui.PoiSelectionSource$Navigator$DeepLink;
 import kotlin.coroutines.Continuation;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

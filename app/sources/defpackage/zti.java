@@ -9,9 +9,9 @@ import android.text.TextPaint;
 import android.text.style.MetricAffectingSpan;
 import androidx.compose.foundation.b;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.track.recorder.LiveShareNotificationService;
-import com.alltrails.alltrails.ui.report.issue.ReportIssueActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.track.recorder.LiveShareNotificationService;
+import com.qazaqtour.qazaqtour.ui.report.issue.ReportIssueActivity;
 import com.mapbox.geojson.Point;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -2041,7 +2041,7 @@ public abstract class zti implements dnl {
                 pk5Var = pk5Var8;
                 i4 = i3;
                 i5 = 2048;
-                sfs sfsVar = new sfs(1, e000Var, e000.class, "onReviewEvent", "onReviewEvent(Lcom/alltrails/reviews/ui/reviewitem/model/ReviewItemEvent;)V", 0, (byte) 19);
+                sfs sfsVar = new sfs(1, e000Var, e000.class, "onReviewEvent", "onReviewEvent(Lcom/qazaqtour/reviews/ui/reviewitem/model/ReviewItemEvent;)V", 0, (byte) 19);
                 wceVar2.R0(sfsVar);
                 objO6 = sfsVar;
             } else {
@@ -2143,7 +2143,7 @@ public abstract class zti implements dnl {
                 }
                 e000Var2 = e000Var;
                 pk5Var6 = pk5Var5;
-                sfs sfsVar2 = new sfs(1, e000Var2, e000.class, "onTriggerAnalyticsEvent", "onTriggerAnalyticsEvent(Lcom/alltrails/reviews/domain/analytics/ReviewSearchAnalyticsEvent;)V", 0, (byte) 20);
+                sfs sfsVar2 = new sfs(1, e000Var2, e000.class, "onTriggerAnalyticsEvent", "onTriggerAnalyticsEvent(Lcom/qazaqtour/reviews/domain/analytics/ReviewSearchAnalyticsEvent;)V", 0, (byte) 20);
                 wceVar2.R0(sfsVar2);
                 objO0 = sfsVar2;
                 o7l o7lVarD2 = phw.d(o7lVar4, 1.0f);
@@ -2279,7 +2279,7 @@ public abstract class zti implements dnl {
             }
             e000Var2 = e000Var;
             pk5Var6 = pk5Var5;
-            sfs sfsVar3 = new sfs(1, e000Var2, e000.class, "onTriggerAnalyticsEvent", "onTriggerAnalyticsEvent(Lcom/alltrails/reviews/domain/analytics/ReviewSearchAnalyticsEvent;)V", 0, (byte) 20);
+            sfs sfsVar3 = new sfs(1, e000Var2, e000.class, "onTriggerAnalyticsEvent", "onTriggerAnalyticsEvent(Lcom/qazaqtour/reviews/domain/analytics/ReviewSearchAnalyticsEvent;)V", 0, (byte) 20);
             wceVar2.R0(sfsVar3);
             objO0 = sfsVar3;
             o7l o7lVarD4 = phw.d(o7lVar4, 1.0f);

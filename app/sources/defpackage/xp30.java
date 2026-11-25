@@ -16,8 +16,8 @@ import android.view.MenuItem;
 import android.view.View;
 import androidx.camera.camera2.internal.compat.CameraAccessExceptionCompat;
 import androidx.camera.camera2.internal.compat.quirk.ExtraSupportedSurfaceCombinationsQuirk;
-import com.alltrails.alltrails.ui.dialog.ErrorDialog;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.dialog.ErrorDialog;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 import com.google.android.material.appbar.CollapsingToolbarLayout;
 import java.util.ArrayList;
@@ -197,8 +197,8 @@ public class xp30 implements hu5, rhw, cm9, nzk, x3o, iw3, c1g {
 
     @Override // defpackage.hu5
     public void Q() {
-        y.a("AllTrailsSettingsFragment", "Triggered delete all map layer downloads");
-        v1k v1kVar = ((AllTrailsSettingsFragment) this.b).S;
+        y.a("QazaqTourSettingsFragment", "Triggered delete all map layer downloads");
+        v1k v1kVar = ((QazaqTourSettingsFragment) this.b).S;
         if (v1kVar == null) {
             Intrinsics.l("mapLayerDownloadWorker");
             throw null;
@@ -207,7 +207,7 @@ public class xp30 implements hu5, rhw, cm9, nzk, x3o, iw3, c1g {
         qtyVar.getClass();
         byte b = 0;
         byte b2 = 1;
-        ln1.B0(new bfw(new rew(new gty(qtyVar, b), b2).l(v1kVar.C), new e42(new m1k(v1kVar, b2), (byte) 18), b).l(tvu.a), "AllTrailsSettingsFragment", "Failed to delete downloads", null, 4);
+        ln1.B0(new bfw(new rew(new gty(qtyVar, b), b2).l(v1kVar.C), new e42(new m1k(v1kVar, b2), (byte) 18), b).l(tvu.a), "QazaqTourSettingsFragment", "Failed to delete downloads", null, 4);
     }
 
     public void c(byte b) {

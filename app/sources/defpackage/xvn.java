@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;
-import com.alltrails.infra.deeplink.navtypes.ResultEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.LogbookEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.ResultEntryPoint;
 import java.util.Iterator;
 import kotlin.Unit;
 

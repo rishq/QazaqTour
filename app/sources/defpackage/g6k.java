@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.j;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.j;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
@@ -30,7 +30,7 @@ public final class g6k implements add {
         /*
             r13 = this;
             byte r0 = r13.b
-            com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.j r1 = r13.d
+            com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.j r1 = r13.d
             add r2 = r13.c
             java.lang.String r3 = "call to 'resume' before 'invoke' with coroutine"
             r4 = -2147483648(0xffffffff80000000, float:-0.0)

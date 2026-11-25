@@ -415,7 +415,7 @@ public final class n500 extends bl20 implements hxa {
             r0.l = r4
             r7.getClass()
             qwz r10 = new qwz
-            com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Feature$PaywallWithParams$TrailPageDownloadCta r11 = new com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Feature$PaywallWithParams$TrailPageDownloadCta
+            com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Feature$PaywallWithParams$TrailPageDownloadCta r11 = new com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Feature$PaywallWithParams$TrailPageDownloadCta
             r11.<init>(r8)
             pwz r8 = defpackage.pwz.MultiDayRouteDownloadConfirmation
             r10.<init>(r11, r8)

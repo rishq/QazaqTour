@@ -103,30 +103,30 @@ public final class MaterialCalendar<S> extends PickerFragment<S> {
         Month month = this.e.b;
         byte b2 = 0;
         if (MaterialDatePicker.e0(R.attr.windowFullscreen, contextThemeWrapper)) {
-            i = com.alltrails.alltrails.R.layout.mtrl_calendar_vertical;
+            i = com.qazaqtour.qazaqtour.R.layout.mtrl_calendar_vertical;
             i2 = 1;
         } else {
-            i = com.alltrails.alltrails.R.layout.mtrl_calendar_horizontal;
+            i = com.qazaqtour.qazaqtour.R.layout.mtrl_calendar_horizontal;
             i2 = 0;
         }
         View viewInflate = layoutInflaterCloneInContext.inflate(i, viewGroup, false);
         Resources resources = requireContext().getResources();
-        int dimensionPixelOffset = resources.getDimensionPixelOffset(com.alltrails.alltrails.R.dimen.mtrl_calendar_navigation_bottom_padding) + resources.getDimensionPixelOffset(com.alltrails.alltrails.R.dimen.mtrl_calendar_navigation_top_padding) + resources.getDimensionPixelSize(com.alltrails.alltrails.R.dimen.mtrl_calendar_navigation_height);
-        int dimensionPixelSize = resources.getDimensionPixelSize(com.alltrails.alltrails.R.dimen.mtrl_calendar_days_of_week_height);
+        int dimensionPixelOffset = resources.getDimensionPixelOffset(com.qazaqtour.qazaqtour.R.dimen.mtrl_calendar_navigation_bottom_padding) + resources.getDimensionPixelOffset(com.qazaqtour.qazaqtour.R.dimen.mtrl_calendar_navigation_top_padding) + resources.getDimensionPixelSize(com.qazaqtour.qazaqtour.R.dimen.mtrl_calendar_navigation_height);
+        int dimensionPixelSize = resources.getDimensionPixelSize(com.qazaqtour.qazaqtour.R.dimen.mtrl_calendar_days_of_week_height);
         int i3 = i.g;
-        viewInflate.setMinimumHeight(dimensionPixelOffset + dimensionPixelSize + (resources.getDimensionPixelOffset(com.alltrails.alltrails.R.dimen.mtrl_calendar_month_vertical_padding) * (i3 - 1)) + (resources.getDimensionPixelSize(com.alltrails.alltrails.R.dimen.mtrl_calendar_day_height) * i3) + resources.getDimensionPixelOffset(com.alltrails.alltrails.R.dimen.mtrl_calendar_bottom_padding));
-        GridView gridView = (GridView) viewInflate.findViewById(com.alltrails.alltrails.R.id.mtrl_calendar_days_of_week);
+        viewInflate.setMinimumHeight(dimensionPixelOffset + dimensionPixelSize + (resources.getDimensionPixelOffset(com.qazaqtour.qazaqtour.R.dimen.mtrl_calendar_month_vertical_padding) * (i3 - 1)) + (resources.getDimensionPixelSize(com.qazaqtour.qazaqtour.R.dimen.mtrl_calendar_day_height) * i3) + resources.getDimensionPixelOffset(com.qazaqtour.qazaqtour.R.dimen.mtrl_calendar_bottom_padding));
+        GridView gridView = (GridView) viewInflate.findViewById(com.qazaqtour.qazaqtour.R.id.mtrl_calendar_days_of_week);
         tj20.o(gridView, new us9(b));
         gridView.setAdapter((ListAdapter) new oe8());
         gridView.setNumColumns(month.e);
         gridView.setEnabled(false);
-        this.j = (RecyclerView) viewInflate.findViewById(com.alltrails.alltrails.R.id.mtrl_calendar_months);
+        this.j = (RecyclerView) viewInflate.findViewById(com.qazaqtour.qazaqtour.R.id.mtrl_calendar_months);
         this.j.setLayoutManager(new glk(this, getContext(), i2, i2));
         this.j.setTag("MONTHS_VIEW_GROUP_TAG");
         k kVar = new k(contextThemeWrapper, this.d, this.e, new c(this));
         this.j.setAdapter(kVar);
-        int integer = contextThemeWrapper.getResources().getInteger(com.alltrails.alltrails.R.integer.mtrl_calendar_year_selector_span);
-        RecyclerView recyclerView = (RecyclerView) viewInflate.findViewById(com.alltrails.alltrails.R.id.mtrl_calendar_year_selector_frame);
+        int integer = contextThemeWrapper.getResources().getInteger(com.qazaqtour.qazaqtour.R.integer.mtrl_calendar_year_selector_span);
+        RecyclerView recyclerView = (RecyclerView) viewInflate.findViewById(com.qazaqtour.qazaqtour.R.id.mtrl_calendar_year_selector_frame);
         this.i = recyclerView;
         if (recyclerView != null) {
             recyclerView.setHasFixedSize(true);
@@ -134,16 +134,16 @@ public final class MaterialCalendar<S> extends PickerFragment<S> {
             this.i.setAdapter(new m(this));
             this.i.i(new d(this));
         }
-        if (viewInflate.findViewById(com.alltrails.alltrails.R.id.month_navigation_fragment_toggle) != null) {
-            MaterialButton materialButton = (MaterialButton) viewInflate.findViewById(com.alltrails.alltrails.R.id.month_navigation_fragment_toggle);
+        if (viewInflate.findViewById(com.qazaqtour.qazaqtour.R.id.month_navigation_fragment_toggle) != null) {
+            MaterialButton materialButton = (MaterialButton) viewInflate.findViewById(com.qazaqtour.qazaqtour.R.id.month_navigation_fragment_toggle);
             materialButton.setTag("SELECTOR_TOGGLE_TAG");
             tj20.o(materialButton, new h73(this, (byte) 5));
-            MaterialButton materialButton2 = (MaterialButton) viewInflate.findViewById(com.alltrails.alltrails.R.id.month_navigation_previous);
+            MaterialButton materialButton2 = (MaterialButton) viewInflate.findViewById(com.qazaqtour.qazaqtour.R.id.month_navigation_previous);
             materialButton2.setTag("NAVIGATION_PREV_TAG");
-            MaterialButton materialButton3 = (MaterialButton) viewInflate.findViewById(com.alltrails.alltrails.R.id.month_navigation_next);
+            MaterialButton materialButton3 = (MaterialButton) viewInflate.findViewById(com.qazaqtour.qazaqtour.R.id.month_navigation_next);
             materialButton3.setTag("NAVIGATION_NEXT_TAG");
-            this.k = viewInflate.findViewById(com.alltrails.alltrails.R.id.mtrl_calendar_year_selector_frame);
-            this.l = viewInflate.findViewById(com.alltrails.alltrails.R.id.mtrl_calendar_day_selector_frame);
+            this.k = viewInflate.findViewById(com.qazaqtour.qazaqtour.R.id.mtrl_calendar_year_selector_frame);
+            this.l = viewInflate.findViewById(com.qazaqtour.qazaqtour.R.id.mtrl_calendar_day_selector_frame);
             V(hlk.DAY);
             materialButton.setText(this.f.h());
             this.j.j(new e(this, kVar, materialButton));

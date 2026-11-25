@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.user.reviews.FirstPartyReviewsFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.FirstPartyReviewsFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 import kotlin.jvm.internal.Intrinsics;

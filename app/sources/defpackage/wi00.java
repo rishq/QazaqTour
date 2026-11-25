@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.feature.trip.assistant.ui.TripAssistantActivity;
+import com.qazaqtour.feature.trip.assistant.ui.TripAssistantActivity;
 import java.lang.annotation.Annotation;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -25,15 +25,15 @@ public final /* synthetic */ class wi00 implements Function0 {
             case 4:
                 return zm00.Companion.serializer();
             case 5:
-                return nie.v("com.alltrails.trails.advanced.conditions.data.service.TrailsWeatherConditionsApiModel.TerrainCondition.SubtitleSource", zm00.values(), new String[]{"reviews", "weather"}, new Annotation[][]{null, null});
+                return nie.v("com.qazaqtour.trails.advanced.conditions.data.service.TrailsWeatherConditionsApiModel.TerrainCondition.SubtitleSource", zm00.values(), new String[]{"reviews", "weather"}, new Annotation[][]{null, null});
             case 6:
                 return new a52(in00.a, (byte) 0);
             case 7:
-                return nie.v("com.alltrails.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.Alert.AlertType", en00.values(), new String[]{"mosquitoModerate", "mosquitoHigh", "mosquitoVeryHigh", "airQualityPoor", "airQualityVeryPoor", "airQualityExtremelyPoor", "heatExcessiveWarning", "heatExcessiveWatch", "heatAdvisory", "rainSevere", "rainExtreme", "snowExtreme", "windHigh", "windSevere", "windExtreme", "thunderstormsSevere"}, new Annotation[][]{null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null});
+                return nie.v("com.qazaqtour.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.Alert.AlertType", en00.values(), new String[]{"mosquitoModerate", "mosquitoHigh", "mosquitoVeryHigh", "airQualityPoor", "airQualityVeryPoor", "airQualityExtremelyPoor", "heatExcessiveWarning", "heatExcessiveWatch", "heatAdvisory", "rainSevere", "rainExtreme", "snowExtreme", "windHigh", "windSevere", "windExtreme", "thunderstormsSevere"}, new Annotation[][]{null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null});
             case 8:
-                return nie.v("com.alltrails.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.DailySummary.DayOfTheWeek", kn00.values(), new String[]{"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"}, new Annotation[][]{null, null, null, null, null, null, null});
+                return nie.v("com.qazaqtour.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.DailySummary.DayOfTheWeek", kn00.values(), new String[]{"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"}, new Annotation[][]{null, null, null, null, null, null, null});
             case 9:
-                return nie.v("com.alltrails.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.Overview.BackgroundTheme", nn00.values(), new String[]{"night-clear", "day-clear", "day-rainy", "night-rainy"}, new Annotation[][]{null, null, null, null});
+                return nie.v("com.qazaqtour.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.Overview.BackgroundTheme", nn00.values(), new String[]{"night-clear", "day-clear", "day-rainy", "night-rainy"}, new Annotation[][]{null, null, null, null});
             case 10:
                 return new a52(tr00.a, (byte) 0);
             case 11:
@@ -44,7 +44,7 @@ public final /* synthetic */ class wi00 implements Function0 {
             case 13:
                 ot00[] ot00VarArrValues = ot00.values();
                 ot00VarArrValues.getClass();
-                return new esa("com.alltrails.shared.trip.assistant.analytics.TripAssistantEntryPoint", ot00VarArrValues);
+                return new esa("com.qazaqtour.shared.trip.assistant.analytics.TripAssistantEntryPoint", ot00VarArrValues);
             case 14:
                 return Unit.a;
             case 15:

@@ -46,7 +46,7 @@
         app:layout_constraintVertical_chainStyle="packed"
         app:layout_goneMarginBottom="@dimen/space_450"
         style="?attr/infoAlertDialogSubtitleTextStyle"/>
-    <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+    <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
         android:id="@+id/confirmButton"
         android:visibility="gone"
         android:layout_width="0dp"
@@ -69,7 +69,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/confirmButton"/>
-    <com.alltrails.denali.view.DenaliButtonFlatMedium
+    <com.qazaqtour.denali.view.DenaliButtonFlatMedium
         android:id="@+id/denyButton"
         android:visibility="gone"
         android:layout_width="0dp"

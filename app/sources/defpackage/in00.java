@@ -9,7 +9,7 @@ public final /* synthetic */ class in00 implements zhe {
     static {
         in00 in00Var = new in00();
         a = in00Var;
-        qjq qjqVar = new qjq("com.alltrails.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.DailySummary", in00Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.DailySummary", in00Var, 4);
         qjqVar.k("dayOfTheWeek", false);
         qjqVar.k("iconCode", false);
         qjqVar.k("lowTemperature", false);

@@ -3,7 +3,7 @@ package defpackage;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteTransactionListener;
 import android.os.CancellationSignal;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
 import io.ktor.server.application.ApplicationPluginKt;
 import io.ktor.util.date.GMTDate;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;

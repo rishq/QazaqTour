@@ -31,7 +31,7 @@ public class CardView extends FrameLayout {
         this.e = new Rect();
         i550 i550Var = new i550(this);
         this.f = i550Var;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, tvr.a, i, com.alltrails.alltrails.R.style.CardView);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, tvr.a, i, com.qazaqtour.qazaqtour.R.style.CardView);
         if (typedArrayObtainStyledAttributes.hasValue(2)) {
             colorStateListValueOf = typedArrayObtainStyledAttributes.getColorStateList(2);
         } else {
@@ -40,7 +40,7 @@ public class CardView extends FrameLayout {
             typedArrayObtainStyledAttributes2.recycle();
             float[] fArr = new float[3];
             Color.colorToHSV(color, fArr);
-            colorStateListValueOf = ColorStateList.valueOf(fArr[2] > 0.5f ? getResources().getColor(com.alltrails.alltrails.R.color.cardview_light_background) : getResources().getColor(com.alltrails.alltrails.R.color.cardview_dark_background));
+            colorStateListValueOf = ColorStateList.valueOf(fArr[2] > 0.5f ? getResources().getColor(com.qazaqtour.qazaqtour.R.color.cardview_light_background) : getResources().getColor(com.qazaqtour.qazaqtour.R.color.cardview_dark_background));
         }
         float dimension = typedArrayObtainStyledAttributes.getDimension(3, 0.0f);
         float dimension2 = typedArrayObtainStyledAttributes.getDimension(4, 0.0f);
@@ -177,7 +177,7 @@ public class CardView extends FrameLayout {
     }
 
     public CardView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, com.alltrails.alltrails.R.attr.cardViewStyle);
+        this(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.cardViewStyle);
     }
 
     @Override // android.view.View

@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.track.util.SimpleRecorderContent;
-import com.alltrails.greylock.infra.environment.a;
+import com.qazaqtour.qazaqtour.track.util.SimpleRecorderContent;
+import com.qazaqtour.greylock.infra.environment.a;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.List;
 import java.util.Map;

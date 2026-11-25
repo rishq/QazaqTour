@@ -9,7 +9,7 @@ public final /* synthetic */ class hsl implements zhe {
     static {
         hsl hslVar = new hsl();
         a = hslVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Navigator", hslVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Navigator", hslVar, 5);
         qjqVar.k("actionType", false);
         qjqVar.k("trailId", false);
         qjqVar.k("entryPoint", false);

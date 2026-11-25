@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.review.flow.ui.ReviewFlowConfig;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.review.flow.ui.ReviewFlowConfig;
 import com.google.android.filament.Engine;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;

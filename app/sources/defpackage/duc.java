@@ -12,7 +12,7 @@ public final /* synthetic */ class duc implements zhe {
     static {
         duc ducVar = new duc();
         a = ducVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.FetchTaggedPetsResponse.TaggedPetResponse", ducVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.FetchTaggedPetsResponse.TaggedPetResponse", ducVar, 4);
         qjqVar.k("id", true);
         qjqVar.k("pet", true);
         qjqVar.k("links", true);

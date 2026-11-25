@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
-import com.alltrails.alltrails.ui.trail.reviews.TrailReviewEditBottomSheet;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.trail.reviews.TrailReviewEditBottomSheet;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

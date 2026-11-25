@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.joran.action.Action;
-import com.alltrails.alltrails.ui.map.util.state.ManualCameraMode$Location;
+import com.qazaqtour.qazaqtour.ui.map.util.state.ManualCameraMode$Location;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.ColorTheme;
 import io.netty.handler.codec.http.HttpConstants;
@@ -331,7 +331,7 @@ public final class q93 extends lwx implements Function2 {
                         it = it8;
                     }
                     if (rexVar.a()) {
-                        veiVarB4.add(new j89("Why they differ", "Expected on a non-production flavor. CopyMapboxStyleToCache writes the bundled alltrails.json asset into the cache under this flavor's style id, so the file name says one style while the contents say the production one. It stops disagreeing once loadVectorStyle fetches the real style over the network.", l9a.Caution));
+                        veiVarB4.add(new j89("Why they differ", "Expected on a non-production flavor. CopyMapboxStyleToCache writes the bundled qazaqtour.json asset into the cache under this flavor's style id, so the file name says one style while the contents say the production one. It stops disagreeing once loadVectorStyle fetches the real style over the network.", l9a.Caution));
                     }
                 }
                 veiVarB3.addAll(a.a(veiVarB4));
@@ -457,7 +457,7 @@ public final class q93 extends lwx implements Function2 {
                     it = it10;
                 }
                 if (rexVar.a()) {
-                    veiVarB4.add(new j89("Why they differ", "Expected on a non-production flavor. CopyMapboxStyleToCache writes the bundled alltrails.json asset into the cache under this flavor's style id, so the file name says one style while the contents say the production one. It stops disagreeing once loadVectorStyle fetches the real style over the network.", l9a.Caution));
+                    veiVarB4.add(new j89("Why they differ", "Expected on a non-production flavor. CopyMapboxStyleToCache writes the bundled qazaqtour.json asset into the cache under this flavor's style id, so the file name says one style while the contents say the production one. It stops disagreeing once loadVectorStyle fetches the real style over the network.", l9a.Caution));
                 }
             }
             veiVarB3.addAll(a.a(veiVarB4));
@@ -576,7 +576,7 @@ public final class q93 extends lwx implements Function2 {
         ArrayList arrayList17 = new ArrayList(jz4.q(10, arrayList16));
         Iterator it12 = arrayList16.iterator();
         while (true) {
-            str = "Mapbox-owned — not in the AllTrails Studio account";
+            str = "Mapbox-owned — not in the QazaqTour Studio account";
             if (!it12.hasNext()) {
                 break;
             }
@@ -607,7 +607,7 @@ public final class q93 extends lwx implements Function2 {
                 veiVarB2 = a.b();
                 strA = etyVar.a();
                 if (strA == null) {
-                    j89Var2 = new j89("Studio", "Mapbox-owned — not in the AllTrails Studio account", l9a.Caution);
+                    j89Var2 = new j89("Studio", "Mapbox-owned — not in the QazaqTour Studio account", l9a.Caution);
                 } else {
                     j89Var2 = new j89("Studio", strA);
                 }
@@ -660,7 +660,7 @@ public final class q93 extends lwx implements Function2 {
             veiVarB2 = a.b();
             strA = etyVar.a();
             if (strA == null) {
-                j89Var2 = new j89("Studio", "Mapbox-owned — not in the AllTrails Studio account", l9a.Caution);
+                j89Var2 = new j89("Studio", "Mapbox-owned — not in the QazaqTour Studio account", l9a.Caution);
             } else {
                 j89Var2 = new j89("Studio", strA);
             }
@@ -1794,7 +1794,7 @@ public final class q93 extends lwx implements Function2 {
                         }
                         tfg tfgVarC6 = isg.c0(arrayList8);
                         tfg tfgVarC7 = isg.c0(sikVar2.h);
-                        StringBuilder sbN = coi.n("=== AllTrails offline map data ===\nMapbox enforces its limit against a de-duplicated, store-wide Maps TILE count that no public API exposes. The SUM above counts RESOURCES per region and double-counts packs shared between regions, so it is an upper bound; the largest single region is a lower bound. The authoritative number appears only in TILE_COUNT_EXCEEDED error text.\n\n-- Summary --\n");
+                        StringBuilder sbN = coi.n("=== QazaqTour offline map data ===\nMapbox enforces its limit against a de-duplicated, store-wide Maps TILE count that no public API exposes. The SUM above counts RESOURCES per region and double-counts packs shared between regions, so it is an upper bound; the largest single region is a lower bound. The authoritative number appears only in TILE_COUNT_EXCEEDED error text.\n\n-- Summary --\n");
                         for (z4x z4xVar5 : tfgVarC0.b) {
                             sbN.append(z4xVar5.a + ": " + z4xVar5.b);
                             sbN.append('\n');
@@ -1880,7 +1880,7 @@ public final class q93 extends lwx implements Function2 {
                         veiVarB2.addAll(iz4.j(j89VarM2, j89Var4, j89Var5, new j89("Expires", str4)));
                         oikVar = (oik) l1oVar.a.get(str31);
                         if (oikVar == null) {
-                            j89Var = new j89("AllTrails DB bundle", "no row — storage still counts toward the ceiling", l9a.Caution);
+                            j89Var = new j89("QazaqTour DB bundle", "no row — storage still counts toward the ceiling", l9a.Caution);
                         } else {
                             sb = new StringBuilder();
                             sb.append(oikVar.a);
@@ -1892,7 +1892,7 @@ public final class q93 extends lwx implements Function2 {
                                 sb.append(", ");
                                 sb.append(jdk.d(jLongValue2));
                             }
-                            j89Var = new j89("AllTrails DB bundle", sb.toString());
+                            j89Var = new j89("QazaqTour DB bundle", sb.toString());
                         }
                         veiVarB2.add(j89Var);
                         vei veiVarA = a.a(veiVarB2);
@@ -1985,7 +1985,7 @@ public final class q93 extends lwx implements Function2 {
                     veiVarB2.addAll(iz4.j(j89VarM3, j89Var6, j89Var7, new j89("Expires", str4)));
                     oikVar = (oik) l1oVar.a.get(str31);
                     if (oikVar == null) {
-                        j89Var = new j89("AllTrails DB bundle", "no row — storage still counts toward the ceiling", l9a.Caution);
+                        j89Var = new j89("QazaqTour DB bundle", "no row — storage still counts toward the ceiling", l9a.Caution);
                     } else {
                         sb = new StringBuilder();
                         sb.append(oikVar.a);
@@ -1997,7 +1997,7 @@ public final class q93 extends lwx implements Function2 {
                             sb.append(", ");
                             sb.append(jdk.d(jLongValue3));
                         }
-                        j89Var = new j89("AllTrails DB bundle", sb.toString());
+                        j89Var = new j89("QazaqTour DB bundle", sb.toString());
                     }
                     veiVarB2.add(j89Var);
                     vei veiVarA2 = a.a(veiVarB2);
@@ -2098,10 +2098,10 @@ public final class q93 extends lwx implements Function2 {
                         un0Var = un0.LifelineReminders;
                         break;
                     case 6:
-                        un0Var = un0.AlltrailsPromos;
+                        un0Var = un0.QazaqTourPromos;
                         break;
                     case 7:
-                        un0Var = un0.AlltrailsFeatures;
+                        un0Var = un0.QazaqTourFeatures;
                         break;
                     default:
                         k530.a();

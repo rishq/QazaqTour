@@ -2,16 +2,16 @@ package defpackage;
 
 import android.app.Activity;
 import android.graphics.Rect;
-import com.alltrails.alltrails.apiclient.IAllTrailsMapCreationService;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.model.rpc.response.BaseResponse;
-import com.alltrails.model.rpc.response.TileCacheAreaCollectionResponse;
-import com.alltrails.model.rpc.response.WaypointCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourMapCreationService;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.model.rpc.response.BaseResponse;
+import com.qazaqtour.model.rpc.response.TileCacheAreaCollectionResponse;
+import com.qazaqtour.model.rpc.response.WaypointCollectionResponse;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -247,7 +247,7 @@ public final /* synthetic */ class v5k implements Function1 {
                                     luj lujVar = (luj) kujVar;
                                     ihnVar = ihnVar6;
                                     try {
-                                        IAllTrailsMapCreationService.WaypointCreationRequestApi waypointCreationRequestApi = new IAllTrailsMapCreationService.WaypointCreationRequestApi();
+                                        IQazaqTourMapCreationService.WaypointCreationRequestApi waypointCreationRequestApi = new IQazaqTourMapCreationService.WaypointCreationRequestApi();
                                         waypointCreationRequestApi.name = name;
                                         waypointCreationRequestApi.description = description;
                                         waypointCreationRequestApi.latitude = lat;
@@ -343,7 +343,7 @@ public final /* synthetic */ class v5k implements Function1 {
                             new de5(new pe5() { // from class: agk
                                 @Override // defpackage.pe5
                                 public final void d(ee5 ee5Var) {
-                                    IAllTrailsMapCreationService.TileCacheAreaRequest tileCacheAreaRequest = new IAllTrailsMapCreationService.TileCacheAreaRequest();
+                                    IQazaqTourMapCreationService.TileCacheAreaRequest tileCacheAreaRequest = new IQazaqTourMapCreationService.TileCacheAreaRequest();
                                     tileCacheAreaRequest.tileLayerUid = uid;
                                     tileCacheAreaRequest.boundsPolyline = pointsData;
                                     egk egkVar2 = egkVar;

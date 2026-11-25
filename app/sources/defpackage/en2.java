@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.apiclient.IAllTrailsAuthenticationService;
-import com.alltrails.model.rpc.response.LoginRegisterResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourAuthenticationService;
+import com.qazaqtour.model.rpc.response.LoginRegisterResponse;
 import com.google.gson.Gson;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
@@ -11,7 +11,7 @@ import kotlin.jvm.functions.Function0;
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes.dex */
 public final class en2 implements avp {
-    public final IAllTrailsAuthenticationService a;
+    public final IQazaqTourAuthenticationService a;
     public final hm2 b;
     public final ba20 c;
     public final z420 d;
@@ -20,8 +20,8 @@ public final class en2 implements avp {
     public final io6 g;
     public final al5 h = new al5();
 
-    public en2(IAllTrailsAuthenticationService iAllTrailsAuthenticationService, hm2 hm2Var, ba20 ba20Var, z420 z420Var, nj2 nj2Var, Gson gson, io6 io6Var) {
-        this.a = iAllTrailsAuthenticationService;
+    public en2(IQazaqTourAuthenticationService iQazaqTourAuthenticationService, hm2 hm2Var, ba20 ba20Var, z420 z420Var, nj2 nj2Var, Gson gson, io6 io6Var) {
+        this.a = iQazaqTourAuthenticationService;
         this.b = hm2Var;
         this.c = ba20Var;
         this.d = z420Var;

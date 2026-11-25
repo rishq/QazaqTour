@@ -22,7 +22,7 @@
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"/>
-        <com.alltrails.seemoreview.SeeMoreView
+        <com.qazaqtour.seemoreview.SeeMoreView
             android:id="@+id/seeMoreView"
             android:tag="binding_2"
             android:layout_width="match_parent"
@@ -60,7 +60,7 @@
                 app:layout_constraintBottom_toBottomOf="@+id/reviewText"
                 app:layout_constraintEnd_toEndOf="parent"
                 style="?attr/denaliText200"/>
-        </com.alltrails.seemoreview.SeeMoreView>
+        </com.qazaqtour.seemoreview.SeeMoreView>
     </FrameLayout>
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/toggleContainer"

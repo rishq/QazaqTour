@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -13,16 +13,16 @@ public final class w00 extends lwx implements Function2 {
     public final /* synthetic */ un8 j;
     public final /* synthetic */ k7i k;
     public final /* synthetic */ ycd l;
-    public final /* synthetic */ AllTrailsSettingsFragment m;
+    public final /* synthetic */ QazaqTourSettingsFragment m;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ w00(un8 un8Var, k7i k7iVar, ycd ycdVar, Continuation continuation, AllTrailsSettingsFragment allTrailsSettingsFragment, byte b) {
+    public /* synthetic */ w00(un8 un8Var, k7i k7iVar, ycd ycdVar, Continuation continuation, QazaqTourSettingsFragment qazaqtourSettingsFragment, byte b) {
         super(2, continuation);
         this.h = b;
         this.j = un8Var;
         this.k = k7iVar;
         this.l = ycdVar;
-        this.m = allTrailsSettingsFragment;
+        this.m = qazaqtourSettingsFragment;
     }
 
     @Override // defpackage.x23
@@ -61,7 +61,7 @@ public final class w00 extends lwx implements Function2 {
     @Override // defpackage.x23
     public final Object invokeSuspend(Object obj) {
         byte b = this.h;
-        AllTrailsSettingsFragment allTrailsSettingsFragment = this.m;
+        QazaqTourSettingsFragment qazaqtourSettingsFragment = this.m;
         ycd ycdVar = this.l;
         k7i k7iVar = this.k;
         un8 un8Var = this.j;
@@ -72,7 +72,7 @@ public final class w00 extends lwx implements Function2 {
                 if (!z) {
                     hzg.W(obj);
                     l8i l8iVar = (l8i) un8Var.c;
-                    v00 v00Var = new v00(ycdVar, null, allTrailsSettingsFragment, (byte) 0);
+                    v00 v00Var = new v00(ycdVar, null, qazaqtourSettingsFragment, (byte) 0);
                     this.i = true;
                     if (e78.Q(l8iVar, k7iVar, v00Var, this) == vo6Var) {
                         return vo6Var;
@@ -91,7 +91,7 @@ public final class w00 extends lwx implements Function2 {
                 if (!z2) {
                     hzg.W(obj);
                     l8i l8iVar2 = (l8i) un8Var.c;
-                    v00 v00Var2 = new v00(ycdVar, null, allTrailsSettingsFragment, (byte) 1);
+                    v00 v00Var2 = new v00(ycdVar, null, qazaqtourSettingsFragment, (byte) 1);
                     this.i = true;
                     if (e78.Q(l8iVar2, k7iVar, v00Var2, this) == vo6Var2) {
                         return vo6Var2;
@@ -110,7 +110,7 @@ public final class w00 extends lwx implements Function2 {
                 if (!z3) {
                     hzg.W(obj);
                     l8i l8iVar3 = (l8i) un8Var.c;
-                    v00 v00Var3 = new v00(ycdVar, null, allTrailsSettingsFragment, (byte) 2);
+                    v00 v00Var3 = new v00(ycdVar, null, qazaqtourSettingsFragment, (byte) 2);
                     this.i = true;
                     if (e78.Q(l8iVar3, k7iVar, v00Var3, this) == vo6Var3) {
                         return vo6Var3;
@@ -129,7 +129,7 @@ public final class w00 extends lwx implements Function2 {
                 if (!z4) {
                     hzg.W(obj);
                     l8i l8iVar4 = (l8i) un8Var.c;
-                    v00 v00Var4 = new v00(ycdVar, null, allTrailsSettingsFragment, (byte) 3);
+                    v00 v00Var4 = new v00(ycdVar, null, qazaqtourSettingsFragment, (byte) 3);
                     this.i = true;
                     if (e78.Q(l8iVar4, k7iVar, v00Var4, this) == vo6Var4) {
                         return vo6Var4;
@@ -148,7 +148,7 @@ public final class w00 extends lwx implements Function2 {
                 if (!z5) {
                     hzg.W(obj);
                     l8i l8iVar5 = (l8i) un8Var.c;
-                    v00 v00Var5 = new v00(ycdVar, null, allTrailsSettingsFragment, (byte) 4);
+                    v00 v00Var5 = new v00(ycdVar, null, qazaqtourSettingsFragment, (byte) 4);
                     this.i = true;
                     if (e78.Q(l8iVar5, k7iVar, v00Var5, this) == vo6Var5) {
                         return vo6Var5;

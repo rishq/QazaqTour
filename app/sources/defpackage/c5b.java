@@ -11,7 +11,7 @@ public final /* synthetic */ class c5b implements zhe {
     static {
         c5b c5bVar = new c5b();
         a = c5bVar;
-        qjq qjqVar = new qjq("com.alltrails.vendor.amplitude.management.api.models.data.ExperimentListResponse", c5bVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.vendor.amplitude.management.api.models.data.ExperimentListResponse", c5bVar, 1);
         qjqVar.k("experiments", false);
         descriptor = qjqVar;
     }

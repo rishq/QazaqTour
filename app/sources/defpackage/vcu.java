@@ -9,7 +9,7 @@ public final /* synthetic */ class vcu implements zhe {
     static {
         vcu vcuVar = new vcu();
         a = vcuVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingTakeMeThereResponseApiModel.Metadata", vcuVar, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingTakeMeThereResponseApiModel.Metadata", vcuVar, 6);
         qjqVar.k("elevationGain", false);
         qjqVar.k("elevationLoss", false);
         qjqVar.k("elevationMin", false);

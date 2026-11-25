@@ -9,7 +9,7 @@ public final /* synthetic */ class tec implements zhe {
     static {
         tec tecVar = new tec();
         a = tecVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.NativeResumeCancelledSub", tecVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.NativeResumeCancelledSub", tecVar, 2);
         qjqVar.k("tier", false);
         qjqVar.k("hoursLeftInSub", false);
         descriptor = qjqVar;

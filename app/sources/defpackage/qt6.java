@@ -5,10 +5,10 @@ import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliButtonFlatMedium;
-import com.alltrails.denali.view.DenaliButtonPrimaryMedium;
-import com.alltrails.privacylineitem.PrivacyLineItem;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliButtonFlatMedium;
+import com.qazaqtour.denali.view.DenaliButtonPrimaryMedium;
+import com.qazaqtour.privacylineitem.PrivacyLineItem;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 

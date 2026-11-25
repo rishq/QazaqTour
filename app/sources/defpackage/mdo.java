@@ -9,6 +9,6 @@ public final class mdo {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.outdoor.lens.domain.navigation.destination.OutdoorLensDestination", uosVar.b(pdo.class), new ceh[]{uosVar.b(ndo.class), uosVar.b(odo.class)}, new egh[]{new mgn("com.alltrails.outdoor.lens.domain.navigation.destination.OutdoorLensDestination.Landmark", ndo.INSTANCE, new Annotation[0]), new mgn("com.alltrails.outdoor.lens.domain.navigation.destination.OutdoorLensDestination.Observations", odo.INSTANCE, new Annotation[0])}, new Annotation[0]);
+        return new v1v("com.qazaqtour.outdoor.lens.domain.navigation.destination.OutdoorLensDestination", uosVar.b(pdo.class), new ceh[]{uosVar.b(ndo.class), uosVar.b(odo.class)}, new egh[]{new mgn("com.qazaqtour.outdoor.lens.domain.navigation.destination.OutdoorLensDestination.Landmark", ndo.INSTANCE, new Annotation[0]), new mgn("com.qazaqtour.outdoor.lens.domain.navigation.destination.OutdoorLensDestination.Observations", odo.INSTANCE, new Annotation[0])}, new Annotation[0]);
     }
 }

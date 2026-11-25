@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
-import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;
-import com.alltrails.infra.deeplink.navtypes.ResultEntryPoint;
-import com.alltrails.observations.domain.navigation.UploadEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.LogbookEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.ResultEntryPoint;
+import com.qazaqtour.observations.domain.navigation.UploadEntryPoint;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes4.dex */

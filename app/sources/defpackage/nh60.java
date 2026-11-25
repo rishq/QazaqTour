@@ -18,7 +18,7 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.core.graphics.drawable.IconCompat;
 import ch.qos.logback.core.joran.action.Action;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.android.installreferrer.api.InstallReferrerClient;
 import com.google.android.gms.internal.ads.zzaz;
 import com.mapbox.geojson.Point;

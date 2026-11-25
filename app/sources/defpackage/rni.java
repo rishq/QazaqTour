@@ -1,12 +1,12 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.model.rpc.response.BaseResponse;
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
-import com.alltrails.model.rpc.response.UserListDeleteResponse;
-import com.alltrails.model.rpc.response.UserListItemCollectionResponse;
-import com.alltrails.model.rpc.response.UserListItemDeleteResponse;
-import com.alltrails.model.rpc.response.UserListItemResponse;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.model.rpc.response.BaseResponse;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.model.rpc.response.UserListDeleteResponse;
+import com.qazaqtour.model.rpc.response.UserListItemCollectionResponse;
+import com.qazaqtour.model.rpc.response.UserListItemDeleteResponse;
+import com.qazaqtour.model.rpc.response.UserListItemResponse;
 import java.util.Arrays;
 import java.util.Iterator;
 import java.util.List;

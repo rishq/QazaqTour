@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.FilterKt;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.FilterKt;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 

@@ -46,13 +46,13 @@ public final class vwc extends rty {
             RollingFileAppender rollingFileAppender = new RollingFileAppender();
             rollingFileAppender.setContext(loggerContext);
             rollingFileAppender.setAppend(true);
-            rollingFileAppender.setFile(strConcat.concat("/AllTrails-latest.txt"));
+            rollingFileAppender.setFile(strConcat.concat("/QazaqTour-latest.txt"));
             SizeAndTimeBasedFNATP sizeAndTimeBasedFNATP = new SizeAndTimeBasedFNATP();
             sizeAndTimeBasedFNATP.setContext(loggerContext);
             sizeAndTimeBasedFNATP.setMaxFileSize(new FileSize(8000000L));
             TimeBasedRollingPolicy timeBasedRollingPolicy = new TimeBasedRollingPolicy();
             timeBasedRollingPolicy.setContext(loggerContext);
-            timeBasedRollingPolicy.setFileNamePattern(strConcat.concat("/AllTrails.%d{yyyy-MM-dd}.%i.txt"));
+            timeBasedRollingPolicy.setFileNamePattern(strConcat.concat("/QazaqTour.%d{yyyy-MM-dd}.%i.txt"));
             timeBasedRollingPolicy.setMaxHistory(10);
             timeBasedRollingPolicy.setTimeBasedFileNamingAndTriggeringPolicy(sizeAndTimeBasedFNATP);
             timeBasedRollingPolicy.setParent(rollingFileAppender);

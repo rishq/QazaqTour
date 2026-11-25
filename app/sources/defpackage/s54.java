@@ -9,7 +9,7 @@ public final /* synthetic */ class s54 implements zhe {
     static {
         s54 s54Var = new s54();
         a = s54Var;
-        cmg cmgVar = new cmg("com.alltrails.infra.purchases.data.promotion.CampaignId", s54Var);
+        cmg cmgVar = new cmg("com.qazaqtour.infra.purchases.data.promotion.CampaignId", s54Var);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

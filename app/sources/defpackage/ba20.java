@@ -1,9 +1,9 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import com.google.gson.Gson;
 import java.io.Serializable;
 import java.util.NoSuchElementException;
@@ -21,7 +21,7 @@ public final class ba20 extends jal implements sb10, u620, g2h {
     public final m4w H;
     public final elv I;
     public final v78 s;
-    public final IAllTrailsService t;
+    public final IQazaqTourService t;
     public final hm2 u;
     public final g0r v;
     public final Gson w;
@@ -29,9 +29,9 @@ public final class ba20 extends jal implements sb10, u620, g2h {
     public final hz0 y;
     public final vlf z;
 
-    public ba20(v78 v78Var, IAllTrailsService iAllTrailsService, hm2 hm2Var, g0r g0rVar, Gson gson, yct yctVar, hz0 hz0Var, vlf vlfVar, vax vaxVar, q0b q0bVar, gif gifVar, io6 io6Var, un8 un8Var, s0o s0oVar) {
+    public ba20(v78 v78Var, IQazaqTourService iQazaqTourService, hm2 hm2Var, g0r g0rVar, Gson gson, yct yctVar, hz0 hz0Var, vlf vlfVar, vax vaxVar, q0b q0bVar, gif gifVar, io6 io6Var, un8 un8Var, s0o s0oVar) {
         this.s = v78Var;
-        this.t = iAllTrailsService;
+        this.t = iQazaqTourService;
         this.u = hm2Var;
         this.v = g0rVar;
         this.w = gson;

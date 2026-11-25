@@ -7,38 +7,38 @@ import kotlin.Metadata;
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\r\b\u0086\u0081\u0002\u0018\u0000 \u00022\b\u0012\u0004\u0012\u00020\u00000\u0001:\u0001\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007j\u0002\b\bj\u0002\b\tj\u0002\b\nj\u0002\b\u000bj\u0002\b\fj\u0002\b\r¨\u0006\u000e"}, d2 = {"La26;", "", "Companion", "z16", "Dismiss", "RequestFollow", "RequestFollowBack", "Block", "Unblock", "Unfollow", "Retract", "Accept", "Deny", "RemoveFollower", "AllTrails.cmty:cmty-connections-data"}, k = 1, mv = {2, 4, 0}, xi = 48)
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\r\b\u0086\u0081\u0002\u0018\u0000 \u00022\b\u0012\u0004\u0012\u00020\u00000\u0001:\u0001\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007j\u0002\b\bj\u0002\b\tj\u0002\b\nj\u0002\b\u000bj\u0002\b\fj\u0002\b\r¨\u0006\u000e"}, d2 = {"La26;", "", "Companion", "z16", "Dismiss", "RequestFollow", "RequestFollowBack", "Block", "Unblock", "Unfollow", "Retract", "Accept", "Deny", "RemoveFollower", "QazaqTour.cmty:cmty-connections-data"}, k = 1, mv = {2, 4, 0}, xi = 48)
 public final class a26 {
 
-    @SerializedName("urn:alltrails:connect:accept-request")
+    @SerializedName("urn:qazaqtour:connect:accept-request")
     public static final a26 Accept;
 
-    @SerializedName("urn:alltrails:connect:block")
+    @SerializedName("urn:qazaqtour:connect:block")
     public static final a26 Block;
     public static final z16 Companion;
 
-    @SerializedName("urn:alltrails:connect:deny-request")
+    @SerializedName("urn:qazaqtour:connect:deny-request")
     public static final a26 Deny;
 
-    @SerializedName("urn:alltrails:connect:dismiss")
+    @SerializedName("urn:qazaqtour:connect:dismiss")
     public static final a26 Dismiss;
 
-    @SerializedName("urn:alltrails:connect:remove-follower")
+    @SerializedName("urn:qazaqtour:connect:remove-follower")
     public static final a26 RemoveFollower;
 
-    @SerializedName("urn:alltrails:connect:request-follow")
+    @SerializedName("urn:qazaqtour:connect:request-follow")
     public static final a26 RequestFollow;
 
-    @SerializedName("urn:alltrails:connect:request-follow-back")
+    @SerializedName("urn:qazaqtour:connect:request-follow-back")
     public static final a26 RequestFollowBack;
 
-    @SerializedName("urn:alltrails:connect:retract-request")
+    @SerializedName("urn:qazaqtour:connect:retract-request")
     public static final a26 Retract;
 
-    @SerializedName("urn:alltrails:connect:unblock")
+    @SerializedName("urn:qazaqtour:connect:unblock")
     public static final a26 Unblock;
 
-    @SerializedName("urn:alltrails:connect:unfollow")
+    @SerializedName("urn:qazaqtour:connect:unfollow")
     public static final a26 Unfollow;
     public static final /* synthetic */ a26[] b;
     public static final /* synthetic */ yra c;

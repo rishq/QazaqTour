@@ -2,12 +2,12 @@ package defpackage;
 
 import android.app.Activity;
 import android.content.Intent;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
-import com.alltrails.alltrails.ui.contentlist.collablists.invite.InviteInformationModalDialog;
-import com.alltrails.alltrails.ui.contentlist.listmapview.ListMapViewComposeFragment;
-import com.alltrails.alltrails.ui.list.createactivity.CreateListActivity;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.cmty.collab.lists.ui.ListLeaveArguments;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.invite.InviteInformationModalDialog;
+import com.qazaqtour.qazaqtour.ui.contentlist.listmapview.ListMapViewComposeFragment;
+import com.qazaqtour.qazaqtour.ui.list.createactivity.CreateListActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.cmty.collab.lists.ui.ListLeaveArguments;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;

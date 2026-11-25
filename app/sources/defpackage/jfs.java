@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.content.Intent;
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditActivity;
 import java.io.Serializable;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

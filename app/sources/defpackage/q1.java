@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.map.area.download.AreaDownloadWorker;
+import com.qazaqtour.infra.map.area.download.AreaDownloadWorker;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.List;
 import kotlin.Unit;
@@ -353,7 +353,7 @@ public final class q1 extends lwx implements Function2 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object invokeSuspend(java.lang.Object r35) throws com.alltrails.infra.network.offline.NoConnectionException {
+    public final java.lang.Object invokeSuspend(java.lang.Object r35) throws com.qazaqtour.infra.network.offline.NoConnectionException {
         /*
             Method dump skipped, instruction units count: 2738
             To view this dump add '--comments-level debug' option

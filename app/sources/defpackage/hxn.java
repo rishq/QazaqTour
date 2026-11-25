@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.observations.domain.navigation.UploadEntryPoint;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.observations.domain.navigation.UploadEntryPoint;
 import io.ktor.http.parsing.ParserDslKt;
 import java.util.List;
 import kotlin.Unit;

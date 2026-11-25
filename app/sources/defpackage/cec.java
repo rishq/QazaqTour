@@ -9,6 +9,6 @@ public final class cec {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState", uosVar.b(ffc.class), new ceh[]{uosVar.b(gec.class), uosVar.b(kec.class), uosVar.b(oec.class), uosVar.b(sec.class), uosVar.b(wec.class), uosVar.b(afc.class), uosVar.b(efc.class)}, new egh[]{dec.a, hec.a, lec.a, pec.a, tec.a, xec.a, bfc.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState", uosVar.b(ffc.class), new ceh[]{uosVar.b(gec.class), uosVar.b(kec.class), uosVar.b(oec.class), uosVar.b(sec.class), uosVar.b(wec.class), uosVar.b(afc.class), uosVar.b(efc.class)}, new egh[]{dec.a, hec.a, lec.a, pec.a, tec.a, xec.a, bfc.a}, new Annotation[0]);
     }
 }

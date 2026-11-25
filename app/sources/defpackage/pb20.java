@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.worker.map.MapDownloadException;
+import com.qazaqtour.qazaqtour.worker.map.MapDownloadException;
 import com.mapbox.bindgen.Expected;
 import com.mapbox.common.TileRegion;
 import com.mapbox.common.TileRegionCallback;

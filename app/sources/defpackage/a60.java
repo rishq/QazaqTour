@@ -35,7 +35,7 @@ public final class a60 {
     public final String toString() {
         String strA = c60.a(this.a);
         String strM34toStringimpl = b40.c.m34toStringimpl(this.c);
-        StringBuilder sb = new StringBuilder("AlltrailsMapLayerDownload(layerUid=");
+        StringBuilder sb = new StringBuilder("QazaqTourMapLayerDownload(layerUid=");
         sb.append(strA);
         sb.append(", downloadStatus=");
         sb.append(this.b);

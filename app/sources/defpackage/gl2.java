@@ -9,6 +9,6 @@ public final class gl2 {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.infra.auth.domain.AuthTrigger.ForcedLogOut", uosVar.b(ll2.class), new ceh[]{uosVar.b(hl2.class), uosVar.b(kl2.class)}, new egh[]{new mgn("com.alltrails.infra.auth.domain.AuthTrigger.ForcedLogOut.ExpiredToken", hl2.INSTANCE, new Annotation[0]), il2.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.infra.auth.domain.AuthTrigger.ForcedLogOut", uosVar.b(ll2.class), new ceh[]{uosVar.b(hl2.class), uosVar.b(kl2.class)}, new egh[]{new mgn("com.qazaqtour.infra.auth.domain.AuthTrigger.ForcedLogOut.ExpiredToken", hl2.INSTANCE, new Annotation[0]), il2.a}, new Annotation[0]);
     }
 }

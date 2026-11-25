@@ -5,7 +5,7 @@
     <include
         android:id="@+id/select_activity_toolbar"
         layout="@layout/toolbar"/>
-    <com.alltrails.alltrails.util.ui.MultiSelectRecyclerView
+    <com.qazaqtour.qazaqtour.util.ui.MultiSelectRecyclerView
         android:id="@+id/dialog_fragment_activity_selection_listview"
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -13,7 +13,7 @@
         android:layout_marginRight="@dimen/space_8"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/select_activity_toolbar"/>
-    <com.alltrails.denali.view.DenaliButtonPrimaryMedium
+    <com.qazaqtour.denali.view.DenaliButtonPrimaryMedium
         android:id="@+id/selectActivitySaveButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

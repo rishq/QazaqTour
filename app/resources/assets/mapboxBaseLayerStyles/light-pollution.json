@@ -18,85 +18,85 @@
     "bearing": 0,
     "pitch": 0,
     "sources": {
-        "mapbox://alltrails.c46rlaah": {
-            "url": "mapbox://alltrails.c46rlaah",
+        "mapbox://qazaqtour.c46rlaah": {
+            "url": "mapbox://qazaqtour.c46rlaah",
             "type": "raster",
             "tileSize": 256
         },
-        "mapbox://alltrails.7slffyz8": {
-            "url": "mapbox://alltrails.7slffyz8",
+        "mapbox://qazaqtour.7slffyz8": {
+            "url": "mapbox://qazaqtour.7slffyz8",
             "type": "raster",
             "tileSize": 256
         },
-        "mapbox://alltrails.06vhgmq8": {
-            "url": "mapbox://alltrails.06vhgmq8",
+        "mapbox://qazaqtour.06vhgmq8": {
+            "url": "mapbox://qazaqtour.06vhgmq8",
             "type": "raster",
             "tileSize": 256
         },
-        "mapbox://alltrails.cx7n5dj6": {
-            "url": "mapbox://alltrails.cx7n5dj6",
+        "mapbox://qazaqtour.cx7n5dj6": {
+            "url": "mapbox://qazaqtour.cx7n5dj6",
             "type": "raster",
             "tileSize": 256
         },
-        "mapbox://alltrails.115oblid": {
-            "url": "mapbox://alltrails.115oblid",
+        "mapbox://qazaqtour.115oblid": {
+            "url": "mapbox://qazaqtour.115oblid",
             "type": "raster",
             "tileSize": 256
         },
-        "mapbox://alltrails.35b2ujbw": {
-            "url": "mapbox://alltrails.35b2ujbw",
+        "mapbox://qazaqtour.35b2ujbw": {
+            "url": "mapbox://qazaqtour.35b2ujbw",
             "type": "raster",
             "tileSize": 256
         }
     },
-    "sprite": "mapbox://sprites/alltrails/cjvzvxr4f1oa41ct09tqtsjvp/ck2u8j60r58fu0sgyxrigm3cu",
-    "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf",
+    "sprite": "mapbox://sprites/qazaqtour/cjvzvxr4f1oa41ct09tqtsjvp/ck2u8j60r58fu0sgyxrigm3cu",
+    "glyphs": "mapbox://fonts/qazaqtour/{fontstack}/{range}.pbf",
     "layers": [
         {
-            "id": "alltrails-c46rlaah",
+            "id": "qazaqtour-c46rlaah",
             "type": "raster",
-            "source": "mapbox://alltrails.c46rlaah",
+            "source": "mapbox://qazaqtour.c46rlaah",
             "layout": {},
             "paint": {}
         },
         {
-            "id": "alltrails-7slffyz8",
+            "id": "qazaqtour-7slffyz8",
             "type": "raster",
-            "source": "mapbox://alltrails.7slffyz8",
+            "source": "mapbox://qazaqtour.7slffyz8",
             "layout": {},
             "paint": {}
         },
         {
-            "id": "alltrails-06vhgmq8",
+            "id": "qazaqtour-06vhgmq8",
             "type": "raster",
-            "source": "mapbox://alltrails.06vhgmq8",
+            "source": "mapbox://qazaqtour.06vhgmq8",
             "layout": {},
             "paint": {
                 "raster-opacity": 1
             }
         },
         {
-            "id": "alltrails-cx7n5dj6",
+            "id": "qazaqtour-cx7n5dj6",
             "type": "raster",
-            "source": "mapbox://alltrails.cx7n5dj6",
+            "source": "mapbox://qazaqtour.cx7n5dj6",
             "layout": {},
             "paint": {
                 "raster-opacity": 1
             }
         },
         {
-            "id": "alltrails-115oblid",
+            "id": "qazaqtour-115oblid",
             "type": "raster",
-            "source": "mapbox://alltrails.115oblid",
+            "source": "mapbox://qazaqtour.115oblid",
             "layout": {},
             "paint": {
                 "raster-opacity": 1
             }
         },
         {
-            "id": "alltrails-35b2ujbw",
+            "id": "qazaqtour-35b2ujbw",
             "type": "raster",
-            "source": "mapbox://alltrails.35b2ujbw",
+            "source": "mapbox://qazaqtour.35b2ujbw",
             "layout": {},
             "paint": {}
         }
@@ -104,7 +104,7 @@
     "created": "2019-05-22T23:55:29.826Z",
     "modified": "2019-05-26T17:32:37.500Z",
     "id": "cjvzvxr4f1oa41ct09tqtsjvp",
-    "owner": "alltrails",
+    "owner": "qazaqtour",
     "visibility": "private",
     "protected": true,
     "draft": false

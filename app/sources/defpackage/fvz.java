@@ -45,7 +45,7 @@ public final class fvz extends bl20 implements a6x {
         this.i = y9aVar;
         this.k = y9aVar;
         oh4 oh4VarC = ued.c(new vpn(new vpn(ut3.g0(j740.v(new p2d(r53Var.a.g(pqf.h), (byte) 8)), j740.v(s0oVar.b(0L)), new vpn(new jnu(g1sVar, b), b2), new gp2(4, continuation, b3)), (byte) 15), (byte) 16), new avz(continuation, this, b4));
-        y61 y61Var = new y61(2, this, fvz.class, "processHighlights", "processHighlights(Lcom/alltrails/base/data/Load;)V", 4, (byte) 23);
+        y61 y61Var = new y61(2, this, fvz.class, "processHighlights", "processHighlights(Lcom/qazaqtour/base/data/Load;)V", 4, (byte) 23);
         byte b5 = 2;
         uq50.O(new ced(oh4VarC, y61Var, b5), a930.G(this));
         uq50.O(new ced(g1sVarU, new sno(this, continuation, (byte) 26), b5), a930.G(this));

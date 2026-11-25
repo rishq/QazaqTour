@@ -21,7 +21,7 @@ import android.window.OnBackInvokedDispatcher;
 import androidx.activity.ComponentActivity;
 import androidx.lifecycle.ReportFragment;
 import androidx.lifecycle.a;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.c6o;
 import defpackage.cg5;
 import defpackage.de1;

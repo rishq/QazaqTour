@@ -2,8 +2,8 @@ package defpackage;
 
 import android.net.Uri;
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.video.upload.android.usecase.PrepareVideoUploadUseCase$NotAVideoException;
-import com.alltrails.infra.video.upload.android.usecase.PrepareVideoUploadUseCase$VideoTooLongException;
+import com.qazaqtour.infra.video.upload.android.usecase.PrepareVideoUploadUseCase$NotAVideoException;
+import com.qazaqtour.infra.video.upload.android.usecase.PrepareVideoUploadUseCase$VideoTooLongException;
 import java.io.File;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

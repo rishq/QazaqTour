@@ -39,7 +39,7 @@ public final class jbq extends bl20 {
         e6x e6xVarO = al6.O(0);
         this.k = e6xVarO;
         Continuation continuation = null;
-        this.l = oo3.U(j740.v(new nfd(new ced(ued.c(e6xVarO, new k1g(continuation, (Object) this, (byte) 19)), new cbq((Object) this, continuation, (byte) 1), (byte) 2), dgnVar.t(jP), new ibq(3, this, jbq.class, "toUiState", "toUiState(Lcom/alltrails/shared/page/ui/domain/foryou/model/PhotoStoryResult;Ljava/util/Set;)Lcom/alltrails/feature/photostory/ui/PhotoStoryUiState;", 4))), a930.G(this), i5w.b, ebq.a);
+        this.l = oo3.U(j740.v(new nfd(new ced(ued.c(e6xVarO, new k1g(continuation, (Object) this, (byte) 19)), new cbq((Object) this, continuation, (byte) 1), (byte) 2), dgnVar.t(jP), new ibq(3, this, jbq.class, "toUiState", "toUiState(Lcom/qazaqtour/shared/page/ui/domain/foryou/model/PhotoStoryResult;Ljava/util/Set;)Lcom/qazaqtour/feature/photostory/ui/PhotoStoryUiState;", 4))), a930.G(this), i5w.b, ebq.a);
     }
 
     @Override // defpackage.bl20

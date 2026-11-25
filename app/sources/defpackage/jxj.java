@@ -8,7 +8,7 @@ import kotlin.jvm.functions.Function2;
 /* JADX INFO: loaded from: classes3.dex */
 public final class jxj {
     public static final LayerPosition c = new LayerPosition(null, null, null);
-    public static final Set d = w52.a0(new String[]{"osm-alltrails-lines-private", "at_polyline_anchor", "content.polyline", "recorder_map_divider"});
+    public static final Set d = w52.a0(new String[]{"osm-qazaqtour-lines-private", "at_polyline_anchor", "content.polyline", "recorder_map_divider"});
     public final Function2 a;
     public final gh5 b;
 

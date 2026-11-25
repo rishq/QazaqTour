@@ -2,7 +2,7 @@ package defpackage;
 
 import android.app.Activity;
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.time.LocalDate;
 import java.util.List;
 import kotlin.coroutines.h;
@@ -127,7 +127,7 @@ public final class n93 implements m7v {
             Object objO0 = wceVar2.o0();
             pk5 pk5Var = qk5.a;
             if (z || objO0 == pk5Var) {
-                jv1 jv1Var = new jv1(2, r93Var2, r93.class, "toggle", "toggle(Lcom/alltrails/infra/experiment/FeatureFlag;Z)V", 0, (byte) 3);
+                jv1 jv1Var = new jv1(2, r93Var2, r93.class, "toggle", "toggle(Lcom/qazaqtour/infra/experiment/FeatureFlag;Z)V", 0, (byte) 3);
                 wceVar2.R0(jv1Var);
                 objO0 = jv1Var;
             }

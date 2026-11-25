@@ -14,7 +14,7 @@ import androidx.datastore.core.CorruptionException;
 import androidx.datastore.preferences.protobuf.InvalidProtocolBufferException;
 import androidx.datastore.preferences.protobuf.e;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.internal.ads.zzauj;
 import com.google.android.gms.tasks.Task;
 import com.google.android.gms.tasks.Tasks;

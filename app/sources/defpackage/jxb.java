@@ -11,7 +11,7 @@ public final /* synthetic */ class jxb implements zhe {
     static {
         jxb jxbVar = new jxb();
         a = jxbVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.ExploreSuggestionsResponseApiModel", jxbVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.ExploreSuggestionsResponseApiModel", jxbVar, 2);
         qjqVar.k("searchResults", true);
         qjqVar.k("filters", true);
         descriptor = qjqVar;

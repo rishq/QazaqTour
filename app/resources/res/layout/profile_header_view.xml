@@ -145,7 +145,7 @@
             app:layout_constraintTop_toBottomOf="@+id/headerLocationText"
             layout="@layout/profile_connect_button_medium"/>
     </com.google.android.flexbox.FlexboxLayout>
-    <com.alltrails.multiuseravatar.HorizontalMultiUserAvatar
+    <com.qazaqtour.multiuseravatar.HorizontalMultiUserAvatar
         android:id="@+id/mutualFollowersWidget"
         android:visibility="gone"
         android:layout_width="0dp"

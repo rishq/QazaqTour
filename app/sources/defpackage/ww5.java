@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.model.MapIdentifier;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.FileOutputStream;

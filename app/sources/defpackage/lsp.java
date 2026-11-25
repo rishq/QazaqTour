@@ -9,7 +9,7 @@ public final /* synthetic */ class lsp implements zhe {
     static {
         lsp lspVar = new lsp();
         a = lspVar;
-        qjq qjqVar = new qjq("com.alltrails.debug.drawer.toolboxes.experiments.PayloadExperimentRepository.CustomVariantRecord", lspVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.debug.drawer.toolboxes.experiments.PayloadExperimentRepository.CustomVariantRecord", lspVar, 2);
         qjqVar.k("name", false);
         qjqVar.k("jsonText", false);
         descriptor = qjqVar;

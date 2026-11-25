@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.netty.handler.codec.rtsp.RtspHeaders;
 import java.util.ArrayList;
 import java.util.Iterator;

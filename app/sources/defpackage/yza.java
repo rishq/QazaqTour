@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseBodyNotPresentException;
+import com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseBodyNotPresentException;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;

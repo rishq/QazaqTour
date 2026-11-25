@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.invalid.localmunity.feedpages.tabs.CommunityTab;
 import com.google.android.material.appbar.AppBarLayout;
 import java.util.List;
 import kotlin.jvm.internal.Intrinsics;

@@ -9,7 +9,7 @@ public final /* synthetic */ class mkn implements zhe {
     static {
         mkn mknVar = new mkn();
         a = mknVar;
-        qjq qjqVar = new qjq("com.alltrails.observations.data.models.ObservationApiResponse.Description", mknVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.observations.data.models.ObservationApiResponse.Description", mknVar, 3);
         qjqVar.k("value", false);
         qjqVar.k("citation", true);
         qjqVar.k("citationSource", true);

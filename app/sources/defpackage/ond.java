@@ -9,7 +9,7 @@ public final /* synthetic */ class ond implements zhe {
     static {
         ond ondVar = new ond();
         a = ondVar;
-        qjq qjqVar = new qjq("com.alltrails.navigator.multisegment.domain.FocusedSegment", ondVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.multisegment.domain.FocusedSegment", ondVar, 2);
         qjqVar.k("localMapId", false);
         qjqVar.k("segmentIndex", false);
         descriptor = qjqVar;

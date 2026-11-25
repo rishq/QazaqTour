@@ -14,19 +14,19 @@ import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import androidx.preference.Preference;
 import androidx.viewpager2.widget.ViewPager2;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.activitytabs.ActivityTabsFragment;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
-import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab;
-import com.alltrails.invalid.localmunity.page.CommunityActivity;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
-import com.alltrails.alltrails.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
-import com.alltrails.cmty.collab.lists.ui.collaboratorsdrawer.CollaboratorsDrawerFragment;
-import com.alltrails.cmty.collab.lists.ui.decisiondrawer.CollabListDecisionDrawerFragment;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
-import com.alltrails.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.activitytabs.ActivityTabsFragment;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
+import com.qazaqtour.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.qazaqtour.invalid.localmunity.feedpages.tabs.CommunityTab;
+import com.qazaqtour.invalid.localmunity.page.CommunityActivity;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.qazaqtour.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
+import com.qazaqtour.cmty.collab.lists.ui.collaboratorsdrawer.CollaboratorsDrawerFragment;
+import com.qazaqtour.cmty.collab.lists.ui.decisiondrawer.CollabListDecisionDrawerFragment;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 import com.google.firebase.crashlytics.FirebaseCrashlytics;
 import io.netty.handler.codec.http.HttpConstants;
@@ -305,7 +305,7 @@ public final class fl extends lwx implements Function2 {
                 Object obj4 = xm8Var.k(((x3b) this.j).a).b;
                 JSONObject jSONObject = obj4 instanceof JSONObject ? (JSONObject) obj4 : null;
                 if (jSONObject == null && (obj4 instanceof JSONArray)) {
-                    tfj.k(ab0Var.d.a(), "AmplitudeClientManager", "Amplitude variant payload was a JSONArray, not a JSONObject. Alltrails payload implementation expects a JSONObject.", null, null, luv.b(pfj.a), 12);
+                    tfj.k(ab0Var.d.a(), "AmplitudeClientManager", "Amplitude variant payload was a JSONArray, not a JSONObject. QazaqTour payload implementation expects a JSONObject.", null, null, luv.b(pfj.a), 12);
                 }
                 return jSONObject;
             case 6:
@@ -767,7 +767,7 @@ public final class fl extends lwx implements Function2 {
                 vo6 vo6Var30 = vo6.COROUTINE_SUSPENDED;
                 hzg.W(obj);
                 boolean zBooleanValue3 = bool.booleanValue();
-                final com.alltrails.invalid.localmunity.connections.integrations.permission.a aVar4 = (com.alltrails.invalid.localmunity.connections.integrations.permission.a) this.j;
+                final com.qazaqtour.invalid.localmunity.connections.integrations.permission.a aVar4 = (com.qazaqtour.invalid.localmunity.connections.integrations.permission.a) this.j;
                 b6x b6xVar = aVar4.d;
                 if (zBooleanValue3) {
                     final byte b = i == true ? (byte) 1 : (byte) 0;
@@ -775,7 +775,7 @@ public final class fl extends lwx implements Function2 {
                         @Override // kotlin.jvm.functions.Function1
                         public final Object invoke(Object obj12) {
                             byte b2 = b;
-                            com.alltrails.invalid.localmunity.connections.integrations.permission.a aVar5 = aVar4;
+                            com.qazaqtour.invalid.localmunity.connections.integrations.permission.a aVar5 = aVar4;
                             switch (b2) {
                                 case 0:
                                     pw5 pw5Var = aVar5.f;
@@ -798,7 +798,7 @@ public final class fl extends lwx implements Function2 {
                         @Override // kotlin.jvm.functions.Function1
                         public final Object invoke(Object obj12) {
                             byte b3 = b2;
-                            com.alltrails.invalid.localmunity.connections.integrations.permission.a aVar5 = aVar4;
+                            com.qazaqtour.invalid.localmunity.connections.integrations.permission.a aVar5 = aVar4;
                             switch (b3) {
                                 case 0:
                                     pw5 pw5Var = aVar5.f;

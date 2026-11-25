@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Pair;
 import kotlin.Unit;

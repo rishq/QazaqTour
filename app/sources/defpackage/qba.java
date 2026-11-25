@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.apiclient.EndpointUserPhotosByUuid;
+import com.qazaqtour.qazaqtour.apiclient.EndpointUserPhotosByUuid;
 import java.lang.annotation.Annotation;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -39,7 +39,7 @@ public final /* synthetic */ class qba implements Function0 {
             case 9:
                 return wha.Companion.serializer();
             case 10:
-                return nie.v("com.alltrails.infra.network.service.video.EndpointPostVideoDirectUpload.Request.ResourceType", wha.values(), new String[]{"guide", b40.PRESENTATION_TYPE_MAP, "review"}, new Annotation[][]{null, null, null});
+                return nie.v("com.qazaqtour.infra.network.service.video.EndpointPostVideoDirectUpload.Request.ResourceType", wha.values(), new String[]{"guide", b40.PRESENTATION_TYPE_MAP, "review"}, new Annotation[][]{null, null, null});
             case 11:
                 return new ydi(gdx.a, eia.a);
             case 12:

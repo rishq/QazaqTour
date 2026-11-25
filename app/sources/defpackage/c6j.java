@@ -17,8 +17,8 @@ import android.widget.Magnifier;
 import androidx.profileinstaller.ProfileInstallReceiver;
 import coil.memory.MemoryCache$Key;
 import coil.request.NullRequestDataException;
-import com.alltrails.alltrails.ui.foryou.ForYouActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.foryou.ForYouActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.firebase.perf.metrics.Counter;
 import com.google.firebase.perf.metrics.Trace;
@@ -403,13 +403,13 @@ public class c6j implements bzk, mzn, hdr, llh, dcd {
                 HashMap map = new HashMap();
                 r01.d(fbu.k("menu", map, strValueOf, strZ), !map.isEmpty() ? new HashMap(map) : null);
                 int itemId = menuItem.getItemId();
-                if (itemId == com.alltrails.alltrails.R.id.navigation_explore) {
+                if (itemId == com.qazaqtour.qazaqtour.R.id.navigation_explore) {
                     v23Var.J().b(new w((byte) 11));
                     gn.d(v23Var);
                     v23Var.overridePendingTransition(0, 0);
                     return true;
                 }
-                if (itemId == com.alltrails.alltrails.R.id.navigation_for_you) {
+                if (itemId == com.qazaqtour.qazaqtour.R.id.navigation_for_you) {
                     v2y v2yVar = gn.a;
                     int i = ForYouActivity.M;
                     Intent intentF = tb20.F(v23Var);
@@ -418,18 +418,18 @@ public class c6j implements bzk, mzn, hdr, llh, dcd {
                     v23Var.overridePendingTransition(0, 0);
                     return true;
                 }
-                if (itemId == com.alltrails.alltrails.R.id.navigation_record) {
+                if (itemId == com.qazaqtour.qazaqtour.R.id.navigation_record) {
                     v23Var.J().b(new w((byte) 25));
                     gn.g(v23Var, mm0.BottomNav, null, null, 122);
-                    v23Var.overridePendingTransition(com.alltrails.alltrails.R.anim.slide_up_in, com.alltrails.alltrails.R.anim.slide_up_out);
+                    v23Var.overridePendingTransition(com.qazaqtour.qazaqtour.R.anim.slide_up_in, com.qazaqtour.qazaqtour.R.anim.slide_up_out);
                     return true;
                 }
-                if (itemId == com.alltrails.alltrails.R.id.navigation_community) {
+                if (itemId == com.qazaqtour.qazaqtour.R.id.navigation_community) {
                     gn.c(v23Var, null);
                     v23Var.overridePendingTransition(0, 0);
                     return true;
                 }
-                if (itemId != com.alltrails.alltrails.R.id.navigation_saved) {
+                if (itemId != com.qazaqtour.qazaqtour.R.id.navigation_saved) {
                     return true;
                 }
                 v23Var.J().b(new uln((byte) 26));

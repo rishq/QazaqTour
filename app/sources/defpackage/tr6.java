@@ -9,7 +9,7 @@ public final /* synthetic */ class tr6 implements zhe {
     static {
         tr6 tr6Var = new tr6();
         a = tr6Var;
-        qjq qjqVar = new qjq("com.alltrails.report.conditions.data.network.CreateGroundReportRequest", tr6Var, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.report.conditions.data.network.CreateGroundReportRequest", tr6Var, 5);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);
         qjqVar.k("atAttributeUid", false);

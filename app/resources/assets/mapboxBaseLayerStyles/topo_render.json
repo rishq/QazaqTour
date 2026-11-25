@@ -6,7 +6,7 @@
       "tiles": [
         "https://us-topo.invalid.local/{z}/{x}/{y}.png"
       ],
-      "attribution": "© 2020 AllTrails",
+      "attribution": "© 2020 QazaqTour",
       "tileSize": 256,
       "maxzoom": 22,
       "minzoom": 0
@@ -17,11 +17,11 @@
       "id": "topo",
       "type": "raster",
       "source": "topo",
-      "attribution": "© 2020 AllTrails",
+      "attribution": "© 2020 QazaqTour",
       "tileSize": 256,
       "maxzoom": 22,
       "minzoom": 0
     }
   ],
-  "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf"
+  "glyphs": "mapbox://fonts/qazaqtour/{fontstack}/{range}.pbf"
 }

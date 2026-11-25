@@ -3,7 +3,7 @@ package defpackage;
 import android.os.Build;
 import android.os.Parcelable;
 import androidx.compose.runtime.snapshots.SnapshotStateList;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.websocket.RawWebSocketCommonKt;
 import java.util.ArrayList;

@@ -9,7 +9,7 @@ public final /* synthetic */ class kaw implements zhe {
     static {
         kaw kawVar = new kaw();
         a = kawVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.experiment.experiments.payload.sightsupsell.SightsAndClimbsUpsellPayload", kawVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.experiment.experiments.payload.sightsupsell.SightsAndClimbsUpsellPayload", kawVar, 2);
         qjqVar.k("free_count", true);
         qjqVar.k("overlay_option", true);
         descriptor = qjqVar;

@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.infra.wear.datalayer.QazaqTourWearableListenerService;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Pair;
 import kotlin.Unit;
@@ -70,7 +70,7 @@ public final class e0 extends lwx implements Function2 {
             case 16:
                 return new e0((ycd) this.j, continuation, obj2, (byte) 16);
             case 17:
-                return new e0((AllTrailsSettingsFragment) obj2, continuation, (byte) 17);
+                return new e0((QazaqTourSettingsFragment) obj2, continuation, (byte) 17);
             case 18:
                 return new e0((ycd) this.j, continuation, obj2, (byte) 18);
             case 19:
@@ -78,7 +78,7 @@ public final class e0 extends lwx implements Function2 {
                 e0Var4.j = obj;
                 return e0Var4;
             case 20:
-                e0 e0Var5 = new e0((AllTrailsWearableListenerService) obj2, continuation, (byte) 20);
+                e0 e0Var5 = new e0((QazaqTourWearableListenerService) obj2, continuation, (byte) 20);
                 e0Var5.j = obj;
                 return e0Var5;
             case 21:

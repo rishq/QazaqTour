@@ -11,7 +11,7 @@ public final /* synthetic */ class tm00 implements zhe {
     static {
         tm00 tm00Var = new tm00();
         a = tm00Var;
-        qjq qjqVar = new qjq("com.alltrails.trails.advanced.conditions.data.service.TrailsWeatherConditionsApiModel.Condition", tm00Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.trails.advanced.conditions.data.service.TrailsWeatherConditionsApiModel.Condition", tm00Var, 3);
         qjqVar.k(LinkHeader.Parameters.Title, false);
         qjqVar.k("description", false);
         qjqVar.k("conditionKey", true);

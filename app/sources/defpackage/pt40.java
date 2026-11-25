@@ -10,7 +10,7 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 import android.widget.TextView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.ads.internal.overlay.zzc;
 import com.google.android.gms.ads.internal.util.client.VersionInfoParcel;
 import java.util.ArrayList;

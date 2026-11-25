@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import android.content.Intent;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
-import com.alltrails.alltrails.ui.referral.ReferralActivity;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.qazaqtour.ui.referral.ReferralActivity;
 import kotlin.Unit;
 import kotlin.collections.a;
 import kotlin.jvm.functions.Function1;

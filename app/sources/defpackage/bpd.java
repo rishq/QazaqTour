@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.model.MapIdentifier;
 import io.ktor.sse.ServerSentEventKt;
 import java.util.ArrayList;
 import java.util.Iterator;

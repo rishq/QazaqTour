@@ -9,7 +9,7 @@ public final /* synthetic */ class ng10 implements zhe {
     static {
         ng10 ng10Var = new ng10();
         a = ng10Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.coros.integration.data.models.UploadCourseRequest", ng10Var, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.coros.integration.data.models.UploadCourseRequest", ng10Var, 1);
         qjqVar.k("at_map_id", false);
         descriptor = qjqVar;
     }

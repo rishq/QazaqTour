@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.custom.route.details.ui.model.CustomRouteDetailsArgs;
+import com.qazaqtour.custom.route.details.ui.model.CustomRouteDetailsArgs;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

@@ -16,11 +16,11 @@ import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import androidx.preference.Preference;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.apiclient.IAllTrailsAuthenticationService;
-import com.alltrails.alltrails.ui.dialog.ErrorDialog;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.alltrails.util.debugdrawer.loglevel.LogLevelPickerFragment;
-import com.alltrails.tagcloud.TagCloud;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourAuthenticationService;
+import com.qazaqtour.qazaqtour.ui.dialog.ErrorDialog;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.qazaqtour.util.debugdrawer.loglevel.LogLevelPickerFragment;
+import com.qazaqtour.tagcloud.TagCloud;
 import com.mapbox.common.Cancelable;
 import com.mapbox.maps.CameraOptions;
 import io.netty.handler.codec.http.HttpConstants;
@@ -305,10 +305,10 @@ public class z340 implements bzq, cm9, ho00, zv3, cf30, vfy, ztw, yzg, thy, l7o,
 
     @Override // defpackage.bzq
     public void r(Preference preference) {
-        AllTrailsSettingsFragment allTrailsSettingsFragment = (AllTrailsSettingsFragment) this.c;
-        q qVarRequireActivity = allTrailsSettingsFragment.requireActivity();
+        QazaqTourSettingsFragment qazaqtourSettingsFragment = (QazaqTourSettingsFragment) this.c;
+        q qVarRequireActivity = qazaqtourSettingsFragment.requireActivity();
         qVarRequireActivity.getClass();
-        y childFragmentManager = allTrailsSettingsFragment.getChildFragmentManager();
+        y childFragmentManager = qazaqtourSettingsFragment.getChildFragmentManager();
         childFragmentManager.getClass();
         if (qVarRequireActivity.isFinishing() || qVarRequireActivity.isDestroyed() || childFragmentManager.F("LogLevelPickerFragment") != null) {
             return;
@@ -370,7 +370,7 @@ public class z340 implements bzq, cm9, ho00, zv3, cf30, vfy, ztw, yzg, thy, l7o,
             public final void f(ihn ihnVar) {
                 hvp hvpVar = new hvp("AuthenticationWorker", "register");
                 pg2 pg2Var2 = pg2Var;
-                IAllTrailsAuthenticationService.RegisterRequest registerRequest = new IAllTrailsAuthenticationService.RegisterRequest(str, str2, str3, str4, d2, d3, z, bool, pg2Var2.a, str5, null, pg2Var2.b, 1024, null);
+                IQazaqTourAuthenticationService.RegisterRequest registerRequest = new IQazaqTourAuthenticationService.RegisterRequest(str, str2, str3, str4, d2, d3, z, bool, pg2Var2.a, str5, null, pg2Var2.b, 1024, null);
                 en2 en2Var2 = en2Var;
                 en2Var2.b.b();
                 en2Var2.h.a(cn1.k0(ln1.l0(en2Var2.a.register(registerRequest)), new wm2(hvpVar, ihnVar, (byte) 1), null, new xm2(hvpVar, en2Var2, ihnVar, (byte) 1), 2));

@@ -21,7 +21,7 @@ import androidx.work.impl.WorkDatabase;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.joran.action.Action;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.datatransport.cct.CctBackendFactory;
 import com.google.android.datatransport.runtime.backends.TransportBackendDiscovery;
 import com.google.android.gms.cloudmessaging.zzd;

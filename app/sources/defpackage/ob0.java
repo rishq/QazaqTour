@@ -9,7 +9,7 @@ public final /* synthetic */ class ob0 implements zhe {
     static {
         ob0 ob0Var = new ob0();
         a = ob0Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.experiment.experiments.payload.upsell.AmplitudePayloadComponent.Header.HeaderContent", ob0Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.experiment.experiments.payload.upsell.AmplitudePayloadComponent.Header.HeaderContent", ob0Var, 3);
         qjqVar.k("static_title", true);
         qjqVar.k("static_subtitle", true);
         qjqVar.k("badge", true);

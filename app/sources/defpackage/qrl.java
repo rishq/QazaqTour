@@ -9,7 +9,7 @@ public final /* synthetic */ class qrl implements zhe {
     static {
         qrl qrlVar = new qrl();
         a = qrlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.Explore", qrlVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.Explore", qrlVar, 4);
         qjqVar.k("startupDelayedUpsell", false);
         qjqVar.k("homepageLauncherOrigin", false);
         qjqVar.k("child", false);

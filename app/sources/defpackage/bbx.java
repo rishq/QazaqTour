@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.db.database.content.DatabaseContent;
+import com.qazaqtour.infra.db.database.content.DatabaseContent;
 import com.google.gson.Gson;
 import java.util.ArrayList;
 import java.util.List;

@@ -4,10 +4,10 @@ import android.app.Notification;
 import android.graphics.PointF;
 import androidx.core.app.NotificationManagerCompat;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
-import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
-import com.alltrails.infra.map.area.download.AreaDownloadWorker;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.hybrid.compose.ExploreFragment;
+import com.qazaqtour.infra.map.area.download.AreaDownloadWorker;
 import com.mapbox.bindgen.Value;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.Iterator;
@@ -396,7 +396,7 @@ public final /* synthetic */ class jv1 extends v4e implements Function2 {
                 d8n d8nVar = new d8n(dg8Var.b, "debug");
                 d8nVar.e = d8n.e("Debug Notifications");
                 d8nVar.f = d8n.e("Debug notifications: " + iE);
-                d8nVar.G.icon = R.drawable.alltrails_notification_icon;
+                d8nVar.G.icon = R.drawable.qazaqtour_notification_icon;
                 d8nVar.r = "DEBUG_GROUP";
                 d8nVar.s = true;
                 d8nVar.H = true;
@@ -619,7 +619,7 @@ public final /* synthetic */ class jv1 extends v4e implements Function2 {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public jv1(Object obj) {
-        super(2, obj, zb6.class, "onMonthlyStreakTileClick", "onMonthlyStreakTileClick(Lcom/alltrails/alltrails/util/analytics/AnalyticsEnumerations$StreakTileMonthTypeValues;Z)V", 0);
+        super(2, obj, zb6.class, "onMonthlyStreakTileClick", "onMonthlyStreakTileClick(Lcom/qazaqtour/qazaqtour/util/analytics/AnalyticsEnumerations$StreakTileMonthTypeValues;Z)V", 0);
         this.b = (byte) 14;
     }
 }

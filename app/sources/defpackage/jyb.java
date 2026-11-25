@@ -25,25 +25,25 @@ public final /* synthetic */ class jyb implements Function0 {
             case 3:
                 return new a52(nxb.d, (byte) 0);
             case 4:
-                return new mgn("com.alltrails.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.UnknownCuratedListInfo", nyb.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.UnknownCuratedListInfo", nyb.INSTANCE, new Annotation[0]);
             case 5:
                 return j920.Companion.serializer();
             case 6:
                 return j920.Companion.serializer();
             case 7:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.Error.CrossPlatformCannotCancelIos", occ.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.Error.CrossPlatformCannotCancelIos", occ.INSTANCE, new Annotation[0]);
             case 8:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.Error.CrossPlatformCannotCancelWeb", pcc.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.Error.CrossPlatformCannotCancelWeb", pcc.INSTANCE, new Annotation[0]);
             case 9:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.Error.FailedToCancelWebSub", qcc.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.Error.FailedToCancelWebSub", qcc.INSTANCE, new Annotation[0]);
             case 10:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.Error.FailedToClaimWebRetentionDiscount", rcc.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.Error.FailedToClaimWebRetentionDiscount", rcc.INSTANCE, new Annotation[0]);
             case 11:
                 return nnx.Companion.serializer();
             case 12:
                 return nnx.Companion.serializer();
             case 13:
-                return new mgn("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.RoutedToStoreForCancellation", zcc.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.RoutedToStoreForCancellation", zcc.INSTANCE, new Annotation[0]);
             case 14:
                 return nnx.Companion.serializer();
             case 15:
@@ -64,7 +64,7 @@ public final /* synthetic */ class jyb implements Function0 {
                 return new a52(chv.a, (byte) 0);
             case 23:
                 uos uosVar = tos.a;
-                return new v1v("com.alltrails.infra.deeplink.navtypes.FeedPostDeepLink", uosVar.b(inc.class), new ceh[]{uosVar.b(hnc.class)}, new egh[]{fnc.a}, new Annotation[0]);
+                return new v1v("com.qazaqtour.infra.deeplink.navtypes.FeedPostDeepLink", uosVar.b(inc.class), new ceh[]{uosVar.b(hnc.class)}, new egh[]{fnc.a}, new Annotation[0]);
             case 24:
                 return new a52(gdx.a, (byte) 0);
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:

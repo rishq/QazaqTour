@@ -6,9 +6,9 @@ import android.os.Looper;
 import androidx.compose.runtime.b;
 import androidx.fragment.app.y;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
 import com.bumptech.glide.load.ImageHeaderParser$ImageType;
 import io.ktor.http.ContentType;
 import io.netty.handler.codec.http.HttpConstants;
@@ -368,7 +368,7 @@ public abstract class cd2 {
             Object objO0 = wceVar.o0();
             if (z || objO0 == qk5.a) {
                 cv1Var2 = cv1Var;
-                z0 z0Var = new z0(1, cv1Var2, cv1.class, "onEvent", "onEvent(Lcom/alltrails/infra/permissions/android/mvi/MviPermissionEvent;)V", 0, (byte) 10);
+                z0 z0Var = new z0(1, cv1Var2, cv1.class, "onEvent", "onEvent(Lcom/qazaqtour/infra/permissions/android/mvi/MviPermissionEvent;)V", 0, (byte) 10);
                 wceVar.R0(z0Var);
                 objO0 = z0Var;
             } else {

@@ -2,10 +2,10 @@ package defpackage;
 
 import android.content.res.Resources;
 import android.os.HandlerThread;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.ui.map.util.mapelementcontrollers.overlays.PhotoNotFoundFromFeature;
-import com.alltrails.model.rpc.response.PhotoCollectionResponse;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.ui.map.util.mapelementcontrollers.overlays.PhotoNotFoundFromFeature;
+import com.qazaqtour.model.rpc.response.PhotoCollectionResponse;
 import com.mapbox.geojson.Feature;
 import com.mapbox.geojson.FeatureCollection;
 import com.mapbox.maps.MapboxLogger;
@@ -271,7 +271,7 @@ public final class acq extends zb00 implements tzj {
             byte b3 = 6;
             kmu kmuVar = new kmu(b3);
             xme xmeVar = this.b;
-            qgn<PhotoCollectionResponse> trailOverlayPhotos = ((IAllTrailsService) xmeVar.b).getTrailOverlayPhotos(j);
+            qgn<PhotoCollectionResponse> trailOverlayPhotos = ((IQazaqTourService) xmeVar.b).getTrailOverlayPhotos(j);
             mqe mqeVar = new mqe(new ojd(xmeVar, (byte) 12), (byte) 10);
             trailOverlayPhotos.getClass();
             nfd nfdVarC = this.d.c(kmuVar, eo1.m(cn1.i(new qin(new qin(trailOverlayPhotos, mqeVar, (byte) 1).E((q0b) xmeVar.d), new wco(new v3q(b3), (byte) 4), (byte) 0)), "PhotosOverlayWaypointController", "Error creating photos overlay for remote trail id: " + j));

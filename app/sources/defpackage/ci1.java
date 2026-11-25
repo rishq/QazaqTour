@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.Looper;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.gallery.GalleryPagerFragment;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.gallery.GalleryPagerFragment;
 import com.braze.ui.contentcards.adapters.ContentCardAdapter;
 import com.mapbox.maps.renderer.MapboxRenderThread;
 import io.netty.handler.codec.http.HttpConstants;

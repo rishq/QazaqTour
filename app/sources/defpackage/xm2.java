@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.model.rpc.response.LoginResponse;
-import com.alltrails.model.rpc.response.ThirdPartyAuthResponse;
+import com.qazaqtour.model.rpc.response.LoginResponse;
+import com.qazaqtour.model.rpc.response.ThirdPartyAuthResponse;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

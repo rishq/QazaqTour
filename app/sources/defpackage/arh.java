@@ -41,7 +41,7 @@ public final class arh {
             Context context2 = (Context) weakReference.get();
             if (context2 == null) {
                 ect ectVar = gct.c;
-                return new fct(new Exception() { // from class: com.alltrails.settings.emailprefs.LaunchEmailPrefsUseCase$EmailPreferencesNotLaunchedException
+                return new fct(new Exception() { // from class: com.qazaqtour.settings.emailprefs.LaunchEmailPrefsUseCase$EmailPreferencesNotLaunchedException
                 });
             }
             zqhVar.h = context2;
@@ -78,7 +78,7 @@ public final class arh {
         }
         if (str == null) {
             ect ectVar2 = gct.c;
-            return new fct(new Exception() { // from class: com.alltrails.settings.emailprefs.LaunchEmailPrefsUseCase$EmailPreferencesNotLaunchedException
+            return new fct(new Exception() { // from class: com.qazaqtour.settings.emailprefs.LaunchEmailPrefsUseCase$EmailPreferencesNotLaunchedException
             });
         }
         Uri uri = Uri.parse(str);

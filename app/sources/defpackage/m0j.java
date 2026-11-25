@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.EndpointGetMaps;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.EndpointGetMaps;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
@@ -45,11 +45,11 @@ public final class m0j extends lwx implements Function2 {
         if (!z) {
             hzg.W(obj);
             EndpointGetMaps.IdArrayMediumRequest idArrayMediumRequest2 = new EndpointGetMaps.IdArrayMediumRequest(this.k);
-            IAllTrailsService iAllTrailsService = this.l.a;
+            IQazaqTourService iQazaqTourService = this.l.a;
             this.j = fvpVar;
             this.h = idArrayMediumRequest2;
             this.i = true;
-            Object mapsSuspend = iAllTrailsService.getMapsSuspend(idArrayMediumRequest2, this);
+            Object mapsSuspend = iQazaqTourService.getMapsSuspend(idArrayMediumRequest2, this);
             if (mapsSuspend == vo6Var) {
                 return vo6Var;
             }

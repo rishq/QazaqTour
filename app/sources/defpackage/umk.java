@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import io.reactivex.exceptions.CompositeException;
 import java.util.Collection;
 import java.util.NoSuchElementException;

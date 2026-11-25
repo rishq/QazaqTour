@@ -2,9 +2,9 @@ package defpackage;
 
 import android.app.Activity;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.n;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.ui.map.mapviewcontrols.bottomsheet.mapoptions.n;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.model.MapIdentifier;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;
 

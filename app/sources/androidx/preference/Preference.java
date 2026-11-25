@@ -21,7 +21,7 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.a;
 import androidx.fragment.app.r;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.avr;
 import defpackage.azq;
 import defpackage.b0r;

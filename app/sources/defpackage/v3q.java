@@ -2,7 +2,7 @@ package defpackage;
 
 import android.graphics.Bitmap;
 import android.view.View;
-import com.alltrails.model.rpc.response.PhotoCollectionResponse;
+import com.qazaqtour.model.rpc.response.PhotoCollectionResponse;
 import com.mapbox.common.MapboxServices;
 import java.util.List;
 import kotlin.Unit;

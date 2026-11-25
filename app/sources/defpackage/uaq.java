@@ -21,7 +21,7 @@ public final class uaq {
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */
     /* JADX WARN: Code restructure failed: missing block: B:27:0x0087, code lost:
     
-        if (defpackage.uaq.d.contains(java.lang.Integer.valueOf(((com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException) r14).b)) != false) goto L28;
+        if (defpackage.uaq.d.contains(java.lang.Integer.valueOf(((com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException) r14).b)) != false) goto L28;
      */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -72,7 +72,7 @@ public final class uaq {
             gaq r7 = r13.c
             java.lang.Class<gaq> r8 = defpackage.gaq.class
             java.lang.String r9 = "from"
-            java.lang.String r10 = "from(Lcom/alltrails/shared/page/ui/data/envelope/TrendingTopSightPhotosDto;)Lcom/alltrails/shared/page/ui/domain/foryou/model/PhotoStory;"
+            java.lang.String r10 = "from(Lcom/qazaqtour/shared/page/ui/data/envelope/TrendingTopSightPhotosDto;)Lcom/qazaqtour/shared/page/ui/domain/foryou/model/PhotoStory;"
             r5.<init>(r6, r7, r8, r9, r10, r11, r12)
             r0.j = r4
             yza r13 = r13.b
@@ -95,9 +95,9 @@ public final class uaq {
             r14.<init>(r15, r0, r13)
             return r14
         L75:
-            boolean r13 = r14 instanceof com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException
+            boolean r13 = r14 instanceof com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException
             if (r13 == 0) goto L8c
-            com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException r14 = (com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException) r14
+            com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException r14 = (com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException) r14
             int r13 = r14.b
             java.lang.Integer r13 = java.lang.Integer.valueOf(r13)
             java.util.Set r14 = defpackage.uaq.d

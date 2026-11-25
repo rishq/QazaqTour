@@ -63,13 +63,13 @@ public final /* synthetic */ class qtw implements Function0 {
             case 20:
                 return dss.Companion.serializer();
             case 21:
-                return new mgn("com.alltrails.feature.subscription.mgmt.ui.SubManagementRoute.UpdateWebPayment", qgx.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.feature.subscription.mgmt.ui.SubManagementRoute.UpdateWebPayment", qgx.INSTANCE, new Annotation[0]);
             case 22:
                 return new a52(vjx.a, (byte) 0);
             case 23:
-                return new d0r("alltrails_subscription_cache_map");
+                return new d0r("qazaqtour_subscription_cache_map");
             case 24:
-                return new d0r("alltrails_subscription_cache_timestamp");
+                return new d0r("qazaqtour_subscription_cache_timestamp");
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:
                 return nnx.Companion.serializer();
             case ct10.CITYID_FIELD_NUMBER /* 26 */:
@@ -81,7 +81,7 @@ public final /* synthetic */ class qtw implements Function0 {
             default:
                 dkx[] dkxVarArrValues = dkx.values();
                 dkxVarArrValues.getClass();
-                return new esa("com.alltrails.infra.purchases.domain.subscription.SubscriptionInfo.DiscountSource", dkxVarArrValues);
+                return new esa("com.qazaqtour.infra.purchases.domain.subscription.SubscriptionInfo.DiscountSource", dkxVarArrValues);
         }
     }
 }

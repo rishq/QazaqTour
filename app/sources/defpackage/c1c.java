@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.model.filter.Filter;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Unit;
@@ -62,7 +62,7 @@ public final class c1c extends lwx implements Function2 {
             }
             switch (cz0.c[i43VarFromLegacyEquivalent.ordinal()]) {
                 case 1:
-                    al0Var = al0.Alltrailsv2;
+                    al0Var = al0.QazaqTourv2;
                     break;
                 case 2:
                     al0Var = al0.Osm;

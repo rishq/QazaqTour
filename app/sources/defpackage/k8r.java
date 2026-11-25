@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import java.io.Serializable;
 import java.util.LinkedHashMap;
 import java.util.Map;
@@ -101,10 +101,10 @@ public final class k8r implements qle {
             java.lang.String r2 = "track"
             boolean r8 = kotlin.jvm.internal.Intrinsics.f(r8, r2)
             if (r8 == 0) goto L50
-            com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$RecordingsDefault r8 = com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType.RecordingsDefault.INSTANCE
+            com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType$RecordingsDefault r8 = com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType.RecordingsDefault.INSTANCE
             goto L52
         L50:
-            com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$MapsDefault r8 = com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType.MapsDefault.INSTANCE
+            com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType$MapsDefault r8 = com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType.MapsDefault.INSTANCE
         L52:
             r0.h = r7
             r0.k = r4
@@ -113,8 +113,8 @@ public final class k8r implements qle {
             goto L71
         L5d:
             s7r r8 = (defpackage.s7r) r8
-            com.alltrails.invalid.localmunity.service.privacy.a r8 = r8.a()
-            com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType r7 = defpackage.i50.getPrivacyType(r7)
+            com.qazaqtour.invalid.localmunity.service.privacy.a r8 = r8.a()
+            com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType r7 = defpackage.i50.getPrivacyType(r7)
             r0.h = r5
             r0.k = r3
             java.lang.Object r6 = r6.i(r7, r8, r0)
@@ -737,12 +737,12 @@ public final class k8r implements qle {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.io.Serializable h(com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType r10, defpackage.yk6 r11) {
+    public final java.io.Serializable h(com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType r10, defpackage.yk6 r11) {
         /*
             Method dump skipped, instruction units count: 298
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.k8r.h(com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType, yk6):java.io.Serializable");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.k8r.h(com.qazaqtour.invalid.localmunity.service.privacy.PrivacyPreferenceType, yk6):java.io.Serializable");
     }
 
     public final Object i(PrivacyPreferenceType privacyPreferenceType, a aVar, yk6 yk6Var) {

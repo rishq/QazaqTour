@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.content.Intent;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.Iterator;
 import kotlin.coroutines.Continuation;

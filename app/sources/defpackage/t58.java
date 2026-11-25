@@ -1,13 +1,13 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
-import com.alltrails.alltrails.ui.BaseFragment;
-import com.alltrails.infra.db.database.content.DatabaseContent;
-import com.alltrails.infra.db.database.logging.DatabaseLogging;
-import com.alltrails.infra.db.database.user.UserDatabase;
-import com.alltrails.infra.db.database.usercontent.DatabaseUserContent;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.qazaqtour.qazaqtour.ui.BaseFragment;
+import com.qazaqtour.infra.db.database.content.DatabaseContent;
+import com.qazaqtour.infra.db.database.logging.DatabaseLogging;
+import com.qazaqtour.infra.db.database.user.UserDatabase;
+import com.qazaqtour.infra.db.database.usercontent.DatabaseUserContent;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */

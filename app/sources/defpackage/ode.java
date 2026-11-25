@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.rpc.response.UserCollectionResponse;
+import com.qazaqtour.model.rpc.response.UserCollectionResponse;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Unit;

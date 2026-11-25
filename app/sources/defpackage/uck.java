@@ -6,14 +6,14 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import androidx.cardview.widget.CardView;
-import com.alltrails.alltrails.R;
-import com.alltrails.denali.view.DenaliButtonElevatedMedium;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.denali.view.DenaliButtonElevatedMedium;
 import com.facebook.shimmer.ShimmerFrameLayout;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
 public final /* synthetic */ class uck extends v4e implements y3e {
-    public static final uck b = new uck(3, gjz.class, "inflate", "inflate(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Lcom/alltrails/trails/ui/databinding/TrailComponentMapThumbnailBinding;", 0);
+    public static final uck b = new uck(3, gjz.class, "inflate", "inflate(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Lcom/qazaqtour/trails/ui/databinding/TrailComponentMapThumbnailBinding;", 0);
 
     @Override // defpackage.y3e
     public final Object invoke(Object obj, Object obj2, Object obj3) {

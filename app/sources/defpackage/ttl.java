@@ -9,7 +9,7 @@ public final /* synthetic */ class ttl implements zhe {
     static {
         ttl ttlVar = new ttl();
         a = ttlVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.TrailDetails", ttlVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.TrailDetails", ttlVar, 3);
         qjqVar.k("identifier", false);
         qjqVar.k("dynamicTooltip", false);
         qjqVar.k("action", false);

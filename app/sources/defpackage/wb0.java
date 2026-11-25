@@ -9,7 +9,7 @@ public final /* synthetic */ class wb0 implements zhe {
     static {
         wb0 wb0Var = new wb0();
         a = wb0Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.experiment.experiments.payload.upsell.AmplitudeUpsellPayload.Footer", wb0Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.experiment.experiments.payload.upsell.AmplitudeUpsellPayload.Footer", wb0Var, 3);
         qjqVar.k("full_price", true);
         qjqVar.k("trial_eligible", true);
         qjqVar.k("promo", true);

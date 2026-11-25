@@ -54,7 +54,7 @@
         app:layout_constraintStart_toStartOf="@+id/username"
         app:layout_constraintTop_toBottomOf="@+id/username"
         style="?attr/denaliText100Secondary"/>
-    <com.alltrails.seemoreview.SeeMoreView
+    <com.qazaqtour.seemoreview.SeeMoreView
         android:id="@+id/description"
         android:tag="binding_4"
         android:layout_width="0dp"
@@ -94,5 +94,5 @@
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             style="?attr/denaliText100"/>
-    </com.alltrails.seemoreview.SeeMoreView>
+    </com.qazaqtour.seemoreview.SeeMoreView>
 </androidx.constraintlayout.widget.ConstraintLayout>

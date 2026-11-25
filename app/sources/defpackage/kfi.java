@@ -251,6 +251,6 @@ public final class kfi implements oj8 {
         linkedHashMap.put(IntegerTokenConverter.CONVERTER_KEY, new ri8(oi8.a, "Collaborative list invite code", true));
         Unit unit = Unit.a;
         this.d = sjk.m(linkedHashMap);
-        this.e = iz4.j("alltrails://list/my-favorite-hikes", "alltrails://lists/my-favorite-hikes?i=invite456", "https://www.invalid.local/list/my-favorite-hikes", "https://www.invalid.local/lists/my-favorite-hikes?i=invite456");
+        this.e = iz4.j("qazaqtour://list/my-favorite-hikes", "qazaqtour://lists/my-favorite-hikes?i=invite456", "https://www.invalid.local/list/my-favorite-hikes", "https://www.invalid.local/lists/my-favorite-hikes?i=invite456");
     }
 }

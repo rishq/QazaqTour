@@ -1,12 +1,12 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
-import com.alltrails.alltrails.ui.saved.SavedActivity;
-import com.alltrails.alltrails.ui.trail.recordings.RecordingExtendedListActivity;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
-import com.alltrails.alltrails.ui.user.stats.v2.UserStatsV2Activity;
-import com.alltrails.feature.trip.assistant.ui.TripAssistantActivity;
-import com.alltrails.shared.offline.ui.smartdownloads.SmartDownloadActivity;
+import com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
+import com.qazaqtour.qazaqtour.ui.saved.SavedActivity;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.RecordingExtendedListActivity;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.user.stats.v2.UserStatsV2Activity;
+import com.qazaqtour.feature.trip.assistant.ui.TripAssistantActivity;
+import com.qazaqtour.shared.offline.ui.smartdownloads.SmartDownloadActivity;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */

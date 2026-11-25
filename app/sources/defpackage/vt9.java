@@ -4,7 +4,7 @@ import android.view.View;
 import android.widget.AdapterView;
 import androidx.appcompat.widget.SearchView;
 import androidx.preference.DropDownPreference;
-import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
+import com.qazaqtour.qazaqtour.ui.trail.recordings.TrailDetailsRecordingListFragment;
 import java.util.LinkedHashMap;
 import kotlin.jvm.internal.Intrinsics;
 

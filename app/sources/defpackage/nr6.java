@@ -83,7 +83,7 @@ public final class nr6 extends r3l {
                 return;
             case 9:
                 h18.q(ofuVar, ofuVar, "ALTER TABLE `table_area` ADD COLUMN `areaBoundaryGeometry` TEXT NOT NULL DEFAULT ''", ofuVar, "ALTER TABLE `table_area` ADD COLUMN `mapResolutionCategory` TEXT NOT NULL DEFAULT 'Zoom0to16'");
-                p2j.K(ofuVar, "ALTER TABLE `table_area` ADD COLUMN `layer` TEXT NOT NULL DEFAULT 'alltrailsv2_vector'");
+                p2j.K(ofuVar, "ALTER TABLE `table_area` ADD COLUMN `layer` TEXT NOT NULL DEFAULT 'qazaqtourv2_vector'");
                 return;
             case 10:
                 ofuVar.getClass();

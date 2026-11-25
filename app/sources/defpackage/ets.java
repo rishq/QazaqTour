@@ -9,7 +9,7 @@ public final /* synthetic */ class ets implements zhe {
     static {
         ets etsVar = new ets();
         a = etsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiMembershipState.Ineligible", etsVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiMembershipState.Ineligible", etsVar, 1);
         qjqVar.k("memberId", false);
         descriptor = qjqVar;
     }

@@ -1,13 +1,13 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaAlltrails;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Invalid;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Other;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
-import com.alltrails.greylock.infra.environment.a;
-import com.alltrails.infra.auth.alltrails.usecase.AuthRepositoryUseCase$AuthRequestNotSuccessful;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaQazaqTour;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Invalid;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Other;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.a;
+import com.qazaqtour.infra.auth.qazaqtour.usecase.AuthRepositoryUseCase$AuthRequestNotSuccessful;
 import kotlin.NoWhenBranchMatchedException;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;
@@ -50,7 +50,7 @@ public final class rk2 extends kj2 {
                     xga xgaVar = this.a;
                     String str = "1uVTEMqJXNO1ycCqSNk6EYRiPtrme925F7DFntRPfMA";
                     a aVarC = ri1.a.c();
-                    if (!Intrinsics.f(aVarC, NetworkEnvironment$AlphaAlltrails.INSTANCE) && !Intrinsics.f(aVarC, NetworkEnvironment$AlphaMostpaths.INSTANCE)) {
+                    if (!Intrinsics.f(aVarC, NetworkEnvironment$AlphaQazaqTour.INSTANCE) && !Intrinsics.f(aVarC, NetworkEnvironment$AlphaMostpaths.INSTANCE)) {
                         if (Intrinsics.f(aVarC, NetworkEnvironment$Production.INSTANCE)) {
                             str = "UUyjIKRMwm9dKsgSX9dILJo74EfxEEGHjLInD5uOP1Y";
                         } else if (!(aVarC instanceof NetworkEnvironment$Other)) {
@@ -114,7 +114,7 @@ public final class rk2 extends kj2 {
             if (unit != null) {
                 return Unit.a;
             }
-            throw new Exception() { // from class: com.alltrails.infra.auth.alltrails.usecase.AuthTokenExchangeUseCase$ExchangeNotSuccessful
+            throw new Exception() { // from class: com.qazaqtour.infra.auth.qazaqtour.usecase.AuthTokenExchangeUseCase$ExchangeNotSuccessful
             };
         } catch (Throwable th4) {
             ect ectVar6 = gct.c;

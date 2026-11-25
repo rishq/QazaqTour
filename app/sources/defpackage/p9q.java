@@ -20,7 +20,7 @@ import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
 import ch.qos.logback.core.rolling.helper.IntegerTokenConverter;
 import com.airbnb.lottie.LottieAnimationView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.http.ContentType;
 import io.ktor.http.LinkHeader;
 import io.ktor.sse.ServerSentEventKt;

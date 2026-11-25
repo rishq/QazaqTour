@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.content.res.Resources;
 import android.graphics.Bitmap;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.model.MapIdentifier;
 import io.ktor.sse.ServerSentEventKt;
 import java.util.Collection;
 import java.util.Iterator;

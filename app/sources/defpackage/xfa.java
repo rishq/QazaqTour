@@ -11,7 +11,7 @@ public final /* synthetic */ class xfa implements zhe {
     static {
         xfa xfaVar = new xfa();
         a = xfaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.renewal.EndpointGetRenewalOffers.Response", xfaVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.renewal.EndpointGetRenewalOffers.Response", xfaVar, 2);
         qjqVar.k("platform", true);
         qjqVar.k("offerGroups", false);
         descriptor = qjqVar;

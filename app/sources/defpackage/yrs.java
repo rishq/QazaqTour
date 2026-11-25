@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.time.ZonedDateTime;
 import java.time.format.DateTimeFormatter;
 import java.time.format.FormatStyle;
@@ -103,7 +103,7 @@ public final class yrs implements cj10 {
             vei veiVarB = a.b();
             if (z) {
                 veiVarB.add(new um10(new bpy(R.string.rei_discount_upsell_dual_tier_title), (pm10) null, new rm10(new bpy(R.string.rei_discount_upsell_dual_tier_subtitle)), dl10.b, 42));
-                veiVarB.add(gsv.s(8, str, list, new sfs(1, this.b, h1e.class, "getPricingText", "getPricingText(Lcom/alltrails/infra/purchases/domain/subscription/AllTrailsSubscription$TrialOffer;)Lcom/alltrails/denali/core/resourceful/TextUnresolved;", 0, (byte) 7)));
+                veiVarB.add(gsv.s(8, str, list, new sfs(1, this.b, h1e.class, "getPricingText", "getPricingText(Lcom/qazaqtour/infra/purchases/domain/subscription/QazaqTourSubscription$TrialOffer;)Lcom/qazaqtour/denali/core/resourceful/TextUnresolved;", 0, (byte) 7)));
             } else {
                 veiVarB.add(new tl10(sl10.Start));
                 uoy uoyVar = new uoy(R.string.rei_discount_upsell_peak_title, (cpy[]) Arrays.copyOf(new cpy[]{new apy(mri.J(e20Var2, true))}, 1));

@@ -9,6 +9,6 @@ public final class in10 {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.shared.premium.upsell.ui.UpsellResult", uosVar.b(qn10.class), new ceh[]{uosVar.b(ln10.class), uosVar.b(mn10.class), uosVar.b(pn10.class)}, new egh[]{jn10.a, new mgn("com.alltrails.shared.premium.upsell.ui.UpsellResult.Error", mn10.INSTANCE, new Annotation[0]), nn10.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.shared.premium.upsell.ui.UpsellResult", uosVar.b(qn10.class), new ceh[]{uosVar.b(ln10.class), uosVar.b(mn10.class), uosVar.b(pn10.class)}, new egh[]{jn10.a, new mgn("com.qazaqtour.shared.premium.upsell.ui.UpsellResult.Error", mn10.INSTANCE, new Annotation[0]), nn10.a}, new Annotation[0]);
     }
 }

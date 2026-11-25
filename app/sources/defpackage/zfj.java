@@ -12,7 +12,7 @@ import androidx.activity.ComponentActivity;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -685,9 +685,9 @@ public abstract class zfj {
         lvwVar.getClass();
         ofy ofyVar = lvwVar.a;
         eaz eazVar = lvwVar.b;
-        ruw ruwVar = new ruw("JoinModelTrail-to-AlltrailsTrailCore", lvwVar.c);
+        ruw ruwVar = new ruw("JoinModelTrail-to-QazaqTourTrailCore", lvwVar.c);
         new lvw(ofyVar, eazVar, ruwVar);
-        phd.r("JoinModelTrail-to-AlltrailsTrailCore", ofyVar.o(), eazVar, ruwVar);
+        phd.r("JoinModelTrail-to-QazaqTourTrailCore", ofyVar.o(), eazVar, ruwVar);
         try {
             qa8 qa8Var = i8hVar.a;
             long j = qa8Var.b;
@@ -775,7 +775,7 @@ public abstract class zfj {
             ta8 ta8Var = i8hVar.k;
             return new t60(listA, k60VarE, s60Var, w60Var, v60Var, y60Var, i70Var, j70Var, l70Var, listD, new z70(ta8Var != null ? ta8Var.e : 0, ta8Var != null ? ta8Var.d : 0, ta8Var != null ? ta8Var.f : 0, ta8Var != null ? ta8Var.c : 0), new m80(o700.b(i8hVar.n, qa8Var.n), o700.c(i8hVar.o)), jaa.b);
         } finally {
-            phd.k("JoinModelTrail-to-AlltrailsTrailCore", ofyVar.o(), eazVar, ruwVar);
+            phd.k("JoinModelTrail-to-QazaqTourTrailCore", ofyVar.o(), eazVar, ruwVar);
         }
     }
 
@@ -2222,7 +2222,7 @@ public abstract class zfj {
                     zJ = wceVar.j(w1zVarV);
                     objO0 = wceVar.o0();
                     if (zJ || objO0 == pk5Var3) {
-                        esu esuVar = new esu(1, w1zVarV, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 28);
+                        esu esuVar = new esu(1, w1zVarV, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 28);
                         wceVar.R0(esuVar);
                         objO0 = esuVar;
                     }
@@ -2239,11 +2239,11 @@ public abstract class zfj {
                 zJ = wceVar.j(w1zVarV);
                 objO0 = wceVar.o0();
                 if (zJ) {
-                    esu esuVar2 = new esu(1, w1zVarV, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 28);
+                    esu esuVar2 = new esu(1, w1zVarV, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 28);
                     wceVar.R0(esuVar2);
                     objO0 = esuVar2;
                 } else {
-                    esu esuVar3 = new esu(1, w1zVarV, w1z.class, "card", "card(Lcom/alltrails/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 28);
+                    esu esuVar3 = new esu(1, w1zVarV, w1z.class, "card", "card(Lcom/qazaqtour/debug/drawer/toolboxes/map/cards/CardUi;)V", 0, (byte) 28);
                     wceVar.R0(esuVar3);
                     objO0 = esuVar3;
                 }

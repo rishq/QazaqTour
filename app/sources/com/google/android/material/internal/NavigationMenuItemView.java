@@ -46,9 +46,9 @@ public class NavigationMenuItemView extends dud implements m0l {
         h73 h73Var = new h73(this, (byte) 6);
         this.F = h73Var;
         setOrientation(0);
-        LayoutInflater.from(context).inflate(com.alltrails.alltrails.R.layout.design_navigation_menu_item, (ViewGroup) this, true);
-        setIconSize(context.getResources().getDimensionPixelSize(com.alltrails.alltrails.R.dimen.design_navigation_icon_size));
-        CheckedTextView checkedTextView = (CheckedTextView) findViewById(com.alltrails.alltrails.R.id.design_menu_item_text);
+        LayoutInflater.from(context).inflate(com.qazaqtour.qazaqtour.R.layout.design_navigation_menu_item, (ViewGroup) this, true);
+        setIconSize(context.getResources().getDimensionPixelSize(com.qazaqtour.qazaqtour.R.dimen.design_navigation_icon_size));
+        CheckedTextView checkedTextView = (CheckedTextView) findViewById(com.qazaqtour.qazaqtour.R.id.design_menu_item_text);
         this.z = checkedTextView;
         checkedTextView.setDuplicateParentStateEnabled(true);
         tj20.o(checkedTextView, h73Var);
@@ -58,7 +58,7 @@ public class NavigationMenuItemView extends dud implements m0l {
         if (view != null) {
             FrameLayout frameLayout = this.A;
             if (frameLayout == null) {
-                frameLayout = (FrameLayout) ((ViewStub) findViewById(com.alltrails.alltrails.R.id.design_menu_item_action_area_stub)).inflate();
+                frameLayout = (FrameLayout) ((ViewStub) findViewById(com.qazaqtour.qazaqtour.R.id.design_menu_item_action_area_stub)).inflate();
                 this.A = frameLayout;
             }
             frameLayout.removeAllViews();
@@ -77,7 +77,7 @@ public class NavigationMenuItemView extends dud implements m0l {
         setVisibility(ozkVar.isVisible() ? 0 : 8);
         if (getBackground() == null) {
             TypedValue typedValue = new TypedValue();
-            if (getContext().getTheme().resolveAttribute(com.alltrails.alltrails.R.attr.colorControlHighlight, typedValue, true)) {
+            if (getContext().getTheme().resolveAttribute(com.qazaqtour.qazaqtour.R.attr.colorControlHighlight, typedValue, true)) {
                 stateListDrawable = new StateListDrawable();
                 stateListDrawable.addState(G, new ColorDrawable(typedValue.data));
                 stateListDrawable.addState(ViewGroup.EMPTY_STATE_SET, new ColorDrawable(0));
@@ -167,7 +167,7 @@ public class NavigationMenuItemView extends dud implements m0l {
                 Resources resources = getResources();
                 Resources.Theme theme = getContext().getTheme();
                 ThreadLocal threadLocal = gbt.a;
-                Drawable drawable2 = resources.getDrawable(com.alltrails.alltrails.R.drawable.navigation_empty_icon, theme);
+                Drawable drawable2 = resources.getDrawable(com.qazaqtour.qazaqtour.R.drawable.navigation_empty_icon, theme);
                 this.E = drawable2;
                 if (drawable2 != null) {
                     int i2 = this.w;

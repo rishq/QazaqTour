@@ -2,8 +2,8 @@ package defpackage;
 
 import android.graphics.Bitmap;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
 import io.ktor.sse.ServerSentEventKt;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;

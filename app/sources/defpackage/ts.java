@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.cmty.saving.ui.SaveToListItem;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.cmty.saving.ui.SaveToListItem;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes.dex */
@@ -36,12 +36,12 @@ public final class ts {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object a(defpackage.ciu r23, com.alltrails.cmty.saving.ui.SaveToListItem r24, defpackage.j020 r25, defpackage.yk6 r26) {
+    public final java.lang.Object a(defpackage.ciu r23, com.qazaqtour.cmty.saving.ui.SaveToListItem r24, defpackage.j020 r25, defpackage.yk6 r26) {
         /*
             Method dump skipped, instruction units count: 218
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.ts.a(ciu, com.alltrails.cmty.saving.ui.SaveToListItem, j020, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.ts.a(ciu, com.qazaqtour.cmty.saving.ui.SaveToListItem, j020, yk6):java.lang.Object");
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

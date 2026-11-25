@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.snapshots.SnapshotStateList;
-import com.alltrails.alltrails.ui.foryou.ForYouActivity;
+import com.qazaqtour.qazaqtour.ui.foryou.ForYouActivity;
 import java.util.Iterator;
 import java.util.List;
 import kotlin.Unit;

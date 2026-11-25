@@ -2,7 +2,7 @@ package defpackage;
 
 import android.database.SQLException;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

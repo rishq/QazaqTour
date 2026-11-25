@@ -18,7 +18,7 @@ import androidx.media3.exoplayer.upstream.Loader$UnexpectedLoaderException;
 import androidx.preference.EditTextPreference;
 import androidx.preference.Preference;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.facebook.FacebookException;
 import com.facebook.Profile;
 import com.mapbox.geojson.Point;

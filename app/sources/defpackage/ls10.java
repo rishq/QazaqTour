@@ -9,7 +9,7 @@ public final /* synthetic */ class ls10 implements zhe {
     static {
         ls10 ls10Var = new ls10();
         a = ls10Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.navtypes.UserContentListNavType.ByInviteCode", ls10Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.navtypes.UserContentListNavType.ByInviteCode", ls10Var, 2);
         qjqVar.k("listSlug", false);
         qjqVar.k("inviteCode", false);
         descriptor = qjqVar;

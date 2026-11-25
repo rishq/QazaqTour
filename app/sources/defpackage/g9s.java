@@ -1,10 +1,10 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
-import com.alltrails.alltrails.ui.recordingshare.RecordingShareFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditActivity;
+import com.qazaqtour.qazaqtour.ui.recordingshare.RecordingShareFragment;
 import java.io.Serializable;
 import java.util.List;
 

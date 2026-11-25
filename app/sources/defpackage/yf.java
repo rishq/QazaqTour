@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.guides.ui.a;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.guides.ui.a;
 import java.util.Set;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

@@ -12,7 +12,7 @@ public final /* synthetic */ class af4 implements zhe {
     static {
         af4 af4Var = new af4();
         a = af4Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.ChallengePageEnvelopeDto", af4Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.ChallengePageEnvelopeDto", af4Var, 2);
         qjqVar.k("meta", true);
         qjqVar.k("sections", true);
         descriptor = qjqVar;

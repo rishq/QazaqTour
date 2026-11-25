@@ -3,7 +3,7 @@ package defpackage;
 import android.graphics.Color;
 import androidx.compose.foundation.b;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;

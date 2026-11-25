@@ -1878,7 +1878,7 @@ public class NestedScrollView extends FrameLayout implements awm, xvm {
     }
 
     public NestedScrollView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, com.alltrails.alltrails.R.attr.nestedScrollViewStyle);
+        this(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.nestedScrollViewStyle);
     }
 
     public NestedScrollView(Context context) {

@@ -1,14 +1,14 @@
 package defpackage;
 
 import ch.qos.logback.core.joran.action.Action;
-import com.alltrails.infra.db.database.content.DatabaseContent_Impl;
-import com.alltrails.infra.db.database.liveshare.LiveShareDatabase_Impl;
-import com.alltrails.infra.db.database.logging.DatabaseLogging_Impl;
-import com.alltrails.infra.db.database.user.UserDatabase_Impl;
-import com.alltrails.infra.db.database.usercontent.DatabaseUserContent_Impl;
-import com.alltrails.infra.map.data.offline.DatabaseDownloadStatus_Impl;
-import com.alltrails.infra.map.data.offline.DatabaseOfflineTileCache_Impl;
-import com.alltrails.infra.map.data.offline.legacy.MapboxDatabase_Impl;
+import com.qazaqtour.infra.db.database.content.DatabaseContent_Impl;
+import com.qazaqtour.infra.db.database.liveshare.LiveShareDatabase_Impl;
+import com.qazaqtour.infra.db.database.logging.DatabaseLogging_Impl;
+import com.qazaqtour.infra.db.database.user.UserDatabase_Impl;
+import com.qazaqtour.infra.db.database.usercontent.DatabaseUserContent_Impl;
+import com.qazaqtour.infra.map.data.offline.DatabaseDownloadStatus_Impl;
+import com.qazaqtour.infra.map.data.offline.DatabaseOfflineTileCache_Impl;
+import com.qazaqtour.infra.map.data.offline.legacy.MapboxDatabase_Impl;
 import com.google.android.gms.location.FusedLocationProviderClient;
 import com.mapbox.common.HttpHeaders;
 import io.ktor.http.ContentDisposition;
@@ -39,10 +39,10 @@ public final class ec8 extends mkg {
         linkedHashMap.put("mapboxDownloadRegionKey", new o5y(0, 1, "mapboxDownloadRegionKey", "TEXT", null, true));
         linkedHashMap.put("areaBoundaryGeometry", new o5y(0, 1, "areaBoundaryGeometry", "TEXT", "''", true));
         linkedHashMap.put("mapResolutionCategory", new o5y(0, 1, "mapResolutionCategory", "TEXT", "'Zoom0to16'", true));
-        r5y r5yVar = new r5y("table_area", linkedHashMap, h18.n(linkedHashMap, "layer", new o5y(0, 1, "layer", "TEXT", "'alltrailsv2_vector'", true)), new LinkedHashSet());
+        r5y r5yVar = new r5y("table_area", linkedHashMap, h18.n(linkedHashMap, "layer", new o5y(0, 1, "layer", "TEXT", "'qazaqtourv2_vector'", true)), new LinkedHashSet());
         r5y r5yVarP = scj.P(ofuVar, "table_area");
         if (!r5yVar.equals(r5yVarP)) {
-            return new evt((byte) 0, n830.f("table_area(com.alltrails.infra.db.database.content.table.area.EntityArea).\n Expected:\n", r5yVar, "\n Found:\n", r5yVarP), false);
+            return new evt((byte) 0, n830.f("table_area(com.qazaqtour.infra.db.database.content.table.area.EntityArea).\n Expected:\n", r5yVar, "\n Found:\n", r5yVarP), false);
         }
         LinkedHashMap linkedHashMap2 = new LinkedHashMap();
         linkedHashMap2.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -64,7 +64,7 @@ public final class ec8 extends mkg {
         r5y r5yVar2 = new r5y("table_landmark_lens_poi", linkedHashMap2, linkedHashSetN, linkedHashSet);
         r5y r5yVarP2 = scj.P(ofuVar, "table_landmark_lens_poi");
         if (!r5yVar2.equals(r5yVarP2)) {
-            return new evt((byte) 0, n830.f("table_landmark_lens_poi(com.alltrails.infra.db.database.content.table.landmarklens.EntityLandmarkLensPoi).\n Expected:\n", r5yVar2, "\n Found:\n", r5yVarP2), false);
+            return new evt((byte) 0, n830.f("table_landmark_lens_poi(com.qazaqtour.infra.db.database.content.table.landmarklens.EntityLandmarkLensPoi).\n Expected:\n", r5yVar2, "\n Found:\n", r5yVarP2), false);
         }
         LinkedHashMap linkedHashMap3 = new LinkedHashMap();
         linkedHashMap3.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -82,7 +82,7 @@ public final class ec8 extends mkg {
         r5y r5yVar3 = new r5y("table_landmark_lens_download", linkedHashMap3, linkedHashSetN2, linkedHashSet2);
         r5y r5yVarP3 = scj.P(ofuVar, "table_landmark_lens_download");
         if (!r5yVar3.equals(r5yVarP3)) {
-            return new evt((byte) 0, n830.f("table_landmark_lens_download(com.alltrails.infra.db.database.content.table.landmarklens.EntityLandmarkLensDownload).\n Expected:\n", r5yVar3, "\n Found:\n", r5yVarP3), false);
+            return new evt((byte) 0, n830.f("table_landmark_lens_download(com.qazaqtour.infra.db.database.content.table.landmarklens.EntityLandmarkLensDownload).\n Expected:\n", r5yVar3, "\n Found:\n", r5yVarP3), false);
         }
         LinkedHashMap linkedHashMap4 = new LinkedHashMap();
         linkedHashMap4.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -98,7 +98,7 @@ public final class ec8 extends mkg {
         r5y r5yVar4 = new r5y("table_dem_tile_download", linkedHashMap4, linkedHashSetN3, linkedHashSet3);
         r5y r5yVarP4 = scj.P(ofuVar, "table_dem_tile_download");
         if (!r5yVar4.equals(r5yVarP4)) {
-            return new evt((byte) 0, n830.f("table_dem_tile_download(com.alltrails.infra.db.database.content.table.landmarklens.EntityDEMTileDownload).\n Expected:\n", r5yVar4, "\n Found:\n", r5yVarP4), false);
+            return new evt((byte) 0, n830.f("table_dem_tile_download(com.qazaqtour.infra.db.database.content.table.landmarklens.EntityDEMTileDownload).\n Expected:\n", r5yVar4, "\n Found:\n", r5yVarP4), false);
         }
         LinkedHashMap linkedHashMap5 = new LinkedHashMap();
         linkedHashMap5.put("download_id", new o5y(1, 1, "download_id", "INTEGER", null, true));
@@ -111,7 +111,7 @@ public final class ec8 extends mkg {
         r5y r5yVar5 = new r5y("table_landmark_lens_join_dem_tile", linkedHashMap5, linkedHashSetN4, linkedHashSet4);
         r5y r5yVarP5 = scj.P(ofuVar, "table_landmark_lens_join_dem_tile");
         if (!r5yVar5.equals(r5yVarP5)) {
-            return new evt((byte) 0, n830.f("table_landmark_lens_join_dem_tile(com.alltrails.infra.db.database.content.table.landmarklens.EntityLandmarkLensJoinDEMTile).\n Expected:\n", r5yVar5, "\n Found:\n", r5yVarP5), false);
+            return new evt((byte) 0, n830.f("table_landmark_lens_join_dem_tile(com.qazaqtour.infra.db.database.content.table.landmarklens.EntityLandmarkLensJoinDEMTile).\n Expected:\n", r5yVar5, "\n Found:\n", r5yVarP5), false);
         }
         LinkedHashMap linkedHashMap6 = new LinkedHashMap();
         linkedHashMap6.put("download_id", new o5y(1, 1, "download_id", "INTEGER", null, true));
@@ -124,7 +124,7 @@ public final class ec8 extends mkg {
         r5y r5yVar6 = new r5y("table_landmark_lens_join_poi", linkedHashMap6, linkedHashSetN5, linkedHashSet5);
         r5y r5yVarP6 = scj.P(ofuVar, "table_landmark_lens_join_poi");
         if (!r5yVar6.equals(r5yVarP6)) {
-            return new evt((byte) 0, n830.f("table_landmark_lens_join_poi(com.alltrails.infra.db.database.content.table.landmarklens.EntityLandmarkLensJoinPoi).\n Expected:\n", r5yVar6, "\n Found:\n", r5yVarP6), false);
+            return new evt((byte) 0, n830.f("table_landmark_lens_join_poi(com.qazaqtour.infra.db.database.content.table.landmarklens.EntityLandmarkLensJoinPoi).\n Expected:\n", r5yVar6, "\n Found:\n", r5yVarP6), false);
         }
         LinkedHashMap linkedHashMap7 = new LinkedHashMap();
         linkedHashMap7.put("local_id", new o5y(1, 1, "local_id", "INTEGER", null, true));
@@ -148,7 +148,7 @@ public final class ec8 extends mkg {
         r5y r5yVar7 = new r5y("table_observation", linkedHashMap7, linkedHashSetN6, linkedHashSet6);
         r5y r5yVarP7 = scj.P(ofuVar, "table_observation");
         if (!r5yVar7.equals(r5yVarP7)) {
-            return new evt((byte) 0, n830.f("table_observation(com.alltrails.infra.db.database.content.table.observation.EntityObservation).\n Expected:\n", r5yVar7, "\n Found:\n", r5yVarP7), false);
+            return new evt((byte) 0, n830.f("table_observation(com.qazaqtour.infra.db.database.content.table.observation.EntityObservation).\n Expected:\n", r5yVar7, "\n Found:\n", r5yVarP7), false);
         }
         LinkedHashMap linkedHashMap8 = new LinkedHashMap();
         linkedHashMap8.put("local_id", new o5y(1, 1, "local_id", "INTEGER", null, true));
@@ -169,7 +169,7 @@ public final class ec8 extends mkg {
         r5y r5yVar8 = new r5y("table_observation_suggestion", linkedHashMap8, linkedHashSetN7, new LinkedHashSet());
         r5y r5yVarP8 = scj.P(ofuVar, "table_observation_suggestion");
         if (!r5yVar8.equals(r5yVarP8)) {
-            return new evt((byte) 0, n830.f("table_observation_suggestion(com.alltrails.infra.db.database.content.table.observation.EntityObservationSuggestion).\n Expected:\n", r5yVar8, "\n Found:\n", r5yVarP8), false);
+            return new evt((byte) 0, n830.f("table_observation_suggestion(com.qazaqtour.infra.db.database.content.table.observation.EntityObservationSuggestion).\n Expected:\n", r5yVar8, "\n Found:\n", r5yVarP8), false);
         }
         LinkedHashMap linkedHashMap9 = new LinkedHashMap();
         linkedHashMap9.put("local_id", new o5y(1, 1, "local_id", "INTEGER", null, true));
@@ -181,7 +181,7 @@ public final class ec8 extends mkg {
         r5y r5yVar9 = new r5y("table_observation_suggestion_image", linkedHashMap9, linkedHashSetN8, new LinkedHashSet());
         r5y r5yVarP9 = scj.P(ofuVar, "table_observation_suggestion_image");
         if (!r5yVar9.equals(r5yVarP9)) {
-            return new evt((byte) 0, n830.f("table_observation_suggestion_image(com.alltrails.infra.db.database.content.table.observation.EntityObservationSuggestionImage).\n Expected:\n", r5yVar9, "\n Found:\n", r5yVarP9), false);
+            return new evt((byte) 0, n830.f("table_observation_suggestion_image(com.qazaqtour.infra.db.database.content.table.observation.EntityObservationSuggestionImage).\n Expected:\n", r5yVar9, "\n Found:\n", r5yVarP9), false);
         }
         LinkedHashMap linkedHashMap10 = new LinkedHashMap();
         linkedHashMap10.put("id", new o5y(1, 1, "id", "INTEGER", null, true));
@@ -189,7 +189,7 @@ public final class ec8 extends mkg {
         r5y r5yVar10 = new r5y("table_observation_stats", linkedHashMap10, h18.n(linkedHashMap10, "species", new o5y(0, 1, "species", "INTEGER", "0", true)), new LinkedHashSet());
         r5y r5yVarP10 = scj.P(ofuVar, "table_observation_stats");
         if (!r5yVar10.equals(r5yVarP10)) {
-            return new evt((byte) 0, n830.f("table_observation_stats(com.alltrails.infra.db.database.content.table.observation.EntityObservationStats).\n Expected:\n", r5yVar10, "\n Found:\n", r5yVarP10), false);
+            return new evt((byte) 0, n830.f("table_observation_stats(com.qazaqtour.infra.db.database.content.table.observation.EntityObservationStats).\n Expected:\n", r5yVar10, "\n Found:\n", r5yVarP10), false);
         }
         LinkedHashMap linkedHashMap11 = new LinkedHashMap();
         linkedHashMap11.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -200,7 +200,7 @@ public final class ec8 extends mkg {
         r5y r5yVar11 = new r5y("table_park", linkedHashMap11, h18.n(linkedHashMap11, "parkPageContentJsonString", new o5y(0, 1, "parkPageContentJsonString", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP11 = scj.P(ofuVar, "table_park");
         if (!r5yVar11.equals(r5yVarP11)) {
-            return new evt((byte) 0, n830.f("table_park(com.alltrails.infra.db.database.content.table.park.EntityPark).\n Expected:\n", r5yVar11, "\n Found:\n", r5yVarP11), false);
+            return new evt((byte) 0, n830.f("table_park(com.qazaqtour.infra.db.database.content.table.park.EntityPark).\n Expected:\n", r5yVar11, "\n Found:\n", r5yVarP11), false);
         }
         LinkedHashMap linkedHashMap12 = new LinkedHashMap();
         linkedHashMap12.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -210,7 +210,7 @@ public final class ec8 extends mkg {
         r5y r5yVar12 = new r5y("table_park_alerts_page", linkedHashMap12, h18.n(linkedHashMap12, "parkAlertsPageContentJsonString", new o5y(0, 1, "parkAlertsPageContentJsonString", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP12 = scj.P(ofuVar, "table_park_alerts_page");
         if (!r5yVar12.equals(r5yVarP12)) {
-            return new evt((byte) 0, n830.f("table_park_alerts_page(com.alltrails.infra.db.database.content.table.park.EntityParkAlertsPage).\n Expected:\n", r5yVar12, "\n Found:\n", r5yVarP12), false);
+            return new evt((byte) 0, n830.f("table_park_alerts_page(com.qazaqtour.infra.db.database.content.table.park.EntityParkAlertsPage).\n Expected:\n", r5yVar12, "\n Found:\n", r5yVarP12), false);
         }
         LinkedHashMap linkedHashMap13 = new LinkedHashMap();
         linkedHashMap13.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -221,7 +221,7 @@ public final class ec8 extends mkg {
         r5y r5yVar13 = new r5y("table_park_visitor_info_page", linkedHashMap13, h18.n(linkedHashMap13, "parkVisitorInfoContentJsonString", new o5y(0, 1, "parkVisitorInfoContentJsonString", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP13 = scj.P(ofuVar, "table_park_visitor_info_page");
         if (!r5yVar13.equals(r5yVarP13)) {
-            return new evt((byte) 0, n830.f("table_park_visitor_info_page(com.alltrails.infra.db.database.content.table.park.EntityParkVisitorInfoPage).\n Expected:\n", r5yVar13, "\n Found:\n", r5yVarP13), false);
+            return new evt((byte) 0, n830.f("table_park_visitor_info_page(com.qazaqtour.infra.db.database.content.table.park.EntityParkVisitorInfoPage).\n Expected:\n", r5yVar13, "\n Found:\n", r5yVarP13), false);
         }
         LinkedHashMap linkedHashMap14 = new LinkedHashMap();
         linkedHashMap14.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -229,7 +229,7 @@ public final class ec8 extends mkg {
         r5y r5yVar14 = new r5y("table_park_gallery_photos", linkedHashMap14, h18.n(linkedHashMap14, "canonicalPhotoId", new o5y(0, 1, "canonicalPhotoId", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP14 = scj.P(ofuVar, "table_park_gallery_photos");
         if (!r5yVar14.equals(r5yVarP14)) {
-            return new evt((byte) 0, n830.f("table_park_gallery_photos(com.alltrails.infra.db.database.content.table.park.EntityParkGalleryPhoto).\n Expected:\n", r5yVar14, "\n Found:\n", r5yVarP14), false);
+            return new evt((byte) 0, n830.f("table_park_gallery_photos(com.qazaqtour.infra.db.database.content.table.park.EntityParkGalleryPhoto).\n Expected:\n", r5yVar14, "\n Found:\n", r5yVarP14), false);
         }
         LinkedHashMap linkedHashMap15 = new LinkedHashMap();
         linkedHashMap15.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -239,7 +239,7 @@ public final class ec8 extends mkg {
         r5y r5yVar15 = new r5y("table_park_top_sight_photos", linkedHashMap15, h18.n(linkedHashMap15, "canonicalPhotoId", new o5y(0, 1, "canonicalPhotoId", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP15 = scj.P(ofuVar, "table_park_top_sight_photos");
         if (!r5yVar15.equals(r5yVarP15)) {
-            return new evt((byte) 0, n830.f("table_park_top_sight_photos(com.alltrails.infra.db.database.content.table.park.EntityParkTopSightPhoto).\n Expected:\n", r5yVar15, "\n Found:\n", r5yVarP15), false);
+            return new evt((byte) 0, n830.f("table_park_top_sight_photos(com.qazaqtour.infra.db.database.content.table.park.EntityParkTopSightPhoto).\n Expected:\n", r5yVar15, "\n Found:\n", r5yVarP15), false);
         }
         LinkedHashMap linkedHashMap16 = new LinkedHashMap();
         linkedHashMap16.put("park_canonical_id", new o5y(1, 1, "park_canonical_id", "INTEGER", null, true));
@@ -250,7 +250,7 @@ public final class ec8 extends mkg {
         r5y r5yVar16 = new r5y("table_park_bounds", linkedHashMap16, h18.n(linkedHashMap16, "asset_name", new o5y(0, 1, "asset_name", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP16 = scj.P(ofuVar, "table_park_bounds");
         if (!r5yVar16.equals(r5yVarP16)) {
-            return new evt((byte) 0, n830.f("table_park_bounds(com.alltrails.infra.db.database.content.table.park.passport.EntityParkBounds).\n Expected:\n", r5yVar16, "\n Found:\n", r5yVarP16), false);
+            return new evt((byte) 0, n830.f("table_park_bounds(com.qazaqtour.infra.db.database.content.table.park.passport.EntityParkBounds).\n Expected:\n", r5yVar16, "\n Found:\n", r5yVarP16), false);
         }
         LinkedHashMap linkedHashMap17 = new LinkedHashMap();
         linkedHashMap17.put("local_id", new o5y(1, 1, "local_id", "INTEGER", null, true));
@@ -264,7 +264,7 @@ public final class ec8 extends mkg {
         r5y r5yVar17 = new r5y("table_park_stamp", linkedHashMap17, linkedHashSetN9, linkedHashSet7);
         r5y r5yVarP17 = scj.P(ofuVar, "table_park_stamp");
         if (!r5yVar17.equals(r5yVarP17)) {
-            return new evt((byte) 0, n830.f("table_park_stamp(com.alltrails.infra.db.database.content.table.park.passport.EntityParkStamp).\n Expected:\n", r5yVar17, "\n Found:\n", r5yVarP17), false);
+            return new evt((byte) 0, n830.f("table_park_stamp(com.qazaqtour.infra.db.database.content.table.park.passport.EntityParkStamp).\n Expected:\n", r5yVar17, "\n Found:\n", r5yVarP17), false);
         }
         LinkedHashMap linkedHashMap18 = new LinkedHashMap();
         linkedHashMap18.put("local_id", new o5y(1, 1, "local_id", "INTEGER", null, true));
@@ -274,7 +274,7 @@ public final class ec8 extends mkg {
         r5y r5yVar18 = new r5y("table_park_stamp_activity", linkedHashMap18, linkedHashSetN10, new LinkedHashSet());
         r5y r5yVarP18 = scj.P(ofuVar, "table_park_stamp_activity");
         if (!r5yVar18.equals(r5yVarP18)) {
-            return new evt((byte) 0, n830.f("table_park_stamp_activity(com.alltrails.infra.db.database.content.table.park.passport.EntityParkStampActivity).\n Expected:\n", r5yVar18, "\n Found:\n", r5yVarP18), false);
+            return new evt((byte) 0, n830.f("table_park_stamp_activity(com.qazaqtour.infra.db.database.content.table.park.passport.EntityParkStampActivity).\n Expected:\n", r5yVar18, "\n Found:\n", r5yVarP18), false);
         }
         LinkedHashMap linkedHashMap19 = new LinkedHashMap();
         linkedHashMap19.put("local_id", new o5y(1, 1, "local_id", "INTEGER", null, true));
@@ -286,7 +286,7 @@ public final class ec8 extends mkg {
         r5y r5yVar19 = new r5y("table_welcome_to_park_views", linkedHashMap19, h18.n(linkedHashMap19, "asset_name", new o5y(0, 1, "asset_name", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP19 = scj.P(ofuVar, "table_welcome_to_park_views");
         if (!r5yVar19.equals(r5yVarP19)) {
-            return new evt((byte) 0, n830.f("table_welcome_to_park_views(com.alltrails.infra.db.database.content.table.park.passport.EntityWelcomeToParkViews).\n Expected:\n", r5yVar19, "\n Found:\n", r5yVarP19), false);
+            return new evt((byte) 0, n830.f("table_welcome_to_park_views(com.qazaqtour.infra.db.database.content.table.park.passport.EntityWelcomeToParkViews).\n Expected:\n", r5yVar19, "\n Found:\n", r5yVarP19), false);
         }
         LinkedHashMap linkedHashMap20 = new LinkedHashMap();
         linkedHashMap20.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -310,7 +310,7 @@ public final class ec8 extends mkg {
         r5y r5yVar20 = new r5y("table_poi", linkedHashMap20, linkedHashSetN11, linkedHashSet8);
         r5y r5yVarP20 = scj.P(ofuVar, "table_poi");
         if (!r5yVar20.equals(r5yVarP20)) {
-            return new evt((byte) 0, n830.f("table_poi(com.alltrails.infra.db.database.content.table.poi.EntityPoiData).\n Expected:\n", r5yVar20, "\n Found:\n", r5yVarP20), false);
+            return new evt((byte) 0, n830.f("table_poi(com.qazaqtour.infra.db.database.content.table.poi.EntityPoiData).\n Expected:\n", r5yVar20, "\n Found:\n", r5yVarP20), false);
         }
         LinkedHashMap linkedHashMap21 = new LinkedHashMap();
         linkedHashMap21.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -325,7 +325,7 @@ public final class ec8 extends mkg {
         r5y r5yVar21 = new r5y("table_poi_trail_nearby", linkedHashMap21, linkedHashSetN12, linkedHashSet9);
         r5y r5yVarP21 = scj.P(ofuVar, "table_poi_trail_nearby");
         if (!r5yVar21.equals(r5yVarP21)) {
-            return new evt((byte) 0, n830.f("table_poi_trail_nearby(com.alltrails.infra.db.database.content.table.poi.EntityPoiTrailNearby).\n Expected:\n", r5yVar21, "\n Found:\n", r5yVarP21), false);
+            return new evt((byte) 0, n830.f("table_poi_trail_nearby(com.qazaqtour.infra.db.database.content.table.poi.EntityPoiTrailNearby).\n Expected:\n", r5yVar21, "\n Found:\n", r5yVarP21), false);
         }
         LinkedHashMap linkedHashMap22 = new LinkedHashMap();
         linkedHashMap22.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -345,7 +345,7 @@ public final class ec8 extends mkg {
         r5y r5yVar22 = new r5y("table_route_directions", linkedHashMap22, linkedHashSetN13, linkedHashSet10);
         r5y r5yVarP22 = scj.P(ofuVar, "table_route_directions");
         if (!r5yVar22.equals(r5yVarP22)) {
-            return new evt((byte) 0, n830.f("table_route_directions(com.alltrails.infra.db.database.content.table.routedirections.EntityRouteDirections).\n Expected:\n", r5yVar22, "\n Found:\n", r5yVarP22), false);
+            return new evt((byte) 0, n830.f("table_route_directions(com.qazaqtour.infra.db.database.content.table.routedirections.EntityRouteDirections).\n Expected:\n", r5yVar22, "\n Found:\n", r5yVarP22), false);
         }
         LinkedHashMap linkedHashMap23 = new LinkedHashMap();
         linkedHashMap23.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -356,7 +356,7 @@ public final class ec8 extends mkg {
         r5y r5yVar23 = new r5y("table_trail_pois_last_fetched_time", linkedHashMap23, linkedHashSetN14, linkedHashSet11);
         r5y r5yVarP23 = scj.P(ofuVar, "table_trail_pois_last_fetched_time");
         if (!r5yVar23.equals(r5yVarP23)) {
-            return new evt((byte) 0, n830.f("table_trail_pois_last_fetched_time(com.alltrails.infra.db.database.content.table.trail.EntityTrailPoisLastFetchedTime).\n Expected:\n", r5yVar23, "\n Found:\n", r5yVarP23), false);
+            return new evt((byte) 0, n830.f("table_trail_pois_last_fetched_time(com.qazaqtour.infra.db.database.content.table.trail.EntityTrailPoisLastFetchedTime).\n Expected:\n", r5yVar23, "\n Found:\n", r5yVarP23), false);
         }
         LinkedHashMap linkedHashMap24 = new LinkedHashMap();
         linkedHashMap24.put("canonical_trail_id", new o5y(1, 1, "canonical_trail_id", "INTEGER", null, true));
@@ -364,7 +364,7 @@ public final class ec8 extends mkg {
         r5y r5yVar24 = new r5y("table_trail_poi_display_hints", linkedHashMap24, h18.n(linkedHashMap24, "pagination_message", new o5y(0, 1, "pagination_message", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP24 = scj.P(ofuVar, "table_trail_poi_display_hints");
         if (!r5yVar24.equals(r5yVarP24)) {
-            return new evt((byte) 0, n830.f("table_trail_poi_display_hints(com.alltrails.infra.db.database.content.table.trail.EntityTrailPoisDisplayHints).\n Expected:\n", r5yVar24, "\n Found:\n", r5yVarP24), false);
+            return new evt((byte) 0, n830.f("table_trail_poi_display_hints(com.qazaqtour.infra.db.database.content.table.trail.EntityTrailPoisDisplayHints).\n Expected:\n", r5yVar24, "\n Found:\n", r5yVarP24), false);
         }
         LinkedHashMap linkedHashMap25 = new LinkedHashMap();
         linkedHashMap25.put("id", new o5y(1, 1, "id", "INTEGER", null, true));
@@ -372,7 +372,7 @@ public final class ec8 extends mkg {
         r5y r5yVar25 = new r5y("table_remote_key", linkedHashMap25, h18.n(linkedHashMap25, "last_updated_millis", new o5y(0, 1, "last_updated_millis", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP25 = scj.P(ofuVar, "table_remote_key");
         if (!r5yVar25.equals(r5yVarP25)) {
-            return new evt((byte) 0, n830.f("table_remote_key(com.alltrails.infra.db.database.content.table.paging.EntityRemoteKey).\n Expected:\n", r5yVar25, "\n Found:\n", r5yVarP25), false);
+            return new evt((byte) 0, n830.f("table_remote_key(com.qazaqtour.infra.db.database.content.table.paging.EntityRemoteKey).\n Expected:\n", r5yVar25, "\n Found:\n", r5yVarP25), false);
         }
         LinkedHashMap linkedHashMap26 = new LinkedHashMap();
         linkedHashMap26.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -389,7 +389,7 @@ public final class ec8 extends mkg {
         r5y r5yVar26 = new r5y("table_navigator_climb", linkedHashMap26, linkedHashSetN15, linkedHashSet12);
         r5y r5yVarP26 = scj.P(ofuVar, "table_navigator_climb");
         if (!r5yVar26.equals(r5yVarP26)) {
-            return new evt((byte) 0, n830.f("table_navigator_climb(com.alltrails.infra.db.database.content.table.climbs.EntityNavigatorClimb).\n Expected:\n", r5yVar26, "\n Found:\n", r5yVarP26), false);
+            return new evt((byte) 0, n830.f("table_navigator_climb(com.qazaqtour.infra.db.database.content.table.climbs.EntityNavigatorClimb).\n Expected:\n", r5yVar26, "\n Found:\n", r5yVarP26), false);
         }
         LinkedHashMap linkedHashMap27 = new LinkedHashMap();
         linkedHashMap27.put("trail_id", new o5y(1, 1, "trail_id", "INTEGER", null, true));
@@ -398,7 +398,7 @@ public final class ec8 extends mkg {
         r5y r5yVar27 = new r5y("table_trail_permit", linkedHashMap27, h18.n(linkedHashMap27, "reminders_user_id", new o5y(0, 1, "reminders_user_id", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP27 = scj.P(ofuVar, "table_trail_permit");
         if (!r5yVar27.equals(r5yVarP27)) {
-            return new evt((byte) 0, n830.f("table_trail_permit(com.alltrails.infra.db.database.content.table.permits.EntityTrailPermit).\n Expected:\n", r5yVar27, "\n Found:\n", r5yVarP27), false);
+            return new evt((byte) 0, n830.f("table_trail_permit(com.qazaqtour.infra.db.database.content.table.permits.EntityTrailPermit).\n Expected:\n", r5yVar27, "\n Found:\n", r5yVarP27), false);
         }
         LinkedHashMap linkedHashMap28 = new LinkedHashMap();
         linkedHashMap28.put("canonical_poi_id", new o5y(1, 1, "canonical_poi_id", "INTEGER", null, true));
@@ -407,7 +407,7 @@ public final class ec8 extends mkg {
         r5y r5yVar28 = new r5y("table_join_poi_to_review", linkedHashMap28, linkedHashSetN16, new LinkedHashSet());
         r5y r5yVarP28 = scj.P(ofuVar, "table_join_poi_to_review");
         if (!r5yVar28.equals(r5yVarP28)) {
-            return new evt((byte) 0, n830.f("table_join_poi_to_review(com.alltrails.infra.db.database.content.table.poiToReview.JoinPoiToReview).\n Expected:\n", r5yVar28, "\n Found:\n", r5yVarP28), false);
+            return new evt((byte) 0, n830.f("table_join_poi_to_review(com.qazaqtour.infra.db.database.content.table.poiToReview.JoinPoiToReview).\n Expected:\n", r5yVar28, "\n Found:\n", r5yVarP28), false);
         }
         LinkedHashMap linkedHashMap29 = new LinkedHashMap();
         linkedHashMap29.put("canonical_poi_id", new o5y(1, 1, "canonical_poi_id", "INTEGER", null, true));
@@ -419,7 +419,7 @@ public final class ec8 extends mkg {
         r5y r5yVar29 = new r5y("table_join_poi_to_poi_trail_nearby", linkedHashMap29, linkedHashSetN17, linkedHashSet13);
         r5y r5yVarP29 = scj.P(ofuVar, "table_join_poi_to_poi_trail_nearby");
         if (!r5yVar29.equals(r5yVarP29)) {
-            return new evt((byte) 0, n830.f("table_join_poi_to_poi_trail_nearby(com.alltrails.infra.db.database.content.table.poiToTrailNearby.JoinPoiToPoiTrailNearby).\n Expected:\n", r5yVar29, "\n Found:\n", r5yVarP29), false);
+            return new evt((byte) 0, n830.f("table_join_poi_to_poi_trail_nearby(com.qazaqtour.infra.db.database.content.table.poiToTrailNearby.JoinPoiToPoiTrailNearby).\n Expected:\n", r5yVar29, "\n Found:\n", r5yVarP29), false);
         }
         LinkedHashMap linkedHashMap30 = new LinkedHashMap();
         linkedHashMap30.put("canonical_trail_id", new o5y(1, 1, "canonical_trail_id", "INTEGER", null, true));
@@ -430,7 +430,7 @@ public final class ec8 extends mkg {
         r5y r5yVar30 = new r5y("table_join_trail_to_on_trail_poi", linkedHashMap30, linkedHashSetN18, linkedHashSet14);
         r5y r5yVarP30 = scj.P(ofuVar, "table_join_trail_to_on_trail_poi");
         if (!r5yVar30.equals(r5yVarP30)) {
-            return new evt((byte) 0, n830.f("table_join_trail_to_on_trail_poi(com.alltrails.infra.db.database.content.table.trailToPoi.JoinTrailToOnTrailPoi).\n Expected:\n", r5yVar30, "\n Found:\n", r5yVarP30), false);
+            return new evt((byte) 0, n830.f("table_join_trail_to_on_trail_poi(com.qazaqtour.infra.db.database.content.table.trailToPoi.JoinTrailToOnTrailPoi).\n Expected:\n", r5yVar30, "\n Found:\n", r5yVarP30), false);
         }
         LinkedHashMap linkedHashMap31 = new LinkedHashMap();
         linkedHashMap31.put("areaId", new o5y(1, 1, "areaId", "INTEGER", null, true));
@@ -440,7 +440,7 @@ public final class ec8 extends mkg {
         r5y r5yVar31 = new r5y("table_join_area_to_trail", linkedHashMap31, linkedHashSetN19, linkedHashSet15);
         r5y r5yVarP31 = scj.P(ofuVar, "table_join_area_to_trail");
         if (!r5yVar31.equals(r5yVarP31)) {
-            return new evt((byte) 0, n830.f("table_join_area_to_trail(com.alltrails.infra.db.database.content.DatabaseContent.AreaAndTrail.JoinAreaToTrail).\n Expected:\n", r5yVar31, "\n Found:\n", r5yVarP31), false);
+            return new evt((byte) 0, n830.f("table_join_area_to_trail(com.qazaqtour.infra.db.database.content.DatabaseContent.AreaAndTrail.JoinAreaToTrail).\n Expected:\n", r5yVar31, "\n Found:\n", r5yVarP31), false);
         }
         LinkedHashMap linkedHashMap32 = new LinkedHashMap();
         linkedHashMap32.put("_addressId", new o5y(1, 1, "_addressId", "INTEGER", null, true));
@@ -456,7 +456,7 @@ public final class ec8 extends mkg {
         r5y r5yVar32 = new r5y("table_address", linkedHashMap32, h18.n(linkedHashMap32, "addr2", new o5y(0, 1, "addr2", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP32 = scj.P(ofuVar, "table_address");
         if (!r5yVar32.equals(r5yVarP32)) {
-            return new evt((byte) 0, n830.f("table_address(com.alltrails.infra.db.database.content.DatabaseContent.ParkAndTrail.EntityAddress).\n Expected:\n", r5yVar32, "\n Found:\n", r5yVarP32), false);
+            return new evt((byte) 0, n830.f("table_address(com.qazaqtour.infra.db.database.content.DatabaseContent.ParkAndTrail.EntityAddress).\n Expected:\n", r5yVar32, "\n Found:\n", r5yVarP32), false);
         }
         LinkedHashMap linkedHashMap33 = new LinkedHashMap();
         linkedHashMap33.put("_coordinateId", new o5y(1, 1, "_coordinateId", "INTEGER", null, true));
@@ -464,7 +464,7 @@ public final class ec8 extends mkg {
         r5y r5yVar33 = new r5y("table_coordinate", linkedHashMap33, h18.n(linkedHashMap33, "longitude", new o5y(0, 1, "longitude", "REAL", null, true)), new LinkedHashSet());
         r5y r5yVarP33 = scj.P(ofuVar, "table_coordinate");
         if (!r5yVar33.equals(r5yVarP33)) {
-            return new evt((byte) 0, n830.f("table_coordinate(com.alltrails.infra.db.database.content.DatabaseContent.ParkAndTrail.EntityCoordinate).\n Expected:\n", r5yVar33, "\n Found:\n", r5yVarP33), false);
+            return new evt((byte) 0, n830.f("table_coordinate(com.qazaqtour.infra.db.database.content.DatabaseContent.ParkAndTrail.EntityCoordinate).\n Expected:\n", r5yVar33, "\n Found:\n", r5yVarP33), false);
         }
         LinkedHashMap linkedHashMap34 = new LinkedHashMap();
         linkedHashMap34.put("_expirationId", new o5y(1, 1, "_expirationId", "INTEGER", null, true));
@@ -473,7 +473,7 @@ public final class ec8 extends mkg {
         r5y r5yVar34 = new r5y("table_expiration", linkedHashMap34, h18.n(linkedHashMap34, "expiryInSeconds", new o5y(0, 1, "expiryInSeconds", "INTEGER", null, false)), new LinkedHashSet());
         r5y r5yVarP34 = scj.P(ofuVar, "table_expiration");
         if (!r5yVar34.equals(r5yVarP34)) {
-            return new evt((byte) 0, n830.f("table_expiration(com.alltrails.infra.db.database.content.DatabaseContent.ParkAndTrail.EntityExpiration).\n Expected:\n", r5yVar34, "\n Found:\n", r5yVarP34), false);
+            return new evt((byte) 0, n830.f("table_expiration(com.qazaqtour.infra.db.database.content.DatabaseContent.ParkAndTrail.EntityExpiration).\n Expected:\n", r5yVar34, "\n Found:\n", r5yVarP34), false);
         }
         LinkedHashMap linkedHashMap35 = new LinkedHashMap();
         linkedHashMap35.put("_photoId", new o5y(1, 1, "_photoId", "INTEGER", null, true));
@@ -483,7 +483,7 @@ public final class ec8 extends mkg {
         r5y r5yVar35 = new r5y("table_photo", linkedHashMap35, h18.n(linkedHashMap35, "photoHash", new o5y(0, 1, "photoHash", "TEXT", null, true)), new LinkedHashSet());
         r5y r5yVarP35 = scj.P(ofuVar, "table_photo");
         if (!r5yVar35.equals(r5yVarP35)) {
-            return new evt((byte) 0, n830.f("table_photo(com.alltrails.infra.db.database.content.DatabaseContent.ParkAndTrail.EntityPhoto).\n Expected:\n", r5yVar35, "\n Found:\n", r5yVarP35), false);
+            return new evt((byte) 0, n830.f("table_photo(com.qazaqtour.infra.db.database.content.DatabaseContent.ParkAndTrail.EntityPhoto).\n Expected:\n", r5yVar35, "\n Found:\n", r5yVarP35), false);
         }
         LinkedHashMap linkedHashMap36 = new LinkedHashMap();
         linkedHashMap36.put("_addressId", new o5y(1, 1, "_addressId", "INTEGER", null, true));
@@ -493,7 +493,7 @@ public final class ec8 extends mkg {
         r5y r5yVar36 = new r5y("table_join_address_to_coordinate", linkedHashMap36, linkedHashSetN20, linkedHashSet16);
         r5y r5yVarP36 = scj.P(ofuVar, "table_join_address_to_coordinate");
         if (!r5yVar36.equals(r5yVarP36)) {
-            return new evt((byte) 0, n830.f("table_join_address_to_coordinate(com.alltrails.infra.db.database.content.DatabaseContent.ParkAndTrail.JoinAddressToCoordinate).\n Expected:\n", r5yVar36, "\n Found:\n", r5yVarP36), false);
+            return new evt((byte) 0, n830.f("table_join_address_to_coordinate(com.qazaqtour.infra.db.database.content.DatabaseContent.ParkAndTrail.JoinAddressToCoordinate).\n Expected:\n", r5yVar36, "\n Found:\n", r5yVarP36), false);
         }
         LinkedHashMap linkedHashMap37 = new LinkedHashMap();
         linkedHashMap37.put("_canonicalParkId", new o5y(1, 1, "_canonicalParkId", "INTEGER", null, true));
@@ -503,7 +503,7 @@ public final class ec8 extends mkg {
         r5y r5yVar37 = new r5y("table_join_park_to_trail", linkedHashMap37, linkedHashSetN21, linkedHashSet17);
         r5y r5yVarP37 = scj.P(ofuVar, "table_join_park_to_trail");
         if (!r5yVar37.equals(r5yVarP37)) {
-            return new evt((byte) 0, n830.f("table_join_park_to_trail(com.alltrails.infra.db.database.content.DatabaseContent.ParkAndTrail.JoinParkToTrail).\n Expected:\n", r5yVar37, "\n Found:\n", r5yVarP37), false);
+            return new evt((byte) 0, n830.f("table_join_park_to_trail(com.qazaqtour.infra.db.database.content.DatabaseContent.ParkAndTrail.JoinParkToTrail).\n Expected:\n", r5yVar37, "\n Found:\n", r5yVarP37), false);
         }
         LinkedHashMap linkedHashMap38 = new LinkedHashMap();
         linkedHashMap38.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -526,7 +526,7 @@ public final class ec8 extends mkg {
         r5y r5yVar38 = new r5y("table_trail", linkedHashMap38, h18.n(linkedHashMap38, "routeTypeIdentifier", new o5y(0, 1, "routeTypeIdentifier", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP38 = scj.P(ofuVar, "table_trail");
         if (!r5yVar38.equals(r5yVarP38)) {
-            return new evt((byte) 0, n830.f("table_trail(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrail).\n Expected:\n", r5yVar38, "\n Found:\n", r5yVarP38), false);
+            return new evt((byte) 0, n830.f("table_trail(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrail).\n Expected:\n", r5yVar38, "\n Found:\n", r5yVarP38), false);
         }
         LinkedHashMap linkedHashMap39 = new LinkedHashMap();
         linkedHashMap39.put("canonicalTrailId", new o5y(1, 1, "canonicalTrailId", "INTEGER", null, true));
@@ -549,7 +549,7 @@ public final class ec8 extends mkg {
         r5y r5yVar39 = new r5y("table_trail_alerts", linkedHashMap39, h18.n(linkedHashMap39, "source", new o5y(0, 1, "source", "INTEGER", null, false)), new LinkedHashSet());
         r5y r5yVarP39 = scj.P(ofuVar, "table_trail_alerts");
         if (!r5yVar39.equals(r5yVarP39)) {
-            return new evt((byte) 0, n830.f("table_trail_alerts(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailAlert).\n Expected:\n", r5yVar39, "\n Found:\n", r5yVarP39), false);
+            return new evt((byte) 0, n830.f("table_trail_alerts(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailAlert).\n Expected:\n", r5yVar39, "\n Found:\n", r5yVarP39), false);
         }
         LinkedHashMap linkedHashMap40 = new LinkedHashMap();
         linkedHashMap40.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -569,7 +569,7 @@ public final class ec8 extends mkg {
         r5y r5yVar40 = new r5y("table_trail_area", linkedHashMap40, h18.n(linkedHashMap40, "areaDisplayName", new o5y(0, 1, "areaDisplayName", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP40 = scj.P(ofuVar, "table_trail_area");
         if (!r5yVar40.equals(r5yVarP40)) {
-            return new evt((byte) 0, n830.f("table_trail_area(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailArea).\n Expected:\n", r5yVar40, "\n Found:\n", r5yVarP40), false);
+            return new evt((byte) 0, n830.f("table_trail_area(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailArea).\n Expected:\n", r5yVar40, "\n Found:\n", r5yVarP40), false);
         }
         LinkedHashMap linkedHashMap41 = new LinkedHashMap();
         linkedHashMap41.put("_countsId", new o5y(1, 1, "_countsId", "INTEGER", null, true));
@@ -580,7 +580,7 @@ public final class ec8 extends mkg {
         r5y r5yVar41 = new r5y("table_trail_aspect_counts", linkedHashMap41, h18.n(linkedHashMap41, "track", new o5y(0, 1, "track", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP41 = scj.P(ofuVar, "table_trail_aspect_counts");
         if (!r5yVar41.equals(r5yVarP41)) {
-            return new evt((byte) 0, n830.f("table_trail_aspect_counts(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailAspectCounts).\n Expected:\n", r5yVar41, "\n Found:\n", r5yVarP41), false);
+            return new evt((byte) 0, n830.f("table_trail_aspect_counts(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailAspectCounts).\n Expected:\n", r5yVar41, "\n Found:\n", r5yVarP41), false);
         }
         LinkedHashMap linkedHashMap42 = new LinkedHashMap();
         linkedHashMap42.put("_extendedInfoId", new o5y(1, 1, "_extendedInfoId", "INTEGER", null, true));
@@ -595,7 +595,7 @@ public final class ec8 extends mkg {
         r5y r5yVar42 = new r5y("table_trail_extended_info", linkedHashMap42, h18.n(linkedHashMap42, "hasVisitations", new o5y(0, 1, "hasVisitations", "INTEGER", "false", true)), new LinkedHashSet());
         r5y r5yVarP42 = scj.P(ofuVar, "table_trail_extended_info");
         if (!r5yVar42.equals(r5yVarP42)) {
-            return new evt((byte) 0, n830.f("table_trail_extended_info(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailExtendedInfo).\n Expected:\n", r5yVar42, "\n Found:\n", r5yVarP42), false);
+            return new evt((byte) 0, n830.f("table_trail_extended_info(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailExtendedInfo).\n Expected:\n", r5yVar42, "\n Found:\n", r5yVarP42), false);
         }
         LinkedHashMap linkedHashMap43 = new LinkedHashMap();
         linkedHashMap43.put("_metadataId", new o5y(1, 1, "_metadataId", "INTEGER", null, true));
@@ -608,7 +608,7 @@ public final class ec8 extends mkg {
         r5y r5yVar43 = new r5y("table_trail_metadata", linkedHashMap43, h18.n(linkedHashMap43, "hideSummary", new o5y(0, 1, "hideSummary", "INTEGER", "false", true)), new LinkedHashSet());
         r5y r5yVarP43 = scj.P(ofuVar, "table_trail_metadata");
         if (!r5yVar43.equals(r5yVarP43)) {
-            return new evt((byte) 0, n830.f("table_trail_metadata(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailMetadata).\n Expected:\n", r5yVar43, "\n Found:\n", r5yVarP43), false);
+            return new evt((byte) 0, n830.f("table_trail_metadata(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailMetadata).\n Expected:\n", r5yVar43, "\n Found:\n", r5yVarP43), false);
         }
         LinkedHashMap linkedHashMap44 = new LinkedHashMap();
         linkedHashMap44.put("_trailRatingBreakdownId", new o5y(1, 1, "_trailRatingBreakdownId", "INTEGER", null, true));
@@ -621,7 +621,7 @@ public final class ec8 extends mkg {
         r5y r5yVar44 = new r5y("table_trail_rating_breakdown", linkedHashMap44, h18.n(linkedHashMap44, "numStars5", new o5y(0, 1, "numStars5", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP44 = scj.P(ofuVar, "table_trail_rating_breakdown");
         if (!r5yVar44.equals(r5yVarP44)) {
-            return new evt((byte) 0, n830.f("table_trail_rating_breakdown(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailRatingBreakdown).\n Expected:\n", r5yVar44, "\n Found:\n", r5yVarP44), false);
+            return new evt((byte) 0, n830.f("table_trail_rating_breakdown(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailRatingBreakdown).\n Expected:\n", r5yVar44, "\n Found:\n", r5yVarP44), false);
         }
         LinkedHashMap linkedHashMap45 = new LinkedHashMap();
         linkedHashMap45.put("_statsActivityId", new o5y(1, 1, "_statsActivityId", "INTEGER", null, true));
@@ -635,7 +635,7 @@ public final class ec8 extends mkg {
         r5y r5yVar45 = new r5y("table_trail_stats_activity", linkedHashMap45, h18.n(linkedHashMap45, "visitorUsage", new o5y(0, 1, "visitorUsage", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP45 = scj.P(ofuVar, "table_trail_stats_activity");
         if (!r5yVar45.equals(r5yVarP45)) {
-            return new evt((byte) 0, n830.f("table_trail_stats_activity(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailStatsActivity).\n Expected:\n", r5yVar45, "\n Found:\n", r5yVarP45), false);
+            return new evt((byte) 0, n830.f("table_trail_stats_activity(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailStatsActivity).\n Expected:\n", r5yVar45, "\n Found:\n", r5yVarP45), false);
         }
         LinkedHashMap linkedHashMap46 = new LinkedHashMap();
         linkedHashMap46.put("_statsGeoId", new o5y(1, 1, "_statsGeoId", "INTEGER", null, true));
@@ -649,7 +649,7 @@ public final class ec8 extends mkg {
         r5y r5yVar46 = new r5y("table_trail_stats_geo", linkedHashMap46, h18.n(linkedHashMap46, "averageTimeToCompleteUnit", new o5y(0, 1, "averageTimeToCompleteUnit", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP46 = scj.P(ofuVar, "table_trail_stats_geo");
         if (!r5yVar46.equals(r5yVarP46)) {
-            return new evt((byte) 0, n830.f("table_trail_stats_geo(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailStatsGeo).\n Expected:\n", r5yVar46, "\n Found:\n", r5yVarP46), false);
+            return new evt((byte) 0, n830.f("table_trail_stats_geo(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailStatsGeo).\n Expected:\n", r5yVar46, "\n Found:\n", r5yVarP46), false);
         }
         LinkedHashMap linkedHashMap47 = new LinkedHashMap();
         linkedHashMap47.put("_trailTagId", new o5y(1, 1, "_trailTagId", "INTEGER", null, true));
@@ -657,7 +657,7 @@ public final class ec8 extends mkg {
         r5y r5yVar47 = new r5y("table_trail_tags", linkedHashMap47, h18.n(linkedHashMap47, "tagName", new o5y(0, 1, "tagName", "TEXT", null, true)), new LinkedHashSet());
         r5y r5yVarP47 = scj.P(ofuVar, "table_trail_tags");
         if (!r5yVar47.equals(r5yVarP47)) {
-            return new evt((byte) 0, n830.f("table_trail_tags(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailTags).\n Expected:\n", r5yVar47, "\n Found:\n", r5yVarP47), false);
+            return new evt((byte) 0, n830.f("table_trail_tags(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailTags).\n Expected:\n", r5yVar47, "\n Found:\n", r5yVarP47), false);
         }
         LinkedHashMap linkedHashMap48 = new LinkedHashMap();
         linkedHashMap48.put("canonicalTrailId", new o5y(1, 1, "canonicalTrailId", "INTEGER", null, true));
@@ -670,7 +670,7 @@ public final class ec8 extends mkg {
         r5y r5yVar48 = new r5y("table_trail_visitations", linkedHashMap48, h18.n(linkedHashMap48, "footer", new o5y(0, 1, "footer", "TEXT", null, true)), new LinkedHashSet());
         r5y r5yVarP48 = scj.P(ofuVar, "table_trail_visitations");
         if (!r5yVar48.equals(r5yVarP48)) {
-            return new evt((byte) 0, n830.f("table_trail_visitations(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailVisitations).\n Expected:\n", r5yVar48, "\n Found:\n", r5yVarP48), false);
+            return new evt((byte) 0, n830.f("table_trail_visitations(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailVisitations).\n Expected:\n", r5yVar48, "\n Found:\n", r5yVarP48), false);
         }
         LinkedHashMap linkedHashMap49 = new LinkedHashMap();
         linkedHashMap49.put("_tokenId", new o5y(1, 1, "_tokenId", "INTEGER", null, true));
@@ -680,7 +680,7 @@ public final class ec8 extends mkg {
         r5y r5yVar49 = new r5y("table_trail_visitations_busy_labels_token", linkedHashMap49, linkedHashSetN22, linkedHashSet18);
         r5y r5yVarP49 = scj.P(ofuVar, "table_trail_visitations_busy_labels_token");
         if (!r5yVar49.equals(r5yVarP49)) {
-            return new evt((byte) 0, n830.f("table_trail_visitations_busy_labels_token(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailVisitationsBusyLabelsToken).\n Expected:\n", r5yVar49, "\n Found:\n", r5yVarP49), false);
+            return new evt((byte) 0, n830.f("table_trail_visitations_busy_labels_token(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailVisitationsBusyLabelsToken).\n Expected:\n", r5yVar49, "\n Found:\n", r5yVarP49), false);
         }
         LinkedHashMap linkedHashMap50 = new LinkedHashMap();
         linkedHashMap50.put("canonicalTrailId", new o5y(1, 1, "canonicalTrailId", "INTEGER", null, true));
@@ -690,7 +690,7 @@ public final class ec8 extends mkg {
         r5y r5yVar50 = new r5y("table_join_trail_visitations_to_busy_labels_token", linkedHashMap50, linkedHashSetN23, linkedHashSet19);
         r5y r5yVarP50 = scj.P(ofuVar, "table_join_trail_visitations_to_busy_labels_token");
         if (!r5yVar50.equals(r5yVarP50)) {
-            return new evt((byte) 0, n830.f("table_join_trail_visitations_to_busy_labels_token(com.alltrails.infra.db.database.content.DatabaseContent.Trail.JoinTrailVisitationsToBusyLabelsToken).\n Expected:\n", r5yVar50, "\n Found:\n", r5yVarP50), false);
+            return new evt((byte) 0, n830.f("table_join_trail_visitations_to_busy_labels_token(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.JoinTrailVisitationsToBusyLabelsToken).\n Expected:\n", r5yVar50, "\n Found:\n", r5yVarP50), false);
         }
         LinkedHashMap linkedHashMap51 = new LinkedHashMap();
         linkedHashMap51.put("canonicalTrailId", new o5y(1, 1, "canonicalTrailId", "INTEGER", null, true));
@@ -700,7 +700,7 @@ public final class ec8 extends mkg {
         r5y r5yVar51 = new r5y("table_trail_visitations_daily_entries", linkedHashMap51, h18.n(linkedHashMap51, "busyLabelIndex", new o5y(0, 1, "busyLabelIndex", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP51 = scj.P(ofuVar, "table_trail_visitations_daily_entries");
         if (!r5yVar51.equals(r5yVarP51)) {
-            return new evt((byte) 0, n830.f("table_trail_visitations_daily_entries(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailVisitationsDailyEntry).\n Expected:\n", r5yVar51, "\n Found:\n", r5yVarP51), false);
+            return new evt((byte) 0, n830.f("table_trail_visitations_daily_entries(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailVisitationsDailyEntry).\n Expected:\n", r5yVar51, "\n Found:\n", r5yVarP51), false);
         }
         LinkedHashMap linkedHashMap52 = new LinkedHashMap();
         linkedHashMap52.put("canonicalTrailId", new o5y(1, 1, "canonicalTrailId", "INTEGER", null, true));
@@ -709,7 +709,7 @@ public final class ec8 extends mkg {
         r5y r5yVar52 = new r5y("table_trail_visitations_monthly_entries", linkedHashMap52, h18.n(linkedHashMap52, "busyLabelIndex", new o5y(0, 1, "busyLabelIndex", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP52 = scj.P(ofuVar, "table_trail_visitations_monthly_entries");
         if (!r5yVar52.equals(r5yVarP52)) {
-            return new evt((byte) 0, n830.f("table_trail_visitations_monthly_entries(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailVisitationsMonthlyEntry).\n Expected:\n", r5yVar52, "\n Found:\n", r5yVarP52), false);
+            return new evt((byte) 0, n830.f("table_trail_visitations_monthly_entries(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailVisitationsMonthlyEntry).\n Expected:\n", r5yVar52, "\n Found:\n", r5yVarP52), false);
         }
         LinkedHashMap linkedHashMap53 = new LinkedHashMap();
         linkedHashMap53.put("_canonicalTrailId", new o5y(1, 1, "_canonicalTrailId", "INTEGER", null, true));
@@ -719,7 +719,7 @@ public final class ec8 extends mkg {
         r5y r5yVar53 = new r5y("table_join_trail_to_photo", linkedHashMap53, linkedHashSetN24, linkedHashSet20);
         r5y r5yVarP53 = scj.P(ofuVar, "table_join_trail_to_photo");
         if (!r5yVar53.equals(r5yVarP53)) {
-            return new evt((byte) 0, n830.f("table_join_trail_to_photo(com.alltrails.infra.db.database.content.DatabaseContent.Trail.JoinTrailToPhoto).\n Expected:\n", r5yVar53, "\n Found:\n", r5yVarP53), false);
+            return new evt((byte) 0, n830.f("table_join_trail_to_photo(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.JoinTrailToPhoto).\n Expected:\n", r5yVar53, "\n Found:\n", r5yVarP53), false);
         }
         LinkedHashMap linkedHashMap54 = new LinkedHashMap();
         linkedHashMap54.put("_canonicalTrailId", new o5y(1, 1, "_canonicalTrailId", "INTEGER", null, true));
@@ -730,7 +730,7 @@ public final class ec8 extends mkg {
         r5y r5yVar54 = new r5y("table_join_reviews_to_trails", linkedHashMap54, linkedHashSetN25, linkedHashSet21);
         r5y r5yVarP54 = scj.P(ofuVar, "table_join_reviews_to_trails");
         if (!r5yVar54.equals(r5yVarP54)) {
-            return new evt((byte) 0, n830.f("table_join_reviews_to_trails(com.alltrails.infra.db.database.content.DatabaseContent.Trail.JoinReviewsToTrails).\n Expected:\n", r5yVar54, "\n Found:\n", r5yVarP54), false);
+            return new evt((byte) 0, n830.f("table_join_reviews_to_trails(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.JoinReviewsToTrails).\n Expected:\n", r5yVar54, "\n Found:\n", r5yVarP54), false);
         }
         LinkedHashMap linkedHashMap55 = new LinkedHashMap();
         linkedHashMap55.put("canonicalTrailId", new o5y(1, 1, "canonicalTrailId", "INTEGER", null, true));
@@ -740,7 +740,7 @@ public final class ec8 extends mkg {
         r5y r5yVar55 = new r5y("table_trail_parents", linkedHashMap55, h18.n(linkedHashMap55, "position", new o5y(0, 1, "position", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP55 = scj.P(ofuVar, "table_trail_parents");
         if (!r5yVar55.equals(r5yVarP55)) {
-            return new evt((byte) 0, n830.f("table_trail_parents(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailParent).\n Expected:\n", r5yVar55, "\n Found:\n", r5yVarP55), false);
+            return new evt((byte) 0, n830.f("table_trail_parents(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailParent).\n Expected:\n", r5yVar55, "\n Found:\n", r5yVarP55), false);
         }
         LinkedHashMap linkedHashMap56 = new LinkedHashMap();
         linkedHashMap56.put("canonicalTrailId", new o5y(1, 1, "canonicalTrailId", "INTEGER", null, true));
@@ -749,7 +749,7 @@ public final class ec8 extends mkg {
         linkedHashMap56.put("verifiedMapId", new o5y(0, 1, "verifiedMapId", "INTEGER", null, false));
         r5y r5yVar56 = new r5y("table_trail_children", linkedHashMap56, h18.n(linkedHashMap56, "position", new o5y(0, 1, "position", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP56 = scj.P(ofuVar, "table_trail_children");
-        return !r5yVar56.equals(r5yVarP56) ? new evt((byte) 0, n830.f("table_trail_children(com.alltrails.infra.db.database.content.DatabaseContent.Trail.EntityTrailChild).\n Expected:\n", r5yVar56, "\n Found:\n", r5yVarP56), false) : new evt((byte) 0, null, true);
+        return !r5yVar56.equals(r5yVarP56) ? new evt((byte) 0, n830.f("table_trail_children(com.qazaqtour.infra.db.database.content.DatabaseContent.Trail.EntityTrailChild).\n Expected:\n", r5yVar56, "\n Found:\n", r5yVarP56), false) : new evt((byte) 0, null, true);
     }
 
     private final evt i(ofu ofuVar) {
@@ -773,7 +773,7 @@ public final class ec8 extends mkg {
         r5y r5yVar = new r5y("STORE_TILE", linkedHashMap, linkedHashSetN, linkedHashSet);
         r5y r5yVarP = scj.P(ofuVar, "STORE_TILE");
         if (!r5yVar.equals(r5yVarP)) {
-            return new evt((byte) 0, n830.f("STORE_TILE(com.alltrails.infra.map.data.offline.entity.StoreTile).\n Expected:\n", r5yVar, "\n Found:\n", r5yVarP), false);
+            return new evt((byte) 0, n830.f("STORE_TILE(com.qazaqtour.infra.map.data.offline.entity.StoreTile).\n Expected:\n", r5yVar, "\n Found:\n", r5yVarP), false);
         }
         LinkedHashMap linkedHashMap2 = new LinkedHashMap();
         linkedHashMap2.put("_id", new o5y(1, 1, "_id", "INTEGER", null, true));
@@ -795,7 +795,7 @@ public final class ec8 extends mkg {
         r5y r5yVar2 = new r5y("MAP_LAYER_DOWNLOAD", linkedHashMap2, linkedHashSetN2, linkedHashSet2);
         r5y r5yVarP2 = scj.P(ofuVar, "MAP_LAYER_DOWNLOAD");
         if (!r5yVar2.equals(r5yVarP2)) {
-            return new evt((byte) 0, n830.f("MAP_LAYER_DOWNLOAD(com.alltrails.infra.map.data.offline.entity.MapLayerDownload).\n Expected:\n", r5yVar2, "\n Found:\n", r5yVarP2), false);
+            return new evt((byte) 0, n830.f("MAP_LAYER_DOWNLOAD(com.qazaqtour.infra.map.data.offline.entity.MapLayerDownload).\n Expected:\n", r5yVar2, "\n Found:\n", r5yVarP2), false);
         }
         LinkedHashMap linkedHashMap3 = new LinkedHashMap();
         linkedHashMap3.put("mapLocalId", new o5y(1, 1, "mapLocalId", "INTEGER", null, true));
@@ -804,7 +804,7 @@ public final class ec8 extends mkg {
         r5y r5yVar3 = new r5y("MAP_LAYER_DOWNLOAD_METADATA", linkedHashMap3, h18.n(linkedHashMap3, "styleUID", new o5y(2, 1, "styleUID", "TEXT", null, true)), new LinkedHashSet());
         r5y r5yVarP3 = scj.P(ofuVar, "MAP_LAYER_DOWNLOAD_METADATA");
         if (!r5yVar3.equals(r5yVarP3)) {
-            return new evt((byte) 0, n830.f("MAP_LAYER_DOWNLOAD_METADATA(com.alltrails.infra.map.data.offline.entity.MapLayerDownloadMetadata).\n Expected:\n", r5yVar3, "\n Found:\n", r5yVarP3), false);
+            return new evt((byte) 0, n830.f("MAP_LAYER_DOWNLOAD_METADATA(com.qazaqtour.infra.map.data.offline.entity.MapLayerDownloadMetadata).\n Expected:\n", r5yVar3, "\n Found:\n", r5yVarP3), false);
         }
         LinkedHashMap linkedHashMap4 = new LinkedHashMap();
         linkedHashMap4.put("_id", new o5y(1, 1, "_id", "INTEGER", null, true));
@@ -817,7 +817,7 @@ public final class ec8 extends mkg {
         r5y r5yVar4 = new r5y("MAP_LAYER_DOWNLOAD_TILE", linkedHashMap4, linkedHashSetN3, linkedHashSet3);
         r5y r5yVarP4 = scj.P(ofuVar, "MAP_LAYER_DOWNLOAD_TILE");
         if (!r5yVar4.equals(r5yVarP4)) {
-            return new evt((byte) 0, n830.f("MAP_LAYER_DOWNLOAD_TILE(com.alltrails.infra.map.data.offline.entity.MapLayerDownloadTile).\n Expected:\n", r5yVar4, "\n Found:\n", r5yVarP4), false);
+            return new evt((byte) 0, n830.f("MAP_LAYER_DOWNLOAD_TILE(com.qazaqtour.infra.map.data.offline.entity.MapLayerDownloadTile).\n Expected:\n", r5yVar4, "\n Found:\n", r5yVarP4), false);
         }
         LinkedHashMap linkedHashMap5 = new LinkedHashMap();
         linkedHashMap5.put("_id", new o5y(1, 1, "_id", "INTEGER", null, true));
@@ -831,7 +831,7 @@ public final class ec8 extends mkg {
         linkedHashSet4.add(new q5y("index_MAP_LAYER_DOWNLOAD_BUNDLE_mapBundleKey", true, a.c("mapBundleKey"), a.c("ASC")));
         r5y r5yVar5 = new r5y("MAP_LAYER_DOWNLOAD_BUNDLE", linkedHashMap5, linkedHashSetN4, linkedHashSet4);
         r5y r5yVarP5 = scj.P(ofuVar, "MAP_LAYER_DOWNLOAD_BUNDLE");
-        return !r5yVar5.equals(r5yVarP5) ? new evt((byte) 0, n830.f("MAP_LAYER_DOWNLOAD_BUNDLE(com.alltrails.alltrails.model.map.MapLayerDownloadBundle).\n Expected:\n", r5yVar5, "\n Found:\n", r5yVarP5), false) : new evt((byte) 0, null, true);
+        return !r5yVar5.equals(r5yVarP5) ? new evt((byte) 0, n830.f("MAP_LAYER_DOWNLOAD_BUNDLE(com.qazaqtour.qazaqtour.model.map.MapLayerDownloadBundle).\n Expected:\n", r5yVar5, "\n Found:\n", r5yVarP5), false) : new evt((byte) 0, null, true);
     }
 
     private final evt j(ofu ofuVar) {
@@ -855,7 +855,7 @@ public final class ec8 extends mkg {
         linkedHashSet.add(new q5y("tiles_accessed", false, a.c("accessed"), a.c("ASC")));
         r5y r5yVar = new r5y("tiles", linkedHashMap, linkedHashSetN, linkedHashSet);
         r5y r5yVarP = scj.P(ofuVar, "tiles");
-        return !r5yVar.equals(r5yVarP) ? new evt((byte) 0, n830.f("tiles(com.alltrails.infra.map.data.offline.legacy.MapboxTile).\n Expected:\n", r5yVar, "\n Found:\n", r5yVarP), false) : new evt((byte) 0, null, true);
+        return !r5yVar.equals(r5yVarP) ? new evt((byte) 0, n830.f("tiles(com.qazaqtour.infra.map.data.offline.legacy.MapboxTile).\n Expected:\n", r5yVar, "\n Found:\n", r5yVarP), false) : new evt((byte) 0, null, true);
     }
 
     private final evt k(ofu ofuVar) {
@@ -880,7 +880,7 @@ public final class ec8 extends mkg {
         r5y r5yVar = new r5y("table_community_ratings", linkedHashMap, linkedHashSetN, linkedHashSet);
         r5y r5yVarP = scj.P(ofuVar, "table_community_ratings");
         if (!r5yVar.equals(r5yVarP)) {
-            return new evt((byte) 0, n830.f("table_community_ratings(com.alltrails.infra.db.reviews.CommunityRatingEntity).\n Expected:\n", r5yVar, "\n Found:\n", r5yVarP), false);
+            return new evt((byte) 0, n830.f("table_community_ratings(com.qazaqtour.infra.db.reviews.CommunityRatingEntity).\n Expected:\n", r5yVar, "\n Found:\n", r5yVarP), false);
         }
         LinkedHashMap linkedHashMap2 = new LinkedHashMap();
         linkedHashMap2.put("id", new o5y(1, 1, "id", "INTEGER", null, true));
@@ -891,7 +891,7 @@ public final class ec8 extends mkg {
         r5y r5yVar2 = new r5y("MapObstacle", linkedHashMap2, linkedHashSetN2, linkedHashSet2);
         r5y r5yVarP2 = scj.P(ofuVar, "MapObstacle");
         if (!r5yVar2.equals(r5yVarP2)) {
-            return new evt((byte) 0, n830.f("MapObstacle(com.alltrails.model.MapObstacle).\n Expected:\n", r5yVar2, "\n Found:\n", r5yVarP2), false);
+            return new evt((byte) 0, n830.f("MapObstacle(com.qazaqtour.model.MapObstacle).\n Expected:\n", r5yVar2, "\n Found:\n", r5yVarP2), false);
         }
         LinkedHashMap linkedHashMap3 = new LinkedHashMap();
         linkedHashMap3.put("id", new o5y(1, 1, "id", "INTEGER", null, true));
@@ -914,7 +914,7 @@ public final class ec8 extends mkg {
         r5y r5yVar3 = new r5y(r020.TABLE_NAME, linkedHashMap3, linkedHashSetN3, linkedHashSet3);
         r5y r5yVarP3 = scj.P(ofuVar, r020.TABLE_NAME);
         if (!r5yVar3.equals(r5yVarP3)) {
-            return new evt((byte) 0, n830.f("UserListItem2(com.alltrails.model.UserListItem2).\n Expected:\n", r5yVar3, "\n Found:\n", r5yVarP3), false);
+            return new evt((byte) 0, n830.f("UserListItem2(com.qazaqtour.model.UserListItem2).\n Expected:\n", r5yVar3, "\n Found:\n", r5yVarP3), false);
         }
         LinkedHashMap linkedHashMap4 = new LinkedHashMap();
         linkedHashMap4.put("id", new o5y(1, 1, "id", "INTEGER", null, true));
@@ -935,7 +935,7 @@ public final class ec8 extends mkg {
         r5y r5yVar4 = new r5y("SearchHistoryItem", linkedHashMap4, h18.n(linkedHashMap4, "exploreCollectionInfo", new o5y(0, 1, "exploreCollectionInfo", "TEXT", null, false)), new LinkedHashSet());
         r5y r5yVarP4 = scj.P(ofuVar, "SearchHistoryItem");
         if (!r5yVar4.equals(r5yVarP4)) {
-            return new evt((byte) 0, n830.f("SearchHistoryItem(com.alltrails.model.SearchHistoryItem).\n Expected:\n", r5yVar4, "\n Found:\n", r5yVarP4), false);
+            return new evt((byte) 0, n830.f("SearchHistoryItem(com.qazaqtour.model.SearchHistoryItem).\n Expected:\n", r5yVar4, "\n Found:\n", r5yVarP4), false);
         }
         LinkedHashMap linkedHashMap5 = new LinkedHashMap();
         linkedHashMap5.put("id", new o5y(1, 1, "id", "INTEGER", null, true));
@@ -946,21 +946,21 @@ public final class ec8 extends mkg {
         r5y r5yVar5 = new r5y("UserFavoriteActivity", linkedHashMap5, linkedHashSetN4, linkedHashSet4);
         r5y r5yVarP5 = scj.P(ofuVar, "UserFavoriteActivity");
         if (!r5yVar5.equals(r5yVarP5)) {
-            return new evt((byte) 0, n830.f("UserFavoriteActivity(com.alltrails.model.UserFavoriteActivity).\n Expected:\n", r5yVar5, "\n Found:\n", r5yVarP5), false);
+            return new evt((byte) 0, n830.f("UserFavoriteActivity(com.qazaqtour.model.UserFavoriteActivity).\n Expected:\n", r5yVar5, "\n Found:\n", r5yVarP5), false);
         }
         LinkedHashMap linkedHashMap6 = new LinkedHashMap();
         linkedHashMap6.put(lt10.PRIVACY_PREFERENCE_TYPE_KEY_NAME, new o5y(1, 1, lt10.PRIVACY_PREFERENCE_TYPE_KEY_NAME, "TEXT", null, true));
         r5y r5yVar6 = new r5y("UserDefaultPrivacyLevel", linkedHashMap6, h18.n(linkedHashMap6, lt10.PRIVACY_PREFERENCE_LEVEL_KEY_NAME, new o5y(0, 1, lt10.PRIVACY_PREFERENCE_LEVEL_KEY_NAME, "TEXT", null, true)), new LinkedHashSet());
         r5y r5yVarP6 = scj.P(ofuVar, "UserDefaultPrivacyLevel");
         if (!r5yVar6.equals(r5yVarP6)) {
-            return new evt((byte) 0, n830.f("UserDefaultPrivacyLevel(com.alltrails.model.UserDefaultPrivacyLevel).\n Expected:\n", r5yVar6, "\n Found:\n", r5yVarP6), false);
+            return new evt((byte) 0, n830.f("UserDefaultPrivacyLevel(com.qazaqtour.model.UserDefaultPrivacyLevel).\n Expected:\n", r5yVar6, "\n Found:\n", r5yVarP6), false);
         }
         LinkedHashMap linkedHashMap7 = new LinkedHashMap();
         linkedHashMap7.put("trail_local_id", new o5y(1, 1, "trail_local_id", "INTEGER", null, true));
         r5y r5yVar7 = new r5y("trail_photo_lookup_table", linkedHashMap7, h18.n(linkedHashMap7, "photo_local_id", new o5y(2, 1, "photo_local_id", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP7 = scj.P(ofuVar, "trail_photo_lookup_table");
         if (!r5yVar7.equals(r5yVarP7)) {
-            return new evt((byte) 0, n830.f("trail_photo_lookup_table(com.alltrails.infra.trails.offline.entity.TrailPhotoLookup).\n Expected:\n", r5yVar7, "\n Found:\n", r5yVarP7), false);
+            return new evt((byte) 0, n830.f("trail_photo_lookup_table(com.qazaqtour.infra.trails.offline.entity.TrailPhotoLookup).\n Expected:\n", r5yVar7, "\n Found:\n", r5yVarP7), false);
         }
         LinkedHashMap linkedHashMap8 = new LinkedHashMap();
         linkedHashMap8.put("id", new o5y(1, 1, "id", "INTEGER", null, true));
@@ -978,14 +978,14 @@ public final class ec8 extends mkg {
         r5y r5yVar8 = new r5y("trail_photos", linkedHashMap8, h18.n(linkedHashMap8, "is_marked_for_deletion", new o5y(0, 1, "is_marked_for_deletion", "INTEGER", null, false)), new LinkedHashSet());
         r5y r5yVarP8 = scj.P(ofuVar, "trail_photos");
         if (!r5yVar8.equals(r5yVarP8)) {
-            return new evt((byte) 0, n830.f("trail_photos(com.alltrails.infra.trails.offline.entity.TrailPhotoEntity).\n Expected:\n", r5yVar8, "\n Found:\n", r5yVarP8), false);
+            return new evt((byte) 0, n830.f("trail_photos(com.qazaqtour.infra.trails.offline.entity.TrailPhotoEntity).\n Expected:\n", r5yVar8, "\n Found:\n", r5yVarP8), false);
         }
         LinkedHashMap linkedHashMap9 = new LinkedHashMap();
         linkedHashMap9.put("user_remote_id", new o5y(1, 1, "user_remote_id", "INTEGER", null, true));
         r5y r5yVar9 = new r5y("blocked_user_table", linkedHashMap9, h18.n(linkedHashMap9, "requires_sync", new o5y(0, 1, "requires_sync", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP9 = scj.P(ofuVar, "blocked_user_table");
         if (!r5yVar9.equals(r5yVarP9)) {
-            return new evt((byte) 0, n830.f("blocked_user_table(com.alltrails.infra.db.entity.BlockedUserDbModel).\n Expected:\n", r5yVar9, "\n Found:\n", r5yVarP9), false);
+            return new evt((byte) 0, n830.f("blocked_user_table(com.qazaqtour.infra.db.entity.BlockedUserDbModel).\n Expected:\n", r5yVar9, "\n Found:\n", r5yVarP9), false);
         }
         LinkedHashMap linkedHashMap10 = new LinkedHashMap();
         linkedHashMap10.put("_id", new o5y(1, 1, "_id", "INTEGER", null, true));
@@ -1005,14 +1005,14 @@ public final class ec8 extends mkg {
         r5y r5yVar10 = new r5y("userlists", linkedHashMap10, h18.n(linkedHashMap10, "ownerId", new o5y(0, 1, "ownerId", "INTEGER", "0", true)), new LinkedHashSet());
         r5y r5yVarP10 = scj.P(ofuVar, "userlists");
         if (!r5yVar10.equals(r5yVarP10)) {
-            return new evt((byte) 0, n830.f("userlists(com.alltrails.infra.db.entity.UserListEntity).\n Expected:\n", r5yVar10, "\n Found:\n", r5yVarP10), false);
+            return new evt((byte) 0, n830.f("userlists(com.qazaqtour.infra.db.entity.UserListEntity).\n Expected:\n", r5yVar10, "\n Found:\n", r5yVarP10), false);
         }
         LinkedHashMap linkedHashMap11 = new LinkedHashMap();
         linkedHashMap11.put("trail_remote_id", new o5y(1, 1, "trail_remote_id", "INTEGER", null, true));
         r5y r5yVar11 = new r5y("trail_hero_images", linkedHashMap11, h18.n(linkedHashMap11, "hero_image_remote_id", new o5y(0, 1, "hero_image_remote_id", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP11 = scj.P(ofuVar, "trail_hero_images");
         if (!r5yVar11.equals(r5yVarP11)) {
-            return new evt((byte) 0, n830.f("trail_hero_images(com.alltrails.infra.trails.offline.entity.TrailHeroImageEntity).\n Expected:\n", r5yVar11, "\n Found:\n", r5yVarP11), false);
+            return new evt((byte) 0, n830.f("trail_hero_images(com.qazaqtour.infra.trails.offline.entity.TrailHeroImageEntity).\n Expected:\n", r5yVar11, "\n Found:\n", r5yVarP11), false);
         }
         LinkedHashMap linkedHashMap12 = new LinkedHashMap();
         linkedHashMap12.put("trail_remote_id", new o5y(1, 1, "trail_remote_id", "INTEGER", null, true));
@@ -1022,7 +1022,7 @@ public final class ec8 extends mkg {
         r5y r5yVar12 = new r5y("trail_gallery_sections_available", linkedHashMap12, h18.n(linkedHashMap12, "tour", new o5y(0, 1, "tour", "INTEGER", null, true)), new LinkedHashSet());
         r5y r5yVarP12 = scj.P(ofuVar, "trail_gallery_sections_available");
         if (!r5yVar12.equals(r5yVarP12)) {
-            return new evt((byte) 0, n830.f("trail_gallery_sections_available(com.alltrails.infra.trails.offline.entity.TrailGallerySectionsAvailableEntity).\n Expected:\n", r5yVar12, "\n Found:\n", r5yVarP12), false);
+            return new evt((byte) 0, n830.f("trail_gallery_sections_available(com.qazaqtour.infra.trails.offline.entity.TrailGallerySectionsAvailableEntity).\n Expected:\n", r5yVar12, "\n Found:\n", r5yVarP12), false);
         }
         LinkedHashMap linkedHashMap13 = new LinkedHashMap();
         linkedHashMap13.put("id", new o5y(1, 1, "id", "INTEGER", null, true));
@@ -1033,7 +1033,7 @@ public final class ec8 extends mkg {
         r5y r5yVar13 = new r5y("ReviewRatingReason", linkedHashMap13, linkedHashSetN5, linkedHashSet5);
         r5y r5yVarP13 = scj.P(ofuVar, "ReviewRatingReason");
         if (!r5yVar13.equals(r5yVarP13)) {
-            return new evt((byte) 0, n830.f("ReviewRatingReason(com.alltrails.model.ReviewRatingReason).\n Expected:\n", r5yVar13, "\n Found:\n", r5yVarP13), false);
+            return new evt((byte) 0, n830.f("ReviewRatingReason(com.qazaqtour.model.ReviewRatingReason).\n Expected:\n", r5yVar13, "\n Found:\n", r5yVarP13), false);
         }
         LinkedHashMap linkedHashMap14 = new LinkedHashMap();
         linkedHashMap14.put("id", new o5y(1, 1, "id", "INTEGER", null, true));
@@ -1044,7 +1044,7 @@ public final class ec8 extends mkg {
         r5y r5yVar14 = new r5y("ReviewParkingCondition", linkedHashMap14, linkedHashSetN6, linkedHashSet6);
         r5y r5yVarP14 = scj.P(ofuVar, "ReviewParkingCondition");
         if (!r5yVar14.equals(r5yVarP14)) {
-            return new evt((byte) 0, n830.f("ReviewParkingCondition(com.alltrails.model.ReviewParkingCondition).\n Expected:\n", r5yVar14, "\n Found:\n", r5yVarP14), false);
+            return new evt((byte) 0, n830.f("ReviewParkingCondition(com.qazaqtour.model.ReviewParkingCondition).\n Expected:\n", r5yVar14, "\n Found:\n", r5yVarP14), false);
         }
         LinkedHashMap linkedHashMap15 = new LinkedHashMap();
         linkedHashMap15.put("local_id", new o5y(1, 1, "local_id", "INTEGER", null, true));
@@ -1075,7 +1075,7 @@ public final class ec8 extends mkg {
         r5y r5yVar15 = new r5y("table_reviews", linkedHashMap15, linkedHashSetN7, linkedHashSet7);
         r5y r5yVarP15 = scj.P(ofuVar, "table_reviews");
         if (!r5yVar15.equals(r5yVarP15)) {
-            return new evt((byte) 0, n830.f("table_reviews(com.alltrails.infra.db.reviews.ReviewDataEntity).\n Expected:\n", r5yVar15, "\n Found:\n", r5yVarP15), false);
+            return new evt((byte) 0, n830.f("table_reviews(com.qazaqtour.infra.db.reviews.ReviewDataEntity).\n Expected:\n", r5yVar15, "\n Found:\n", r5yVarP15), false);
         }
         LinkedHashMap linkedHashMap16 = new LinkedHashMap();
         linkedHashMap16.put("id", new o5y(1, 1, "id", "INTEGER", null, true));
@@ -1086,7 +1086,7 @@ public final class ec8 extends mkg {
         r5y r5yVar16 = new r5y(hra.TableName, linkedHashMap16, linkedHashSetN8, linkedHashSet8);
         r5y r5yVarP16 = scj.P(ofuVar, hra.TableName);
         if (!r5yVar16.equals(r5yVarP16)) {
-            return new evt((byte) 0, n830.f("ReviewDifficultyReason(com.alltrails.model.EntityReviewDifficultyReason).\n Expected:\n", r5yVar16, "\n Found:\n", r5yVarP16), false);
+            return new evt((byte) 0, n830.f("ReviewDifficultyReason(com.qazaqtour.model.EntityReviewDifficultyReason).\n Expected:\n", r5yVar16, "\n Found:\n", r5yVarP16), false);
         }
         LinkedHashMap linkedHashMap17 = new LinkedHashMap();
         linkedHashMap17.put("review_local_id", new o5y(1, 1, "review_local_id", "INTEGER", null, true));
@@ -1098,7 +1098,7 @@ public final class ec8 extends mkg {
         r5y r5yVar17 = new r5y("table_review_sync_state", linkedHashMap17, linkedHashSetN9, new LinkedHashSet());
         r5y r5yVarP17 = scj.P(ofuVar, "table_review_sync_state");
         if (!r5yVar17.equals(r5yVarP17)) {
-            return new evt((byte) 0, n830.f("table_review_sync_state(com.alltrails.infra.db.reviews.ReviewSyncStateEntity).\n Expected:\n", r5yVar17, "\n Found:\n", r5yVarP17), false);
+            return new evt((byte) 0, n830.f("table_review_sync_state(com.qazaqtour.infra.db.reviews.ReviewSyncStateEntity).\n Expected:\n", r5yVar17, "\n Found:\n", r5yVarP17), false);
         }
         LinkedHashMap linkedHashMap18 = new LinkedHashMap();
         linkedHashMap18.put("review_local_id", new o5y(1, 1, "review_local_id", "INTEGER", null, true));
@@ -1108,7 +1108,7 @@ public final class ec8 extends mkg {
         r5y r5yVar18 = new r5y("table_review_obstacles", linkedHashMap18, linkedHashSetN10, new LinkedHashSet());
         r5y r5yVarP18 = scj.P(ofuVar, "table_review_obstacles");
         if (!r5yVar18.equals(r5yVarP18)) {
-            return new evt((byte) 0, n830.f("table_review_obstacles(com.alltrails.infra.db.reviews.ReviewObstacleEntity).\n Expected:\n", r5yVar18, "\n Found:\n", r5yVarP18), false);
+            return new evt((byte) 0, n830.f("table_review_obstacles(com.qazaqtour.infra.db.reviews.ReviewObstacleEntity).\n Expected:\n", r5yVar18, "\n Found:\n", r5yVarP18), false);
         }
         LinkedHashMap linkedHashMap19 = new LinkedHashMap();
         linkedHashMap19.put("review_local_id", new o5y(1, 1, "review_local_id", "INTEGER", null, true));
@@ -1120,14 +1120,14 @@ public final class ec8 extends mkg {
         linkedHashSetN11.add(new p5y("table_reviews", "CASCADE", "CASCADE", a.c("review_local_id"), a.c("local_id")));
         r5y r5yVar19 = new r5y("table_review_replies", linkedHashMap19, linkedHashSetN11, new LinkedHashSet());
         r5y r5yVarP19 = scj.P(ofuVar, "table_review_replies");
-        return !r5yVar19.equals(r5yVarP19) ? new evt((byte) 0, n830.f("table_review_replies(com.alltrails.infra.db.reviews.ReviewReplyEntity).\n Expected:\n", r5yVar19, "\n Found:\n", r5yVarP19), false) : new evt((byte) 0, null, true);
+        return !r5yVar19.equals(r5yVarP19) ? new evt((byte) 0, n830.f("table_review_replies(com.qazaqtour.infra.db.reviews.ReviewReplyEntity).\n Expected:\n", r5yVar19, "\n Found:\n", r5yVarP19), false) : new evt((byte) 0, null, true);
     }
 
     @Override // defpackage.mkg
     public final void a(ofu ofuVar) {
         switch (this.d) {
             case 0:
-                h18.q(ofuVar, ofuVar, "CREATE TABLE IF NOT EXISTS `table_area` (`areaId` INTEGER NOT NULL, `name` TEXT NOT NULL, `mapboxDownloadRegionKey` TEXT NOT NULL, `areaBoundaryGeometry` TEXT NOT NULL DEFAULT '', `mapResolutionCategory` TEXT NOT NULL DEFAULT 'Zoom0to16', `layer` TEXT NOT NULL DEFAULT 'alltrailsv2_vector', PRIMARY KEY(`areaId`))", ofuVar, "CREATE TABLE IF NOT EXISTS `table_landmark_lens_poi` (`_rowId` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `canonical_landmark_lens_poi_id` INTEGER NOT NULL, `name` TEXT NOT NULL, `subType` TEXT NOT NULL, `typeLabel` TEXT, `popularity` REAL, `hasProfilePhoto` INTEGER NOT NULL DEFAULT true, `category` TEXT, `locationLabel` TEXT, `latitude` REAL NOT NULL, `longitude` REAL NOT NULL, `altitude` REAL NOT NULL)");
+                h18.q(ofuVar, ofuVar, "CREATE TABLE IF NOT EXISTS `table_area` (`areaId` INTEGER NOT NULL, `name` TEXT NOT NULL, `mapboxDownloadRegionKey` TEXT NOT NULL, `areaBoundaryGeometry` TEXT NOT NULL DEFAULT '', `mapResolutionCategory` TEXT NOT NULL DEFAULT 'Zoom0to16', `layer` TEXT NOT NULL DEFAULT 'qazaqtourv2_vector', PRIMARY KEY(`areaId`))", ofuVar, "CREATE TABLE IF NOT EXISTS `table_landmark_lens_poi` (`_rowId` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `canonical_landmark_lens_poi_id` INTEGER NOT NULL, `name` TEXT NOT NULL, `subType` TEXT NOT NULL, `typeLabel` TEXT, `popularity` REAL, `hasProfilePhoto` INTEGER NOT NULL DEFAULT true, `category` TEXT, `locationLabel` TEXT, `latitude` REAL NOT NULL, `longitude` REAL NOT NULL, `altitude` REAL NOT NULL)");
                 p2j.K(ofuVar, "CREATE UNIQUE INDEX IF NOT EXISTS `index_table_landmark_lens_poi_canonical_landmark_lens_poi_id` ON `table_landmark_lens_poi` (`canonical_landmark_lens_poi_id`)");
                 p2j.K(ofuVar, "CREATE INDEX IF NOT EXISTS `index_table_landmark_lens_poi_latitude` ON `table_landmark_lens_poi` (`latitude`)");
                 p2j.K(ofuVar, "CREATE INDEX IF NOT EXISTS `index_table_landmark_lens_poi_longitude` ON `table_landmark_lens_poi` (`longitude`)");
@@ -1511,7 +1511,7 @@ public final class ec8 extends mkg {
                 r5y r5yVar = new r5y("table_area_download_request", linkedHashMap, h18.n(linkedHashMap, "expirationTimestamp", new o5y(0, 1, "expirationTimestamp", "INTEGER", null, true)), new LinkedHashSet());
                 r5y r5yVarP = scj.P(ofuVar, "table_area_download_request");
                 if (!r5yVar.equals(r5yVarP)) {
-                    return new evt((byte) 0, n830.f("table_area_download_request(com.alltrails.infra.map.data.offline.DatabaseDownloadStatus.EntityAreaDownloadRequest).\n Expected:\n", r5yVar, "\n Found:\n", r5yVarP), false);
+                    return new evt((byte) 0, n830.f("table_area_download_request(com.qazaqtour.infra.map.data.offline.DatabaseDownloadStatus.EntityAreaDownloadRequest).\n Expected:\n", r5yVar, "\n Found:\n", r5yVarP), false);
                 }
                 LinkedHashMap linkedHashMap2 = new LinkedHashMap();
                 linkedHashMap2.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -1519,13 +1519,13 @@ public final class ec8 extends mkg {
                 r5y r5yVar2 = new r5y("table_join_area_download_request_trails", linkedHashMap2, h18.n(linkedHashMap2, "areaDownloadRequestId", new o5y(0, 1, "areaDownloadRequestId", "INTEGER", null, true)), new LinkedHashSet());
                 r5y r5yVarP2 = scj.P(ofuVar, "table_join_area_download_request_trails");
                 if (!r5yVar2.equals(r5yVarP2)) {
-                    return new evt((byte) 0, n830.f("table_join_area_download_request_trails(com.alltrails.infra.map.data.offline.DatabaseDownloadStatus.EntityAreaDownloadRequestTrails).\n Expected:\n", r5yVar2, "\n Found:\n", r5yVarP2), false);
+                    return new evt((byte) 0, n830.f("table_join_area_download_request_trails(com.qazaqtour.infra.map.data.offline.DatabaseDownloadStatus.EntityAreaDownloadRequestTrails).\n Expected:\n", r5yVar2, "\n Found:\n", r5yVarP2), false);
                 }
                 LinkedHashMap linkedHashMap3 = new LinkedHashMap();
                 linkedHashMap3.put("canonicalTrailId", new o5y(1, 1, "canonicalTrailId", "INTEGER", null, true));
                 r5y r5yVar3 = new r5y("table_smart_download", linkedHashMap3, h18.n(linkedHashMap3, "lastAccessedTimestamp", new o5y(0, 1, "lastAccessedTimestamp", "INTEGER", "0", true)), new LinkedHashSet());
                 r5y r5yVarP3 = scj.P(ofuVar, "table_smart_download");
-                return !r5yVar3.equals(r5yVarP3) ? new evt((byte) 0, n830.f("table_smart_download(com.alltrails.infra.map.data.offline.DatabaseDownloadStatus.EntitySmartDownloadTrails).\n Expected:\n", r5yVar3, "\n Found:\n", r5yVarP3), false) : new evt((byte) 0, null, true);
+                return !r5yVar3.equals(r5yVarP3) ? new evt((byte) 0, n830.f("table_smart_download(com.qazaqtour.infra.map.data.offline.DatabaseDownloadStatus.EntitySmartDownloadTrails).\n Expected:\n", r5yVar3, "\n Found:\n", r5yVarP3), false) : new evt((byte) 0, null, true);
             case 2:
                 ofuVar.getClass();
                 LinkedHashMap linkedHashMap4 = new LinkedHashMap();
@@ -1539,7 +1539,7 @@ public final class ec8 extends mkg {
                 r5y r5yVar4 = new r5y("table_log_session", linkedHashMap4, h18.n(linkedHashMap4, "startMode", new o5y(0, 1, "startMode", "TEXT", null, true)), new LinkedHashSet());
                 r5y r5yVarP4 = scj.P(ofuVar, "table_log_session");
                 if (!r5yVar4.equals(r5yVarP4)) {
-                    return new evt((byte) 0, n830.f("table_log_session(com.alltrails.infra.db.database.logging.table.EntityLogSession).\n Expected:\n", r5yVar4, "\n Found:\n", r5yVarP4), false);
+                    return new evt((byte) 0, n830.f("table_log_session(com.qazaqtour.infra.db.database.logging.table.EntityLogSession).\n Expected:\n", r5yVar4, "\n Found:\n", r5yVarP4), false);
                 }
                 LinkedHashMap linkedHashMap5 = new LinkedHashMap();
                 linkedHashMap5.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -1556,7 +1556,7 @@ public final class ec8 extends mkg {
                 r5y r5yVar5 = new r5y("table_log_event", linkedHashMap5, h18.n(linkedHashMap5, "sourceInfo_line", new o5y(0, 1, "sourceInfo_line", "INTEGER", null, true)), new LinkedHashSet());
                 r5y r5yVarP5 = scj.P(ofuVar, "table_log_event");
                 if (!r5yVar5.equals(r5yVarP5)) {
-                    return new evt((byte) 0, n830.f("table_log_event(com.alltrails.infra.db.database.logging.table.EntityLogEvent).\n Expected:\n", r5yVar5, "\n Found:\n", r5yVarP5), false);
+                    return new evt((byte) 0, n830.f("table_log_event(com.qazaqtour.infra.db.database.logging.table.EntityLogEvent).\n Expected:\n", r5yVar5, "\n Found:\n", r5yVarP5), false);
                 }
                 LinkedHashMap linkedHashMap6 = new LinkedHashMap();
                 linkedHashMap6.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -1577,7 +1577,7 @@ public final class ec8 extends mkg {
                 r5y r5yVar6 = new r5y("table_log_property", linkedHashMap6, linkedHashSetN, linkedHashSet);
                 r5y r5yVarP6 = scj.P(ofuVar, "table_log_property");
                 if (!r5yVar6.equals(r5yVarP6)) {
-                    return new evt((byte) 0, n830.f("table_log_property(com.alltrails.infra.db.database.logging.table.EntityLogProperty).\n Expected:\n", r5yVar6, "\n Found:\n", r5yVarP6), false);
+                    return new evt((byte) 0, n830.f("table_log_property(com.qazaqtour.infra.db.database.logging.table.EntityLogProperty).\n Expected:\n", r5yVar6, "\n Found:\n", r5yVarP6), false);
                 }
                 LinkedHashMap linkedHashMap7 = new LinkedHashMap();
                 linkedHashMap7.put("_rowId", new o5y(1, 1, "_rowId", "INTEGER", null, true));
@@ -1607,7 +1607,7 @@ public final class ec8 extends mkg {
                 r5y r5yVar7 = new r5y("table_log_location", linkedHashMap7, h18.n(linkedHashMap7, "sourceInfo_line", new o5y(0, 1, "sourceInfo_line", "INTEGER", null, true)), new LinkedHashSet());
                 r5y r5yVarP7 = scj.P(ofuVar, "table_log_location");
                 if (!r5yVar7.equals(r5yVarP7)) {
-                    return new evt((byte) 0, n830.f("table_log_location(com.alltrails.infra.db.database.logging.table.EntityLogLocation).\n Expected:\n", r5yVar7, "\n Found:\n", r5yVarP7), false);
+                    return new evt((byte) 0, n830.f("table_log_location(com.qazaqtour.infra.db.database.logging.table.EntityLogLocation).\n Expected:\n", r5yVar7, "\n Found:\n", r5yVarP7), false);
                 }
                 LinkedHashMap linkedHashMap8 = new LinkedHashMap();
                 linkedHashMap8.put("sessionId", new o5y(1, 1, "sessionId", "INTEGER", null, true));
@@ -1628,7 +1628,7 @@ public final class ec8 extends mkg {
                 linkedHashMap8.put("endSource_function", new o5y(0, 1, "endSource_function", "TEXT", null, false));
                 r5y r5yVar8 = new r5y("table_log_span", linkedHashMap8, h18.n(linkedHashMap8, "endSource_line", new o5y(0, 1, "endSource_line", "INTEGER", null, false)), new LinkedHashSet());
                 r5y r5yVarP8 = scj.P(ofuVar, "table_log_span");
-                return !r5yVar8.equals(r5yVarP8) ? new evt((byte) 0, n830.f("table_log_span(com.alltrails.infra.db.database.logging.table.EntityLogSpan).\n Expected:\n", r5yVar8, "\n Found:\n", r5yVarP8), false) : new evt((byte) 0, null, true);
+                return !r5yVar8.equals(r5yVarP8) ? new evt((byte) 0, n830.f("table_log_span(com.qazaqtour.infra.db.database.logging.table.EntityLogSpan).\n Expected:\n", r5yVar8, "\n Found:\n", r5yVarP8), false) : new evt((byte) 0, null, true);
             case 3:
                 return i(ofuVar);
             case 4:
@@ -1652,7 +1652,7 @@ public final class ec8 extends mkg {
                 r5y r5yVar9 = new r5y("table_condition_report", linkedHashMap9, linkedHashSetN2, linkedHashSet2);
                 r5y r5yVarP9 = scj.P(ofuVar, "table_condition_report");
                 if (!r5yVar9.equals(r5yVarP9)) {
-                    return new evt((byte) 0, n830.f("table_condition_report(com.alltrails.infra.db.database.usercontent.table.conditionReport.EntityConditionReport).\n Expected:\n", r5yVar9, "\n Found:\n", r5yVarP9), false);
+                    return new evt((byte) 0, n830.f("table_condition_report(com.qazaqtour.infra.db.database.usercontent.table.conditionReport.EntityConditionReport).\n Expected:\n", r5yVar9, "\n Found:\n", r5yVarP9), false);
                 }
                 LinkedHashMap linkedHashMap10 = new LinkedHashMap();
                 linkedHashMap10.put("map_local_id", new o5y(1, 1, "map_local_id", "INTEGER", null, true));
@@ -1660,7 +1660,7 @@ public final class ec8 extends mkg {
                 linkedHashSetN3.add(new p5y("table_condition_report", "CASCADE", "NO ACTION", a.c("condition_report_row_id"), a.c("_rowId")));
                 r5y r5yVar10 = new r5y("table_join_map_to_condition_report", linkedHashMap10, linkedHashSetN3, new LinkedHashSet());
                 r5y r5yVarP10 = scj.P(ofuVar, "table_join_map_to_condition_report");
-                return !r5yVar10.equals(r5yVarP10) ? new evt((byte) 0, n830.f("table_join_map_to_condition_report(com.alltrails.infra.db.database.usercontent.table.conditionReport.JoinMapToConditionReport).\n Expected:\n", r5yVar10, "\n Found:\n", r5yVarP10), false) : new evt((byte) 0, null, true);
+                return !r5yVar10.equals(r5yVarP10) ? new evt((byte) 0, n830.f("table_join_map_to_condition_report(com.qazaqtour.infra.db.database.usercontent.table.conditionReport.JoinMapToConditionReport).\n Expected:\n", r5yVar10, "\n Found:\n", r5yVarP10), false) : new evt((byte) 0, null, true);
             case 5:
                 ofuVar.getClass();
                 LinkedHashMap linkedHashMap11 = new LinkedHashMap();
@@ -1677,7 +1677,7 @@ public final class ec8 extends mkg {
                 linkedHashSet3.add(new q5y("index_lifelines_remoteId", true, a.c("remoteId"), a.c("ASC")));
                 r5y r5yVar11 = new r5y("lifelines", linkedHashMap11, linkedHashSetN4, linkedHashSet3);
                 r5y r5yVarP11 = scj.P(ofuVar, "lifelines");
-                return !r5yVar11.equals(r5yVarP11) ? new evt((byte) 0, n830.f("lifelines(com.alltrails.model.liveshare.LiveShareEntity).\n Expected:\n", r5yVar11, "\n Found:\n", r5yVarP11), false) : new evt((byte) 0, null, true);
+                return !r5yVar11.equals(r5yVarP11) ? new evt((byte) 0, n830.f("lifelines(com.qazaqtour.model.liveshare.LiveShareEntity).\n Expected:\n", r5yVar11, "\n Found:\n", r5yVarP11), false) : new evt((byte) 0, null, true);
             case 6:
                 return j(ofuVar);
             default:

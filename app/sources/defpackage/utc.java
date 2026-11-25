@@ -9,7 +9,7 @@ public final /* synthetic */ class utc implements zhe {
     static {
         utc utcVar = new utc();
         a = utcVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.FetchTaggedPetsResponse.PetResponse", utcVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.FetchTaggedPetsResponse.PetResponse", utcVar, 5);
         qjqVar.k("id", false);
         qjqVar.k("name", false);
         qjqVar.k("petType", true);

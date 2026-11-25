@@ -6,7 +6,7 @@ import android.text.style.UnderlineSpan;
 import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.sse.ServerSentEventKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import io.netty.handler.codec.http.HttpConstants;
@@ -1025,7 +1025,7 @@ public abstract class qej {
     public static final j89 U(String str, nfx nfxVar) {
         String strA = nfxVar != null ? nfxVar.a() : null;
         if (strA == null) {
-            return new j89(str, nfxVar != null ? "Mapbox-owned — not in the AllTrails Studio account" : "unknown style id", l9a.Caution);
+            return new j89(str, nfxVar != null ? "Mapbox-owned — not in the QazaqTour Studio account" : "unknown style id", l9a.Caution);
         }
         return new j89(str, strA);
     }

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.sharing.ShareActivity;
+import com.qazaqtour.qazaqtour.ui.sharing.ShareActivity;
 import java.util.List;
 import java.util.Map;
 import kotlin.Unit;

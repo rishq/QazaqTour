@@ -8,8 +8,8 @@ import android.os.SystemClock;
 import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import com.mapbox.geojson.Feature;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
@@ -898,7 +898,7 @@ public abstract class shj {
         int[] iArr = ssy.a;
         switch (iArr[y50Var.ordinal()]) {
             case 1:
-                i = R.string.tile_type_alltrails_title;
+                i = R.string.tile_type_qazaqtour_title;
                 break;
             case 2:
                 i = R.string.tile_type_satellite_title;
@@ -936,7 +936,7 @@ public abstract class shj {
         }
         switch (iArr[y50Var.ordinal()]) {
             case 1:
-                i2 = R.string.map_layer_menu_option_base_layer_alltrails_subtitle;
+                i2 = R.string.map_layer_menu_option_base_layer_qazaqtour_subtitle;
                 break;
             case 2:
                 i2 = R.string.map_layer_menu_option_base_layer_satellite_subtitle;
@@ -3236,7 +3236,7 @@ public abstract class shj {
                                         boolean zH = wceVar2.h(lf7Var2);
                                         Object objO0 = wceVar2.o0();
                                         if (zH || objO0 == pk5Var) {
-                                            sfs sfsVar = new sfs(1, lf7Var2, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/alltrails/byot/ui/model/RoutingOption;)V", 0, (byte) 22);
+                                            sfs sfsVar = new sfs(1, lf7Var2, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/qazaqtour/byot/ui/model/RoutingOption;)V", 0, (byte) 22);
                                             wceVar2.R0(sfsVar);
                                             objO0 = sfsVar;
                                         }
@@ -3257,7 +3257,7 @@ public abstract class shj {
                                         boolean zH2 = wceVar3.h(lf7Var3);
                                         Object objO1 = wceVar3.o0();
                                         if (zH2 || objO1 == pk5Var) {
-                                            sfs sfsVar2 = new sfs(1, lf7Var3, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/alltrails/byot/ui/model/RoutingOption;)V", 0, (byte) 23);
+                                            sfs sfsVar2 = new sfs(1, lf7Var3, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/qazaqtour/byot/ui/model/RoutingOption;)V", 0, (byte) 23);
                                             wceVar3.R0(sfsVar2);
                                             objO1 = sfsVar2;
                                         }
@@ -3278,7 +3278,7 @@ public abstract class shj {
                                         boolean zH3 = wceVar4.h(lf7Var4);
                                         Object objO2 = wceVar4.o0();
                                         if (zH3 || objO2 == pk5Var) {
-                                            sfs sfsVar3 = new sfs(1, lf7Var4, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/alltrails/byot/ui/model/RoutingOption;)V", 0, (byte) 24);
+                                            sfs sfsVar3 = new sfs(1, lf7Var4, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/qazaqtour/byot/ui/model/RoutingOption;)V", 0, (byte) 24);
                                             wceVar4.R0(sfsVar3);
                                             objO2 = sfsVar3;
                                         }
@@ -3318,7 +3318,7 @@ public abstract class shj {
                                         boolean zH = wceVar2.h(lf7Var2);
                                         Object objO0 = wceVar2.o0();
                                         if (zH || objO0 == pk5Var) {
-                                            sfs sfsVar = new sfs(1, lf7Var2, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/alltrails/byot/ui/model/RoutingOption;)V", 0, (byte) 22);
+                                            sfs sfsVar = new sfs(1, lf7Var2, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/qazaqtour/byot/ui/model/RoutingOption;)V", 0, (byte) 22);
                                             wceVar2.R0(sfsVar);
                                             objO0 = sfsVar;
                                         }
@@ -3339,7 +3339,7 @@ public abstract class shj {
                                         boolean zH2 = wceVar3.h(lf7Var3);
                                         Object objO1 = wceVar3.o0();
                                         if (zH2 || objO1 == pk5Var) {
-                                            sfs sfsVar2 = new sfs(1, lf7Var3, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/alltrails/byot/ui/model/RoutingOption;)V", 0, (byte) 23);
+                                            sfs sfsVar2 = new sfs(1, lf7Var3, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/qazaqtour/byot/ui/model/RoutingOption;)V", 0, (byte) 23);
                                             wceVar3.R0(sfsVar2);
                                             objO1 = sfsVar2;
                                         }
@@ -3360,7 +3360,7 @@ public abstract class shj {
                                         boolean zH3 = wceVar4.h(lf7Var4);
                                         Object objO2 = wceVar4.o0();
                                         if (zH3 || objO2 == pk5Var) {
-                                            sfs sfsVar3 = new sfs(1, lf7Var4, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/alltrails/byot/ui/model/RoutingOption;)V", 0, (byte) 24);
+                                            sfs sfsVar3 = new sfs(1, lf7Var4, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/qazaqtour/byot/ui/model/RoutingOption;)V", 0, (byte) 24);
                                             wceVar4.R0(sfsVar3);
                                             objO2 = sfsVar3;
                                         }
@@ -3403,7 +3403,7 @@ public abstract class shj {
                                         boolean zH = wceVar2.h(lf7Var2);
                                         Object objO0 = wceVar2.o0();
                                         if (zH || objO0 == pk5Var) {
-                                            sfs sfsVar = new sfs(1, lf7Var2, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/alltrails/byot/ui/model/RoutingOption;)V", 0, (byte) 22);
+                                            sfs sfsVar = new sfs(1, lf7Var2, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/qazaqtour/byot/ui/model/RoutingOption;)V", 0, (byte) 22);
                                             wceVar2.R0(sfsVar);
                                             objO0 = sfsVar;
                                         }
@@ -3424,7 +3424,7 @@ public abstract class shj {
                                         boolean zH2 = wceVar3.h(lf7Var3);
                                         Object objO1 = wceVar3.o0();
                                         if (zH2 || objO1 == pk5Var) {
-                                            sfs sfsVar2 = new sfs(1, lf7Var3, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/alltrails/byot/ui/model/RoutingOption;)V", 0, (byte) 23);
+                                            sfs sfsVar2 = new sfs(1, lf7Var3, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/qazaqtour/byot/ui/model/RoutingOption;)V", 0, (byte) 23);
                                             wceVar3.R0(sfsVar2);
                                             objO1 = sfsVar2;
                                         }
@@ -3445,7 +3445,7 @@ public abstract class shj {
                                         boolean zH3 = wceVar4.h(lf7Var4);
                                         Object objO2 = wceVar4.o0();
                                         if (zH3 || objO2 == pk5Var) {
-                                            sfs sfsVar3 = new sfs(1, lf7Var4, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/alltrails/byot/ui/model/RoutingOption;)V", 0, (byte) 24);
+                                            sfs sfsVar3 = new sfs(1, lf7Var4, lf7.class, "onRoutingOptionSelected", "onRoutingOptionSelected(Lcom/qazaqtour/byot/ui/model/RoutingOption;)V", 0, (byte) 24);
                                             wceVar4.R0(sfsVar3);
                                             objO2 = sfsVar3;
                                         }

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException;
+import com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

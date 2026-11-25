@@ -11,7 +11,7 @@ public final /* synthetic */ class zhi implements zhe {
     static {
         zhi zhiVar = new zhi();
         a = zhiVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.saved.data.retrofit.ListHighlightsResponse", zhiVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.saved.data.retrofit.ListHighlightsResponse", zhiVar, 1);
         qjqVar.k("highlights", false);
         descriptor = qjqVar;
     }

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.deeplink.navtypes.CameraEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.CameraEntryPoint;
 import com.mapbox.common.MapboxServices;
 import java.net.URLDecoder;
 import java.nio.charset.StandardCharsets;
@@ -36,7 +36,7 @@ public final class pf4 implements oj8 {
                 Unit unit = Unit.a;
                 this.b = CollectionsKt.M0(arrayList);
                 this.c = sjk.m(new LinkedHashMap());
-                this.d = a.c("alltrails://screen/explore/filter");
+                this.d = a.c("qazaqtour://screen/explore/filter");
                 break;
             case 2:
                 ArrayList arrayList2 = new ArrayList();
@@ -47,7 +47,7 @@ public final class pf4 implements oj8 {
                 si8 si8Var = new si8();
                 nie.n(si8Var);
                 this.c = sjk.m(si8Var.a);
-                this.d = iz4.j("alltrails://screen/explore/list", "alltrails://screen/explore/list?activity=hiking&suitability=dogs&feature=waterfall");
+                this.d = iz4.j("qazaqtour://screen/explore/list", "qazaqtour://screen/explore/list?activity=hiking&suitability=dogs&feature=waterfall");
                 break;
             case 3:
                 ArrayList arrayList3 = new ArrayList();
@@ -60,7 +60,7 @@ public final class pf4 implements oj8 {
                 wq60.o(si8Var2);
                 wq60.n(si8Var2);
                 this.c = sjk.m(si8Var2.a);
-                this.d = iz4.j("alltrails://screen/explore/map", "alltrails://screen/explore/map?activity=hiking&suitability=dogs&feature=waterfall");
+                this.d = iz4.j("qazaqtour://screen/explore/map", "qazaqtour://screen/explore/map?activity=hiking&suitability=dogs&feature=waterfall");
                 break;
             case 4:
                 this.b = wv7.F(this, new rjb((byte) 3));
@@ -71,7 +71,7 @@ public final class pf4 implements oj8 {
                 si8Var3.a("view", "Set to map to open the map view", new mi8(b40.PRESENTATION_TYPE_MAP));
                 Unit unit4 = Unit.a;
                 this.c = sjk.m(si8Var3.a);
-                this.d = iz4.j("alltrails://screen/explore", "alltrails://screen/explore?view=map", "https://www.invalid.local/explore", "https://www.invalid.local/fr/explore");
+                this.d = iz4.j("qazaqtour://screen/explore", "qazaqtour://screen/explore?view=map", "https://www.invalid.local/explore", "https://www.invalid.local/fr/explore");
                 break;
             case 5:
                 ArrayList arrayList4 = new ArrayList();
@@ -80,10 +80,10 @@ public final class pf4 implements oj8 {
                 Unit unit5 = Unit.a;
                 this.b = CollectionsKt.M0(arrayList4);
                 this.c = sjk.m(new LinkedHashMap());
-                this.d = a.c("alltrails://guides-landing");
+                this.d = a.c("qazaqtour://guides-landing");
                 break;
             case 6:
-                this.b = a.c("alltrails://screen/plant_lens");
+                this.b = a.c("qazaqtour://screen/plant_lens");
                 ArrayList arrayList5 = new ArrayList();
                 List listX5 = w52.X(new mj8[]{new cj8("screen"), new cj8("plant_lens")});
                 h18.v(arrayList5, listX5, listX5);
@@ -99,12 +99,12 @@ public final class pf4 implements oj8 {
                 nie.n(si8Var4);
                 Unit unit7 = Unit.a;
                 this.c = sjk.m(si8Var4.a);
-                this.d = iz4.j("alltrails://parks/10106838", "alltrails://parks/us/california/yosemite-national-park", "https://www.invalid.local/parks/us/california/yosemite-national-park", "https://www.invalid.local/parks/us/califormia/yosemite-national-park?activity=backpacking", "https://www.invalid.local/fr/parcs/spain/lanzarote/parque-nacional-del-teide", "https://www.invalid.local/pl-pl/parki/spain/lanzarote/parque-nacional-del-teide");
+                this.d = iz4.j("qazaqtour://parks/10106838", "qazaqtour://parks/us/california/yosemite-national-park", "https://www.invalid.local/parks/us/california/yosemite-national-park", "https://www.invalid.local/parks/us/califormia/yosemite-national-park?activity=backpacking", "https://www.invalid.local/fr/parcs/spain/lanzarote/parque-nacional-del-teide", "https://www.invalid.local/pl-pl/parki/spain/lanzarote/parque-nacional-del-teide");
                 break;
             case 8:
                 this.b = wv7.F(this, new jtr((byte) 10));
                 this.c = wq60.M(this, new jtr((byte) 11));
-                this.d = iz4.j("alltrails://screen/recorder", "alltrails://screen/recorder?action=start", "alltrails://screen/recorder?action=pause", "alltrails://screen/recorder?trailID=12345", "alltrails://screen/recorder?action=start&trailID=12345", "alltrails://screen/recorder/route-directions", "alltrails://screen/recorder/audio-alerts");
+                this.d = iz4.j("qazaqtour://screen/recorder", "qazaqtour://screen/recorder?action=start", "qazaqtour://screen/recorder?action=pause", "qazaqtour://screen/recorder?trailID=12345", "qazaqtour://screen/recorder?action=start&trailID=12345", "qazaqtour://screen/recorder/route-directions", "qazaqtour://screen/recorder/audio-alerts");
                 break;
             case 9:
                 ArrayList arrayList6 = new ArrayList();
@@ -118,10 +118,10 @@ public final class pf4 implements oj8 {
                 linkedHashMap.put("query", ri8Var);
                 nie.n(si8Var5);
                 this.c = sjk.m(linkedHashMap);
-                this.d = iz4.j("alltrails://search?query=waterfall", "alltrails://search?query=lands+end&activity=hiking");
+                this.d = iz4.j("qazaqtour://search?query=waterfall", "qazaqtour://search?query=lands+end&activity=hiking");
                 break;
             case 10:
-                this.b = a.c("alltrails://screen/signup");
+                this.b = a.c("qazaqtour://screen/signup");
                 ArrayList arrayList7 = new ArrayList();
                 List listX7 = w52.X(new mj8[]{new cj8("screen"), new cj8("signup")});
                 h18.v(arrayList7, listX7, listX7);
@@ -141,7 +141,7 @@ public final class pf4 implements oj8 {
                 si8Var6.a("share", "whether or not the share screen should show on challenge detail startup", wq60.q(si8Var6));
                 Unit unit11 = Unit.a;
                 this.c = sjk.m(si8Var6.a);
-                this.d = iz4.j("alltrails://challenges/1?auto-join=false", "alltrails://challenges/1?auto-join=true", "alltrails://challenges/1?share=false", "alltrails://challenges/1?share=true", "alltrails://challenges/september_get_outside_2026");
+                this.d = iz4.j("qazaqtour://challenges/1?auto-join=false", "qazaqtour://challenges/1?auto-join=true", "qazaqtour://challenges/1?share=false", "qazaqtour://challenges/1?share=true", "qazaqtour://challenges/september_get_outside_2026");
                 break;
             case 12:
                 ArrayList arrayList9 = new ArrayList();
@@ -149,7 +149,7 @@ public final class pf4 implements oj8 {
                 h18.v(arrayList9, listX9, listX9);
                 Unit unit12 = Unit.a;
                 this.b = CollectionsKt.M0(arrayList9);
-                this.d = a.c("alltrails://screen/activity/nationalparkstampbook");
+                this.d = a.c("qazaqtour://screen/activity/nationalparkstampbook");
                 this.c = sjk.m(new LinkedHashMap());
                 break;
             case 13:
@@ -162,7 +162,7 @@ public final class pf4 implements oj8 {
                 linkedHashMap2.put("trailID", new ri8(ni8.a, "Optional trail ID to follow, so repeated arms measure the same route", true));
                 linkedHashMap2.put("nonce", new ri8(oi8Var, "Ignored. A Unix timestamp, present only so repeated invocations are not identical intents: `am start` refuses to start an activity when the intent matches one already delivered to the top-most running instance, and the app never sees it. Without a varying value only the first automation run of a session has any effect.", true));
                 this.c = sjk.m(linkedHashMap2);
-                this.d = iz4.j("alltrailsalpha://automation/start_navigation?nonce=1787946226", "alltrailsalpha://automation/start_navigation?nonce=1787946227&trailID=10036088", "alltrails://automation/start_navigation?nonce=1787946228");
+                this.d = iz4.j("qazaqtouralpha://automation/start_navigation?nonce=1787946226", "qazaqtouralpha://automation/start_navigation?nonce=1787946227&trailID=10036088", "qazaqtour://automation/start_navigation?nonce=1787946228");
                 break;
             case 14:
                 ArrayList arrayList11 = new ArrayList();
@@ -174,7 +174,7 @@ public final class pf4 implements oj8 {
                 linkedHashMap3.put("filters", new ri8(new mi8("true"), "Setting to true opens the filters screen", true));
                 linkedHashMap3.put("overlays", new ri8(new mi8("true"), "Settings to true does the same thing as the filters param", true));
                 this.c = sjk.m(linkedHashMap3);
-                this.d = iz4.j("alltrails://screen/trails", "alltrails://screen/trails?filters=true", "alltrails://screen/trails?overlays=true");
+                this.d = iz4.j("qazaqtour://screen/trails", "qazaqtour://screen/trails?filters=true", "qazaqtour://screen/trails?overlays=true");
                 break;
             case 15:
                 this.b = wv7.F(this, new gl00((byte) 7));
@@ -182,7 +182,7 @@ public final class pf4 implements oj8 {
                 linkedHashMap4.put("taskId", new ri8(oi8Var, "Id of a shared itinerary to open", true));
                 Unit unit15 = Unit.a;
                 this.c = sjk.m(linkedHashMap4);
-                this.d = iz4.j("alltrails://screen/trip-assistant", "alltrails://screen/trip-assistant?taskId=abc123", "https://www.invalid.local/trip-assistant", "https://www.invalid.local/trip-assistant?taskId=abc123", "https://www.invalid.local/fr/trip-assistant");
+                this.d = iz4.j("qazaqtour://screen/trip-assistant", "qazaqtour://screen/trip-assistant?taskId=abc123", "https://www.invalid.local/trip-assistant", "https://www.invalid.local/trip-assistant?taskId=abc123", "https://www.invalid.local/fr/trip-assistant");
                 break;
         }
     }
@@ -531,6 +531,6 @@ public final class pf4 implements oj8 {
         si8Var.a("oscillate_gps", "When true, cycles simulated GPS accuracy through strong/weak/no-signal to exercise the GPS status badge", wq60.q(si8Var));
         Unit unit2 = Unit.a;
         this.c = sjk.m(si8Var.a);
-        this.d = a.c("alltrailsalpha://automation/simulate_locations?gpx_url=https://gpxbucketfordevicefarm.s3-us-west-1.amazonaws.com/Tam+Road+Biking.gpx&restart_on_record=true&oscillate_gps=true");
+        this.d = a.c("qazaqtouralpha://automation/simulate_locations?gpx_url=https://gpxbucketfordevicefarm.s3-us-west-1.amazonaws.com/Tam+Road+Biking.gpx&restart_on_record=true&oscillate_gps=true");
     }
 }

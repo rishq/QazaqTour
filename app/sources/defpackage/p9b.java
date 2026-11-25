@@ -5,9 +5,9 @@ import android.view.MotionEvent;
 import androidx.fragment.app.q;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -853,11 +853,11 @@ public final class p9b implements h46, lit, hu5, d5n {
         a4yVar.c();
     }
 
-    public p9b(io6 io6Var, IAllTrailsService iAllTrailsService) {
+    public p9b(io6 io6Var, IQazaqTourService iQazaqTourService) {
         this.b = (byte) 12;
         io6Var.getClass();
         this.c = io6Var;
-        this.d = iAllTrailsService;
+        this.d = iQazaqTourService;
     }
 
     public p9b(k98 k98Var, ofy ofyVar) {

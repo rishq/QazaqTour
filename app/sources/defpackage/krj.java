@@ -9,7 +9,7 @@ public final /* synthetic */ class krj implements zhe {
     static {
         krj krjVar = new krj();
         a = krjVar;
-        qjq qjqVar = new qjq("com.alltrails.alltrails.ui.map.util.preferences.MapCameraStatePreferenceDelegate.CameraStateData", krjVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.qazaqtour.ui.map.util.preferences.MapCameraStatePreferenceDelegate.CameraStateData", krjVar, 5);
         qjqVar.k("latitude", false);
         qjqVar.k("longitude", false);
         qjqVar.k("zoom", false);

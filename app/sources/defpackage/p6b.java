@@ -9,7 +9,7 @@ public final /* synthetic */ class p6b implements zhe {
     static {
         p6b p6bVar = new p6b();
         a = p6bVar;
-        qjq qjqVar = new qjq("com.alltrails.debug.drawer.toolboxes.experiments.ExperimentsToolboxDestination.EditCustomVariant", p6bVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.debug.drawer.toolboxes.experiments.ExperimentsToolboxDestination.EditCustomVariant", p6bVar, 2);
         qjqVar.k("expKey", false);
         qjqVar.k("variantName", true);
         descriptor = qjqVar;

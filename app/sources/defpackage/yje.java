@@ -9,7 +9,7 @@ public final /* synthetic */ class yje implements zhe {
     static {
         yje yjeVar = new yje();
         a = yjeVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.GeoLocDto", yjeVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.GeoLocDto", yjeVar, 2);
         qjqVar.k("lat", true);
         qjqVar.k("lng", true);
         descriptor = qjqVar;

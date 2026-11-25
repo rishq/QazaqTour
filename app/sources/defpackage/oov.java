@@ -9,7 +9,7 @@ public final /* synthetic */ class oov implements zhe {
     static {
         oov oovVar = new oov();
         a = oovVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.ServiceCustomRoutesApiModelShared.Path", oovVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.ServiceCustomRoutesApiModelShared.Path", oovVar, 1);
         qjqVar.k("polyline", false);
         descriptor = qjqVar;
     }

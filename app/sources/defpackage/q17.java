@@ -11,7 +11,7 @@ public final /* synthetic */ class q17 implements zhe {
     static {
         q17 q17Var = new q17();
         a = q17Var;
-        qjq qjqVar = new qjq("com.alltrails.route.directions.data.model.CuesApiModel", q17Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.route.directions.data.model.CuesApiModel", q17Var, 2);
         qjqVar.k("forwardPath", false);
         qjqVar.k("reversePath", false);
         descriptor = qjqVar;

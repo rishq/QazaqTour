@@ -11,7 +11,7 @@ public final /* synthetic */ class bda implements zhe {
     static {
         bda bdaVar = new bda();
         a = bdaVar;
-        qjq qjqVar = new qjq("com.alltrails.landmark.lens.data.service.EndpointExploreLandmarks.ArFinderLandmarksRequestApiModel", bdaVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.landmark.lens.data.service.EndpointExploreLandmarks.ArFinderLandmarksRequestApiModel", bdaVar, 3);
         qjqVar.k(MapboxMap.QFE_LIMIT, false);
         qjqVar.k("page", false);
         qjqVar.k("location", false);

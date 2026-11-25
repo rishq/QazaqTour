@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;
@@ -155,7 +155,7 @@ public final class sdw extends lwx implements Function2 {
                             c = 1;
                             o920 o920Var = lewVar.c;
                             th = null;
-                            esu esuVar = new esu(1, lewVar.e, a64.class, "invoke", "invoke(Lcom/alltrails/model/AlltrailsMap;)Z", 0, (byte) 21);
+                            esu esuVar = new esu(1, lewVar.e, a64.class, "invoke", "invoke(Lcom/qazaqtour/model/QazaqTourMap;)Z", 0, (byte) 21);
                             ene eneVar = lewVar.f;
                             nncVar.getClass();
                             veiVarB.addAll(iz4.j((cg20) lewVar.g.getValue(), lewVar.b.a(nnc.a(aVar3, jmcVar, o920Var, esuVar, eneVar), 0, aVar3, s2l.p, zxoVar)));

@@ -16,7 +16,7 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.q;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 import io.netty.handler.codec.http.HttpConstants;

@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.notifications.NotificationsInboxFragment;
-import com.alltrails.alltrails.ui.settings.notifications.NotificationSettingsFragment;
-import com.alltrails.alltrails.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
+import com.qazaqtour.invalid.localmunity.notifications.NotificationsInboxFragment;
+import com.qazaqtour.qazaqtour.ui.settings.notifications.NotificationSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import java.time.YearMonth;
 import java.time.format.DateTimeParseException;

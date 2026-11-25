@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.list.bottomsheet.SaveToListBottomSheetFragment;
-import com.alltrails.alltrails.ui.settings.privacy.settings.PrivacySettingsFragment;
-import com.alltrails.shared.offline.ui.smartdownloads.SmartDownloadActivity;
+import com.qazaqtour.qazaqtour.ui.list.bottomsheet.SaveToListBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.settings.privacy.settings.PrivacySettingsFragment;
+import com.qazaqtour.shared.offline.ui.smartdownloads.SmartDownloadActivity;
 import java.util.Objects;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

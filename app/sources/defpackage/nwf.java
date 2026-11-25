@@ -1,9 +1,9 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.homepage.HomepageActivity;
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
-import com.alltrails.onboarding.ui.welcome.PlusWelcomeActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageActivity;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
+import com.qazaqtour.onboarding.ui.welcome.PlusWelcomeActivity;
 import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;

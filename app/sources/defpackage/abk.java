@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.sharing.MapShareFragment;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.sharing.MapShareFragment;
 import java.util.Collections;
 import java.util.List;
 import kotlin.Unit;

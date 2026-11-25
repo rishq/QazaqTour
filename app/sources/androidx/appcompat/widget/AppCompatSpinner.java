@@ -85,11 +85,11 @@ public class AppCompatSpinner extends Spinner {
         TypedArray typedArrayObtainStyledAttributes;
         CharSequence[] textArray;
         SpinnerAdapter spinnerAdapter;
-        super(context, attributeSet, com.alltrails.alltrails.R.attr.spinnerStyle);
+        super(context, attributeSet, com.qazaqtour.qazaqtour.R.attr.spinnerStyle);
         this.i = new Rect();
         wpy.a(getContext(), this);
         int[] iArr = kwr.v;
-        c9j c9jVarQ = c9j.q(context, attributeSet, iArr, com.alltrails.alltrails.R.attr.spinnerStyle);
+        c9j c9jVarQ = c9j.q(context, attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.spinnerStyle);
         TypedArray typedArray = (TypedArray) c9jVarQ.d;
         this.b = new ok1(this);
         int resourceId = typedArray.getResourceId(4, 0);
@@ -101,7 +101,7 @@ public class AppCompatSpinner extends Spinner {
         int i = -1;
         TypedArray typedArray2 = null;
         try {
-            typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, j, com.alltrails.alltrails.R.attr.spinnerStyle, 0);
+            typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, j, com.qazaqtour.qazaqtour.R.attr.spinnerStyle, 0);
             try {
                 try {
                     if (typedArrayObtainStyledAttributes.hasValue(0)) {
@@ -118,7 +118,7 @@ public class AppCompatSpinner extends Spinner {
                         zl1Var.d = typedArray.getString(2);
                     } else if (i == 1) {
                         dm1 dm1Var = new dm1(this, this.c, attributeSet);
-                        c9j c9jVarQ2 = c9j.q(this.c, attributeSet, iArr, com.alltrails.alltrails.R.attr.spinnerStyle);
+                        c9j c9jVarQ2 = c9j.q(this.c, attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.spinnerStyle);
                         this.h = ((TypedArray) c9jVarQ2.d).getLayoutDimension(3, -2);
                         dm1Var.p(c9jVarQ2.m(1));
                         dm1Var.C = typedArray.getString(2);
@@ -129,7 +129,7 @@ public class AppCompatSpinner extends Spinner {
                     textArray = typedArray.getTextArray(0);
                     if (textArray != null) {
                         ArrayAdapter arrayAdapter = new ArrayAdapter(context, R.layout.simple_spinner_item, textArray);
-                        arrayAdapter.setDropDownViewResource(com.alltrails.alltrails.R.layout.support_simple_spinner_dropdown_item);
+                        arrayAdapter.setDropDownViewResource(com.qazaqtour.qazaqtour.R.layout.support_simple_spinner_dropdown_item);
                         setAdapter((SpinnerAdapter) arrayAdapter);
                     }
                     c9jVarQ.u();
@@ -139,7 +139,7 @@ public class AppCompatSpinner extends Spinner {
                         setAdapter(spinnerAdapter);
                         this.e = null;
                     }
-                    this.b.d(attributeSet, com.alltrails.alltrails.R.attr.spinnerStyle);
+                    this.b.d(attributeSet, com.qazaqtour.qazaqtour.R.attr.spinnerStyle);
                 }
             } catch (Throwable th) {
                 th = th;
@@ -166,7 +166,7 @@ public class AppCompatSpinner extends Spinner {
             zl1Var2.d = typedArray.getString(2);
         } else if (i == 1) {
             dm1 dm1Var2 = new dm1(this, this.c, attributeSet);
-            c9j c9jVarQ3 = c9j.q(this.c, attributeSet, iArr, com.alltrails.alltrails.R.attr.spinnerStyle);
+            c9j c9jVarQ3 = c9j.q(this.c, attributeSet, iArr, com.qazaqtour.qazaqtour.R.attr.spinnerStyle);
             this.h = ((TypedArray) c9jVarQ3.d).getLayoutDimension(3, -2);
             dm1Var2.p(c9jVarQ3.m(1));
             dm1Var2.C = typedArray.getString(2);
@@ -177,7 +177,7 @@ public class AppCompatSpinner extends Spinner {
         textArray = typedArray.getTextArray(0);
         if (textArray != null) {
             ArrayAdapter arrayAdapter2 = new ArrayAdapter(context, R.layout.simple_spinner_item, textArray);
-            arrayAdapter2.setDropDownViewResource(com.alltrails.alltrails.R.layout.support_simple_spinner_dropdown_item);
+            arrayAdapter2.setDropDownViewResource(com.qazaqtour.qazaqtour.R.layout.support_simple_spinner_dropdown_item);
             setAdapter((SpinnerAdapter) arrayAdapter2);
         }
         c9jVarQ.u();
@@ -187,7 +187,7 @@ public class AppCompatSpinner extends Spinner {
             setAdapter(spinnerAdapter);
             this.e = null;
         }
-        this.b.d(attributeSet, com.alltrails.alltrails.R.attr.spinnerStyle);
+        this.b.d(attributeSet, com.qazaqtour.qazaqtour.R.attr.spinnerStyle);
     }
 
     public final int a(SpinnerAdapter spinnerAdapter, Drawable drawable) {

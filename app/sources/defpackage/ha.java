@@ -5,10 +5,10 @@ import android.content.Intent;
 import android.os.Build;
 import android.view.View;
 import android.view.contentcapture.ContentCaptureSession;
-import com.alltrails.alltrails.ui.activityMap.ActivityMapActivity;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.ar.finder.ui.ArFinderPermissionFragment;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.qazaqtour.ui.activityMap.ActivityMapActivity;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.ar.finder.ui.ArFinderPermissionFragment;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.collections.a;
@@ -91,29 +91,29 @@ public final /* synthetic */ class ha extends v4e implements Function0 {
                 ((jw8) this.receiver).a();
                 return Unit.a;
             case 8:
-                AllTrailsSettingsFragment allTrailsSettingsFragment = (AllTrailsSettingsFragment) this.receiver;
-                ss4 ss4Var = AllTrailsSettingsFragment.J1;
-                allTrailsSettingsFragment.Z();
+                QazaqTourSettingsFragment qazaqtourSettingsFragment = (QazaqTourSettingsFragment) this.receiver;
+                ss4 ss4Var = QazaqTourSettingsFragment.J1;
+                qazaqtourSettingsFragment.Z();
                 return Unit.a;
             case 9:
-                AllTrailsSettingsFragment allTrailsSettingsFragment2 = (AllTrailsSettingsFragment) this.receiver;
-                ss4 ss4Var2 = AllTrailsSettingsFragment.J1;
-                allTrailsSettingsFragment2.Z();
+                QazaqTourSettingsFragment qazaqtourSettingsFragment2 = (QazaqTourSettingsFragment) this.receiver;
+                ss4 ss4Var2 = QazaqTourSettingsFragment.J1;
+                qazaqtourSettingsFragment2.Z();
                 return Unit.a;
             case 10:
-                AllTrailsSettingsFragment allTrailsSettingsFragment3 = (AllTrailsSettingsFragment) this.receiver;
-                ss4 ss4Var3 = AllTrailsSettingsFragment.J1;
-                allTrailsSettingsFragment3.Z();
+                QazaqTourSettingsFragment qazaqtourSettingsFragment3 = (QazaqTourSettingsFragment) this.receiver;
+                ss4 ss4Var3 = QazaqTourSettingsFragment.J1;
+                qazaqtourSettingsFragment3.Z();
                 return Unit.a;
             case 11:
-                AllTrailsSettingsFragment allTrailsSettingsFragment4 = (AllTrailsSettingsFragment) this.receiver;
-                ss4 ss4Var4 = AllTrailsSettingsFragment.J1;
-                allTrailsSettingsFragment4.Z();
+                QazaqTourSettingsFragment qazaqtourSettingsFragment4 = (QazaqTourSettingsFragment) this.receiver;
+                ss4 ss4Var4 = QazaqTourSettingsFragment.J1;
+                qazaqtourSettingsFragment4.Z();
                 return Unit.a;
             case 12:
-                AllTrailsSettingsFragment allTrailsSettingsFragment5 = (AllTrailsSettingsFragment) this.receiver;
-                ss4 ss4Var5 = AllTrailsSettingsFragment.J1;
-                allTrailsSettingsFragment5.Z();
+                QazaqTourSettingsFragment qazaqtourSettingsFragment5 = (QazaqTourSettingsFragment) this.receiver;
+                ss4 ss4Var5 = QazaqTourSettingsFragment.J1;
+                qazaqtourSettingsFragment5.Z();
                 return Unit.a;
             case 13:
                 View view = (View) this.receiver;

@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.ContentResolver;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
-import com.alltrails.growth.plus.upsell.ui.dialog.PurchaseErrorDialogFragment;
-import com.alltrails.infra.permissions.android.PermissionPrePromptDialog;
+import com.qazaqtour.qazaqtour.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
+import com.qazaqtour.growth.plus.upsell.ui.dialog.PurchaseErrorDialogFragment;
+import com.qazaqtour.infra.permissions.android.PermissionPrePromptDialog;
 import io.ktor.server.http.content.PreCompressedResponse;
 import java.util.Map;
 import kotlin.Unit;

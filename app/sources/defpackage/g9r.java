@@ -2,8 +2,8 @@ package defpackage;
 
 import android.view.View;
 import androidx.databinding.DataBinderMapperImpl;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;
 

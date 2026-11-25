@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.model.filter.Filter;
 import java.util.List;
 import kotlin.jvm.internal.Intrinsics;
 

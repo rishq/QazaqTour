@@ -11,7 +11,7 @@ public final /* synthetic */ class q27 implements zhe {
     static {
         q27 q27Var = new q27();
         a = q27Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.subscription.CurrentSubscriptionResponseApiModel", q27Var, 20);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.subscription.CurrentSubscriptionResponseApiModel", q27Var, 20);
         qjqVar.k("platform", false);
         qjqVar.k("subscriptionTier", false);
         qjqVar.k("autorenewable", false);

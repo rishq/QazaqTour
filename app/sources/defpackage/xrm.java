@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
+import com.qazaqtour.invalid.localponent.ConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditActivity;
 import kotlin.coroutines.Continuation;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

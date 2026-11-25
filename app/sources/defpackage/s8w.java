@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
@@ -144,7 +144,7 @@ public final class s8w {
             boolean r9 = r9.isConnected()
             if (r9 == 0) goto La0
             r0.j = r5
-            com.alltrails.infra.plus.upsell.domain.UpsellTrigger$Behavioral r9 = r8.g
+            com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger$Behavioral r9 = r8.g
             f3h r2 = r8.a
             i3h r2 = (defpackage.i3h) r2
             java.lang.Object r9 = r2.a(r9, r0)

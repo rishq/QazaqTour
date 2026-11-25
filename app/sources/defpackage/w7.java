@@ -26,8 +26,8 @@ import android.window.OnBackInvokedCallback;
 import android.window.OnBackInvokedDispatcher;
 import androidx.core.content.FileProvider;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
 import io.ktor.http.LinkHeader;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import java.io.BufferedInputStream;
@@ -59,7 +59,7 @@ public abstract class w7 {
         Intent intentCreateChooser = null;
         try {
             File fileE = e(context, "atphoto_camera_tempfile", null);
-            uriC = fileE == null ? null : FileProvider.c(context, "com.alltrails.alltrails.provider", fileE);
+            uriC = fileE == null ? null : FileProvider.c(context, "com.qazaqtour.qazaqtour.provider", fileE);
         } catch (IOException e) {
             y.b("CameraUtil", "Error creating file on external storage", e);
         }

@@ -9,7 +9,7 @@ import kotlin.collections.a;
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class y50 {
-    public static final y50 AllTrails;
+    public static final y50 QazaqTour;
     public static final k50 Companion;
     public static final y50 IgnPlan;
     public static final y50 IgnScan25;
@@ -33,8 +33,8 @@ public abstract class y50 {
 
     static {
         s50 s50Var = s50.MapBoxInitialSupport;
-        j50 j50Var = new j50("AllTrails", 0, new t50(s50Var, null), null, "alltrailsv2_vector", false, 34);
-        AllTrails = j50Var;
+        j50 j50Var = new j50("QazaqTour", 0, new t50(s50Var, null), null, "qazaqtourv2_vector", false, 34);
+        QazaqTour = j50Var;
         r50 r50Var = new r50("Satellite", 1, new t50(s50Var, null), null, "satellite_vector", true, 34);
         Satellite = r50Var;
         x50 x50Var = new x50("WorldParks", 2, new t50(s50Var, null), null, "worldparks_vector", true, 50);
@@ -117,7 +117,7 @@ public abstract class y50 {
     }
 
     public List getHistoricalUIDList() {
-        return iz4.j("alltrailsv2_vector", "alltrailsv2", "alltrails");
+        return iz4.j("qazaqtourv2_vector", "qazaqtourv2", "qazaqtour");
     }
 
     public final String getLayerUid() {

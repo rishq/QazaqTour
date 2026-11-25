@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.app.Activity;
-import com.alltrails.alltrails.ui.hiketogether.HikeTogetherEventActivity;
+import com.qazaqtour.qazaqtour.ui.hiketogether.HikeTogetherEventActivity;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Unit;

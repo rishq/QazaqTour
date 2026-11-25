@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException;
+import com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException;
 import com.google.gson.Gson;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;
@@ -238,10 +238,10 @@ public final class wde {
             gde r0 = defpackage.gde.a
             return r0
         L75:
-            boolean r0 = r12 instanceof com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException
+            boolean r0 = r12 instanceof com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException
             if (r0 == 0) goto L7d
             r5 = r12
-            com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException r5 = (com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException) r5
+            com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException r5 = (com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException) r5
             goto L7e
         L7d:
             r5 = r4
@@ -260,7 +260,7 @@ public final class wde {
             r13 = 0
             defpackage.tfj.k(r9, r10, r11, r12, r13, r14, r15)
             if (r0 == 0) goto La6
-            com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException r12 = (com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException) r12
+            com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException r12 = (com.qazaqtour.qazaqtour.util.network.ExecuteNetworkCall$ResponseFailureException) r12
             int r0 = r12.b
             r1 = 400(0x190, float:5.6E-43)
             if (r0 != r1) goto La6

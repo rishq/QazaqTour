@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.EndpointGetMaps;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.EndpointGetMaps;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
 import java.io.IOException;
 import java.util.List;
 
@@ -35,8 +35,8 @@ public final /* synthetic */ class gfk implements uin, q96 {
         EndpointGetMaps.IdArrayDeepRequest idArrayDeepRequest = (EndpointGetMaps.IdArrayDeepRequest) this.d;
         hvp hvpVar = (hvp) this.e;
         List list = (List) this.f;
-        IAllTrailsService iAllTrailsService = sfkVar.u;
-        cn1.h0((this.b ? iAllTrailsService.getMaps(idArrayDeepRequest, syx.a) : iAllTrailsService.getMaps(idArrayDeepRequest)).E(tvu.b).w(tvu.c).r(MapCollectionResponse.NONE), new wm2(ihnVar, hvpVar, (byte) 4), new ai((Object) sfkVar, (Object) list, (Object) hvpVar, (Object) ihnVar, (byte) 28));
+        IQazaqTourService iQazaqTourService = sfkVar.u;
+        cn1.h0((this.b ? iQazaqTourService.getMaps(idArrayDeepRequest, syx.a) : iQazaqTourService.getMaps(idArrayDeepRequest)).E(tvu.b).w(tvu.c).r(MapCollectionResponse.NONE), new wm2(ihnVar, hvpVar, (byte) 4), new ai((Object) sfkVar, (Object) list, (Object) hvpVar, (Object) ihnVar, (byte) 28));
     }
 
     public /* synthetic */ gfk(boolean z, sfk sfkVar, EndpointGetMaps.IdArrayDeepRequest idArrayDeepRequest, hvp hvpVar, List list) {

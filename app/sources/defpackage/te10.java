@@ -9,7 +9,7 @@ public final /* synthetic */ class te10 implements zhe {
     static {
         te10 te10Var = new te10();
         a = te10Var;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.request.UpdateMapRouteRequestApiModel.LineSegment", te10Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.request.UpdateMapRouteRequestApiModel.LineSegment", te10Var, 3);
         qjqVar.k("polyline", false);
         qjqVar.k("sequence_num", false);
         qjqVar.k("freeDraw", false);

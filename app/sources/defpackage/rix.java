@@ -9,7 +9,7 @@ public final /* synthetic */ class rix implements zhe {
     static {
         rix rixVar = new rix();
         a = rixVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.SubscriptionBenefitsVariantDto", rixVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.SubscriptionBenefitsVariantDto", rixVar, 2);
         qjqVar.k("header", true);
         qjqVar.k("footer", true);
         descriptor = qjqVar;

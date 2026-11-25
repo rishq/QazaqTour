@@ -6,7 +6,7 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import androidx.work.impl.WorkDatabase;
 import androidx.work.impl.WorkDatabase_Impl;
-import com.alltrails.alltrails.app.AllTrailsApplication;
+import com.qazaqtour.qazaqtour.app.QazaqTourApplication;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Iterator;
@@ -87,10 +87,10 @@ public final class y830 {
         }
         if (y830VarD == null) {
             Context applicationContext = context.getApplicationContext();
-            if (!(applicationContext instanceof AllTrailsApplication)) {
+            if (!(applicationContext instanceof QazaqTourApplication)) {
                 throw new IllegalStateException("WorkManager is not initialized properly.  You have explicitly disabled WorkManagerInitializer in your manifest, have not manually called WorkManager#initialize at this point, and your Application does not implement Configuration.Provider.");
             }
-            e(applicationContext, gn1.J(((AllTrailsApplication) applicationContext).g));
+            e(applicationContext, gn1.J(((QazaqTourApplication) applicationContext).g));
             y830VarD = d(applicationContext);
         }
         return y830VarD;

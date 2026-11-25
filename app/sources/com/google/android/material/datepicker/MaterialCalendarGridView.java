@@ -34,10 +34,10 @@ public final class MaterialCalendarGridView extends GridView {
         super(context, attributeSet, 0);
         this.b = da20.d(null);
         if (MaterialDatePicker.e0(R.attr.windowFullscreen, getContext())) {
-            setNextFocusLeftId(com.alltrails.alltrails.R.id.cancel_button);
-            setNextFocusRightId(com.alltrails.alltrails.R.id.confirm_button);
+            setNextFocusLeftId(com.qazaqtour.qazaqtour.R.id.cancel_button);
+            setNextFocusRightId(com.qazaqtour.qazaqtour.R.id.confirm_button);
         }
-        this.c = MaterialDatePicker.e0(com.alltrails.alltrails.R.attr.nestedScrollable, getContext());
+        this.c = MaterialDatePicker.e0(com.qazaqtour.qazaqtour.R.attr.nestedScrollable, getContext());
         tj20.o(this, new us9((byte) 2));
     }
 

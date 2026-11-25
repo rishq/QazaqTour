@@ -6,9 +6,9 @@ import android.text.format.DateFormat;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 import androidx.compose.foundation.b;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.record.liveshare.LiveShareSettingsFragment;
-import com.alltrails.shared.premium.upsell.ui.embedded.e;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.record.liveshare.LiveShareSettingsFragment;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.e;
 import com.google.android.material.timepicker.MaterialTimePicker;
 import com.google.android.material.timepicker.a;
 import com.mapbox.geojson.Point;
@@ -272,7 +272,7 @@ public final /* synthetic */ class voh implements Function2 {
                     boolean zJ3 = wceVar4.j(rwiVarT);
                     Object objO5 = wceVar4.o0();
                     if (zJ3 || objO5 == pk5Var) {
-                        xef xefVar = new xef(1, rwiVarT, rwi.class, "dispatch", "dispatch(Lcom/alltrails/infra/mvi/redux/BaseAction;)V", 0, (byte) 27);
+                        xef xefVar = new xef(1, rwiVarT, rwi.class, "dispatch", "dispatch(Lcom/qazaqtour/infra/mvi/redux/BaseAction;)V", 0, (byte) 27);
                         wceVar4.R0(xefVar);
                         objO5 = xefVar;
                     }

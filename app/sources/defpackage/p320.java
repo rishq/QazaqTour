@@ -1,8 +1,8 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -17,7 +17,7 @@ public final class p320 implements o220 {
     public final o120 b;
     public final io6 c;
     public final py10 d;
-    public final IAllTrailsService e;
+    public final IQazaqTourService e;
     public final o0j f;
     public final oqh g;
     public final ofy h;
@@ -30,12 +30,12 @@ public final class p320 implements o220 {
         l = bb20.G0(30, cv9.SECONDS);
     }
 
-    public p320(jpi jpiVar, o120 o120Var, io6 io6Var, py10 py10Var, IAllTrailsService iAllTrailsService, o0j o0jVar, oqh oqhVar, ofy ofyVar, s9 s9Var, k8r k8rVar, pyx pyxVar) {
+    public p320(jpi jpiVar, o120 o120Var, io6 io6Var, py10 py10Var, IQazaqTourService iQazaqTourService, o0j o0jVar, oqh oqhVar, ofy ofyVar, s9 s9Var, k8r k8rVar, pyx pyxVar) {
         this.a = jpiVar;
         this.b = o120Var;
         this.c = io6Var;
         this.d = py10Var;
-        this.e = iAllTrailsService;
+        this.e = iQazaqTourService;
         this.f = o0jVar;
         this.g = oqhVar;
         this.h = ofyVar;

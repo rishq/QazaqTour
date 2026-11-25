@@ -9,7 +9,7 @@ public final /* synthetic */ class uya implements zhe {
     static {
         uya uyaVar = new uya();
         a = uyaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.hike.together.data.model.EventUserApiModel", uyaVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.hike.together.data.model.EventUserApiModel", uyaVar, 5);
         qjqVar.k("id", false);
         qjqVar.k("firstName", true);
         qjqVar.k("lastName", true);

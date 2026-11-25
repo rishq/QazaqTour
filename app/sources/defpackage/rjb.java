@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.model.filter.Filter;
 import com.mapbox.maps.interactions.FeatureState;
 import io.ktor.http.LinkHeader;
 import java.util.ArrayList;

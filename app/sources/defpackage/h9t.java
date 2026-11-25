@@ -13,7 +13,7 @@ public final class h9t {
         ioeVar.getClass();
         this.a = ioeVar;
         o2r o2rVar = y2r.Companion;
-        this.b = o2r.b(o2rVar, "com.alltrails.peak.int", "rei-member-discount-37");
+        this.b = o2r.b(o2rVar, "com.qazaqtour.peak.int", "rei-member-discount-37");
         this.c = o2r.b(o2rVar, ioeVar.a(false), "rei-member-discount-30");
     }
 

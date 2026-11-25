@@ -9,7 +9,7 @@ public final /* synthetic */ class u27 implements zhe {
     static {
         u27 u27Var = new u27();
         a = u27Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.data.subscription.CurrentSubscriptionResponseApiModel.RenewalInfo", u27Var, 8);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.data.subscription.CurrentSubscriptionResponseApiModel.RenewalInfo", u27Var, 8);
         qjqVar.k("price", false);
         qjqVar.k("currency", false);
         qjqVar.k("unitAmount", false);

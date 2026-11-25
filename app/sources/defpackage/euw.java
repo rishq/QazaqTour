@@ -18,7 +18,7 @@ import android.view.ViewGroup;
 import android.view.Window;
 import androidx.viewpager2.widget.ViewPager2;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.ui.photo.BasePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.photo.BasePhotoFragment;
 import com.github.chrisbanes.photoview.PhotoView;
 import com.google.android.gms.ads.internal.util.client.VersionInfoParcel;
 import com.userleap.EventName;

@@ -2,9 +2,9 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
-import com.alltrails.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
-import com.alltrails.shared.premium.upsell.ui.embedded.TrailDetailsInlineUpsell$Type;
+import com.qazaqtour.qazaqtour.ui.trail.TrailDetailsFragment;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.EmbeddedUpsell;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.TrailDetailsInlineUpsell$Type;
 import defpackage.d6e;
 import defpackage.j740;
 import defpackage.nfd;
@@ -54,14 +54,14 @@ public final /* synthetic */ class utz implements Function2 {
                     }
                     TrailDetailsInlineUpsell$Type trailDetailsInlineUpsell$Type = new TrailDetailsInlineUpsell$Type(trailDetailsFragment.v0());
                     final long jV0 = trailDetailsFragment.v0();
-                    EmbeddedUpsell.SelfManaged<tmz> selfManaged = new EmbeddedUpsell.SelfManaged<tmz>(jV0) { // from class: com.alltrails.shared.premium.upsell.ui.embedded.TrailDetailsBenefitsCardUpsell$Type
+                    EmbeddedUpsell.SelfManaged<tmz> selfManaged = new EmbeddedUpsell.SelfManaged<tmz>(jV0) { // from class: com.qazaqtour.shared.premium.upsell.ui.embedded.TrailDetailsBenefitsCardUpsell$Type
                         public final long a;
 
                         {
                             this.a = jV0;
                         }
 
-                        @Override // com.alltrails.shared.premium.upsell.ui.embedded.EmbeddedUpsell.SelfManaged
+                        @Override // com.qazaqtour.shared.premium.upsell.ui.embedded.EmbeddedUpsell.SelfManaged
                         public final Object a(zoe zoeVar, Continuation continuation) {
                             vmz vmzVar = zoeVar.i;
                             return new nfd(vmzVar.c.b(0L), j740.v(vmzVar.a.a()), new umz(vmzVar, null));
@@ -83,14 +83,14 @@ public final /* synthetic */ class utz implements Function2 {
                         }
                     };
                     final long jV1 = trailDetailsFragment.v0();
-                    c6a.a(t5aVar, iz4.j(trailDetailsInlineUpsell$Type, selfManaged, new EmbeddedUpsell.SelfManaged<rzz>(jV1) { // from class: com.alltrails.shared.premium.upsell.ui.embedded.TrailDetailsReviewsSearchUpsell$Type
+                    c6a.a(t5aVar, iz4.j(trailDetailsInlineUpsell$Type, selfManaged, new EmbeddedUpsell.SelfManaged<rzz>(jV1) { // from class: com.qazaqtour.shared.premium.upsell.ui.embedded.TrailDetailsReviewsSearchUpsell$Type
                         public final long a;
 
                         {
                             this.a = jV1;
                         }
 
-                        @Override // com.alltrails.shared.premium.upsell.ui.embedded.EmbeddedUpsell.SelfManaged
+                        @Override // com.qazaqtour.shared.premium.upsell.ui.embedded.EmbeddedUpsell.SelfManaged
                         public final Object a(zoe zoeVar, Continuation continuation) {
                             szz szzVar = zoeVar.j;
                             return j740.v(new nfd(szzVar.b.b(0L), j740.v(szzVar.a.a()), new v61(3, (Continuation) null, (byte) 24)));
@@ -161,7 +161,7 @@ public final /* synthetic */ class utz implements Function2 {
                     boolean zJ2 = wceVar4.j(trailDetailsFragment2);
                     Object objO1 = wceVar4.o0();
                     if (zJ2 || objO1 == pk5Var) {
-                        ylx ylxVar = new ylx(1, trailDetailsFragment2, TrailDetailsFragment.class, "onFeedEvent", "onFeedEvent(Lcom/alltrails/alltrails/ui/trail/compose/TrailDetailsFeedEvent;)V", 0, (byte) 19);
+                        ylx ylxVar = new ylx(1, trailDetailsFragment2, TrailDetailsFragment.class, "onFeedEvent", "onFeedEvent(Lcom/qazaqtour/qazaqtour/ui/trail/compose/TrailDetailsFeedEvent;)V", 0, (byte) 19);
                         wceVar4.R0(ylxVar);
                         objO1 = ylxVar;
                     }
@@ -200,7 +200,7 @@ public final /* synthetic */ class utz implements Function2 {
                     boolean zJ4 = wceVar5.j(trailDetailsFragment3);
                     Object objO3 = wceVar5.o0();
                     if (zJ4 || objO3 == pk5Var) {
-                        ylx ylxVar2 = new ylx(1, trailDetailsFragment3, TrailDetailsFragment.class, "onTooltipAction", "onTooltipAction(Lcom/alltrails/shared/tooltips/ui/TooltipCtaAction;)V", 0, (byte) 18);
+                        ylx ylxVar2 = new ylx(1, trailDetailsFragment3, TrailDetailsFragment.class, "onTooltipAction", "onTooltipAction(Lcom/qazaqtour/shared/tooltips/ui/TooltipCtaAction;)V", 0, (byte) 18);
                         wceVar5.R0(ylxVar2);
                         objO3 = ylxVar2;
                     }

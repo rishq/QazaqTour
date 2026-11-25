@@ -9,7 +9,7 @@ public final /* synthetic */ class tcc implements zhe {
     static {
         tcc tccVar = new tcc();
         a = tccVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.ResubscribeExpiredSub", tccVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsResult.ResubscribeExpiredSub", tccVar, 1);
         qjqVar.k("tier", false);
         descriptor = qjqVar;
     }

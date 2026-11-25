@@ -9,7 +9,7 @@ public final /* synthetic */ class sc4 implements zhe {
     static {
         sc4 sc4Var = new sc4();
         a = sc4Var;
-        cmg cmgVar = new cmg("com.alltrails.base.units.Centimeters", sc4Var);
+        cmg cmgVar = new cmg("com.qazaqtour.base.units.Centimeters", sc4Var);
         cmgVar.k("value", false);
         descriptor = cmgVar;
     }

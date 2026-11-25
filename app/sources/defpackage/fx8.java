@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes4.dex */
@@ -22,7 +22,7 @@ public final class fx8 extends x8g {
     public static final fx8 t = new fx8(new veg(R.drawable.ic_denali_live_share), new veg(R.drawable.ic_denali_live_share_subtle), null, null);
     public static final fx8 u = new fx8(new veg(R.drawable.ic_denali_lock_open), new veg(R.drawable.ic_denali_lock_open_subtle), new veg(R.drawable.ic_denali_lock_open_filled), new veg(R.drawable.ic_denali_lock_open_filled_subtle));
     public static final fx8 v = new fx8(new veg(R.drawable.ic_denali_lock), new veg(R.drawable.ic_denali_lock_subtle), new veg(R.drawable.ic_denali_lock_filled), new veg(R.drawable.ic_denali_lock_filled_subtle));
-    public static final fx8 w = new fx8(new veg(R.drawable.alltrails_logo_color_24), null, null, null);
+    public static final fx8 w = new fx8(new veg(R.drawable.qazaqtour_logo_color_24), null, null, null);
     public static final fx8 x = new fx8(new veg(R.drawable.ic_denali_menu), new veg(R.drawable.ic_denali_menu_subtle), null, null);
     public static final fx8 y = new fx8(new veg(R.drawable.ic_denali_message), new veg(R.drawable.ic_denali_message_subtle), null, null);
     public static final fx8 z = new fx8(new veg(R.drawable.ic_denali_minus), new veg(R.drawable.ic_denali_minus_subtle), null, null);

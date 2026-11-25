@@ -3,11 +3,11 @@ package defpackage;
 import android.app.Application;
 import android.content.Context;
 import android.content.res.Resources;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.invalid.localmunity.connections.integrations.permission.a;
-import com.alltrails.alltrails.ui.guides.GuideActivity;
-import com.alltrails.alltrails.ui.trail.flyovers.ui.b;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.invalid.localmunity.connections.integrations.permission.a;
+import com.qazaqtour.qazaqtour.ui.guides.GuideActivity;
+import com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */
@@ -152,9 +152,9 @@ public final class vx7 implements y62 {
                 rkd rkdVar = (rkd) oz7Var.f.get();
                 g830 g830Var3 = (g830) oz7Var.i.get();
                 io6 io6Var4 = (io6) p28Var9.M2.get();
-                IAllTrailsService iAllTrailsService = (IAllTrailsService) p28Var9.T3.get();
-                iAllTrailsService.getClass();
-                return new b(ti00Var, sfkVar2, tabVar, q0bVar2, gifVar, spuVar, g0rVar, skdVar, ijcVar, io6Var3, resources, rkdVar, g830Var3, new p9b(io6Var4, iAllTrailsService));
+                IQazaqTourService iQazaqTourService = (IQazaqTourService) p28Var9.T3.get();
+                iQazaqTourService.getClass();
+                return new b(ti00Var, sfkVar2, tabVar, q0bVar2, gifVar, spuVar, g0rVar, skdVar, ijcVar, io6Var3, resources, rkdVar, g830Var3, new p9b(io6Var4, iQazaqTourService));
             case 5:
                 n2e n2eVar = new n2e();
                 ir5 ir5Var = new ir5();

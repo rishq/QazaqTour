@@ -67,7 +67,7 @@ public final class pn7 extends lwx implements Function2 {
                 mr4 mr4VarG = a930.G(yq7Var2);
                 io6 io6Var = yq7Var2.y;
                 String strC7 = yq7Var2.c7();
-                ux4 ux4Var = new ux4(1, yq7Var2, yq7.class, "buildDraft", "buildDraft()Lcom/alltrails/byot/domain/draft/CustomRouteDraft;", 4, (byte) 2);
+                ux4 ux4Var = new ux4(1, yq7Var2, yq7.class, "buildDraft", "buildDraft()Lcom/qazaqtour/byot/domain/draft/CustomRouteDraft;", 4, (byte) 2);
                 wgwVar.getClass();
                 io6Var.getClass();
                 if (!wgwVar.c) {
@@ -100,7 +100,7 @@ public final class pn7 extends lwx implements Function2 {
                 hzg.W(obj);
                 yq7 yq7Var3 = this.i;
                 sa10 sa10Var2 = yq7Var3.u;
-                vi7 vi7Var = new vi7(1, yq7Var3, yq7.class, "captureRedoSnapshot", "captureRedoSnapshot(Z)Lcom/alltrails/byot/domain/undo/Redoable;", 0, (byte) 11);
+                vi7 vi7Var = new vi7(1, yq7Var3, yq7.class, "captureRedoSnapshot", "captureRedoSnapshot(Z)Lcom/qazaqtour/byot/domain/undo/Redoable;", 0, (byte) 11);
                 x42 x42Var2 = sa10Var2.a;
                 ta10 ta10Var2 = (ta10) (x42Var2.isEmpty() ? null : x42Var2.removeLast());
                 if (ta10Var2 != null) {

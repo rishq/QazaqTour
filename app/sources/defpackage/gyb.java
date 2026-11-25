@@ -12,7 +12,7 @@ public final /* synthetic */ class gyb implements zhe {
     static {
         gyb gybVar = new gyb();
         a = gybVar;
-        qjq qjqVar = new qjq("com.alltrails.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.SuggestionFilter", gybVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.explore.search.data.model.response.ExploreSuggestionsResponseApiModel.SuggestionFilter", gybVar, 3);
         qjqVar.k("id", true);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("recordTypes", true);

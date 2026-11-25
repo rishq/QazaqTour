@@ -5,7 +5,7 @@ import android.net.Uri;
 import android.view.MotionEvent;
 import androidx.compose.foundation.b;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.ClickInteraction;
 import com.mapbox.maps.InteractionContext;

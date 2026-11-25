@@ -11,7 +11,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.gms.internal.ads.zzaz;
 import io.ktor.sse.ServerSentEventKt;
 import io.ktor.utils.io.ByteChannelKt;
@@ -716,7 +716,7 @@ public abstract class baj {
             boolean z4 = (i3 == 256 || wceVar.j(j9zVar)) ? true : z;
             Object objO3 = wceVar.o0();
             if (z4 || objO3 == pk5Var) {
-                objO3 = new ylx(1, j9zVar, j9z.class, "onPlaybackEvent", "onPlaybackEvent(Lcom/alltrails/gallery/ui/tour/model/PlaybackEvent;)V", 0, (byte) 23);
+                objO3 = new ylx(1, j9zVar, j9z.class, "onPlaybackEvent", "onPlaybackEvent(Lcom/qazaqtour/gallery/ui/tour/model/PlaybackEvent;)V", 0, (byte) 23);
                 wceVar.R0(objO3);
             }
             Function1 function4 = (Function1) ((dfh) objO3);
@@ -1396,7 +1396,7 @@ public abstract class baj {
         int i = 0;
         int i2 = 1;
         Class<d810> cls = d810.class;
-        yg8.s(z13Var, d810Var.a, function1, str, new nu00(i2, d810Var, cls, "handlePrimaryButtonClick", "handlePrimaryButtonClick(Lcom/alltrails/ui/alerts/domain/UiAlert$Parameters;)V", i, (byte) 9), new nu00(i2, d810Var, cls, "handleDialogClick", "handleDialogClick(Lcom/alltrails/ui/alerts/domain/UiAlert$Parameters;)V", i, (byte) 10));
+        yg8.s(z13Var, d810Var.a, function1, str, new nu00(i2, d810Var, cls, "handlePrimaryButtonClick", "handlePrimaryButtonClick(Lcom/qazaqtour/ui/alerts/domain/UiAlert$Parameters;)V", i, (byte) 9), new nu00(i2, d810Var, cls, "handleDialogClick", "handleDialogClick(Lcom/qazaqtour/ui/alerts/domain/UiAlert$Parameters;)V", i, (byte) 10));
     }
 
     public static final void c(int i, rk5 rk5Var, o7l o7lVar, Function0 function0) {
@@ -2113,7 +2113,7 @@ public abstract class baj {
                 } else {
                     uhlVar2 = uhlVar;
                 }
-                q("Product ID", "com.alltrails.peak.int", str4, (Function1) objO0, r16, 3126);
+                q("Product ID", "com.qazaqtour.peak.int", str4, (Function1) objO0, r16, 3126);
                 e78.d(r16, phw.g(l7lVar2, f2));
                 String str5 = (String) uhlVar5.getValue();
                 objO1 = r16.o0();
@@ -2258,7 +2258,7 @@ public abstract class baj {
             } else {
                 uhlVar2 = uhlVar;
             }
-            q("Product ID", "com.alltrails.peak.int", str6, (Function1) objO0, r16, 3126);
+            q("Product ID", "com.qazaqtour.peak.int", str6, (Function1) objO0, r16, 3126);
             e78.d(r16, phw.g(l7lVar2, f4));
             String str7 = (String) uhlVar5.getValue();
             objO1 = r16.o0();

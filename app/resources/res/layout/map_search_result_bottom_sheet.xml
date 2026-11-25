@@ -14,7 +14,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"/>
-    <com.alltrails.loadingbutton.LoadingButtonSwitcher
+    <com.qazaqtour.loadingbutton.LoadingButtonSwitcher
         android:id="@+id/trailCountLoadingSwitcher"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -41,7 +41,7 @@
             app:lottie_autoPlay="true"
             app:lottie_loop="true"
             app:lottie_rawRes="@raw/loading_dots_inverse"/>
-    </com.alltrails.loadingbutton.LoadingButtonSwitcher>
+    </com.qazaqtour.loadingbutton.LoadingButtonSwitcher>
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/homepageTrailListRecycler"
         android:visibility="gone"
@@ -92,7 +92,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/noTrailsTitle"
         style="?attr/denaliParagraph200"/>
-    <com.alltrails.denali.view.DenaliButtonDefaultMedium
+    <com.qazaqtour.denali.view.DenaliButtonDefaultMedium
         android:id="@+id/showOtherResultsButton"
         android:visibility="gone"
         android:layout_width="wrap_content"

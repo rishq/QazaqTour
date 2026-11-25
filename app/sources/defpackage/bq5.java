@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import com.mapbox.geojson.Point;
 import kotlin.Pair;
 import kotlin.Unit;

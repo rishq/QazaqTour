@@ -11,7 +11,7 @@ public final /* synthetic */ class vja implements zhe {
     static {
         vja vjaVar = new vja();
         a = vjaVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response", vjaVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.yearinreview.data.service.EndpointReelsActiveSlides.Response", vjaVar, 4);
         qjqVar.k("reelId", false);
         qjqVar.k("gridTitle", true);
         qjqVar.k("footer", true);

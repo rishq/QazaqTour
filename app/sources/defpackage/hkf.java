@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.os.Build;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -74,7 +74,7 @@ public final class hkf extends kf8 {
         if (zH || objO1 == pk5Var) {
             String str = (String) uhlVarP.getValue();
             this.b.getClass();
-            List listJ = iz4.j("com.alltrails.alltrails", "flavor: production", "variant: release", "versionName: 26.11.30", "versionCode: (60564)", fbu.f(Build.VERSION.SDK_INT, "androidVersionCode: "), rr4.l("installation id: ", str), rr4.l("current user id: ", this.c), rr4.l("amplitude session id: ", this.d), rr4.l("amplitude device id: ", this.e), rr4.l("amplitude user id: ", this.f), "git hash: 7eae5d80");
+            List listJ = iz4.j("com.qazaqtour.qazaqtour", "flavor: production", "variant: release", "versionName: 26.11.30", "versionCode: (60564)", fbu.f(Build.VERSION.SDK_INT, "androidVersionCode: "), rr4.l("installation id: ", str), rr4.l("current user id: ", this.c), rr4.l("amplitude session id: ", this.d), rr4.l("amplitude device id: ", this.e), rr4.l("amplitude user id: ", this.f), "git hash: 7eae5d80");
             d9v d9vVar = new d9v(isg.H(new c9v("Copy debugging info", new ijd(listJ, uq4Var, context, (byte) 5)), new c9v("Send Bug Report", new y2e((Object) this, (Object) context, (byte) 12)), new c9v("Logout", this.i)));
             List list = listJ;
             ArrayList arrayList = new ArrayList(jz4.q(10, list));

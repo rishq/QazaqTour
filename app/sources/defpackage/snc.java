@@ -3,9 +3,9 @@ package defpackage;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
-import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
-import com.alltrails.alltrails.track.recorder.LiveShareNotificationService;
-import com.alltrails.alltrails.ui.trail.flyovers.ui.b;
+import com.qazaqtour.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
+import com.qazaqtour.qazaqtour.track.recorder.LiveShareNotificationService;
+import com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b;
 import com.mapbox.maps.CameraOptions;
 import com.mapbox.maps.MapView;
 import com.mapbox.maps.MapboxMap;
@@ -211,7 +211,7 @@ public final class snc extends lwx implements Function2 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object invokeSuspend(java.lang.Object r22) throws org.json.JSONException, com.alltrails.alltrails.util.debugdrawer.loglevel.UnsupportedLogLevelException {
+    public final java.lang.Object invokeSuspend(java.lang.Object r22) throws org.json.JSONException, com.qazaqtour.qazaqtour.util.debugdrawer.loglevel.UnsupportedLogLevelException {
         /*
             Method dump skipped, instruction units count: 2636
             To view this dump add '--comments-level debug' option

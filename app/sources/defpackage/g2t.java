@@ -11,7 +11,7 @@ public final /* synthetic */ class g2t implements zhe {
     static {
         g2t g2tVar = new g2t();
         a = g2tVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.RenewalOffer", g2tVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.RenewalOffer", g2tVar, 2);
         qjqVar.k(LinkHeader.Parameters.Type, false);
         qjqVar.k("contextArea", false);
         descriptor = qjqVar;

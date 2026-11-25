@@ -9,7 +9,7 @@ public final /* synthetic */ class rtc implements zhe {
     static {
         rtc rtcVar = new rtc();
         a = rtcVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.FetchTaggedPetsResponse.MetadataResponse", rtcVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.FetchTaggedPetsResponse.MetadataResponse", rtcVar, 4);
         qjqVar.k("created", true);
         qjqVar.k("updated", true);
         qjqVar.k("status", true);

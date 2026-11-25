@@ -3,7 +3,7 @@ package defpackage;
 import android.net.Uri;
 import android.view.View;
 import android.webkit.WebView;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.braze.models.inappmessage.IInAppMessage;
 import com.braze.models.inappmessage.MessageButton;
 import com.braze.ui.inappmessage.InAppMessageOperation;
@@ -67,7 +67,7 @@ public final class rk3 implements IInAppMessageManagerListener {
             ofy ofyVar = fu3Var.c;
             String string = uri.toString();
             string.getClass();
-            String strQ = c.q(string, "alltrailsalpha://", "alltrails://", false);
+            String strQ = c.q(string, "qazaqtouralpha://", "qazaqtour://", false);
             Set<String> queryParameterNames = uri.getQueryParameterNames();
             queryParameterNames.getClass();
             Set<String> set = queryParameterNames;
@@ -86,7 +86,7 @@ public final class rk3 implements IInAppMessageManagerListener {
             String key = qj10.Hash.getKey();
             if (linkedHashMap.containsKey(qj10.CampaignId.getKey()) && linkedHashMap.containsKey(key)) {
                 try {
-                    String str2 = StringsKt.n0(StringsKt.j0(strQ, "alltrails://", strQ), "&" + key + "=") + fu3Var.a;
+                    String str2 = StringsKt.n0(StringsKt.j0(strQ, "qazaqtour://", strQ), "&" + key + "=") + fu3Var.a;
                     MessageDigest messageDigest = MessageDigest.getInstance("MD5");
                     byte[] bytes = str2.getBytes(Charsets.UTF_8);
                     bytes.getClass();

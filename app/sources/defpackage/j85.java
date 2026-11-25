@@ -1,10 +1,10 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.content.ListId;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
-import com.alltrails.explore.header.ui.ExploreHeaderViewState;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.content.ListId;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
+import com.qazaqtour.explore.header.ui.ExploreHeaderViewState;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

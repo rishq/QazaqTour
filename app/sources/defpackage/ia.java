@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import android.net.Uri;
-import com.alltrails.alltrails.ui.trail.flyovers.ui.b;
-import com.alltrails.model.filter.Filter;
+import com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b;
+import com.qazaqtour.model.filter.Filter;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.List;
 import kotlin.Unit;
@@ -888,7 +888,7 @@ public final class ia extends lwx implements Function2 {
             defpackage.hzg.W(r9)
             java.lang.Object r9 = r8.k
             u1r r9 = (defpackage.u1r) r9
-            long r6 = com.alltrails.alltrails.ui.trail.flyovers.ui.b.x
+            long r6 = com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b.x
             r8.j = r0
             r8.i = r5
             f830 r9 = r9.a
@@ -901,7 +901,7 @@ public final class ia extends lwx implements Function2 {
             ycd r9 = (defpackage.ycd) r9
             tcb r2 = new tcb
             java.lang.Object r5 = r8.l
-            com.alltrails.alltrails.ui.trail.flyovers.ui.b r5 = (com.alltrails.alltrails.ui.trail.flyovers.ui.b) r5
+            com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b r5 = (com.qazaqtour.qazaqtour.ui.trail.flyovers.ui.b) r5
             r6 = 8
             r2.<init>(r5, r0, r6)
             r8.j = r3

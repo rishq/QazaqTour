@@ -9,7 +9,7 @@ public final /* synthetic */ class jvy implements zhe {
     static {
         jvy jvyVar = new jvy();
         a = jvyVar;
-        cmg cmgVar = new cmg("com.alltrails.base.time.Timestamp", jvyVar);
+        cmg cmgVar = new cmg("com.qazaqtour.base.time.Timestamp", jvyVar);
         cmgVar.k("millis", false);
         descriptor = cmgVar;
     }

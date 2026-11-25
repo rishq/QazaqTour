@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.os.SystemClock;
-import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;
+import com.qazaqtour.qazaqtour.ui.navigator.NavigatorComposeFragment;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;

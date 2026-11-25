@@ -9,7 +9,7 @@ public final /* synthetic */ class e7b implements zhe {
     static {
         e7b e7bVar = new e7b();
         a = e7bVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.ExpiringRetentionState.Resolved", e7bVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.ExpiringRetentionState.Resolved", e7bVar, 3);
         qjqVar.k("currentSubscription", false);
         qjqVar.k("subscriptionDetails", false);
         qjqVar.k("renewalOffer", false);

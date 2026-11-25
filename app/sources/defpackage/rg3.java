@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.text.Layout;
-import com.alltrails.model.rpc.Meta;
-import com.alltrails.model.rpc.response.SyncStatusResponse;
+import com.qazaqtour.model.rpc.Meta;
+import com.qazaqtour.model.rpc.response.SyncStatusResponse;
 import io.ktor.http.LinkHeader;
 import java.io.Serializable;
 import java.time.Instant;

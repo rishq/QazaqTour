@@ -13,7 +13,7 @@ public final /* synthetic */ class gh6 implements zhe {
     static {
         gh6 gh6Var = new gh6();
         a = gh6Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.ContentPageMetaDto", gh6Var, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.ContentPageMetaDto", gh6Var, 4);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("listIds", true);
         qjqVar.k("shareUrl", true);

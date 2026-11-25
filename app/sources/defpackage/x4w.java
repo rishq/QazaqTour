@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.feature.trip.assistant.ui.TripAssistantActivity;
-import com.alltrails.shared.tooltips.domain.Tooltip;
+import com.qazaqtour.feature.trip.assistant.ui.TripAssistantActivity;
+import com.qazaqtour.shared.tooltips.domain.Tooltip;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

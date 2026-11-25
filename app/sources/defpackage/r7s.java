@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.SharedPreferences;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.track.util.MapVerifier;
-import com.alltrails.alltrails.track.util.SimpleRecorderContentManager;
+import com.qazaqtour.qazaqtour.track.util.MapVerifier;
+import com.qazaqtour.qazaqtour.track.util.SimpleRecorderContentManager;
 import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicReference;
@@ -693,7 +693,7 @@ public final class r7s implements SimpleRecorderContentManager, s7s, a7s {
         return (d7s) this.r.get();
     }
 
-    @Override // com.alltrails.alltrails.track.util.SimpleRecorderContentManager
+    @Override // com.qazaqtour.qazaqtour.track.util.SimpleRecorderContentManager
     public final ycd getSimpleRecorderContentFlow() {
         return this.q;
     }

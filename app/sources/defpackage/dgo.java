@@ -9,7 +9,7 @@ public final /* synthetic */ class dgo implements zhe {
     static {
         dgo dgoVar = new dgo();
         a = dgoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlayApiModel.RelatedReview.User", dgoVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlayApiModel.RelatedReview.User", dgoVar, 4);
         qjqVar.k("id", false);
         qjqVar.k("firstName", true);
         qjqVar.k("lastName", true);

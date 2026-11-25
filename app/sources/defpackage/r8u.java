@@ -12,7 +12,7 @@ public final /* synthetic */ class r8u implements zhe {
     static {
         r8u r8uVar = new r8u();
         a = r8uVar;
-        qjq qjqVar = new qjq("com.alltrails.byot.data.model.response.RoutingInfoResponseApiModel.CostingOptions.EnumOption", r8uVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.byot.data.model.response.RoutingInfoResponseApiModel.CostingOptions.EnumOption", r8uVar, 1);
         qjqVar.k("values", true);
         descriptor = qjqVar;
     }

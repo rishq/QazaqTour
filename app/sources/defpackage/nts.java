@@ -9,7 +9,7 @@ public final /* synthetic */ class nts implements zhe {
     static {
         nts ntsVar = new nts();
         a = ntsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountActive.ReClaimEligible", ntsVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountActive.ReClaimEligible", ntsVar, 4);
         qjqVar.k("memberId", false);
         qjqVar.k("currentSub", false);
         qjqVar.k("reClaimOffer", false);

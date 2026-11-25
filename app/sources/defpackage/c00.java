@@ -5,14 +5,14 @@ package defpackage;
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes4.dex */
 public final class c00 {
-    public static final c00 AllTrails;
+    public static final c00 QazaqTour;
     public static final c00 Satellite;
     public static final /* synthetic */ c00[] b;
     public static final /* synthetic */ yra c;
 
     static {
-        c00 c00Var = new c00("AllTrails", 0);
-        AllTrails = c00Var;
+        c00 c00Var = new c00("QazaqTour", 0);
+        QazaqTour = c00Var;
         c00 c00Var2 = new c00("Satellite", 1);
         Satellite = c00Var2;
         c00[] c00VarArr = {c00Var, c00Var2};

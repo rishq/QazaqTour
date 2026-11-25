@@ -2,10 +2,10 @@ package defpackage;
 
 import android.net.Uri;
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.BaseTrailPhotoUploadFragment;
-import com.alltrails.alltrails.ui.observations.ObservationsActivity;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.trails.gallery.ui.interop.TrailGalleryFragment;
+import com.qazaqtour.qazaqtour.BaseTrailPhotoUploadFragment;
+import com.qazaqtour.qazaqtour.ui.observations.ObservationsActivity;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.trails.gallery.ui.interop.TrailGalleryFragment;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.Unit;

@@ -9,7 +9,7 @@ public final /* synthetic */ class pbq implements zhe {
     static {
         pbq pbqVar = new pbq();
         a = pbqVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.envelope.PhotoUserDto", pbqVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.envelope.PhotoUserDto", pbqVar, 3);
         qjqVar.k("id", true);
         qjqVar.k("username", true);
         qjqVar.k("uuid", true);

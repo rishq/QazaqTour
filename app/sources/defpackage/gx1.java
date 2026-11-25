@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.graphics.Bitmap;
-import com.alltrails.alltrails.ui.sharing.ShareActivity;
+import com.qazaqtour.qazaqtour.ui.sharing.ShareActivity;
 import java.util.Set;
 import java.util.concurrent.atomic.AtomicReference;
 import kotlin.Unit;
@@ -153,7 +153,7 @@ public final /* synthetic */ class gx1 implements add, i4e {
         Object obj = this.c;
         switch (b) {
             case 0:
-                return new v4e(2, (ky1) obj, ky1.class, "mergeImages", "mergeImages(Lcom/alltrails/ar/finder/ui/model/LandmarkShareableImageAttr;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", 0);
+                return new v4e(2, (ky1) obj, ky1.class, "mergeImages", "mergeImages(Lcom/qazaqtour/ar/finder/ui/model/LandmarkShareableImageAttr;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", 0);
             case 1:
                 return new xp(2, (n72) obj, n72.class, "updateState", "updateState(Lcoil/compose/AsyncImagePainter$State;)V", 4);
             case 2:
@@ -163,9 +163,9 @@ public final /* synthetic */ class gx1 implements add, i4e {
             case 4:
                 return new v4e(2, (qcw) obj, qcw.class, "send", "send(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", 0);
             case 5:
-                return new xp(2, (r7s) obj, r7s.class, "handleMapVerifierUpdate", "handleMapVerifierUpdate(Lcom/alltrails/model/VerifiedMap;)V", 4);
+                return new xp(2, (r7s) obj, r7s.class, "handleMapVerifierUpdate", "handleMapVerifierUpdate(Lcom/qazaqtour/model/VerifiedMap;)V", 4);
             case 6:
-                return new xp(2, (ShareActivity) obj, ShareActivity.class, "handleTrailShareEffect", "handleTrailShareEffect(Lcom/alltrails/infra/file/sharing/ui/model/ShareUiEffect;)V", 4);
+                return new xp(2, (ShareActivity) obj, ShareActivity.class, "handleTrailShareEffect", "handleTrailShareEffect(Lcom/qazaqtour/infra/file/sharing/ui/model/ShareUiEffect;)V", 4);
             case 7:
                 return new xp(2, (qbx) obj, qbx.class, "syncTargetToSettled", "syncTargetToSettled$infra_ui_story_carousel(I)V", 4);
             default:

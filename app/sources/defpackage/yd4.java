@@ -9,7 +9,7 @@ public final /* synthetic */ class yd4 implements zhe {
     static {
         yd4 yd4Var = new yd4();
         a = yd4Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.ChallengeCarouselItemDto", yd4Var, 9);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.ChallengeCarouselItemDto", yd4Var, 9);
         qjqVar.k("ctaTitle", true);
         qjqVar.k("badgeLabel", true);
         qjqVar.k("backgroundColor", true);

@@ -307,17 +307,17 @@ public final class il1 extends xk1 implements bzk, LayoutInflater.Factory2 {
                 TypedValue typedValue = new TypedValue();
                 Resources.Theme themeNewTheme = context.getResources().newTheme();
                 themeNewTheme.setTo(context.getTheme());
-                themeNewTheme.resolveAttribute(com.alltrails.alltrails.R.attr.actionBarPopupTheme, typedValue, true);
+                themeNewTheme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.actionBarPopupTheme, typedValue, true);
                 int i3 = typedValue.resourceId;
                 if (i3 != 0) {
                     themeNewTheme.applyStyle(i3, true);
                 }
-                themeNewTheme.resolveAttribute(com.alltrails.alltrails.R.attr.panelMenuListTheme, typedValue, true);
+                themeNewTheme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.panelMenuListTheme, typedValue, true);
                 int i4 = typedValue.resourceId;
                 if (i4 != 0) {
                     themeNewTheme.applyStyle(i4, true);
                 } else {
-                    themeNewTheme.applyStyle(com.alltrails.alltrails.R.style.Theme_AppCompat_CompactMenu, true);
+                    themeNewTheme.applyStyle(com.qazaqtour.qazaqtour.R.style.Theme_AppCompat_CompactMenu, true);
                 }
                 qj6 qj6Var = new qj6(context, 0);
                 qj6Var.getTheme().setTo(themeNewTheme);
@@ -437,14 +437,14 @@ public final class il1 extends xk1 implements bzk, LayoutInflater.Factory2 {
                         if ((i == 0 || i == 108) && this.s != null) {
                             TypedValue typedValue = new TypedValue();
                             Resources.Theme theme = context.getTheme();
-                            theme.resolveAttribute(com.alltrails.alltrails.R.attr.actionBarTheme, typedValue, true);
+                            theme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.actionBarTheme, typedValue, true);
                             if (typedValue.resourceId != 0) {
                                 themeNewTheme = context.getResources().newTheme();
                                 themeNewTheme.setTo(theme);
                                 themeNewTheme.applyStyle(typedValue.resourceId, true);
-                                themeNewTheme.resolveAttribute(com.alltrails.alltrails.R.attr.actionBarWidgetTheme, typedValue, true);
+                                themeNewTheme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.actionBarWidgetTheme, typedValue, true);
                             } else {
-                                theme.resolveAttribute(com.alltrails.alltrails.R.attr.actionBarWidgetTheme, typedValue, true);
+                                theme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.actionBarWidgetTheme, typedValue, true);
                                 themeNewTheme = null;
                             }
                             if (typedValue.resourceId != 0) {
@@ -851,7 +851,7 @@ public final class il1 extends xk1 implements bzk, LayoutInflater.Factory2 {
                     if (z) {
                         TypedValue typedValue = new TypedValue();
                         Resources.Theme theme = context.getTheme();
-                        theme.resolveAttribute(com.alltrails.alltrails.R.attr.actionBarTheme, typedValue, true);
+                        theme.resolveAttribute(com.qazaqtour.qazaqtour.R.attr.actionBarTheme, typedValue, true);
                         if (typedValue.resourceId != 0) {
                             Resources.Theme themeNewTheme = context.getResources().newTheme();
                             themeNewTheme.setTo(theme);
@@ -861,17 +861,17 @@ public final class il1 extends xk1 implements bzk, LayoutInflater.Factory2 {
                             context = qj6Var;
                         }
                         this.w = new ActionBarContextView(context);
-                        PopupWindow popupWindow = new PopupWindow(context, (AttributeSet) null, com.alltrails.alltrails.R.attr.actionModePopupWindowStyle);
+                        PopupWindow popupWindow = new PopupWindow(context, (AttributeSet) null, com.qazaqtour.qazaqtour.R.attr.actionModePopupWindowStyle);
                         this.x = popupWindow;
                         baj.d0(popupWindow);
                         this.x.setContentView(this.w);
                         this.x.setWidth(-1);
-                        context.getTheme().resolveAttribute(com.alltrails.alltrails.R.attr.actionBarSize, typedValue, true);
+                        context.getTheme().resolveAttribute(com.qazaqtour.qazaqtour.R.attr.actionBarSize, typedValue, true);
                         this.w.setContentHeight(TypedValue.complexToDimensionPixelSize(typedValue.data, context.getResources().getDisplayMetrics()));
                         this.x.setHeight(-2);
                         this.y = new vd(this, b);
                     } else {
-                        ViewStubCompat viewStubCompat = (ViewStubCompat) this.B.findViewById(com.alltrails.alltrails.R.id.action_mode_bar_stub);
+                        ViewStubCompat viewStubCompat = (ViewStubCompat) this.B.findViewById(com.qazaqtour.qazaqtour.R.id.action_mode_bar_stub);
                         if (viewStubCompat != null) {
                             A();
                             xb xbVar2 = this.p;
@@ -1276,7 +1276,7 @@ public final class il1 extends xk1 implements bzk, LayoutInflater.Factory2 {
                 if (typedArrayObtainStyledAttributes4.hasValue(0)) {
                     boolean z = typedArrayObtainStyledAttributes4.getBoolean(0, false);
                     WeakHashMap weakHashMap = tj20.a;
-                    new hj20(com.alltrails.alltrails.R.id.tag_accessibility_heading, Boolean.class, 0, 28, (byte) 3).a(sl1Var, Boolean.valueOf(z));
+                    new hj20(com.qazaqtour.qazaqtour.R.id.tag_accessibility_heading, Boolean.class, 0, 28, (byte) 3).a(sl1Var, Boolean.valueOf(z));
                 }
                 typedArrayObtainStyledAttributes4.recycle();
                 TypedArray typedArrayObtainStyledAttributes5 = qj6Var.obtainStyledAttributes(attributeSet, um1.e);
@@ -1288,7 +1288,7 @@ public final class il1 extends xk1 implements bzk, LayoutInflater.Factory2 {
                 if (typedArrayObtainStyledAttributes6.hasValue(0)) {
                     boolean z2 = typedArrayObtainStyledAttributes6.getBoolean(0, false);
                     WeakHashMap weakHashMap2 = tj20.a;
-                    new hj20(com.alltrails.alltrails.R.id.tag_screen_reader_focusable, Boolean.class, 0, 28, (byte) 0).a(sl1Var, Boolean.valueOf(z2));
+                    new hj20(com.qazaqtour.qazaqtour.R.id.tag_screen_reader_focusable, Boolean.class, 0, 28, (byte) 0).a(sl1Var, Boolean.valueOf(z2));
                 }
                 typedArrayObtainStyledAttributes6.recycle();
             }
@@ -1644,16 +1644,16 @@ public final class il1 extends xk1 implements bzk, LayoutInflater.Factory2 {
         this.m.getDecorView();
         LayoutInflater layoutInflaterFrom = LayoutInflater.from(context);
         if (this.K) {
-            viewGroup = this.I ? (ViewGroup) layoutInflaterFrom.inflate(com.alltrails.alltrails.R.layout.abc_screen_simple_overlay_action_mode, (ViewGroup) null) : (ViewGroup) layoutInflaterFrom.inflate(com.alltrails.alltrails.R.layout.abc_screen_simple, (ViewGroup) null);
+            viewGroup = this.I ? (ViewGroup) layoutInflaterFrom.inflate(com.qazaqtour.qazaqtour.R.layout.abc_screen_simple_overlay_action_mode, (ViewGroup) null) : (ViewGroup) layoutInflaterFrom.inflate(com.qazaqtour.qazaqtour.R.layout.abc_screen_simple, (ViewGroup) null);
         } else if (this.J) {
-            viewGroup = (ViewGroup) layoutInflaterFrom.inflate(com.alltrails.alltrails.R.layout.abc_dialog_title_material, (ViewGroup) null);
+            viewGroup = (ViewGroup) layoutInflaterFrom.inflate(com.qazaqtour.qazaqtour.R.layout.abc_dialog_title_material, (ViewGroup) null);
             this.H = false;
             this.G = false;
         } else if (this.G) {
             TypedValue typedValue = new TypedValue();
-            context.getTheme().resolveAttribute(com.alltrails.alltrails.R.attr.actionBarTheme, typedValue, true);
-            viewGroup = (ViewGroup) LayoutInflater.from(typedValue.resourceId != 0 ? new qj6(context, typedValue.resourceId) : context).inflate(com.alltrails.alltrails.R.layout.abc_screen_toolbar, (ViewGroup) null);
-            ActionBarOverlayLayout actionBarOverlayLayout = (ActionBarOverlayLayout) viewGroup.findViewById(com.alltrails.alltrails.R.id.decor_content_parent);
+            context.getTheme().resolveAttribute(com.qazaqtour.qazaqtour.R.attr.actionBarTheme, typedValue, true);
+            viewGroup = (ViewGroup) LayoutInflater.from(typedValue.resourceId != 0 ? new qj6(context, typedValue.resourceId) : context).inflate(com.qazaqtour.qazaqtour.R.layout.abc_screen_toolbar, (ViewGroup) null);
+            ActionBarOverlayLayout actionBarOverlayLayout = (ActionBarOverlayLayout) viewGroup.findViewById(com.qazaqtour.qazaqtour.R.id.decor_content_parent);
             this.s = actionBarOverlayLayout;
             actionBarOverlayLayout.setWindowCallback(this.m.getCallback());
             if (this.H) {
@@ -1685,7 +1685,7 @@ public final class il1 extends xk1 implements bzk, LayoutInflater.Factory2 {
         WeakHashMap weakHashMap = tj20.a;
         lj20.c(viewGroup, yk1Var);
         if (this.s == null) {
-            this.C = (TextView) viewGroup.findViewById(com.alltrails.alltrails.R.id.title);
+            this.C = (TextView) viewGroup.findViewById(com.qazaqtour.qazaqtour.R.id.title);
         }
         try {
             Method method = viewGroup.getClass().getMethod("makeOptionalFitsSystemWindows", null);
@@ -1700,7 +1700,7 @@ public final class il1 extends xk1 implements bzk, LayoutInflater.Factory2 {
         } catch (InvocationTargetException e2) {
             Log.d("ViewUtils", "Could not invoke makeOptionalFitsSystemWindows", e2);
         }
-        ContentFrameLayout contentFrameLayout = (ContentFrameLayout) viewGroup.findViewById(com.alltrails.alltrails.R.id.action_bar_activity_content);
+        ContentFrameLayout contentFrameLayout = (ContentFrameLayout) viewGroup.findViewById(com.qazaqtour.qazaqtour.R.id.action_bar_activity_content);
         ViewGroup viewGroup2 = (ViewGroup) this.m.findViewById(R.id.content);
         if (viewGroup2 != null) {
             while (viewGroup2.getChildCount() > 0) {

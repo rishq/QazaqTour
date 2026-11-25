@@ -10,10 +10,10 @@ import android.os.ParcelFileDescriptor;
 import androidx.camera.core.impl.utils.InterruptedRuntimeException;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.util.network.NetworkDisconnectedException;
-import com.alltrails.infra.db.database.user.UserDatabase;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourService;
+import com.qazaqtour.qazaqtour.util.network.NetworkDisconnectedException;
+import com.qazaqtour.infra.db.database.user.UserDatabase;
 import com.bumptech.glide.load.ImageHeaderParser$ImageType;
 import io.ktor.sse.ServerSentEventKt;
 import io.netty.handler.codec.http.HttpConstants;
@@ -1529,11 +1529,11 @@ public final class vge implements jcg, t5e {
         this.e = ofyVar;
     }
 
-    public vge(IAllTrailsService iAllTrailsService, yct yctVar, q0b q0bVar) {
+    public vge(IQazaqTourService iQazaqTourService, yct yctVar, q0b q0bVar) {
         this.b = (byte) 3;
-        iAllTrailsService.getClass();
+        iQazaqTourService.getClass();
         yctVar.getClass();
-        this.c = iAllTrailsService;
+        this.c = iQazaqTourService;
         this.d = yctVar;
         this.e = q0bVar;
     }

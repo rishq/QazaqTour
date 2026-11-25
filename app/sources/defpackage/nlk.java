@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.view.View;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.user.CalorieInfoFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.user.CalorieInfoFragment;
 import com.google.android.material.datepicker.MaterialDatePicker;
 import com.google.android.material.datepicker.SingleDateSelector;
 import com.google.android.material.internal.CheckableImageButton;

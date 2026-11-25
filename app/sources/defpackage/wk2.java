@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.jvm.functions.Function1;
 
@@ -37,7 +37,7 @@ public final class wk2 implements m7v {
             }
             Object objO0 = wceVar.o0();
             if (z || objO0 == qk5.a) {
-                objO0 = new z0(1, al2Var, al2.class, "onAction", "onAction$feature_debugdrawer(Lcom/alltrails/debug/drawer/toolboxes/auth/AuthToolboxViewModel$Action;)V", 0, (byte) 19);
+                objO0 = new z0(1, al2Var, al2.class, "onAction", "onAction$feature_debugdrawer(Lcom/qazaqtour/debug/drawer/toolboxes/auth/AuthToolboxViewModel$Action;)V", 0, (byte) 19);
                 wceVar.R0(objO0);
             }
             p510.G(zk2Var, (Function1) ((dfh) objO0), wceVar, 0);

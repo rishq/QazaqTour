@@ -9,7 +9,7 @@ public final /* synthetic */ class gna implements zhe {
     static {
         gna gnaVar = new gna();
         a = gnaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.oauth.retrofit.EndpointUpdateMe.Request.ServerAgeRestrictionInfo", gnaVar, 5);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.oauth.retrofit.EndpointUpdateMe.Request.ServerAgeRestrictionInfo", gnaVar, 5);
         qjqVar.k("installId", false);
         qjqVar.k("minimumAge", false);
         qjqVar.k("maximumAge", false);

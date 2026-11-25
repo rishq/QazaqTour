@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.net.ConnectivityManager;
-import com.alltrails.alltrails.ui.explore.TrailDetailsActivity;
-import com.alltrails.parks.download.alert.a;
+import com.qazaqtour.qazaqtour.ui.explore.TrailDetailsActivity;
+import com.qazaqtour.parks.download.alert.a;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
@@ -46,7 +46,7 @@ public abstract class nuf extends z13 {
         astVar.getClass();
         sfkVar.getClass();
         vyxVar.getClass();
-        trailDetailsActivity.D = new d810((q810) p28Var.M7.get(), (ofy) p28Var.c3.get(), new vu4((ofy) p28Var.c3.get(), new qdf((hz0) p28Var.T2.get(), (byte) 1)), new a((ofy) p28Var.c3.get(), (ybp) p28Var.E7.get(), (to6) p28Var.L2.get(), (l9p) lx7Var.M.get()), new com.alltrails.area.download.ui.alert.a((sz1) lx7Var.N.get()));
+        trailDetailsActivity.D = new d810((q810) p28Var.M7.get(), (ofy) p28Var.c3.get(), new vu4((ofy) p28Var.c3.get(), new qdf((hz0) p28Var.T2.get(), (byte) 1)), new a((ofy) p28Var.c3.get(), (ybp) p28Var.E7.get(), (to6) p28Var.L2.get(), (l9p) lx7Var.M.get()), new com.qazaqtour.area.download.ui.alert.a((sz1) lx7Var.N.get()));
         trailDetailsActivity.E = (io6) p28Var.M2.get();
         trailDetailsActivity.F = (io6) p28Var.x8.get();
     }

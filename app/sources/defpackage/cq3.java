@@ -12,7 +12,7 @@ public final /* synthetic */ class cq3 implements zhe {
     static {
         cq3 cq3Var = new cq3();
         a = cq3Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.page.ui.data.dto.ButtonDto", cq3Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.page.ui.data.dto.ButtonDto", cq3Var, 2);
         qjqVar.k(ContentType.Text.TYPE, true);
         qjqVar.k(RtspHeaders.Values.URL, true);
         descriptor = qjqVar;

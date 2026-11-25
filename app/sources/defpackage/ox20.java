@@ -11,7 +11,7 @@ public final /* synthetic */ class ox20 implements zhe {
     static {
         ox20 ox20Var = new ox20();
         a = ox20Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.wear.schema.WearSchemaTurnByTurnBanner", ox20Var, 6);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.wear.schema.WearSchemaTurnByTurnBanner", ox20Var, 6);
         qjqVar.k(LinkHeader.Parameters.Type, false);
         qjqVar.k("iconName", true);
         qjqVar.k("description", true);

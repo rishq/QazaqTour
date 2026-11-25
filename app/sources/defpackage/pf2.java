@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.authentication.AuthActivity;
+import com.qazaqtour.qazaqtour.ui.authentication.AuthActivity;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
@@ -76,7 +76,7 @@ public final /* synthetic */ class dj5 implements Function2 {
                         wceVar.R0(objO0);
                     }
                     rj3.a(yg8.x(o7lVarD, (Function1) objO0), wceVar, 0);
-                    oo3.h(cn3.o0(R.drawable.alltrails_wordmark_neon_24, wceVar, 0), null, a930.P(phw.g(fk3Var.a(l7lVar, jy9.g), 16.0f), this.d), null, null, 0.0f, null, wceVar, 56, SyslogConstants.LOG_CLOCK);
+                    oo3.h(cn3.o0(R.drawable.qazaqtour_wordmark_neon_24, wceVar, 0), null, a930.P(phw.g(fk3Var.a(l7lVar, jy9.g), 16.0f), this.d), null, null, 0.0f, null, wceVar, 56, SyslogConstants.LOG_CLOCK);
                     wceVar.w(true);
                 } else {
                     wceVar.w0();

@@ -5,12 +5,12 @@ import android.content.Intent;
 import android.content.res.Resources;
 import android.net.Uri;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
-import com.alltrails.alltrails.ui.photo.TrailPhotoEditActivity;
-import com.alltrails.alltrails.ui.photo.UserPhotoFragment;
-import com.alltrails.alltrails.ui.util.HackyViewPager;
-import com.alltrails.ugc.filter.ui.ReportAndBlockPostConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localponent.ConfirmationDialogFragment;
+import com.qazaqtour.qazaqtour.ui.photo.TrailPhotoEditActivity;
+import com.qazaqtour.qazaqtour.ui.photo.UserPhotoFragment;
+import com.qazaqtour.qazaqtour.ui.util.HackyViewPager;
+import com.qazaqtour.ugc.filter.ui.ReportAndBlockPostConfirmationDialogFragment;
 import java.util.ArrayList;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

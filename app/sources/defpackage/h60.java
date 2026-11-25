@@ -49,12 +49,12 @@ public final class h60 extends lwx implements Function1 {
                 vo6 vo6Var = vo6.COROUTINE_SUSPENDED;
                 hzg.W(obj);
                 ((AtomicInteger) i60Var.l).incrementAndGet();
-                tfj.h(((ofy) i60Var.i).a(), "AlltrailsReactiveAuthenticator", "[Reactive Authentication] - Reactive auth refresh failed", null, null, luv.b(pfj.a), 12);
+                tfj.h(((ofy) i60Var.i).a(), "QazaqTourReactiveAuthenticator", "[Reactive Authentication] - Reactive auth refresh failed", null, null, luv.b(pfj.a), 12);
                 break;
             default:
                 vo6 vo6Var2 = vo6.COROUTINE_SUSPENDED;
                 hzg.W(obj);
-                tfj.h(((ofy) i60Var.i).a(), "AlltrailsReactiveAuthenticator", "[Reactive Authentication] - Reactive auth refresh failed with 'Other' failure", null, null, luv.b(pfj.a), 12);
+                tfj.h(((ofy) i60Var.i).a(), "QazaqTourReactiveAuthenticator", "[Reactive Authentication] - Reactive auth refresh failed with 'Other' failure", null, null, luv.b(pfj.a), 12);
                 break;
         }
         return Unit.a;

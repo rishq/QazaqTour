@@ -2,7 +2,7 @@ package defpackage;
 
 import android.view.View;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.facebook.shimmer.ShimmerFrameLayout;
 import kotlin.Unit;
 

@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.user.profile.photo.FullProfilePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.photo.FullProfilePhotoFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 

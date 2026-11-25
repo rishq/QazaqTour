@@ -13,8 +13,8 @@ import androidx.compose.foundation.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.feature.sunset.UpgradeRequiredActivity;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.feature.sunset.UpgradeRequiredActivity;
 import com.mapbox.bindgen.Value;
 import com.mapbox.geojson.Feature;
 import com.mapbox.maps.MapView;
@@ -2840,7 +2840,7 @@ public abstract class bti implements liw {
                     ((nqw) cyxVar.E0).setValue(new s05(j2));
                     ((nqw) cyxVar.H0).setValue(new rl9(2.0d));
                     ((nqw) cyxVar.P).setValue(new rl9(13.0d));
-                    ((nqw) cyxVar.A).setValue(new cdx(a.c("AllTrails Aeonik Medium")));
+                    ((nqw) cyxVar.A).setValue(new cdx(a.c("QazaqTour Aeonik Medium")));
                     ((nqw) cyxVar.I).setValue(new ml9(noq.b));
                     ((nqw) cyxVar.J).setValue(new lg3(z16));
                     Unit unit11 = Unit.a;
@@ -2885,7 +2885,7 @@ public abstract class bti implements liw {
                     ((nqw) cyxVar2.E0).setValue(new s05(j2));
                     ((nqw) cyxVar2.H0).setValue(new rl9(2.0d));
                     ((nqw) cyxVar2.P).setValue(new rl9(13.0d));
-                    ((nqw) cyxVar2.A).setValue(new cdx(a.c("AllTrails Aeonik Medium")));
+                    ((nqw) cyxVar2.A).setValue(new cdx(a.c("QazaqTour Aeonik Medium")));
                     ((nqw) cyxVar2.B).setValue(new lg3(z16));
                     e9j.z(xjeVar2, str2, cyxVar2, wceVar, 56);
                     wceVar.w(false);
@@ -3290,7 +3290,7 @@ public abstract class bti implements liw {
                 ((nqw) cyxVar3.E0).setValue(new s05(j4));
                 ((nqw) cyxVar3.H0).setValue(new rl9(2.0d));
                 ((nqw) cyxVar3.P).setValue(new rl9(13.0d));
-                ((nqw) cyxVar3.A).setValue(new cdx(a.c("AllTrails Aeonik Medium")));
+                ((nqw) cyxVar3.A).setValue(new cdx(a.c("QazaqTour Aeonik Medium")));
                 ((nqw) cyxVar3.I).setValue(new ml9(noq.b));
                 ((nqw) cyxVar3.J).setValue(new lg3(z16));
                 Unit unit111 = Unit.a;
@@ -3335,7 +3335,7 @@ public abstract class bti implements liw {
                 ((nqw) cyxVar4.E0).setValue(new s05(j4));
                 ((nqw) cyxVar4.H0).setValue(new rl9(2.0d));
                 ((nqw) cyxVar4.P).setValue(new rl9(13.0d));
-                ((nqw) cyxVar4.A).setValue(new cdx(a.c("AllTrails Aeonik Medium")));
+                ((nqw) cyxVar4.A).setValue(new cdx(a.c("QazaqTour Aeonik Medium")));
                 ((nqw) cyxVar4.B).setValue(new lg3(z16));
                 e9j.z(xjeVar2, str4, cyxVar4, wceVar, 56);
                 wceVar.w(false);
@@ -3751,7 +3751,7 @@ public abstract class bti implements liw {
                 ((nqw) cyxVar5.E0).setValue(new s05(j6));
                 ((nqw) cyxVar5.H0).setValue(new rl9(2.0d));
                 ((nqw) cyxVar5.P).setValue(new rl9(13.0d));
-                ((nqw) cyxVar5.A).setValue(new cdx(a.c("AllTrails Aeonik Medium")));
+                ((nqw) cyxVar5.A).setValue(new cdx(a.c("QazaqTour Aeonik Medium")));
                 ((nqw) cyxVar5.I).setValue(new ml9(noq.b));
                 ((nqw) cyxVar5.J).setValue(new lg3(z16));
                 Unit unit1111 = Unit.a;
@@ -3796,7 +3796,7 @@ public abstract class bti implements liw {
                 ((nqw) cyxVar6.E0).setValue(new s05(j6));
                 ((nqw) cyxVar6.H0).setValue(new rl9(2.0d));
                 ((nqw) cyxVar6.P).setValue(new rl9(13.0d));
-                ((nqw) cyxVar6.A).setValue(new cdx(a.c("AllTrails Aeonik Medium")));
+                ((nqw) cyxVar6.A).setValue(new cdx(a.c("QazaqTour Aeonik Medium")));
                 ((nqw) cyxVar6.B).setValue(new lg3(z16));
                 e9j.z(xjeVar2, str6, cyxVar6, wceVar, 56);
                 wceVar.w(false);
@@ -4201,7 +4201,7 @@ public abstract class bti implements liw {
             ((nqw) cyxVar7.E0).setValue(new s05(j8));
             ((nqw) cyxVar7.H0).setValue(new rl9(2.0d));
             ((nqw) cyxVar7.P).setValue(new rl9(13.0d));
-            ((nqw) cyxVar7.A).setValue(new cdx(a.c("AllTrails Aeonik Medium")));
+            ((nqw) cyxVar7.A).setValue(new cdx(a.c("QazaqTour Aeonik Medium")));
             ((nqw) cyxVar7.I).setValue(new ml9(noq.b));
             ((nqw) cyxVar7.J).setValue(new lg3(z16));
             Unit unit11111 = Unit.a;
@@ -4246,7 +4246,7 @@ public abstract class bti implements liw {
             ((nqw) cyxVar8.E0).setValue(new s05(j8));
             ((nqw) cyxVar8.H0).setValue(new rl9(2.0d));
             ((nqw) cyxVar8.P).setValue(new rl9(13.0d));
-            ((nqw) cyxVar8.A).setValue(new cdx(a.c("AllTrails Aeonik Medium")));
+            ((nqw) cyxVar8.A).setValue(new cdx(a.c("QazaqTour Aeonik Medium")));
             ((nqw) cyxVar8.B).setValue(new lg3(z16));
             e9j.z(xjeVar2, str8, cyxVar8, wceVar, 56);
             wceVar.w(false);

@@ -21,8 +21,8 @@ public final class jc3 implements abt {
 
     public y50 a(String str) {
         str.getClass();
-        if (str.equals("alltrails")) {
-            str = "alltrailsv2_vector";
+        if (str.equals("qazaqtour")) {
+            str = "qazaqtourv2_vector";
         }
         String strB = bty.b(this.b, str);
         if (strB == null || strB.length() == 0) {

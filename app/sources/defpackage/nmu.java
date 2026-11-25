@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.saved.parks.ui.SavedParksFragment;
+import com.qazaqtour.saved.parks.ui.SavedParksFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

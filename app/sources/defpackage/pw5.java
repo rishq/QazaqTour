@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import android.os.Bundle;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.contentlist.ContentListFragment;
 import com.google.firebase.perf.network.FirebasePerfUrlConnection;
 import java.io.File;
 import java.io.IOException;

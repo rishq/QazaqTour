@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.infra.deeplink.navtypes.ResultEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.ResultEntryPoint;
 import java.io.File;
 import kotlin.jvm.internal.Intrinsics;
 

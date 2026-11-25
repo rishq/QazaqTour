@@ -5,10 +5,10 @@ import android.content.SharedPreferences;
 import android.location.Location;
 import android.os.SystemClock;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.track.util.ExtensionsKt;
-import com.alltrails.alltrails.track.util.KalmanSmoother;
-import com.alltrails.alltrails.track.util.MapSmootherWorker;
-import com.alltrails.alltrails.track.util.TrackPointLocationUtil;
+import com.qazaqtour.qazaqtour.track.util.ExtensionsKt;
+import com.qazaqtour.qazaqtour.track.util.KalmanSmoother;
+import com.qazaqtour.qazaqtour.track.util.MapSmootherWorker;
+import com.qazaqtour.qazaqtour.track.util.TrackPointLocationUtil;
 import com.google.gson.Gson;
 import io.ktor.sse.ServerSentEventKt;
 import java.util.ArrayList;
@@ -454,17 +454,17 @@ public final class pcz implements qdz, ydz, x7s {
             r10 = r2[r10]
             if (r10 == r6) goto L66
             if (r10 != r5) goto L62
-            com.alltrails.alltrails.track.util.KalmanSmoother$Companion r10 = com.alltrails.alltrails.track.util.KalmanSmoother.INSTANCE
+            com.qazaqtour.qazaqtour.track.util.KalmanSmoother$Companion r10 = com.qazaqtour.qazaqtour.track.util.KalmanSmoother.INSTANCE
             rnw r10 = r10.getImmConfig()
             goto L6c
         L62:
             defpackage.k530.a()
             return r4
         L66:
-            com.alltrails.alltrails.track.util.KalmanSmoother$Companion r10 = com.alltrails.alltrails.track.util.KalmanSmoother.INSTANCE
+            com.qazaqtour.qazaqtour.track.util.KalmanSmoother$Companion r10 = com.qazaqtour.qazaqtour.track.util.KalmanSmoother.INSTANCE
             rnw r10 = r10.getDefaultConfig()
         L6c:
-            com.alltrails.alltrails.track.util.MapSmootherWorker r7 = r7.l
+            com.qazaqtour.qazaqtour.track.util.MapSmootherWorker r7 = r7.l
             r7.beginSession(r10, r8, r9)
             afg r7 = defpackage.afg.h
             r0.h = r4
@@ -854,7 +854,7 @@ public final class pcz implements qdz, ydz, x7s {
         if (i2 == 0) {
             hzg.W(obj);
             if (this.R == null) {
-                tfj.k(this.t, "TrackRecorder", "initializeNewSegment - No track present", new Exception() { // from class: com.alltrails.alltrails.track.recorder.TrackRecorder$TrackMissingException
+                tfj.k(this.t, "TrackRecorder", "initializeNewSegment - No track present", new Exception() { // from class: com.qazaqtour.qazaqtour.track.recorder.TrackRecorder$TrackMissingException
                 }, null, null, 24);
                 o();
             }

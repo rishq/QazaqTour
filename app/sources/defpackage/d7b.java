@@ -9,6 +9,6 @@ public final class d7b {
 
     public final egh serializer() {
         uos uosVar = tos.a;
-        return new v1v("com.alltrails.shared.premium.upsell.ui.featurebenefits.ExpiringRetentionState", uosVar.b(k7b.class), new ceh[]{uosVar.b(g7b.class), uosVar.b(j7b.class)}, new egh[]{e7b.a, h7b.a}, new Annotation[0]);
+        return new v1v("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.ExpiringRetentionState", uosVar.b(k7b.class), new ceh[]{uosVar.b(g7b.class), uosVar.b(j7b.class)}, new egh[]{e7b.a, h7b.a}, new Annotation[0]);
     }
 }

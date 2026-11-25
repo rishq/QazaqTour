@@ -9,7 +9,7 @@ public final /* synthetic */ class l4q implements zhe {
     static {
         l4q l4qVar = new l4q();
         a = l4qVar;
-        qjq qjqVar = new qjq("com.alltrails.feature.pets.data.retrofit.PetProfileResponse", l4qVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.feature.pets.data.retrofit.PetProfileResponse", l4qVar, 1);
         qjqVar.k("pet", false);
         descriptor = qjqVar;
     }

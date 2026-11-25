@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.ui.sharing.BaseShareFragment;
+import com.qazaqtour.qazaqtour.ui.sharing.BaseShareFragment;
 import io.ktor.client.plugins.BodyProgressKt;
 import io.ktor.client.plugins.api.ClientPluginBuilder;
 import io.ktor.client.request.BuildersJvmKt;

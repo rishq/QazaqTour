@@ -25,7 +25,7 @@ public final class h64 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object a(com.alltrails.infra.plus.upsell.domain.UpsellTrigger r6, defpackage.yk6 r7) {
+    public final java.lang.Object a(com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger r6, defpackage.yk6 r7) {
         /*
             r5 = this;
             boolean r0 = r7 instanceof defpackage.g64
@@ -102,6 +102,6 @@ public final class h64 {
             java.lang.Boolean r5 = java.lang.Boolean.valueOf(r4)
             return r5
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.h64.a(com.alltrails.infra.plus.upsell.domain.UpsellTrigger, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.h64.a(com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger, yk6):java.lang.Object");
     }
 }

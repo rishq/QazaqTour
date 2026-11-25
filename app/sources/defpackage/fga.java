@@ -11,7 +11,7 @@ public final /* synthetic */ class fga implements zhe {
     static {
         fga fgaVar = new fga();
         a = fgaVar;
-        qjq qjqVar = new qjq("com.alltrails.navigator.data.service.EndpointGetTrailNavigatorModalData.Response.NavigatorModal", fgaVar, 7);
+        qjq qjqVar = new qjq("com.qazaqtour.navigator.data.service.EndpointGetTrailNavigatorModalData.Response.NavigatorModal", fgaVar, 7);
         qjqVar.k("modalType", false);
         qjqVar.k("assetName", false);
         qjqVar.k(LinkHeader.Parameters.Title, true);

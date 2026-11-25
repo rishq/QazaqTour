@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.EndpointCreateDiagnosticsData;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.EndpointCreateDiagnosticsData;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
 import java.util.Iterator;
 import java.util.List;
 import kotlin.Unit;

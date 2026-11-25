@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
-import com.alltrails.navigator.liveshare.ui.LiveShareExpiringLinkDialog;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.navigator.liveshare.ui.LiveShareExpiringLinkDialog;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function2;

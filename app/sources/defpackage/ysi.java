@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.sync.workmanager.liveshare.LiveShareMarkSafeWorker;
+import com.qazaqtour.qazaqtour.sync.workmanager.liveshare.LiveShareMarkSafeWorker;
 import java.util.LinkedHashSet;
 import kotlin.Pair;
 import kotlin.collections.CollectionsKt;

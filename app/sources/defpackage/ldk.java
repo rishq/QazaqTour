@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.List;
 import kotlin.jvm.functions.Function1;
 
@@ -40,7 +40,7 @@ public final class ldk implements m7v {
             boolean z = (i2 & 14) == 4 || wceVar2.j(wdkVar);
             Object objO0 = wceVar2.o0();
             if (z || objO0 == qk5.a) {
-                objO0 = new aaj(1, wdkVar, wdk.class, "onAction", "onAction(Lcom/alltrails/debug/drawer/toolboxes/map/MapToolboxViewModel$Action;)V", 0, (byte) 27);
+                objO0 = new aaj(1, wdkVar, wdk.class, "onAction", "onAction(Lcom/qazaqtour/debug/drawer/toolboxes/map/MapToolboxViewModel$Action;)V", 0, (byte) 27);
                 wceVar2.R0(objO0);
             }
             Function1 function1 = (Function1) ((dfh) objO0);

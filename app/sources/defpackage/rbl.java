@@ -19,7 +19,7 @@ import android.view.animation.Interpolator;
 import android.view.animation.OvershootInterpolator;
 import androidx.constraintlayout.motion.widget.MotionLayout;
 import androidx.constraintlayout.widget.Barrier;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;

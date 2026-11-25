@@ -2,7 +2,7 @@ package defpackage;
 
 import android.view.View;
 import androidx.databinding.DataBinderMapperImpl;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.UUID;
 import kotlin.Unit;
 import kotlin.text.Charsets;

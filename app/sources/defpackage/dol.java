@@ -4,7 +4,7 @@ import android.app.Activity;
 import android.content.Context;
 import android.os.Bundle;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.util.Arrays;
 import kotlin.Pair;
 import kotlin.jvm.functions.Function1;

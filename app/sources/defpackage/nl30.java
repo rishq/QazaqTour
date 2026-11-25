@@ -9,7 +9,7 @@ import android.util.JsonToken;
 import android.webkit.ValueCallback;
 import android.webkit.WebView;
 import android.widget.LinearLayout;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStream;

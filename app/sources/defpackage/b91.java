@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.rpc.response.TrailIdCollectionResponse;
+import com.qazaqtour.model.rpc.response.TrailIdCollectionResponse;
 import java.util.List;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function1;

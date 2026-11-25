@@ -3,19 +3,19 @@ package defpackage;
 import android.app.Application;
 import android.location.Location;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.homepage.HomepageState;
-import com.alltrails.alltrails.ui.map.MapPageContext;
-import com.alltrails.area.download.ui.alert.b;
-import com.alltrails.model.filter.AroundPointFilter;
-import com.alltrails.model.filter.BoundingBoxFilter;
-import com.alltrails.model.filter.Filter;
-import com.alltrails.model.filter.FilterKt;
-import com.alltrails.model.filter.LocationFilter;
-import com.alltrails.model.filter.conversion.SearchConfigToFilterKt;
-import com.alltrails.model.filter.conversion.response.ExploreParkToLegacyExploreSearchItemConversionsKt;
-import com.alltrails.model.filter.conversion.response.ExplorePoiToLegacyExploreSearchItemConversionsKt;
-import com.alltrails.model.filter.conversion.response.ExploreTrailToLegacyExploreSearchItemConversionsKt;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageState;
+import com.qazaqtour.qazaqtour.ui.map.MapPageContext;
+import com.qazaqtour.area.download.ui.alert.b;
+import com.qazaqtour.model.filter.AroundPointFilter;
+import com.qazaqtour.model.filter.BoundingBoxFilter;
+import com.qazaqtour.model.filter.Filter;
+import com.qazaqtour.model.filter.FilterKt;
+import com.qazaqtour.model.filter.LocationFilter;
+import com.qazaqtour.model.filter.conversion.SearchConfigToFilterKt;
+import com.qazaqtour.model.filter.conversion.response.ExploreParkToLegacyExploreSearchItemConversionsKt;
+import com.qazaqtour.model.filter.conversion.response.ExplorePoiToLegacyExploreSearchItemConversionsKt;
+import com.qazaqtour.model.filter.conversion.response.ExploreTrailToLegacyExploreSearchItemConversionsKt;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.Serializable;
 import java.util.ArrayList;
@@ -358,7 +358,7 @@ public final class q3c extends ta1 implements dio, ho8, a6x, xdb, jo5, fu20, qt2
         Continuation continuation2 = null;
         ln1.f0(a930.G(this), io6Var, null, new o0c(this, continuation2, (byte) 17), 2);
         uq50.O(new ced(o41.t(g1sVarS, 1000L), new go3(this, continuation2, (byte) 3), b), a930.G(this));
-        uq50.O(p45.G(new ced(o41.t(new w8b(j740.v((m4w) s39Var.d), (byte) 0), 500L), new y61(2, v7bVar, v7b.class, "logExploreCardViewed", "logExploreCardViewed(Lcom/alltrails/explore/ui/analytics/ExploreCardViewedData;)V", 4, (byte) 6), (byte) 2), io6Var), a930.G(this));
+        uq50.O(p45.G(new ced(o41.t(new w8b(j740.v((m4w) s39Var.d), (byte) 0), 500L), new y61(2, v7bVar, v7b.class, "logExploreCardViewed", "logExploreCardViewed(Lcom/qazaqtour/explore/ui/analytics/ExploreCardViewedData;)V", 4, (byte) 6), (byte) 2), io6Var), a930.G(this));
         Continuation continuation3 = null;
         ln1.f0(a930.G(this), null, null, new o0c(this, continuation3, (byte) 14), 3);
         uq50.O(new ced(j740.v(new qm(new Pair(bool2, bool2), s0oVar.b(2000L), new n1c(3, continuation3, (byte) 0), b5)), new i1c(this, continuation3, (byte) 1), (byte) 2), a930.G(this));
@@ -398,7 +398,7 @@ public final class q3c extends ta1 implements dio, ho8, a6x, xdb, jo5, fu20, qt2
         uq50.O(new ced(j740.v(new vz2(ycdVarArr, (byte) 11)), new i1c(this, continuation3, (byte) 4), b7), a930.G(this));
         uq50.O(new ced(new w8b(this.y2, (byte) 3), new i1c(this, continuation3, b5), b7), a930.G(this));
         byte b8 = 2;
-        uq50.O(new ced(eo1.q(this.J1.b, 1), new y61(2, this, cls, "onSelectionChanged", "onSelectionChanged(Lcom/alltrails/explore/ui/state/ExploreSelection;)V", 4, (byte) 7), b8), a930.G(this));
+        uq50.O(new ced(eo1.q(this.J1.b, 1), new y61(2, this, cls, "onSelectionChanged", "onSelectionChanged(Lcom/qazaqtour/explore/ui/state/ExploreSelection;)V", 4, (byte) 7), b8), a930.G(this));
         uq50.O(new ced(this.L1.d, new mf9(this, continuation3, HttpConstants.CR), b8), a930.G(this));
     }
 
@@ -1277,7 +1277,7 @@ public final class q3c extends ta1 implements dio, ho8, a6x, xdb, jo5, fu20, qt2
             i43Var.getClass();
             switch (cz0.c[(i43Var.isLegacyType() ? i43Var.fromLegacyEquivalent() : i43Var).ordinal()]) {
                 case 1:
-                    al0Var = al0.Alltrailsv2;
+                    al0Var = al0.QazaqTourv2;
                     break;
                 case 2:
                     al0Var = al0.Osm;

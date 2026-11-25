@@ -2,7 +2,7 @@ package com.google.android.material.timepicker;
 
 import android.content.Context;
 import android.view.View;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import defpackage.b8;
 import defpackage.op4;
 

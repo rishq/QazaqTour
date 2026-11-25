@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.content.Context;
-import com.alltrails.alltrails.R;
-import com.alltrails.model.MapIdentifier;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.model.MapIdentifier;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function1;
@@ -69,7 +69,7 @@ public final class syj {
                 int i = 0;
                 int i2 = 1;
                 Class<syj> cls = syj.class;
-                ut3.l0(cn1.j0(ln1.R(sfkVar.c0(jLongValue)), new aaj(i2, this, cls, "onMapLoadingError", "onMapLoadingError(Ljava/lang/Throwable;)V", i, (byte) 12), new eej(0, this, cls, "onMapLoadingComplete", "onMapLoadingComplete()V", i, (byte) 7), new aaj(i2, this, cls, "onMapLoaded", "onMapLoaded(Lcom/alltrails/model/AlltrailsMap;)V", i, (byte) 11)), l8iVar);
+                ut3.l0(cn1.j0(ln1.R(sfkVar.c0(jLongValue)), new aaj(i2, this, cls, "onMapLoadingError", "onMapLoadingError(Ljava/lang/Throwable;)V", i, (byte) 12), new eej(0, this, cls, "onMapLoadingComplete", "onMapLoadingComplete()V", i, (byte) 7), new aaj(i2, this, cls, "onMapLoaded", "onMapLoaded(Lcom/qazaqtour/model/QazaqTourMap;)V", i, (byte) 11)), l8iVar);
                 return;
             }
             if (mapRemoteId == null || mapRemoteId.longValue() == 0) {
@@ -88,7 +88,7 @@ public final class syj {
             int i3 = 0;
             int i4 = 1;
             Class<syj> cls2 = syj.class;
-            ut3.l0(cn1.j0(new pin(sfkVar.f0(jLongValue3), (byte) 0).m().E(tvu.a).w(tvu.e), new aaj(i4, this, cls2, "onMapLoadingError", "onMapLoadingError(Ljava/lang/Throwable;)V", i3, (byte) 14), new eej(0, this, cls2, "onMapLoadingComplete", "onMapLoadingComplete()V", i3, (byte) 8), new aaj(i4, this, cls2, "onMapLoaded", "onMapLoaded(Lcom/alltrails/model/AlltrailsMap;)V", i3, HttpConstants.CR)), l8iVar);
+            ut3.l0(cn1.j0(new pin(sfkVar.f0(jLongValue3), (byte) 0).m().E(tvu.a).w(tvu.e), new aaj(i4, this, cls2, "onMapLoadingError", "onMapLoadingError(Ljava/lang/Throwable;)V", i3, (byte) 14), new eej(0, this, cls2, "onMapLoadingComplete", "onMapLoadingComplete()V", i3, (byte) 8), new aaj(i4, this, cls2, "onMapLoaded", "onMapLoaded(Lcom/qazaqtour/model/QazaqTourMap;)V", i3, HttpConstants.CR)), l8iVar);
         }
     }
 

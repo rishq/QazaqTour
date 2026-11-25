@@ -15,7 +15,7 @@ import androidx.fragment.app.a;
 import androidx.fragment.app.y;
 import androidx.media3.common.ParserException;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import io.ktor.utils.io.ByteChannelKt;
 import io.netty.channel.AdaptiveRecvByteBufAllocator;
 import java.io.IOException;
@@ -697,7 +697,7 @@ public abstract class hj30 {
         if (wceVar.t0(i2 & 1, (i2 & 19) != 18)) {
             m8gVar2 = m8gVar;
             o7lVar2 = o7lVar;
-            ofj.p.a(new w8g(R.drawable.alltrails_logo_color_48), c9g.b, null, o7lVar2, m8gVar2, null, wceVar, 28080, 32);
+            ofj.p.a(new w8g(R.drawable.qazaqtour_logo_color_48), c9g.b, null, o7lVar2, m8gVar2, null, wceVar, 28080, 32);
         } else {
             m8gVar2 = m8gVar;
             o7lVar2 = o7lVar;

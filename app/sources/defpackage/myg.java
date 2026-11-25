@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.ads.InterstitialAdActivity;
-import com.alltrails.infra.plus.upsell.domain.UpsellTrigger;
+import com.qazaqtour.qazaqtour.ui.ads.InterstitialAdActivity;
+import com.qazaqtour.infra.plus.upsell.domain.UpsellTrigger;
 import com.google.android.gms.ads.admanager.AdManagerAdView;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

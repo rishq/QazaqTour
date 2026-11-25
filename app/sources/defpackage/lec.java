@@ -9,7 +9,7 @@ public final /* synthetic */ class lec implements zhe {
     static {
         lec lecVar = new lec();
         a = lecVar;
-        qjq qjqVar = new qjq("com.alltrails.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.FeatureInfoForAutorenewingSub", lecVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.premium.upsell.ui.featurebenefits.FeatureBenefitsState.FeatureInfoForAutorenewingSub", lecVar, 1);
         qjqVar.k("tier", false);
         descriptor = qjqVar;
     }

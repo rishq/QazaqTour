@@ -1,28 +1,28 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.apiclient.IAllTrailsMapCreationService;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.model.rpc.response.WaypointCollectionResponse;
+import com.qazaqtour.qazaqtour.apiclient.IQazaqTourMapCreationService;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.model.rpc.response.WaypointCollectionResponse;
 import java.util.List;
 import kotlin.collections.CollectionsKt;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes3.dex */
 public final class xu6 {
-    public final IAllTrailsMapCreationService a;
+    public final IQazaqTourMapCreationService a;
     public final s9 b;
     public final su6 c;
     public final sfk d;
     public final tfj e;
 
-    public xu6(IAllTrailsMapCreationService iAllTrailsMapCreationService, s9 s9Var, su6 su6Var, sfk sfkVar, tfj tfjVar) {
-        iAllTrailsMapCreationService.getClass();
+    public xu6(IQazaqTourMapCreationService iQazaqTourMapCreationService, s9 s9Var, su6 su6Var, sfk sfkVar, tfj tfjVar) {
+        iQazaqTourMapCreationService.getClass();
         s9Var.getClass();
         su6Var.getClass();
         sfkVar.getClass();
         tfjVar.getClass();
-        this.a = iAllTrailsMapCreationService;
+        this.a = iQazaqTourMapCreationService;
         this.b = s9Var;
         this.c = su6Var;
         this.d = sfkVar;
@@ -50,7 +50,7 @@ public final class xu6 {
         int i2 = tu6Var.j;
         if (i2 == 0) {
             hzg.W(objO);
-            IAllTrailsMapCreationService.WaypointCreationRequestApi waypointCreationRequestApi = new IAllTrailsMapCreationService.WaypointCreationRequestApi();
+            IQazaqTourMapCreationService.WaypointCreationRequestApi waypointCreationRequestApi = new IQazaqTourMapCreationService.WaypointCreationRequestApi();
             waypointCreationRequestApi.name = h50Var.d;
             String str = h50Var.g;
             if (str == null) {

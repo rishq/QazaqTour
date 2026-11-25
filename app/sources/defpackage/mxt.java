@@ -270,7 +270,7 @@ public class mxt implements tl6, wnx, OnCompleteListener, iys, tp40 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public java.lang.Object c(com.alltrails.shared.tooltips.domain.Tooltip r6, defpackage.yk6 r7) {
+    public java.lang.Object c(com.qazaqtour.shared.tooltips.domain.Tooltip r6, defpackage.yk6 r7) {
         /*
             r5 = this;
             boolean r0 = r7 instanceof defpackage.u5z
@@ -296,7 +296,7 @@ public class mxt implements tl6, wnx, OnCompleteListener, iys, tp40 {
             if (r2 == 0) goto L39
             if (r2 == r4) goto L33
             if (r2 != r3) goto L2c
-            com.alltrails.shared.tooltips.domain.Tooltip r6 = r0.h
+            com.qazaqtour.shared.tooltips.domain.Tooltip r6 = r0.h
             defpackage.hzg.W(r7)
             goto L62
         L2c:
@@ -305,7 +305,7 @@ public class mxt implements tl6, wnx, OnCompleteListener, iys, tp40 {
             r5 = 0
             return r5
         L33:
-            com.alltrails.shared.tooltips.domain.Tooltip r6 = r0.h
+            com.qazaqtour.shared.tooltips.domain.Tooltip r6 = r0.h
             defpackage.hzg.W(r7)
             goto L4b
         L39:
@@ -351,7 +351,7 @@ public class mxt implements tl6, wnx, OnCompleteListener, iys, tp40 {
             java.lang.Boolean r5 = java.lang.Boolean.FALSE
             return r5
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.mxt.c(com.alltrails.shared.tooltips.domain.Tooltip, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.mxt.c(com.qazaqtour.shared.tooltips.domain.Tooltip, yk6):java.lang.Object");
     }
 
     @Override // defpackage.wnx
@@ -867,7 +867,7 @@ public class mxt implements tl6, wnx, OnCompleteListener, iys, tp40 {
         djv djvVar4 = new djv(i2, azvVar, cls, "onAssetShareFailed", "onAssetShareFailed()V", i, (byte) 22);
         djv djvVar5 = new djv(i2, azvVar, cls, "onAssetShareFinished", "onAssetShareFinished()V", i, (byte) 23);
         djv djvVar6 = new djv(i2, azvVar, cls, "onShareCancelled", "onShareCancelled()V", i, (byte) 24);
-        esu esuVar = new esu(1, azvVar, cls, "onChannelSelected", "onChannelSelected(Lcom/alltrails/infra/file/sharing/ui/ChannelValues;)V", i, HttpConstants.CR);
+        esu esuVar = new esu(1, azvVar, cls, "onChannelSelected", "onChannelSelected(Lcom/qazaqtour/infra/file/sharing/ui/ChannelValues;)V", i, HttpConstants.CR);
         if (g3wVar.equals(z2w.a)) {
             mk1Var.finish();
             return;

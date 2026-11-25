@@ -2,14 +2,14 @@ package defpackage;
 
 import android.animation.AnimatorSet;
 import android.view.View;
-import com.alltrails.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
-import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
-import com.alltrails.alltrails.ui.connections.ConnectionsListOverflowFragment;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
-import com.alltrails.alltrails.ui.settings.advanced.AdvancedSettingsFragment;
-import com.alltrails.alltrails.ui.settings.contacts.sync.ContactSettingsFragment;
-import com.alltrails.ar.finder.ui.ArFinderPermissionFragment;
-import com.alltrails.shared.device.integration.ui.settings.ConnectedDeviceSettingsFragment;
+import com.qazaqtour.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListFragment;
+import com.qazaqtour.qazaqtour.ui.connections.ConnectionsListOverflowFragment;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.settings.advanced.AdvancedSettingsFragment;
+import com.qazaqtour.qazaqtour.ui.settings.contacts.sync.ContactSettingsFragment;
+import com.qazaqtour.ar.finder.ui.ArFinderPermissionFragment;
+import com.qazaqtour.shared.device.integration.ui.settings.ConnectedDeviceSettingsFragment;
 import com.amplitude.android.internal.locators.ComposeViewTargetLocator;
 import com.mapbox.maps.MapboxMap;
 import java.util.List;
@@ -41,7 +41,7 @@ public final class hw extends unh implements Function0 {
             case 1:
                 return (ol20) ((hw) obj2).invoke();
             case 2:
-                return (AllTrailsSettingsFragment) obj2;
+                return (QazaqTourSettingsFragment) obj2;
             case 3:
                 return (ol20) ((hw) obj2).invoke();
             case 4:

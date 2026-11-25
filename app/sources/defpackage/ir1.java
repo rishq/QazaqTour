@@ -1,12 +1,12 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaAlltrails;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Invalid;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Other;
-import com.alltrails.greylock.infra.environment.NetworkEnvironment$Production;
-import com.alltrails.greylock.infra.environment.a;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaQazaqTour;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$AlphaMostpaths;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Invalid;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Other;
+import com.qazaqtour.greylock.infra.environment.NetworkEnvironment$Production;
+import com.qazaqtour.greylock.infra.environment.a;
 import io.ktor.sse.ServerSentEventKt;
 import java.time.Instant;
 import kotlin.Unit;
@@ -305,7 +305,7 @@ public final class ir1 {
                 return m6tVar;
             }
             a aVarC = ri1.a.c();
-            if (Intrinsics.f(aVarC, NetworkEnvironment$AlphaAlltrails.INSTANCE) || Intrinsics.f(aVarC, NetworkEnvironment$AlphaMostpaths.INSTANCE)) {
+            if (Intrinsics.f(aVarC, NetworkEnvironment$AlphaQazaqTour.INSTANCE) || Intrinsics.f(aVarC, NetworkEnvironment$AlphaMostpaths.INSTANCE)) {
                 str = "1uVTEMqJXNO1ycCqSNk6EYRiPtrme925F7DFntRPfMA";
             } else if (Intrinsics.f(aVarC, NetworkEnvironment$Production.INSTANCE)) {
                 str = "UUyjIKRMwm9dKsgSX9dILJo74EfxEEGHjLInD5uOP1Y";

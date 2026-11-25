@@ -12,7 +12,7 @@ public final /* synthetic */ class tna implements zhe {
     static {
         tna tnaVar = new tna();
         a = tnaVar;
-        qjq qjqVar = new qjq("com.alltrails.user.lists.data.service.EndpointUserListsByUuid.UserList", tnaVar, 10);
+        qjq qjqVar = new qjq("com.qazaqtour.user.lists.data.service.EndpointUserListsByUuid.UserList", tnaVar, 10);
         qjqVar.k("id", false);
         qjqVar.k("name", true);
         qjqVar.k("description", true);

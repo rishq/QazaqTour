@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.parks.b;
+import com.qazaqtour.qazaqtour.ui.parks.b;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
@@ -104,7 +104,7 @@ public final class dmp extends lwx implements y3e {
                         iopVar.getClass();
                         cguVar = new cgu(new tqg(iopVar, str, null, (byte) 15));
                     }
-                    ced cedVar = new ced(new ced(new ced(cguVar, new y61(2, bVar2, b.class, "updateAvailableGalleries", "updateAvailableGalleries(Lcom/alltrails/parks/domain/page/ParkPageSectionsResult;)V", 4, HttpConstants.CR), (byte) 2), new y61(2, bVar2, b.class, "cacheResolvedParkId", "cacheResolvedParkId(Lcom/alltrails/parks/domain/page/ParkPageSectionsResult;)V", 4, (byte) 14), (byte) 2), new cb9(2, xfuVar, (byte) 24));
+                    ced cedVar = new ced(new ced(new ced(cguVar, new y61(2, bVar2, b.class, "updateAvailableGalleries", "updateAvailableGalleries(Lcom/qazaqtour/parks/domain/page/ParkPageSectionsResult;)V", 4, HttpConstants.CR), (byte) 2), new y61(2, bVar2, b.class, "cacheResolvedParkId", "cacheResolvedParkId(Lcom/qazaqtour/parks/domain/page/ParkPageSectionsResult;)V", 4, (byte) 14), (byte) 2), new cb9(2, xfuVar, (byte) 24));
                     this.j = xfuVar;
                     this.k = xfuVar;
                     this.i = true;

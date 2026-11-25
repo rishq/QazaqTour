@@ -10,9 +10,9 @@ import android.view.View;
 import androidx.camera.core.internal.CameraUseCaseAdapter$CameraException;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.invalid.localmunity.service.feed.models.a;
-import com.alltrails.denali.compose.dialog.ComposeHostBottomSheetDialogFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.invalid.localmunity.service.feed.models.a;
+import com.qazaqtour.denali.compose.dialog.ComposeHostBottomSheetDialogFragment;
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
 import java.io.File;
@@ -628,7 +628,7 @@ public final class xi50 implements hoi, k33, x3o, ewq, yzg, x4g, f9c, x3e, xjc {
             hzg.W(objI);
         }
         if (((e60) objI) != null) {
-            return y50.AllTrails;
+            return y50.QazaqTour;
         }
         return null;
     }

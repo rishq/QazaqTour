@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.db.MetadataUpdater$UidNameItem;
-import com.alltrails.alltrails.db.a;
+import com.qazaqtour.qazaqtour.db.MetadataUpdater$UidNameItem;
+import com.qazaqtour.qazaqtour.db.a;
 import java.util.ArrayList;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

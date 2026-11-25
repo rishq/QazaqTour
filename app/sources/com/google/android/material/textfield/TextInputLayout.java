@@ -36,7 +36,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.appcompat.widget.AppCompatTextView;
 import androidx.customview.view.AbsSavedState;
-import com.alltrails.alltrails.R;
+import com.qazaqtour.qazaqtour.R;
 import com.google.android.material.internal.CheckableImageButton;
 import defpackage.a6e;
 import defpackage.ajg;

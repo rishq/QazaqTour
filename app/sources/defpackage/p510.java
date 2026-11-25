@@ -15,8 +15,8 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import androidx.media3.common.ParserException;
 import ch.qos.logback.core.net.SyslogConstants;
-import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.ui.gdpremailsignup.GdprEmailSignupFragment;
+import com.qazaqtour.qazaqtour.R;
+import com.qazaqtour.qazaqtour.ui.gdpremailsignup.GdprEmailSignupFragment;
 import com.google.android.gms.common.api.ApiException;
 import com.google.android.gms.common.api.ResolvableApiException;
 import com.google.android.gms.common.api.Status;
@@ -930,7 +930,7 @@ public abstract class p510 {
         int i3 = i2 | 6;
         if (wceVar.t0(i3 & 1, (i3 & 3) != 2)) {
             l7l l7lVar = l7l.b;
-            oo3.h(cn3.o0(R.drawable.alltrails_logo_color_48, wceVar, 0), null, phw.g(ut3.J0(l7lVar, 0.0f, 0.0f, 0.0f, 16.0f, 7), 32.0f), null, null, 0.0f, null, wceVar, 56, SyslogConstants.LOG_CLOCK);
+            oo3.h(cn3.o0(R.drawable.qazaqtour_logo_color_48, wceVar, 0), null, phw.g(ut3.J0(l7lVar, 0.0f, 0.0f, 0.0f, 16.0f, 7), 32.0f), null, null, 0.0f, null, wceVar, 56, SyslogConstants.LOG_CLOCK);
             o7lVar = l7lVar;
         } else {
             wceVar.w0();

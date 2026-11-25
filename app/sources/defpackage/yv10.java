@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.apiclient.GlideResponseInterceptor;
+import com.qazaqtour.qazaqtour.apiclient.GlideResponseInterceptor;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

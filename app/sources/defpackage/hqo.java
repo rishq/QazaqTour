@@ -9,7 +9,7 @@ public final /* synthetic */ class hqo implements zhe {
     static {
         hqo hqoVar = new hqo();
         a = hqoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlaysMetadataResponse.ValueKeyEntry", hqoVar, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlaysMetadataResponse.ValueKeyEntry", hqoVar, 2);
         qjqVar.k(onh.MAP_MARKER_TYPE, false);
         qjqVar.k("color", false);
         descriptor = qjqVar;

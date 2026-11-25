@@ -11,7 +11,7 @@ public final /* synthetic */ class ffa implements zhe {
     static {
         ffa ffaVar = new ffa();
         a = ffaVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.network.service.video.EndpointGetMapVideos.Response.Video", ffaVar, 16);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.network.service.video.EndpointGetMapVideos.Response.Video", ffaVar, 16);
         qjqVar.k("id", false);
         qjqVar.k("uploadId", false);
         qjqVar.k("status", false);

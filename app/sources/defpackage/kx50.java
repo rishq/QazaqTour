@@ -9,8 +9,8 @@ import android.net.NetworkInfo;
 import android.os.Build;
 import android.view.View;
 import androidx.health.platform.client.proto.a;
-import com.alltrails.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
-import com.alltrails.cmty.collab.lists.ui.decisiondrawer.CollabListDecisionDrawerFragment;
+import com.qazaqtour.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
+import com.qazaqtour.cmty.collab.lists.ui.decisiondrawer.CollabListDecisionDrawerFragment;
 import java.io.EOFException;
 import java.nio.ByteBuffer;
 import java.nio.charset.Charset;
@@ -204,7 +204,7 @@ public final class kx50 implements rht, vfy, p61, t5e, cm9, yzg, f9c, hu5, h4e, 
     public String d(String str) {
         t43 t43Var = (t43) this.c;
         str.getClass();
-        if (Intrinsics.f(str, i43.AllTrails.getLayerUid())) {
+        if (Intrinsics.f(str, i43.QazaqTour.getLayerUid())) {
             return t43Var.a;
         }
         if (Intrinsics.f(str, i43.Satellite.getLayerUid())) {

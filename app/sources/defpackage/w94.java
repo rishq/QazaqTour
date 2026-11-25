@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.model.rpc.response.UserListCollectionResponse;
+import com.qazaqtour.model.rpc.response.UserListCollectionResponse;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Map;

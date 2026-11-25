@@ -8,7 +8,7 @@ public final class qdg {
     public final String a;
 
     public static String a(String str) {
-        return d6e.B("UrlAlltrailsAreaPhoto(url=", str, ")");
+        return d6e.B("UrlQazaqTourAreaPhoto(url=", str, ")");
     }
 
     public final boolean equals(Object obj) {

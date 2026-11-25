@@ -11,7 +11,7 @@ public final /* synthetic */ class mgo implements zhe {
     static {
         mgo mgoVar = new mgo();
         a = mgoVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.model.OverlayApiModel.TimeStepData.Param", mgoVar, 4);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.model.OverlayApiModel.TimeStepData.Param", mgoVar, 4);
         qjqVar.k("name", false);
         qjqVar.k(Action.KEY_ATTRIBUTE, false);
         qjqVar.k("icon", false);

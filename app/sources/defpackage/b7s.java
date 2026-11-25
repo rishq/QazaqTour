@@ -1,10 +1,10 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.ui.photo.TrackDetailsPhotoFragment;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
-import com.alltrails.alltrails.ui.util.HackyViewPager;
+import com.qazaqtour.qazaqtour.ui.photo.TrackDetailsPhotoFragment;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.edit.RecordingEditActivity;
+import com.qazaqtour.qazaqtour.ui.util.HackyViewPager;
 import java.util.ArrayList;
 import java.util.Collections;
 

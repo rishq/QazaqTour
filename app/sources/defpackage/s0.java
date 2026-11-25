@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.shared.premium.upsell.ui.embedded.a;
-import com.alltrails.shared.premium.upsell.ui.embedded.c;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.a;
+import com.qazaqtour.shared.premium.upsell.ui.embedded.c;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.List;
 import kotlin.Unit;

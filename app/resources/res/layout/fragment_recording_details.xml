@@ -104,7 +104,7 @@
                 android:layout_marginStart="@dimen/space_16"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/contentDivider"/>
-            <com.alltrails.tagcloud.TagCloud
+            <com.qazaqtour.tagcloud.TagCloud
                 android:id="@+id/ratingReasonsTagCloud"
                 android:tag="binding_6"
                 android:layout_width="match_parent"
@@ -137,7 +137,7 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/reviewText"/>
-            <com.alltrails.denali.view.DenaliLinkPrimaryMedium
+            <com.qazaqtour.denali.view.DenaliLinkPrimaryMedium
                 android:textColor="?attr/denaliColorTextLinkPrimary"
                 android:id="@+id/editReviewButton"
                 android:tag="binding_9"
@@ -167,7 +167,7 @@
                 app:layout_constraintTop_toBottomOf="@+id/reviewButtonBarrier"
                 app:layout_goneMarginTop="@dimen/space_32"
                 layout="@layout/map_stats_with_binding"/>
-            <com.alltrails.denali.view.DenaliButtonDefaultMedium
+            <com.qazaqtour.denali.view.DenaliButtonDefaultMedium
                 android:id="@+id/seeSplitsButton"
                 android:tag="binding_10"
                 android:layout_width="0dp"
@@ -206,7 +206,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/splitsDivider"
                 style="?attr/denaliHeading300"/>
-            <com.alltrails.alltrails.ui.map.MapDownloadIndicatorView
+            <com.qazaqtour.qazaqtour.ui.map.MapDownloadIndicatorView
                 android:id="@+id/mapDownloadIndicator"
                 android:visibility="gone"
                 android:layout_marginTop="@dimen/space_32"
@@ -247,7 +247,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/recordedRouteCardView"
                 style="?attr/denaliText200Secondary"/>
-            <com.alltrails.denali.view.DenaliLinkPrimaryMedium
+            <com.qazaqtour.denali.view.DenaliLinkPrimaryMedium
                 android:id="@+id/linkedTrailEditButton"
                 android:tag="binding_14"
                 android:layout_width="wrap_content"
@@ -321,7 +321,7 @@
                         style="?attr/denaliText100Secondary"/>
                 </androidx.constraintlayout.widget.ConstraintLayout>
             </androidx.cardview.widget.CardView>
-            <com.alltrails.denali.view.DenaliButtonDefaultMedium
+            <com.qazaqtour.denali.view.DenaliButtonDefaultMedium
                 android:id="@+id/selectTrailButton"
                 android:tag="binding_20"
                 android:layout_width="match_parent"
@@ -441,7 +441,7 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/waypointLabel"/>
-            <com.alltrails.denali.view.DenaliButtonDefaultMedium
+            <com.qazaqtour.denali.view.DenaliButtonDefaultMedium
                 android:id="@+id/seeAllWaypointsButton"
                 android:tag="binding_29"
                 android:layout_width="0dp"

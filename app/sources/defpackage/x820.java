@@ -9,7 +9,7 @@ public final /* synthetic */ class x820 implements zhe {
     static {
         x820 x820Var = new x820();
         a = x820Var;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.UserSubscriptionData.Active", x820Var, 2);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.subscription.UserSubscriptionData.Active", x820Var, 2);
         qjqVar.k("currentSubscription", false);
         qjqVar.k("pendingSubscription", true);
         descriptor = qjqVar;

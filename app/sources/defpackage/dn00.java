@@ -11,7 +11,7 @@ public final /* synthetic */ class dn00 implements zhe {
     static {
         dn00 dn00Var = new dn00();
         a = dn00Var;
-        qjq qjqVar = new qjq("com.alltrails.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.Alert", dn00Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.trails.advanced.conditions.data.service.TrailsWeatherOverviewApiModel.Alert", dn00Var, 3);
         qjqVar.k("alertType", true);
         qjqVar.k("iconCode", true);
         qjqVar.k(ContentType.Text.TYPE, false);

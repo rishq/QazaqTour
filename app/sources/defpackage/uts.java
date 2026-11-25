@@ -11,7 +11,7 @@ public final /* synthetic */ class uts implements zhe {
     static {
         uts utsVar = new uts();
         a = utsVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountInactive.ClaimEligible", utsVar, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.purchases.domain.rei.ReiMembershipState.PremiumUser.DiscountInactive.ClaimEligible", utsVar, 3);
         qjqVar.k("memberId", false);
         qjqVar.k("currentSub", false);
         qjqVar.k("offers", false);

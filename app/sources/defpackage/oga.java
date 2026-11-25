@@ -12,7 +12,7 @@ public final /* synthetic */ class oga implements zhe {
     static {
         oga ogaVar = new oga();
         a = ogaVar;
-        qjq qjqVar = new qjq("com.alltrails.overlays.data.service.EndpointGetWildfireAlert.WildfireAlertApiModel", ogaVar, 10);
+        qjq qjqVar = new qjq("com.qazaqtour.overlays.data.service.EndpointGetWildfireAlert.WildfireAlertApiModel", ogaVar, 10);
         qjqVar.k("id", false);
         qjqVar.k(LinkHeader.Parameters.Title, true);
         qjqVar.k("shortName", true);

@@ -1,12 +1,12 @@
 package defpackage;
 
-import com.alltrails.invalid.localmunity.page.CommunityActivity;
-import com.alltrails.alltrails.ui.activityMap.ActivityMapActivity;
-import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
-import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
-import com.alltrails.alltrails.ui.guides.GuideActivity;
-import com.alltrails.alltrails.ui.settings.AllTrailsSettingsActivity;
-import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
+import com.qazaqtour.invalid.localmunity.page.CommunityActivity;
+import com.qazaqtour.qazaqtour.ui.activityMap.ActivityMapActivity;
+import com.qazaqtour.qazaqtour.ui.areas.AreaTrailListActivity;
+import com.qazaqtour.qazaqtour.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.guides.GuideActivity;
+import com.qazaqtour.qazaqtour.ui.settings.QazaqTourSettingsActivity;
+import com.qazaqtour.custom.route.details.ui.CustomRouteDetailsActivity;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes2.dex */
@@ -34,7 +34,7 @@ public final class mx7 implements o61 {
             case 1:
                 return new i550(p28Var, (byte) 18);
             case 2:
-                return new zx7(p28Var, new e3o((byte) 23), (AllTrailsSettingsActivity) obj);
+                return new zx7(p28Var, new e3o((byte) 23), (QazaqTourSettingsActivity) obj);
             case 3:
                 return new tb60(p28Var);
             case 4:

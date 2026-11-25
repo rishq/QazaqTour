@@ -9,7 +9,7 @@ public final /* synthetic */ class hul implements zhe {
     static {
         hul hulVar = new hul();
         a = hulVar;
-        qjq qjqVar = new qjq("com.alltrails.infra.deeplink.NavigationEntry.UserContentList", hulVar, 1);
+        qjq qjqVar = new qjq("com.qazaqtour.infra.deeplink.NavigationEntry.UserContentList", hulVar, 1);
         qjqVar.k("navType", false);
         descriptor = qjqVar;
     }

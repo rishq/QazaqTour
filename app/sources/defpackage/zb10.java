@@ -1,9 +1,9 @@
 package defpackage;
 
 import android.app.Activity;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.alltrails.ui.user.profile.photo.UserProfilePhotoFragment;
-import com.alltrails.alltrails.ui.waypoints.bottomsheet.WaypointListBottomSheetFragment;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.qazaqtour.ui.user.profile.photo.UserProfilePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.waypoints.bottomsheet.WaypointListBottomSheetFragment;
 import com.userleap.internal.data.GenerateVideoUploadUrlPayload;
 import com.userleap.internal.data.ReplayRequest;
 import java.lang.ref.WeakReference;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.ui.homepage.HomepageFragment;
+import com.qazaqtour.qazaqtour.ui.homepage.HomepageFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 
@@ -11,7 +11,7 @@ public final /* synthetic */ class uxf extends v4e implements Function0 {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public uxf(HomepageFragment homepageFragment) {
-        super(0, hzg.class, "hideDialog", "invoke$hideDialog(Lcom/alltrails/alltrails/ui/homepage/HomepageFragment;)V", 0);
+        super(0, hzg.class, "hideDialog", "invoke$hideDialog(Lcom/qazaqtour/qazaqtour/ui/homepage/HomepageFragment;)V", 0);
         this.b = homepageFragment;
     }
 

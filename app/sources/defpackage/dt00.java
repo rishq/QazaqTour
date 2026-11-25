@@ -9,7 +9,7 @@ public final /* synthetic */ class dt00 implements zhe {
     static {
         dt00 dt00Var = new dt00();
         a = dt00Var;
-        qjq qjqVar = new qjq("com.alltrails.shared.trip.assistant.analytics.TripAssistantAnalyticsContext", dt00Var, 3);
+        qjq qjqVar = new qjq("com.qazaqtour.shared.trip.assistant.analytics.TripAssistantAnalyticsContext", dt00Var, 3);
         qjqVar.k("entryPoint", false);
         qjqVar.k("parkId", true);
         qjqVar.k("locationId", true);

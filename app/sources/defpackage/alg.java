@@ -1,8 +1,8 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.infra.ui.compose.map.layer.menu.component.dialog.LayerMenuErrorDialog;
-import com.alltrails.infra.ui.compose.map.layer.menu.component.dialog.LayerMenuWifiOnlyDownloadDialog;
+import com.qazaqtour.infra.ui.compose.map.layer.menu.component.dialog.LayerMenuErrorDialog;
+import com.qazaqtour.infra.ui.compose.map.layer.menu.component.dialog.LayerMenuWifiOnlyDownloadDialog;
 import io.ktor.util.debug.IntellijIdeaDebugDetector;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;

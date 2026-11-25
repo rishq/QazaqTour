@@ -2,7 +2,7 @@ package defpackage;
 
 import android.os.Bundle;
 import androidx.compose.runtime.b;
-import com.alltrails.navigator.liveshare.ui.LiveShareExtendEndTimeDialog;
+import com.qazaqtour.navigator.liveshare.ui.LiveShareExtendEndTimeDialog;
 import io.ktor.util.CharsetKt;
 import kotlin.jvm.functions.Function0;
 

@@ -34,7 +34,7 @@ public final class k1d {
         	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
         	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
         */
-    public final java.lang.Object b(com.alltrails.model.filter.Filter r7, defpackage.yk6 r8) {
+    public final java.lang.Object b(com.qazaqtour.model.filter.Filter r7, defpackage.yk6 r8) {
         /*
             r6 = this;
             boolean r0 = r8 instanceof defpackage.j1d
@@ -63,7 +63,7 @@ public final class k1d {
             java.util.Iterator r7 = r0.j
             java.util.Collection r2 = r0.i
             java.util.Collection r2 = (java.util.Collection) r2
-            com.alltrails.model.filter.Filter r4 = r0.h
+            com.qazaqtour.model.filter.Filter r4 = r0.h
             defpackage.hzg.W(r8)
             goto L78
         L33:
@@ -113,6 +113,6 @@ public final class k1d {
             java.util.List r6 = (java.util.List) r6
             return r6
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.k1d.b(com.alltrails.model.filter.Filter, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.k1d.b(com.qazaqtour.model.filter.Filter, yk6):java.lang.Object");
     }
 }

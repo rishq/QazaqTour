@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.net.Uri;
-import com.alltrails.alltrails.BaseTrailPhotoUploadFragment;
+import com.qazaqtour.qazaqtour.BaseTrailPhotoUploadFragment;
 import java.util.concurrent.Callable;
 import kotlin.jvm.internal.Intrinsics;
 

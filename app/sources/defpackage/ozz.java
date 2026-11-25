@@ -5,12 +5,12 @@ import android.database.sqlite.SQLiteDatabase;
 import android.os.Bundle;
 import android.util.Log;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.ui.photo.BasePhotoFragment;
-import com.alltrails.alltrails.ui.photo.UserPhotoFragment;
-import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
-import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
-import com.alltrails.model.rpc.response.MapCollectionResponse;
-import com.alltrails.model.rpc.response.TrailPhotoCollectionResponse;
+import com.qazaqtour.qazaqtour.ui.photo.BasePhotoFragment;
+import com.qazaqtour.qazaqtour.ui.photo.UserPhotoFragment;
+import com.qazaqtour.qazaqtour.ui.user.contentlist.UserContentListActivity;
+import com.qazaqtour.qazaqtour.ui.user.detail.UserDetailsFragment;
+import com.qazaqtour.model.rpc.response.MapCollectionResponse;
+import com.qazaqtour.model.rpc.response.TrailPhotoCollectionResponse;
 import java.util.List;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

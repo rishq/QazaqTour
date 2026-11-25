@@ -2,7 +2,7 @@ package defpackage;
 
 import android.os.IInterface;
 import androidx.camera.core.ImageCaptureException;
-import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.qazaqtour.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.mapbox.maps.StyleLoaded;
 import com.mapbox.maps.StyleLoadedCallback;
 import java.util.List;

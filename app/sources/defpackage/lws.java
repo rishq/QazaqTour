@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.infra.deeplink.navtypes.ResultEntryPoint;
+import com.qazaqtour.infra.deeplink.navtypes.ResultEntryPoint;
 import java.lang.annotation.Annotation;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
@@ -33,13 +33,13 @@ public final /* synthetic */ class lws implements Function0 {
             case 6:
                 i2t[] i2tVarArrValues = i2t.values();
                 i2tVarArrValues.getClass();
-                return new esa("com.alltrails.infra.purchases.domain.subscription.RenewalOffer.Type", i2tVarArrValues);
+                return new esa("com.qazaqtour.infra.purchases.domain.subscription.RenewalOffer.Type", i2tVarArrValues);
             case 7:
                 f2t[] f2tVarArrValues = f2t.values();
                 f2tVarArrValues.getClass();
-                return new esa("com.alltrails.infra.purchases.domain.subscription.RenewalContextArea", f2tVarArrValues);
+                return new esa("com.qazaqtour.infra.purchases.domain.subscription.RenewalContextArea", f2tVarArrValues);
             case 8:
-                return new mgn("com.alltrails.report.conditions.ui.navigation.ReportConditionsDestination.Conditions", q3t.INSTANCE, new Annotation[0]);
+                return new mgn("com.qazaqtour.report.conditions.ui.navigation.ReportConditionsDestination.Conditions", q3t.INSTANCE, new Annotation[0]);
             case 9:
                 return b.d("", vlf.t);
             case 10:
@@ -71,7 +71,7 @@ public final /* synthetic */ class lws implements Function0 {
             case 23:
                 j1u[] j1uVarArrValues = j1u.values();
                 j1uVarArrValues.getClass();
-                return new esa("com.alltrails.byot.domain.draft.RouteHandleType", j1uVarArrValues);
+                return new esa("com.qazaqtour.byot.domain.draft.RouteHandleType", j1uVarArrValues);
             case 24:
                 return new a52(z1u.a, (byte) 0);
             case ct10.FAVORITES_FIELD_NUMBER /* 25 */:

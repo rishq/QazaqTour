@@ -4,9 +4,9 @@ import android.content.Intent;
 import android.net.Uri;
 import androidx.fragment.app.q;
 import androidx.media3.exoplayer.ExoPlayer;
-import com.alltrails.invalid.localmunity.service.privacy.a;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
-import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
+import com.qazaqtour.invalid.localmunity.service.privacy.a;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailActivity;
+import com.qazaqtour.qazaqtour.ui.recordingdetail.RecordingDetailFragment;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -28,7 +28,7 @@ public final /* synthetic */ class wyp extends v4e implements Function1 {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public wyp(hlq hlqVar) {
-        super(1, hlqVar, hlq.class, "dispatch", "dispatch(Lcom/alltrails/infra/mvi/redux/BaseAction;)V", 0);
+        super(1, hlqVar, hlq.class, "dispatch", "dispatch(Lcom/qazaqtour/infra/mvi/redux/BaseAction;)V", 0);
         this.b = (byte) 10;
     }
 

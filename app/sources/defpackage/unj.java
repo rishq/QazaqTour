@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.view.View;
-import com.alltrails.magicimagepager.MagicImagePager;
+import com.qazaqtour.magicimagepager.MagicImagePager;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;
 
