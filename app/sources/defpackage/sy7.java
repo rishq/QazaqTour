@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.net.ConnectivityManager;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.feature.sunset.UpgradeRequiredActivity;
 import com.alltrails.map.data.service.MapLayerDownloadService;
 

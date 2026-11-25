@@ -4,7 +4,7 @@ import android.view.inputmethod.InputMethodManager;
 import androidx.appcompat.widget.Toolbar;
 import androidx.fragment.app.y;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
 import com.alltrails.alltrails.ui.navigator.a;
 import com.alltrails.alltrails.ui.parks.b;
 import com.alltrails.model.filter.BoundingBoxFilter;
@@ -384,7 +384,7 @@ public final /* synthetic */ class y61 extends xp implements Function2 {
                                     Intrinsics.l("analyticsLogger");
                                     throw null;
                                 }
-                                ofwVar2.c(ofwVar2.a((com.alltrails.alltrails.community.service.feed.models.a) kyiVar.a), q15Var2);
+                                ofwVar2.c(ofwVar2.a((com.alltrails.invalid.localmunity.service.feed.models.a) kyiVar.a), q15Var2);
                             }
                         }
                     } else if (fa5Var instanceof x95) {
@@ -414,7 +414,7 @@ public final /* synthetic */ class y61 extends xp implements Function2 {
                                     Intrinsics.l("analyticsLogger");
                                     throw null;
                                 }
-                                com.alltrails.alltrails.community.service.feed.models.a aVar = (com.alltrails.alltrails.community.service.feed.models.a) kyiVar2.a;
+                                com.alltrails.invalid.localmunity.service.feed.models.a aVar = (com.alltrails.invalid.localmunity.service.feed.models.a) kyiVar2.a;
                                 q15Var3.getClass();
                                 ofwVar4.b(ofwVar4.a(aVar), q15Var3);
                             }

@@ -3,7 +3,7 @@ package defpackage;
 import androidx.health.platform.client.impl.data.ProtoParcelable;
 import androidx.health.platform.client.proto.a;
 import androidx.health.platform.client.proto.l;
-import com.alltrails.alltrails.community.notifications.NotificationsInboxFragment;
+import com.alltrails.invalid.localmunity.notifications.NotificationsInboxFragment;
 import com.alltrails.alltrails.ui.navigator.listselection.ListSelectionFragment;
 import com.alltrails.alltrails.ui.record.liveshare.LiveShareSettingsFragment;
 import com.alltrails.alltrails.ui.reviews.RecentReviewsDialogFragment;

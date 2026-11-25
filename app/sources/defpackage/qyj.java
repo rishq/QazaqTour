@@ -4,7 +4,7 @@ import android.content.Context;
 import android.os.Bundle;
 import android.widget.FrameLayout;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.navigator.NavigatorAction$RequestSheetAtState;
 import com.alltrails.growth.plus.upsell.ui.modular.ModularUpsellFragment;
 import io.ktor.http.ContentType;

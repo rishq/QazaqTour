@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.connections.integrations.permission;
+package com.alltrails.invalid.localmunity.connections.integrations.permission;
 
 import android.net.Uri;
 import android.os.Parcel;
@@ -75,7 +75,7 @@ public interface ConnectionIntegrationsFragmentConfig extends Parcelable {
             parcel.writeParcelable(this.c, i);
         }
 
-        @Override // com.alltrails.alltrails.community.connections.integrations.permission.ConnectionIntegrationsFragmentConfig
+        @Override // com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig
         /* JADX INFO: renamed from: z, reason: from getter */
         public final we0 getB() {
             return this.b;
@@ -143,7 +143,7 @@ public interface ConnectionIntegrationsFragmentConfig extends Parcelable {
             parcel.writeString(this.c);
         }
 
-        @Override // com.alltrails.alltrails.community.connections.integrations.permission.ConnectionIntegrationsFragmentConfig
+        @Override // com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig
         /* JADX INFO: renamed from: z, reason: from getter */
         public final we0 getB() {
             return this.b;

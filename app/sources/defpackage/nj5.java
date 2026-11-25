@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
 import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;
 import com.alltrails.landmarklens.pngtoglb.CreateDemGlbNativeUseCase;

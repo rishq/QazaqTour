@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.connections.integrations.suggestions;
+package com.alltrails.invalid.localmunity.connections.integrations.suggestions;
 
 import android.content.Context;
 import android.os.Bundle;

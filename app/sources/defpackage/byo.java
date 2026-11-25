@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.feed.community.PagedCommunityFeedFragment;
+import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
 

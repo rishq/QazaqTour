@@ -99,7 +99,7 @@ public class b40 {
 
     @SerializedName("contentPrivacy")
     @iuj
-    private com.alltrails.alltrails.community.service.privacy.a privacyLevel;
+    private com.alltrails.invalid.localmunity.service.privacy.a privacyLevel;
     private long profilePhotoId;
 
     @iuj
@@ -440,7 +440,7 @@ public class b40 {
         return this.presentationType;
     }
 
-    public final com.alltrails.alltrails.community.service.privacy.a getPrivacyLevel() {
+    public final com.alltrails.invalid.localmunity.service.privacy.a getPrivacyLevel() {
         return this.privacyLevel;
     }
 
@@ -687,7 +687,7 @@ public class b40 {
         this.presentationType = str;
     }
 
-    public final void setPrivacyLevel(com.alltrails.alltrails.community.service.privacy.a aVar) {
+    public final void setPrivacyLevel(com.alltrails.invalid.localmunity.service.privacy.a aVar) {
         this.privacyLevel = aVar;
     }
 

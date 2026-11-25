@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.content.ContextWrapper;
 import android.os.Bundle;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.n;
 import com.alltrails.infra.db.database.content.DatabaseContent;
 import com.mapbox.bindgen.RecordUtils;

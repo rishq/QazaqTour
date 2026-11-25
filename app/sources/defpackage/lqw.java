@@ -7,7 +7,7 @@ import androidx.recyclerview.widget.c;
 import ch.qos.logback.core.net.SyslogConstants;
 import com.alltrails.alltrails.R;
 import com.alltrails.alltrails.StartActivity;
-import com.alltrails.alltrails.community.service.feed.models.a;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
 import com.alltrails.alltrails.ui.explore.TrailDetailsActivity;
 import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
 import com.alltrails.alltrails.ui.user.reviews.ThirdPartyReviewsFragment;

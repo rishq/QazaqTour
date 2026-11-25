@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
 

@@ -79,7 +79,7 @@ public final class tde extends lwx implements Function1 {
                 hzg.W(obj);
                 yov yovVar2 = wdeVar.f;
                 this.i = true;
-                Object objB = yovVar2.b(str2, str, "https://www.alltrails.com/users/auth/garmin_connect/oauth2/callback", this);
+                Object objB = yovVar2.b(str2, str, "https://www.invalid.local/users/auth/garmin_connect/oauth2/callback", this);
                 return objB == vo6Var2 ? vo6Var2 : objB;
         }
     }

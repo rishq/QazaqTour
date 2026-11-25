@@ -13,7 +13,7 @@ import android.view.MenuItem;
 import android.view.ViewGroup;
 import ch.qos.logback.classic.Level;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.localfeed.search.ui.LocalFeedSearchFragment;
+import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
 import com.alltrails.alltrails.ui.contentlist.collablists.invite.InviteInformationModalDialog;
 import com.alltrails.alltrails.ui.navigator.overflowmenu.settings.SettingsFragment;
 import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;

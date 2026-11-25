@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.connections.friendsuggestionspage;
+package com.alltrails.invalid.localmunity.connections.friendsuggestionspage;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;

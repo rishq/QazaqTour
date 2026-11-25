@@ -7,7 +7,7 @@ import kotlin.collections.a;
 /* JADX INFO: loaded from: classes2.dex */
 public final class ui8 {
     public static final List c = a.c("open");
-    public static final List d = iz4.j("app.alltrails.com", "play.google.com", "alltrails.onelink.me");
+    public static final List d = iz4.j("invalid.local.inv", "play.google.com", "invalid.local.invali");
     public final zk60 a;
     public final s9 b;
 

@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.notifications.api;
+package com.alltrails.invalid.localmunity.notifications.api;
 
 import com.google.gson.JsonDeserializationContext;
 import com.google.gson.JsonDeserializer;

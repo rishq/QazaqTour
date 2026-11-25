@@ -235,9 +235,9 @@ public final class vuf implements oj8 {
             case 0:
                 return iz4.j("alltrails://screen/history", "alltrails://screen/history/recordings", "alltrails://screen/history/completed", "alltrails://screen/history/stats");
             case 1:
-                return iz4.j("https://www.alltrails.com/members/james-yox-1", "alltrails://members/james-yox-1");
+                return iz4.j("https://www.invalid.local/members/james-yox-1", "alltrails://members/james-yox-1");
             default:
-                return iz4.j("alltrails://trail/11974557", "alltrails://trail/10005585?gtm-campaign=hike-together", "alltrails://trail/us/california/lands-end-trail", "alltrails://trail/10275816/review/7272549?action_type=edit", "alltrails://trail/10241961?startDownload=true&webToAppAction=download+in+app", "https://www.alltrails.com/trail/us/california/lands-end-trail", "https://www.alltrails.com/de/route/germany/baden-wurttemberg/feldbergsteig", "https://www.alltrails.com/trail/us/california/lands-end-trail/review/7208234?action_type=edit");
+                return iz4.j("alltrails://trail/11974557", "alltrails://trail/10005585?gtm-campaign=hike-together", "alltrails://trail/us/california/lands-end-trail", "alltrails://trail/10275816/review/7272549?action_type=edit", "alltrails://trail/10241961?startDownload=true&webToAppAction=download+in+app", "https://www.invalid.local/trail/us/california/lands-end-trail", "https://www.invalid.local/de/route/germany/baden-wurttemberg/feldbergsteig", "https://www.invalid.local/trail/us/california/lands-end-trail/review/7208234?action_type=edit");
         }
     }
 

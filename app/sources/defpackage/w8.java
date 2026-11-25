@@ -5,7 +5,7 @@ import android.os.Build;
 import android.view.View;
 import androidx.compose.runtime.snapshots.SnapshotStateList;
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment;
+import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
 import com.alltrails.alltrails.ui.authentication.AuthActivity;
 import com.alltrails.ar.finder.ui.ArFinderPermissionFragment;
 import com.alltrails.crop.recording.ui.CropRecordingActivity;

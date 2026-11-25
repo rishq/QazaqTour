@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.os.Bundle;
 import androidx.recyclerview.widget.RecyclerView;
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import com.alltrails.alltrails.ui.user.profile.feed.UserProfileFeedFragment;
 import com.alltrails.infra.ui.utilities.recyclerView.PreloadLinearLayoutManager;
 import kotlin.Unit;

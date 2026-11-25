@@ -7,7 +7,7 @@ import androidx.compose.runtime.b;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostActivity;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
 import com.mapbox.maps.LayerPosition;
 import com.mapbox.maps.MapView;
 import io.ktor.utils.io.ByteChannelKt;

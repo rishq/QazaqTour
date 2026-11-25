@@ -99,10 +99,10 @@ public final class g85 extends lwx implements Function2 {
             boolean r14 = r15 instanceof defpackage.xew
             if (r14 == 0) goto L88
             xew r15 = (defpackage.xew) r15
-            com.alltrails.alltrails.community.service.feed.models.a r14 = r15.a
-            boolean r15 = r14 instanceof com.alltrails.alltrails.community.service.feed.models.a.b
+            com.alltrails.invalid.localmunity.service.feed.models.a r14 = r15.a
+            boolean r15 = r14 instanceof com.alltrails.invalid.localmunity.service.feed.models.a.b
             if (r15 == 0) goto L88
-            com.alltrails.alltrails.community.service.feed.models.a$b r14 = (com.alltrails.alltrails.community.service.feed.models.a.b) r14
+            com.alltrails.invalid.localmunity.service.feed.models.a$b r14 = (com.alltrails.invalid.localmunity.service.feed.models.a.b) r14
             ymg r15 = r4.q
             t9k r0 = new t9k
             r0.<init>(r14)

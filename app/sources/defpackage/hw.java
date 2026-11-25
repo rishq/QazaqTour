@@ -2,7 +2,7 @@ package defpackage;
 
 import android.animation.AnimatorSet;
 import android.view.View;
-import com.alltrails.alltrails.community.connections.connectionrequestspage.ConnectionRequestsFragment;
+import com.alltrails.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
 import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
 import com.alltrails.alltrails.ui.connections.ConnectionsListOverflowFragment;
 import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;

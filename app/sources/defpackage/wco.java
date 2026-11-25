@@ -2,8 +2,8 @@ package defpackage;
 
 import android.os.Bundle;
 import androidx.preference.Preference;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
 import com.alltrails.alltrails.ui.settings.privacy.settings.PrivacySettingsFragment;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;

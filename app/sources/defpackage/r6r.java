@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import java.io.Serializable;
 import kotlin.jvm.internal.Intrinsics;
 

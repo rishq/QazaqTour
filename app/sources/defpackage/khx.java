@@ -10,7 +10,7 @@ import android.view.View;
 import android.widget.TextView;
 import androidx.databinding.DataBinderMapperImpl;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.feed.models.a;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
 import com.alltrails.infra.ui.utilities.SpannableExtensionsKt$handleUrlClicks$1$2;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;

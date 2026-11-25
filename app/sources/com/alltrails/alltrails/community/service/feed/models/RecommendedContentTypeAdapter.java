@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.service.feed.models;
+package com.alltrails.invalid.localmunity.service.feed.models;
 
 import ch.qos.logback.core.CoreConstants;
 import com.google.gson.JsonDeserializationContext;

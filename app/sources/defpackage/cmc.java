@@ -11,7 +11,7 @@ public final class cmc {
     private final boolean hasNextPage;
     private final List<b> links;
     private final vlc metadata;
-    private final List<com.alltrails.alltrails.community.service.feed.models.a> sections;
+    private final List<com.alltrails.invalid.localmunity.service.feed.models.a> sections;
 
     /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
     public enum a {
@@ -27,7 +27,7 @@ public final class cmc {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public cmc(List<? extends com.alltrails.alltrails.community.service.feed.models.a> list, List<b> list2, vlc vlcVar, boolean z) {
+    public cmc(List<? extends com.alltrails.invalid.localmunity.service.feed.models.a> list, List<b> list2, vlc vlcVar, boolean z) {
         list.getClass();
         list2.getClass();
         vlcVar.getClass();
@@ -54,7 +54,7 @@ public final class cmc {
         return cmcVar.copy(list, list2, vlcVar, z);
     }
 
-    public final List<com.alltrails.alltrails.community.service.feed.models.a> component1() {
+    public final List<com.alltrails.invalid.localmunity.service.feed.models.a> component1() {
         return this.sections;
     }
 
@@ -70,7 +70,7 @@ public final class cmc {
         return this.hasNextPage;
     }
 
-    public final cmc copy(List<? extends com.alltrails.alltrails.community.service.feed.models.a> list, List<b> list2, vlc vlcVar, boolean z) {
+    public final cmc copy(List<? extends com.alltrails.invalid.localmunity.service.feed.models.a> list, List<b> list2, vlc vlcVar, boolean z) {
         list.getClass();
         list2.getClass();
         vlcVar.getClass();
@@ -100,7 +100,7 @@ public final class cmc {
         return this.metadata;
     }
 
-    public final List<com.alltrails.alltrails.community.service.feed.models.a> getSections() {
+    public final List<com.alltrails.invalid.localmunity.service.feed.models.a> getSections() {
         return this.sections;
     }
 
@@ -109,7 +109,7 @@ public final class cmc {
     }
 
     public String toString() {
-        List<com.alltrails.alltrails.community.service.feed.models.a> list = this.sections;
+        List<com.alltrails.invalid.localmunity.service.feed.models.a> list = this.sections;
         List<b> list2 = this.links;
         vlc vlcVar = this.metadata;
         boolean z = this.hasNextPage;

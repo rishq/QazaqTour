@@ -6,7 +6,7 @@ import android.location.Location;
 import android.view.SurfaceView;
 import com.alltrails.alltrails.R;
 import com.alltrails.alltrails.apiclient.EndpointGetMaps;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.alltrails.alltrails.ui.content.ListId;
 import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
 import com.alltrails.model.MapIdentifier;
@@ -674,7 +674,7 @@ public final /* synthetic */ class ai implements Function1 {
             case 9:
                 du6 du6Var = (du6) obj5;
                 String str8 = (String) obj4;
-                com.alltrails.alltrails.community.service.privacy.a aVar = (com.alltrails.alltrails.community.service.privacy.a) obj3;
+                com.alltrails.invalid.localmunity.service.privacy.a aVar = (com.alltrails.invalid.localmunity.service.privacy.a) obj3;
                 Pair pair = (Pair) obj;
                 h220 h220Var = (h220) pair.b;
                 fy10 fy10Var = (fy10) pair.c;

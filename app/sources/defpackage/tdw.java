@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

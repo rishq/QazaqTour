@@ -1,8 +1,8 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
-import com.alltrails.alltrails.community.connections.integrations.permission.ConnectPermissionPromptFragment;
-import com.alltrails.alltrails.community.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
+import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
 import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
 import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
 import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;

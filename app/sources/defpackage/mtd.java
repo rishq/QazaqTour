@@ -69,7 +69,7 @@ public final class mtd implements oj8 {
             case 2:
                 return (List) this.d;
             case 3:
-                return iz4.j("https://www.alltrails.com/members/james-yox-1/custom-routes", "https://www.alltrails.com/members/12345/custom-routes", "https://www.alltrails.com/fr/members/james-yox-1/custom-routes", "alltrails://members/james-yox-1/custom-routes");
+                return iz4.j("https://www.invalid.local/members/james-yox-1/custom-routes", "https://www.invalid.local/members/12345/custom-routes", "https://www.invalid.local/fr/members/james-yox-1/custom-routes", "alltrails://members/james-yox-1/custom-routes");
             case 4:
                 return (List) this.d;
             case 5:
@@ -144,7 +144,7 @@ public final class mtd implements oj8 {
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         Unit unit = Unit.a;
         this.c = sjk.m(linkedHashMap);
-        this.d = iz4.j("https://alltrails.com/event/4t3pglxg5jfcjm9q5z2k7v8w0", "alltrails://event/4t3pglxg5jfcjm9q5z2k7v8w0");
+        this.d = iz4.j("https://invalid.local/event/4t3pglxg5jfcjm9q5z2k7v8w0", "alltrails://event/4t3pglxg5jfcjm9q5z2k7v8w0");
     }
 
     public mtd(pxm pxmVar) {
@@ -154,7 +154,7 @@ public final class mtd implements oj8 {
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         Unit unit = Unit.a;
         this.c = sjk.m(linkedHashMap);
-        this.d = iz4.j("alltrails://partner-collections/testing-123", "https://alpha.mostpaths.com/partner-collections/testing-123", "https://alpha.mostpaths.com/en/partner-collections/testing-123");
+        this.d = iz4.j("alltrails://partner-collections/testing-123", "https://invalid.local.inval/partner-collections/testing-123", "https://invalid.local.inval/en/partner-collections/testing-123");
     }
 
     public mtd(u620 u620Var, s9 s9Var) {
@@ -176,7 +176,7 @@ public final class mtd implements oj8 {
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         Unit unit = Unit.a;
         this.c = sjk.m(linkedHashMap);
-        this.d = iz4.j("alltrails://guides/13", "https://www.alltrails.com/guides/us/utah/hidden-gems-in-arches-national-park", "https://www.alltrails.com/en/guides/us/utah/hidden-gems-in-arches-national-park");
+        this.d = iz4.j("alltrails://guides/13", "https://www.invalid.local/guides/us/utah/hidden-gems-in-arches-national-park", "https://www.invalid.local/en/guides/us/utah/hidden-gems-in-arches-national-park");
     }
 
     public mtd(x66 x66Var) {
@@ -198,6 +198,6 @@ public final class mtd implements oj8 {
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         Unit unit = Unit.a;
         this.c = sjk.m(linkedHashMap);
-        this.d = iz4.j("alltrails://screen/for-you", "https://www.alltrails.com/for-you", "https://www.alltrails.com/fr/for-you");
+        this.d = iz4.j("alltrails://screen/for-you", "https://www.invalid.local/for-you", "https://www.invalid.local/fr/for-you");
     }
 }

@@ -36,7 +36,7 @@ public final class xgk implements HttpServiceInterceptorInterface {
         NetworkEnvironment$Production networkEnvironment$Production = NetworkEnvironment$Production.INSTANCE;
         e = c.q(networkEnvironment$Production.getWebsiteUrl(), "://", "://www.", false);
         f = iz4.j(networkEnvironment$Production.getWebsiteHost(), NetworkEnvironment$AlphaMostpaths.INSTANCE.getWebsiteHost());
-        g = iz4.j("ign-france-plan.alltrails.com", "ign-france-scan25.alltrails.com");
+        g = iz4.j("ign-france-plan.invalid.local", "ign-france-scan25.invalid.local");
     }
 
     public xgk(s9 s9Var, g4y g4yVar, vk2 vk2Var, ofy ofyVar) {

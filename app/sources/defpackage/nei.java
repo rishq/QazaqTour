@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.compose.runtime.b;
-import com.alltrails.alltrails.community.localfeed.search.ui.LocalFeedSearchFragment;
+import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
 import com.alltrails.navigator.liveshare.ui.LiveShareExpiringLinkDialog;
 import com.alltrails.navigator.liveshare.ui.LiveShareIntroScreen;
 import java.lang.annotation.Annotation;

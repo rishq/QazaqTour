@@ -4,7 +4,7 @@ import android.app.Application;
 import android.content.Context;
 import android.content.res.Resources;
 import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.community.connections.integrations.permission.a;
+import com.alltrails.invalid.localmunity.connections.integrations.permission.a;
 import com.alltrails.alltrails.ui.guides.GuideActivity;
 import com.alltrails.alltrails.ui.trail.flyovers.ui.b;
 import com.alltrails.custom.route.details.ui.CustomRouteDetailsActivity;

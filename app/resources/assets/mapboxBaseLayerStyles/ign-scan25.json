@@ -4,7 +4,7 @@
     "ign-scan25": {
       "type": "raster",
       "tiles": [
-        "https://ign-france-scan25.alltrails.com/{z}/{x}/{y}.jpeg"
+        "https://ign-france-scan25.invalid.local/{z}/{x}/{y}.jpeg"
       ],
       "attribution": "© IGN - 2025 - Copying and reproduction prohibited",
       "tileSize": 256,

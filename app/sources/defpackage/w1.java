@@ -14,7 +14,7 @@ import androidx.fragment.app.y;
 import ch.qos.logback.core.net.SyslogConstants;
 import com.alltrails.alltrails.BasePhotoUploadFragment;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.review.AddOrEditReviewBottomSheet;
+import com.alltrails.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
 import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
 import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
 import com.alltrails.alltrails.ui.photo.BasePhotoFragment;

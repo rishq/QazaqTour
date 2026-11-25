@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.component;
+package com.alltrails.invalid.localponent;
 
 import android.content.Context;
 import android.util.AttributeSet;
@@ -11,7 +11,7 @@ import android.widget.TextView;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.RatingView;
+import com.alltrails.invalid.localponent.RatingView;
 import defpackage.gh5;
 import defpackage.h7z;
 import defpackage.k530;

@@ -14,7 +14,7 @@ public final class wi8 implements xi8 {
 
     @Override // defpackage.xi8
     public final String a() {
-        return "https://www.alltrails.com/".concat(CollectionsKt.b0(this.a, "/", null, null, new xb8((byte) 24), 30));
+        return "https://www.invalid.local/".concat(CollectionsKt.b0(this.a, "/", null, null, new xb8((byte) 24), 30));
     }
 
     @Override // defpackage.xi8

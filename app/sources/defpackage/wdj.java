@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.notifications.NotificationsInboxFragment;
+import com.alltrails.invalid.localmunity.notifications.NotificationsInboxFragment;
 import com.alltrails.alltrails.ui.settings.notifications.NotificationSettingsFragment;
 import com.alltrails.alltrails.ui.user.reviews.otheruserreviews.OtherUserReviewsFragment;
 import io.netty.handler.codec.http.HttpConstants;

@@ -2,7 +2,7 @@ package defpackage;
 
 import androidx.compose.runtime.snapshots.SnapshotStateList;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.feed.models.a;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
 import com.alltrails.alltrails.ui.homepage.HomepageState;
 import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
 import java.util.List;

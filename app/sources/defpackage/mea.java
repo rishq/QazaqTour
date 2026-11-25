@@ -50,6 +50,6 @@ public interface mea {
         }
     }
 
-    @c6e("/api/alltrails/areas/{area_id}/download-area")
+    @c6e("xxxxxxxxxxxxxxxareas/{area_id}/download-area")
     Object c(@pqp("area_id") long j, Continuation<? super lbt<a>> continuation);
 }

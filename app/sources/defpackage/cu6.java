@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.content.ListId;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

@@ -2,8 +2,8 @@ package defpackage;
 
 import ch.qos.logback.classic.Level;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.content.ListId;
 import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogConfig;
 import java.io.Serializable;

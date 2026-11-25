@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.feed.community;
+package com.alltrails.invalid.localmunity.feed.community;
 
 import android.os.Bundle;
 import android.os.Parcelable;
@@ -8,8 +8,8 @@ import android.view.ViewGroup;
 import androidx.fragment.app.q;
 import androidx.recyclerview.widget.e;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
-import com.alltrails.alltrails.community.feed.community.PagedCommunityFeedFragment;
+import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectionIntegrationsFragmentConfig;
+import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
 import com.alltrails.alltrails.ui.BaseFragment;
 import defpackage.a16;
 import defpackage.a5j;

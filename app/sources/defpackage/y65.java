@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment;
+import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

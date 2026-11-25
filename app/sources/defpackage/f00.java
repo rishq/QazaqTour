@@ -13,7 +13,7 @@ import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import androidx.preference.Preference;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ProgressDialogFragment;
+import com.alltrails.invalid.localponent.ProgressDialogFragment;
 import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
 import com.alltrails.alltrails.ui.settings.contacts.sync.ContactSettingsFragment;
 import com.alltrails.alltrails.ui.settings.facebookconnection.FacebookConnectionFragment;

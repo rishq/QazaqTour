@@ -71,7 +71,7 @@ public final class pf4 implements oj8 {
                 si8Var3.a("view", "Set to map to open the map view", new mi8(b40.PRESENTATION_TYPE_MAP));
                 Unit unit4 = Unit.a;
                 this.c = sjk.m(si8Var3.a);
-                this.d = iz4.j("alltrails://screen/explore", "alltrails://screen/explore?view=map", "https://www.alltrails.com/explore", "https://www.alltrails.com/fr/explore");
+                this.d = iz4.j("alltrails://screen/explore", "alltrails://screen/explore?view=map", "https://www.invalid.local/explore", "https://www.invalid.local/fr/explore");
                 break;
             case 5:
                 ArrayList arrayList4 = new ArrayList();
@@ -99,7 +99,7 @@ public final class pf4 implements oj8 {
                 nie.n(si8Var4);
                 Unit unit7 = Unit.a;
                 this.c = sjk.m(si8Var4.a);
-                this.d = iz4.j("alltrails://parks/10106838", "alltrails://parks/us/california/yosemite-national-park", "https://www.alltrails.com/parks/us/california/yosemite-national-park", "https://www.alltrails.com/parks/us/califormia/yosemite-national-park?activity=backpacking", "https://www.alltrails.com/fr/parcs/spain/lanzarote/parque-nacional-del-teide", "https://www.alltrails.com/pl-pl/parki/spain/lanzarote/parque-nacional-del-teide");
+                this.d = iz4.j("alltrails://parks/10106838", "alltrails://parks/us/california/yosemite-national-park", "https://www.invalid.local/parks/us/california/yosemite-national-park", "https://www.invalid.local/parks/us/califormia/yosemite-national-park?activity=backpacking", "https://www.invalid.local/fr/parcs/spain/lanzarote/parque-nacional-del-teide", "https://www.invalid.local/pl-pl/parki/spain/lanzarote/parque-nacional-del-teide");
                 break;
             case 8:
                 this.b = wv7.F(this, new jtr((byte) 10));
@@ -182,7 +182,7 @@ public final class pf4 implements oj8 {
                 linkedHashMap4.put("taskId", new ri8(oi8Var, "Id of a shared itinerary to open", true));
                 Unit unit15 = Unit.a;
                 this.c = sjk.m(linkedHashMap4);
-                this.d = iz4.j("alltrails://screen/trip-assistant", "alltrails://screen/trip-assistant?taskId=abc123", "https://www.alltrails.com/trip-assistant", "https://www.alltrails.com/trip-assistant?taskId=abc123", "https://www.alltrails.com/fr/trip-assistant");
+                this.d = iz4.j("alltrails://screen/trip-assistant", "alltrails://screen/trip-assistant?taskId=abc123", "https://www.invalid.local/trip-assistant", "https://www.invalid.local/trip-assistant?taskId=abc123", "https://www.invalid.local/fr/trip-assistant");
                 break;
         }
     }

@@ -5,7 +5,7 @@
         </domain>
     </domain-config>
     <domain-config cleartextTrafficPermitted="false">
-        <domain includeSubdomains="true">alltrails.com
+        <domain includeSubdomains="true">invalid.local
         </domain>
         <trust-anchors>
             <certificates src="system"/>

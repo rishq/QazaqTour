@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.service.feed.models;
+package com.alltrails.invalid.localmunity.service.feed.models;
 
 import ch.qos.logback.core.rolling.helper.DateTokenConverter;
 import com.google.gson.annotations.SerializedName;
@@ -24,7 +24,7 @@ public abstract class a {
     @SerializedName("section_type")
     private final znc sectionType;
 
-    /* JADX INFO: renamed from: com.alltrails.alltrails.community.service.feed.models.a$a, reason: collision with other inner class name */
+    /* JADX INFO: renamed from: com.alltrails.invalid.localmunity.service.feed.models.a$a, reason: collision with other inner class name */
     /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
     /* JADX INFO: loaded from: classes2.dex */
     public static final class C0030a extends a {
@@ -172,11 +172,11 @@ public abstract class a {
         private final String cursor;
 
         @SerializedName("trails")
-        private final List<com.alltrails.alltrails.community.service.feed.models.b.a> featuredTrails;
+        private final List<com.alltrails.invalid.localmunity.service.feed.models.b.a> featuredTrails;
         private final String recommendationType;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public c(String str, String str2, List<com.alltrails.alltrails.community.service.feed.models.b.a> list) {
+        public c(String str, String str2, List<com.alltrails.invalid.localmunity.service.feed.models.b.a> list) {
             super(znc.RecommendedContent, null);
             str.getClass();
             str2.getClass();
@@ -210,11 +210,11 @@ public abstract class a {
             return this.recommendationType;
         }
 
-        public final List<com.alltrails.alltrails.community.service.feed.models.b.a> component3() {
+        public final List<com.alltrails.invalid.localmunity.service.feed.models.b.a> component3() {
             return this.featuredTrails;
         }
 
-        public final c copy(String cursor, String recommendationType, List<com.alltrails.alltrails.community.service.feed.models.b.a> featuredTrails) {
+        public final c copy(String cursor, String recommendationType, List<com.alltrails.invalid.localmunity.service.feed.models.b.a> featuredTrails) {
             cursor.getClass();
             recommendationType.getClass();
             featuredTrails.getClass();
@@ -236,7 +236,7 @@ public abstract class a {
             return this.cursor;
         }
 
-        public final List<com.alltrails.alltrails.community.service.feed.models.b.a> getFeaturedTrails() {
+        public final List<com.alltrails.invalid.localmunity.service.feed.models.b.a> getFeaturedTrails() {
             return this.featuredTrails;
         }
 

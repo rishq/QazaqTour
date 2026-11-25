@@ -57,7 +57,7 @@ public final class ListItemIncompatiblePrivacyLevelDialog extends ComposeHostDia
                 x120 x120Var = (x120) x120.getEntries().get(parcel.readInt());
                 Serializable serializable = parcel.readSerializable();
                 serializable.getClass();
-                return new ParceledListInfo(j, new f120(j2, j3, x120Var, (com.alltrails.alltrails.community.service.privacy.a) serializable));
+                return new ParceledListInfo(j, new f120(j2, j3, x120Var, (com.alltrails.invalid.localmunity.service.privacy.a) serializable));
             }
 
             @Override // android.os.Parcelable.Creator
@@ -121,8 +121,8 @@ public final class ListItemIncompatiblePrivacyLevelDialog extends ComposeHostDia
         if (wceVar.t0(i3 & 1, (i3 & 3) != 2)) {
             xvh xvhVar = this.t;
             x120 x120Var = ((ParceledListInfo) xvhVar.getValue()).c.c;
-            com.alltrails.alltrails.community.service.privacy.a aVar = ((ParceledListInfo) xvhVar.getValue()).c.d;
-            com.alltrails.alltrails.community.service.privacy.a.c cVar = aVar instanceof com.alltrails.alltrails.community.service.privacy.a.c ? (com.alltrails.alltrails.community.service.privacy.a.c) aVar : null;
+            com.alltrails.invalid.localmunity.service.privacy.a aVar = ((ParceledListInfo) xvhVar.getValue()).c.d;
+            com.alltrails.invalid.localmunity.service.privacy.a.c cVar = aVar instanceof com.alltrails.invalid.localmunity.service.privacy.a.c ? (com.alltrails.invalid.localmunity.service.privacy.a.c) aVar : null;
             if (cVar == null || (level = cVar.getLevel()) == null) {
                 level = u7r.PUBLIC;
             }

@@ -37,14 +37,14 @@ import com.alltrails.alltrails.apiclient.ReceivedCookiesInterceptor;
 import com.alltrails.alltrails.apiclient.RetryBandwidthConnectionUseCaseImpl;
 import com.alltrails.alltrails.apiclient.ServiceUsersV4;
 import com.alltrails.alltrails.apiclient.SwitchApiEnvironmentInterceptor;
-import com.alltrails.alltrails.community.notifications.api.NotificationSectionJsonAdapter;
-import com.alltrails.alltrails.community.service.feed.AdditionTypeAdapter;
-import com.alltrails.alltrails.community.service.feed.FeedSectionTypeAdapter;
-import com.alltrails.alltrails.community.service.feed.models.FeedItemDataTypeAdapter;
-import com.alltrails.alltrails.community.service.feed.models.RecommendedContentTypeAdapter;
-import com.alltrails.alltrails.community.service.feed.models.a;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceLevelJsonDeserializer;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceLevelJsonSerializer;
+import com.alltrails.invalid.localmunity.notifications.api.NotificationSectionJsonAdapter;
+import com.alltrails.invalid.localmunity.service.feed.AdditionTypeAdapter;
+import com.alltrails.invalid.localmunity.service.feed.FeedSectionTypeAdapter;
+import com.alltrails.invalid.localmunity.service.feed.models.FeedItemDataTypeAdapter;
+import com.alltrails.invalid.localmunity.service.feed.models.RecommendedContentTypeAdapter;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceLevelJsonDeserializer;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceLevelJsonSerializer;
 import com.alltrails.alltrails.track.util.KalmanSmoother;
 import com.alltrails.alltrails.track.util.MapVerifier;
 import com.alltrails.alltrails.track.util.SimpleRecorderContentManager;
@@ -474,7 +474,7 @@ public final class o28 implements dor {
                 return new cej(k98Var2);
             case SyslogConstants.LOG_LOCAL4 /* 160 */:
                 ug5 ug5Var = p28Var.z;
-                Gson gsonCreate = new GsonBuilder().registerTypeAdapter(p720.class, new MapStatsMapByYearDeserializer()).registerTypeAdapter(blc.class, new RecommendedContentTypeAdapter()).registerTypeAdapter(blc.class, new FeedItemDataTypeAdapter()).registerTypeAdapter(pu.class, new AdditionTypeAdapter()).registerTypeAdapter(a.class, new FeedSectionTypeAdapter()).registerTypeAdapter(com.alltrails.alltrails.community.service.privacy.a.class, new PrivacyPreferenceLevelJsonDeserializer()).registerTypeAdapter(com.alltrails.alltrails.community.service.privacy.a.class, new PrivacyPreferenceLevelJsonSerializer()).registerTypeAdapter(f9n.class, new NotificationSectionJsonAdapter()).registerTypeAdapter(ErrorCollection.class, new ErrorCollectionJsonDeserializer()).addSerializationExclusionStrategy(new t8f()).addDeserializationExclusionStrategy(new t8f()).create();
+                Gson gsonCreate = new GsonBuilder().registerTypeAdapter(p720.class, new MapStatsMapByYearDeserializer()).registerTypeAdapter(blc.class, new RecommendedContentTypeAdapter()).registerTypeAdapter(blc.class, new FeedItemDataTypeAdapter()).registerTypeAdapter(pu.class, new AdditionTypeAdapter()).registerTypeAdapter(a.class, new FeedSectionTypeAdapter()).registerTypeAdapter(com.alltrails.invalid.localmunity.service.privacy.a.class, new PrivacyPreferenceLevelJsonDeserializer()).registerTypeAdapter(com.alltrails.invalid.localmunity.service.privacy.a.class, new PrivacyPreferenceLevelJsonSerializer()).registerTypeAdapter(f9n.class, new NotificationSectionJsonAdapter()).registerTypeAdapter(ErrorCollection.class, new ErrorCollectionJsonDeserializer()).addSerializationExclusionStrategy(new t8f()).addDeserializationExclusionStrategy(new t8f()).create();
                 gsonCreate.getClass();
                 return gsonCreate;
             case 161:

@@ -11,7 +11,7 @@ import androidx.camera.core.internal.CameraUseCaseAdapter$CameraException;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.feed.models.a;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
 import com.alltrails.denali.compose.dialog.ComposeHostBottomSheetDialogFragment;
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;

@@ -9,7 +9,7 @@ import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
 import ch.qos.logback.core.rolling.helper.IntegerTokenConverter;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
 import com.google.android.gms.internal.ads.zzduh;
 import io.ktor.sse.ServerSentEventKt;
 import io.netty.handler.codec.http.HttpConstants;

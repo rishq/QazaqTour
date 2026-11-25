@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.content.res.Resources;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;
 

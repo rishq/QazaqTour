@@ -1,7 +1,7 @@
 package defpackage;
 
 import com.alltrails.alltrails.apiclient.IAllTrailsAuthenticationService;
-import com.alltrails.alltrails.community.feed.review.AddOrEditReviewBottomSheet;
+import com.alltrails.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
 import com.alltrails.infra.map.area.download.AreaDownloadWorker;
 import com.alltrails.infra.wear.datalayer.AllTrailsWearableListenerService;
 import io.netty.handler.codec.http.HttpConstants;

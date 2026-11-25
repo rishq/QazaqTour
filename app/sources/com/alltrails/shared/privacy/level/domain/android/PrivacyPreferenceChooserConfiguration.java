@@ -2,7 +2,7 @@ package com.alltrails.shared.privacy.level.domain.android;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
 import defpackage.t7r;
 import defpackage.u;
 import kotlin.Metadata;
@@ -19,7 +19,7 @@ public interface PrivacyPreferenceChooserConfiguration extends Parcelable {
     public static final /* data */ class List implements Parcelable, PrivacyPreferenceChooserConfiguration {
         public static final Parcelable.Creator<List> CREATOR = new a();
         public final PrivacyPreferenceType b;
-        public final com.alltrails.alltrails.community.service.privacy.a c;
+        public final com.alltrails.invalid.localmunity.service.privacy.a c;
         public final Long d;
         public final t7r e;
         public final boolean f;
@@ -30,7 +30,7 @@ public interface PrivacyPreferenceChooserConfiguration extends Parcelable {
             @Override // android.os.Parcelable.Creator
             public final List createFromParcel(Parcel parcel) {
                 parcel.getClass();
-                return new List((PrivacyPreferenceType) parcel.readSerializable(), (com.alltrails.alltrails.community.service.privacy.a) parcel.readSerializable(), parcel.readInt() == 0 ? null : Long.valueOf(parcel.readLong()), t7r.valueOf(parcel.readString()), parcel.readInt() != 0);
+                return new List((PrivacyPreferenceType) parcel.readSerializable(), (com.alltrails.invalid.localmunity.service.privacy.a) parcel.readSerializable(), parcel.readInt() == 0 ? null : Long.valueOf(parcel.readLong()), t7r.valueOf(parcel.readString()), parcel.readInt() != 0);
             }
 
             @Override // android.os.Parcelable.Creator
@@ -39,7 +39,7 @@ public interface PrivacyPreferenceChooserConfiguration extends Parcelable {
             }
         }
 
-        public List(PrivacyPreferenceType privacyPreferenceType, com.alltrails.alltrails.community.service.privacy.a aVar, Long l, t7r t7rVar, boolean z) {
+        public List(PrivacyPreferenceType privacyPreferenceType, com.alltrails.invalid.localmunity.service.privacy.a aVar, Long l, t7r t7rVar, boolean z) {
             privacyPreferenceType.getClass();
             aVar.getClass();
             t7rVar.getClass();
@@ -58,7 +58,7 @@ public interface PrivacyPreferenceChooserConfiguration extends Parcelable {
 
         @Override // com.alltrails.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration
         /* JADX INFO: renamed from: K0, reason: from getter */
-        public final com.alltrails.alltrails.community.service.privacy.a getC() {
+        public final com.alltrails.invalid.localmunity.service.privacy.a getC() {
             return this.c;
         }
 
@@ -130,7 +130,7 @@ public interface PrivacyPreferenceChooserConfiguration extends Parcelable {
     Long getD();
 
     /* JADX INFO: renamed from: K0 */
-    com.alltrails.alltrails.community.service.privacy.a getC();
+    com.alltrails.invalid.localmunity.service.privacy.a getC();
 
     /* JADX INFO: renamed from: X */
     t7r getE();
@@ -144,7 +144,7 @@ public interface PrivacyPreferenceChooserConfiguration extends Parcelable {
     public static final /* data */ class Default implements Parcelable, PrivacyPreferenceChooserConfiguration {
         public static final Parcelable.Creator<Default> CREATOR = new a();
         public final PrivacyPreferenceType b;
-        public final com.alltrails.alltrails.community.service.privacy.a c;
+        public final com.alltrails.invalid.localmunity.service.privacy.a c;
         public final Long d;
         public final t7r e;
 
@@ -154,7 +154,7 @@ public interface PrivacyPreferenceChooserConfiguration extends Parcelable {
             @Override // android.os.Parcelable.Creator
             public final Default createFromParcel(Parcel parcel) {
                 parcel.getClass();
-                return new Default((PrivacyPreferenceType) parcel.readSerializable(), (com.alltrails.alltrails.community.service.privacy.a) parcel.readSerializable(), parcel.readInt() == 0 ? null : Long.valueOf(parcel.readLong()), t7r.valueOf(parcel.readString()));
+                return new Default((PrivacyPreferenceType) parcel.readSerializable(), (com.alltrails.invalid.localmunity.service.privacy.a) parcel.readSerializable(), parcel.readInt() == 0 ? null : Long.valueOf(parcel.readLong()), t7r.valueOf(parcel.readString()));
             }
 
             @Override // android.os.Parcelable.Creator
@@ -163,7 +163,7 @@ public interface PrivacyPreferenceChooserConfiguration extends Parcelable {
             }
         }
 
-        public Default(PrivacyPreferenceType privacyPreferenceType, com.alltrails.alltrails.community.service.privacy.a aVar, Long l, t7r t7rVar) {
+        public Default(PrivacyPreferenceType privacyPreferenceType, com.alltrails.invalid.localmunity.service.privacy.a aVar, Long l, t7r t7rVar) {
             privacyPreferenceType.getClass();
             aVar.getClass();
             t7rVar.getClass();
@@ -181,7 +181,7 @@ public interface PrivacyPreferenceChooserConfiguration extends Parcelable {
 
         @Override // com.alltrails.shared.privacy.level.domain.android.PrivacyPreferenceChooserConfiguration
         /* JADX INFO: renamed from: K0, reason: from getter */
-        public final com.alltrails.alltrails.community.service.privacy.a getC() {
+        public final com.alltrails.invalid.localmunity.service.privacy.a getC() {
             return this.c;
         }
 
@@ -238,7 +238,7 @@ public interface PrivacyPreferenceChooserConfiguration extends Parcelable {
             parcel.writeString(this.e.name());
         }
 
-        public /* synthetic */ Default(PrivacyPreferenceType privacyPreferenceType, com.alltrails.alltrails.community.service.privacy.a aVar, Long l) {
+        public /* synthetic */ Default(PrivacyPreferenceType privacyPreferenceType, com.alltrails.invalid.localmunity.service.privacy.a aVar, Long l) {
             this(privacyPreferenceType, aVar, l, t7r.Apply);
         }
     }

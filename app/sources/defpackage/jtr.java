@@ -2,7 +2,7 @@ package defpackage;
 
 import android.graphics.Bitmap;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
 import io.ktor.http.RangesSpecifier;
 import java.time.Instant;

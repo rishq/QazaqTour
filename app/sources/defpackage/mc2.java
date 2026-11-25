@@ -8,7 +8,7 @@ import android.graphics.Point;
 import android.view.View;
 import androidx.work.impl.WorkDatabase_Impl;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.notifications.NotificationsInboxFragment;
+import com.alltrails.invalid.localmunity.notifications.NotificationsInboxFragment;
 import io.netty.handler.codec.http.HttpConstants;
 import java.io.File;
 import java.io.FileOutputStream;

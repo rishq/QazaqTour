@@ -260,7 +260,7 @@ public final class n640 implements tu3, nlh, llh, mlh, gc6 {
         String strJ = f6j.J(bo6Var);
         Uri uri = Uri.parse(bo6Var.b);
         uri.getClass();
-        Uri uriBuild = uri.buildUpon().appendQueryParameter("client_id", bo6Var.c).appendQueryParameter("redirect_uri", "https://www.alltrails.com/users/auth/coros/callback").appendQueryParameter("state", strJ).appendQueryParameter("response_type", bo6Var.d.getValue()).build();
+        Uri uriBuild = uri.buildUpon().appendQueryParameter("client_id", bo6Var.c).appendQueryParameter("redirect_uri", "https://www.invalid.local/users/auth/coros/callback").appendQueryParameter("state", strJ).appendQueryParameter("response_type", bo6Var.d.getValue()).build();
         uriBuild.getClass();
         String string = uriBuild.toString();
         string.getClass();

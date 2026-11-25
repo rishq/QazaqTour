@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Intent;
 import android.os.Bundle;
-import com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment;
+import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
 import com.alltrails.alltrails.ui.authentication.AuthActivity;
 import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
 import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;

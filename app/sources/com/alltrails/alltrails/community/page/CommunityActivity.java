@@ -1,9 +1,9 @@
-package com.alltrails.alltrails.community.page;
+package com.alltrails.invalid.localmunity.page;
 
 import android.content.Intent;
 import android.os.Bundle;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feedpages.tabs.CommunityTab;
+import com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab;
 import defpackage.a23;
 import defpackage.b55;
 import defpackage.c55;

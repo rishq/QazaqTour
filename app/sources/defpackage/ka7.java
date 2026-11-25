@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.custom.route.details.ui.model.CustomRouteDetailsArgs;
 import com.alltrails.shared.custom.route.gallery.ui.CustomRoutePhotoTourActivity;
 import java.util.ArrayList;

@@ -1,7 +1,7 @@
 package defpackage;
 
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.activitytabs.ActivityTabsFragment;
+import com.alltrails.invalid.localmunity.activitytabs.ActivityTabsFragment;
 import com.alltrails.alltrails.ui.BaseFragment;
 import com.alltrails.alltrails.ui.trail.recordings.TrailDetailsRecordingListFragment;
 

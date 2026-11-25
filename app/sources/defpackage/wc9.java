@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.view.View;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import io.embrace.android.embracesdk.internal.instrumentation.bytecode.OnClickBytecodeEntrypoint;
 import kotlin.jvm.internal.Intrinsics;
 

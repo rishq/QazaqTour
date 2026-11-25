@@ -6,7 +6,7 @@ import android.net.Uri;
 import android.util.Log;
 import android.widget.Toast;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import com.alltrails.alltrails.ui.homepage.c;
 import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
 import com.alltrails.explore.header.ui.ExploreHeaderViewState;

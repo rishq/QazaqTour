@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.functions.Function2;

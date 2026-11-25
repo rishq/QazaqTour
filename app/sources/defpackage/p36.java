@@ -1,8 +1,8 @@
 package defpackage;
 
 import android.os.Bundle;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
 import com.google.android.gms.tasks.Task;
 import com.google.android.gms.tasks.Tasks;

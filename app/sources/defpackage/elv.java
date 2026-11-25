@@ -36,7 +36,7 @@ import kotlin.text.Regex;
 /* JADX INFO: loaded from: classes4.dex */
 public final class elv implements tl6, px5, sg5, kny, jhr, bal, nup, saa, kax, tr3, g {
     public static final elv b = new elv();
-    public static final String[] c = {"failed to connect to api-v5.alltrails.com", "SSL handshake timed out", "Unable to resolve host \"api-v5.alltrails.com\"", "Trust anchor for certification path not found", "Connection closed by peer"};
+    public static final String[] c = {"failed to connect to invalid.local.invali", "SSL handshake timed out", "Unable to resolve host \"invalid.local.invali\"", "Trust anchor for certification path not found", "Connection closed by peer"};
     public static final elv d = new elv();
     public static final elv e = new elv();
     public static final elv f = new elv();

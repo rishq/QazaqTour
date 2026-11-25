@@ -1,9 +1,9 @@
 package defpackage;
 
 import ch.qos.logback.classic.Level;
-import com.alltrails.alltrails.community.connections.integrations.suggestions.ConnectSuggestionsFragment;
-import com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.alltrails.community.page.CommunityActivity;
+import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.alltrails.invalid.localmunity.page.CommunityActivity;
 import com.alltrails.cmty.collab.lists.ui.collaboratorsdrawer.CollaboratorsDrawerFragment;
 import com.alltrails.shared.device.integration.ui.settings.ConnectedDeviceSettingsFragment;
 import io.netty.handler.codec.http.HttpConstants;

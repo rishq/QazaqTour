@@ -16,7 +16,7 @@ import kotlin.text.StringsKt;
 /* JADX INFO: loaded from: classes3.dex */
 public abstract class fv00 {
     static {
-        isg.G(new uv00(y60.e, "Vernal and Nevada Falls via Mist Trail", "https://www.alltrails.com/trail/us/california/vernal-and-nevada-falls-via-mist-trail", "Yosemite National Park, California", 4.8d, sf9.Moderate, "Out & Back", new apy("6.4 mi"), "2,000 ft", new apy("3h 30m"), isg.H("Waterfall", "River"), "https://images.alltrails.com/preview.jpg", "An iconic Yosemite hike past two dramatic waterfalls."));
+        isg.G(new uv00(y60.e, "Vernal and Nevada Falls via Mist Trail", "https://www.invalid.local/trail/us/california/vernal-and-nevada-falls-via-mist-trail", "Yosemite National Park, California", 4.8d, sf9.Moderate, "Out & Back", new apy("6.4 mi"), "2,000 ft", new apy("3h 30m"), isg.H("Waterfall", "River"), "https://images.invalid.local/preview.jpg", "An iconic Yosemite hike past two dramatic waterfalls."));
     }
 
     public static final void a(gv00 gv00Var, o7l o7lVar, Set set, Map map, Set set2, Function1 function1, Function1 function2, Function1 function3, rk5 rk5Var, int i) {

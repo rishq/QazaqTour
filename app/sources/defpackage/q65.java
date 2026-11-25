@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.community.service.feed.models.a;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
 import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
 import com.alltrails.alltrails.ui.contentlist.collablists.invite.InviteInformationModalDialog;
 import com.alltrails.alltrails.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.feed.community.PagedCommunityFeedFragment;
+import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
 import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
 import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
 import java.util.Set;

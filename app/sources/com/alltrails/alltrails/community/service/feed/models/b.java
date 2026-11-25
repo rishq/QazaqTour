@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.service.feed.models;
+package com.alltrails.invalid.localmunity.service.feed.models;
 
 import defpackage.fbu;
 import defpackage.u;
@@ -12,7 +12,7 @@ import kotlin.jvm.internal.Intrinsics;
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class b {
 
-    /* JADX INFO: renamed from: com.alltrails.alltrails.community.service.feed.models.b$b, reason: collision with other inner class name */
+    /* JADX INFO: renamed from: com.alltrails.invalid.localmunity.service.feed.models.b$b, reason: collision with other inner class name */
     /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
     public static final class C0031b extends b {
         public static final C0031b INSTANCE = new C0031b();

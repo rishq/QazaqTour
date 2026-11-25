@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.connections.integrations.permission;
+package com.alltrails.invalid.localmunity.connections.integrations.permission;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;

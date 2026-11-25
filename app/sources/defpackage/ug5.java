@@ -2,9 +2,9 @@ package defpackage;
 
 import androidx.datastore.core.CorruptionException;
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceLevelJsonDeserializer;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceLevelJsonSerializer;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceLevelJsonDeserializer;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceLevelJsonSerializer;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.google.android.gms.tasks.Task;
 import com.google.android.gms.tasks.Tasks;
 import com.google.firebase.components.ComponentRegistrar;

@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.graphics.RectF;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.community.activitytabs.ActivityTabsFragment;
+import com.alltrails.invalid.localmunity.activitytabs.ActivityTabsFragment;
 import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
 import com.alltrails.alltrails.ui.list.createactivity.collablists.actiondialog.CollabListActionModalDialogFragment;
 import com.alltrails.cmty.collab.lists.ui.collaboratorsdrawer.CollaboratorsDrawerFragment;

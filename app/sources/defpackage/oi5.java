@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import io.ktor.http.cio.ConnectionOptions;
 import java.util.ArrayList;
 import java.util.List;

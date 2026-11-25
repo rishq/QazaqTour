@@ -6,7 +6,7 @@ import android.content.res.Resources;
 import android.net.Uri;
 import androidx.fragment.app.q;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.photo.TrailPhotoEditActivity;
 import com.alltrails.alltrails.ui.photo.UserPhotoFragment;
 import com.alltrails.alltrails.ui.util.HackyViewPager;

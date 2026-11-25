@@ -162,7 +162,7 @@ public final class yde {
         strEncodeToString.getClass();
         Uri uri = Uri.parse(bo6Var.b);
         uri.getClass();
-        Uri uriBuild = uri.buildUpon().appendQueryParameter("client_id", bo6Var.c).appendQueryParameter("redirect_uri", "https://www.alltrails.com/users/auth/garmin_connect/oauth2/callback").appendQueryParameter("code_challenge", strEncodeToString).appendQueryParameter("code_challenge_method", "S256").appendQueryParameter("response_type", bo6Var.d.getValue()).build();
+        Uri uriBuild = uri.buildUpon().appendQueryParameter("client_id", bo6Var.c).appendQueryParameter("redirect_uri", "https://www.invalid.local/users/auth/garmin_connect/oauth2/callback").appendQueryParameter("code_challenge", strEncodeToString).appendQueryParameter("code_challenge_method", "S256").appendQueryParameter("response_type", bo6Var.d.getValue()).build();
         uriBuild.getClass();
         String string = uriBuild.toString();
         string.getClass();

@@ -103,7 +103,7 @@ public final /* synthetic */ class if4 implements y3e {
             mx8 mx8Var = zfx.a;
             ss4Var.f(new pa4(ay8.d), new n030((byte) 10), null, na4.Sm, oa4.Ghost, wceVar, 27648);
             ss4Var.g(pa4Var, phw.r(l7lVar, 260.0f), na4Var, oa4.Outline, null, null, u8o.g, wceVar, 12586422, SyslogConstants.LOG_ALERT);
-            ss4Var.g(new ra4("https://images.alltrails.com/eyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTE5NTU2NjQzL2MyN2ZlNDE0ODdkYzRhNGZjMWE2NmRlZjI0ODcwYTZkLmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjIwNDgiLCJoZWlnaHQiOiIyMDQ4IiwiZml0IjoiaW5zaWRlIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19", sa4.TopAndBottom), phw.r(l7lVar, 220.0f), null, null, new e94(2.0f, 3.0f), null, u8o.h, wceVar, 12582960, 108);
+            ss4Var.g(new ra4("https://images.invalid.local/eyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTE5NTU2NjQzL2MyN2ZlNDE0ODdkYzRhNGZjMWE2NmRlZjI0ODcwYTZkLmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjIwNDgiLCJoZWlnaHQiOiIyMDQ4IiwiZml0IjoiaW5zaWRlIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19", sa4.TopAndBottom), phw.r(l7lVar, 220.0f), null, null, new e94(2.0f, 3.0f), null, u8o.h, wceVar, 12582960, 108);
             ss4Var.g(pa4Var, phw.g(phw.r(l7lVar, 240.0f), 300.0f), null, null, null, null, u8o.i, wceVar, 12582966, 124);
             wceVar.F0(-639292404);
             for (na4 na4Var2 : na4.getEntries()) {
@@ -762,7 +762,7 @@ public final /* synthetic */ class if4 implements y3e {
                     h7z.b(wceVar15, Integer.valueOf(iHashCode11), ik5.j);
                     h7z.e(wceVar15, ik5.k);
                     h7z.f(wceVar15, o7lVarF11, ik5.d);
-                    aa4.a("https://www.alltrails.com/api/alltrails/trails/10259625/profile_photo?size=larger_wide", f94.c, null, wceVar15, 54);
+                    aa4.a("https://www.invalid.localxxxxxxxxxxxxxxxtrails/10259625/profile_photo?size=larger_wide", f94.c, null, wceVar15, 54);
                     vlf.u.J(new apy("Top Picks in Mount Rainier"), null, null, null, null, 0, 0, null, null, null, wceVar15, 0, 1022);
                     wceVar15.w(true);
                 } else {
@@ -775,7 +775,7 @@ public final /* synthetic */ class if4 implements y3e {
                 ((ek3) obj).getClass();
                 wce wceVar16 = (wce) rk5Var15;
                 if (wceVar16.t0(iIntValue15 & 1, (iIntValue15 & 17) != 16)) {
-                    aa4.a("https://images.alltrails.com/eyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTE5NTU2NjQzL2MyN2ZlNDE0ODdkYzRhNGZjMWE2NmRlZjI0ODcwYTZkLmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjIwNDgiLCJoZWlnaHQiOiIyMDQ4IiwiZml0IjoiaW5zaWRlIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19", g94.c, null, wceVar16, 54);
+                    aa4.a("https://images.invalid.local/eyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTE5NTU2NjQzL2MyN2ZlNDE0ODdkYzRhNGZjMWE2NmRlZjI0ODcwYTZkLmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjIwNDgiLCJoZWlnaHQiOiIyMDQ4IiwiZml0IjoiaW5zaWRlIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19", g94.c, null, wceVar16, 54);
                 } else {
                     wceVar16.w0();
                 }
@@ -825,7 +825,7 @@ public final /* synthetic */ class if4 implements y3e {
                     h7z.f(wceVar17, q2qVarP13, wa1Var18);
                     u.A(iHashCode13, wceVar17, wa1Var19, wceVar17, qa0Var5);
                     h7z.f(wceVar17, o7lVarF13, wa1Var20);
-                    zvz.e(6, wceVar17, null, "https://www.alltrails.com/api/alltrails/trails/10259625/profile_photo?size=larger_wide");
+                    zvz.e(6, wceVar17, null, "https://www.invalid.localxxxxxxxxxxxxxxxtrails/10259625/profile_photo?size=larger_wide");
                     wceVar17.w(true);
                     vlf.u.y(new apy("America’s Tribal and Indigenous heritage"), null, null, null, null, null, null, 0, 0, null, wceVar17, 0, 0, 1022);
                     aa4.b("8 trails from Trust for Public Land", wceVar17, 6);

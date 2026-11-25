@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
-import com.alltrails.alltrails.community.localfeed.search.ui.LocalFeedSearchFragment;
+import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
 import com.alltrails.alltrails.track.recorder.LiveShareNotificationService;
 import com.alltrails.alltrails.ui.trail.flyovers.ui.b;
 import com.mapbox.maps.CameraOptions;

@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import androidx.compose.ui.platform.ComposeView;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import com.alltrails.alltrails.ui.homepage.HomepageFragment;
 import com.mapbox.maps.MapView;
 import com.mapbox.maps.Style;

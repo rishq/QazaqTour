@@ -391,7 +391,7 @@ public final class moq extends lwx implements Function2 {
             goto L61
         L3e:
             b40 r7 = (defpackage.b40) r7
-            com.alltrails.alltrails.community.service.privacy.a r2 = r7.getPrivacyLevel()
+            com.alltrails.invalid.localmunity.service.privacy.a r2 = r7.getPrivacyLevel()
             if (r2 != 0) goto L51
             k8r r2 = r0.c
             r6.i = r4

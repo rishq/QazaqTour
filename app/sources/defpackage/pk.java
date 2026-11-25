@@ -3,7 +3,7 @@ package defpackage;
 import androidx.compose.foundation.b;
 import ch.qos.logback.core.net.SyslogConstants;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment;
+import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
 import com.alltrails.alltrails.ui.homepage.c;
 import com.alltrails.explore.header.ui.ExploreHeaderViewState;
 import java.util.ArrayList;

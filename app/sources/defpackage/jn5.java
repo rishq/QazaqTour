@@ -3,7 +3,7 @@ package defpackage;
 import android.app.Activity;
 import android.net.Uri;
 import androidx.work.CoroutineWorker;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
 import com.alltrails.alltrails.util.network.ExecuteNetworkCall$ResponseFailureException;
 import com.alltrails.shared.oauth.garmin.GarminOAuthWebActivity;

@@ -2,8 +2,8 @@ package defpackage;
 
 import ch.qos.logback.classic.Level;
 import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.google.gson.Gson;
 import java.io.Serializable;
 import java.util.NoSuchElementException;

@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.component;
+package com.alltrails.invalid.localponent;
 
 import android.app.Dialog;
 import android.content.Context;

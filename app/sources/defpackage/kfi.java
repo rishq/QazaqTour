@@ -32,7 +32,7 @@ public final class kfi implements oj8 {
         si8Var.a(IntegerTokenConverter.CONVERTER_KEY, "Hash value for a tagalong recording", oi8.a);
         Unit unit = Unit.a;
         this.d = sjk.m(si8Var.a);
-        this.e = iz4.j("https://alpha.mostpaths.com/explore/recording/afternoon-hike-android-alpha-build-ad554d8?p=-1&sh=jswuur", "https://alpha.mostpaths.com/explore/recording/testing-2-0d7f901?p=-1&sh=rbxewk");
+        this.e = iz4.j("https://invalid.local.inval/explore/recording/afternoon-hike-android-alpha-build-ad554d8?p=-1&sh=jswuur", "https://invalid.local.inval/explore/recording/testing-2-0d7f901?p=-1&sh=rbxewk");
     }
 
     public static void d(vei veiVar, b40 b40Var, ji8 ji8Var) {
@@ -251,6 +251,6 @@ public final class kfi implements oj8 {
         linkedHashMap.put(IntegerTokenConverter.CONVERTER_KEY, new ri8(oi8.a, "Collaborative list invite code", true));
         Unit unit = Unit.a;
         this.d = sjk.m(linkedHashMap);
-        this.e = iz4.j("alltrails://list/my-favorite-hikes", "alltrails://lists/my-favorite-hikes?i=invite456", "https://www.alltrails.com/list/my-favorite-hikes", "https://www.alltrails.com/lists/my-favorite-hikes?i=invite456");
+        this.e = iz4.j("alltrails://list/my-favorite-hikes", "alltrails://lists/my-favorite-hikes?i=invite456", "https://www.invalid.local/list/my-favorite-hikes", "https://www.invalid.local/lists/my-favorite-hikes?i=invite456");
     }
 }

@@ -26,7 +26,7 @@ public final class vxf implements Function0 {
         switch (b) {
             case 0:
                 Intent intent = new Intent("android.intent.action.VIEW");
-                intent.setData(Uri.parse("https://support.alltrails.com/hc/en-us/articles/27502744045716-Mapbox-Downloader-Upgrade"));
+                intent.setData(Uri.parse("https://support.invalid.local/hc/en-us/articles/27502744045716-Mapbox-Downloader-Upgrade"));
                 jp8 jp8Var = homepageFragment.m;
                 if (jp8Var == null) {
                     Intrinsics.l("defaultMapTypePreference");

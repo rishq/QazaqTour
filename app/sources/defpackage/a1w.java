@@ -68,9 +68,9 @@ public final class a1w extends lwx implements Function2 {
             b40 r7 = (defpackage.b40) r7
             if (r7 == 0) goto L46
             qle r1 = r5.q
-            com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType r7 = defpackage.i50.getPrivacyType(r7)
-            com.alltrails.alltrails.community.service.privacy.a$b r4 = com.alltrails.alltrails.community.service.privacy.a.Companion
-            com.alltrails.alltrails.community.service.privacy.a$c r4 = r4.getPUBLIC()
+            com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType r7 = defpackage.i50.getPrivacyType(r7)
+            com.alltrails.invalid.localmunity.service.privacy.a$b r4 = com.alltrails.invalid.localmunity.service.privacy.a.Companion
+            com.alltrails.invalid.localmunity.service.privacy.a$c r4 = r4.getPUBLIC()
             r6.h = r3
             k8r r1 = (defpackage.k8r) r1
             java.lang.Object r6 = r1.i(r7, r4, r6)

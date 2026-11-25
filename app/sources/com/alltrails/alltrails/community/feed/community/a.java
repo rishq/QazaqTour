@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.feed.community;
+package com.alltrails.invalid.localmunity.feed.community;
 
 import defpackage.a930;
 import defpackage.dl20;

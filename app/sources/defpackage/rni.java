@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.model.rpc.response.BaseResponse;
 import com.alltrails.model.rpc.response.UserListCollectionResponse;
 import com.alltrails.model.rpc.response.UserListDeleteResponse;

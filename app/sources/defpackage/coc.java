@@ -74,7 +74,7 @@ public interface coc {
     @c6e("community/blazes/v0/users/{userId}/profile-feed")
     Object getProfileFeed(@pqp("userId") long j, @itr("itemCount") int i, @ltr Map<String, String> map, Continuation<? super lbt<dmc>> continuation);
 
-    @c6e("/api/alltrails/community/blazes/v0/posts/{postId}")
+    @c6e("xxxxxxxxxxxxxxxcommunity/blazes/v0/posts/{postId}")
     Object getSinglePostById(@pqp("postId") String str, @itr("commentId") String str2, @ltr Map<String, String> map, Continuation<? super lbt<dmc>> continuation);
 
     @c6e

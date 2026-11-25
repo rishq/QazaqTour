@@ -1,7 +1,7 @@
 package defpackage;
 
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment;
+import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
 import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
 import com.alltrails.alltrails.ui.authentication.AuthActivity;
 import com.alltrails.alltrails.ui.contentlist.ContentListFragment;

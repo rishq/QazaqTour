@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
 import java.io.Serializable;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

@@ -3,7 +3,7 @@ package defpackage;
 import android.os.Bundle;
 import androidx.fragment.app.y;
 import com.alltrails.alltrails.BasePhotoUploadFragment;
-import com.alltrails.alltrails.component.ProgressDialogFragment;
+import com.alltrails.invalid.localponent.ProgressDialogFragment;
 import com.alltrails.alltrails.ui.BaseFragment;
 import com.alltrails.alltrails.ui.map.BaseMapPhotoUploadFragment;
 import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;

@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.feedpages;
+package com.alltrails.invalid.localmunity.feedpages;
 
 import android.content.Context;
 import android.os.Bundle;
@@ -10,8 +10,8 @@ import androidx.compose.ui.platform.ComposeView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.viewpager2.widget.ViewPager2;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feedpages.tabs.a;
-import com.alltrails.alltrails.community.feedpages.tabs.b;
+import com.alltrails.invalid.localmunity.feedpages.tabs.a;
+import com.alltrails.invalid.localmunity.feedpages.tabs.b;
 import com.alltrails.alltrails.ui.BaseFragment;
 import com.alltrails.denali.view.DenaliTabLayout;
 import com.google.android.material.appbar.AppBarLayout;
@@ -171,7 +171,7 @@ public final class CommunityFeedPagesFragment extends BaseFragment implements v9
             Method dump skipped, instruction units count: 522
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment.d0(yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment.d0(yk6):java.lang.Object");
     }
 
     @Override // androidx.fragment.app.Fragment

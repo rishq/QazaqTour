@@ -11,7 +11,7 @@ import androidx.fragment.app.Fragment;
 import androidx.fragment.app.q;
 import ch.qos.logback.core.joran.action.Action;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feedpages.tabs.CommunityTab;
+import com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab;
 import com.alltrails.alltrails.ui.referral.ReferralActivity;
 import com.alltrails.alltrails.ui.referral.howitworks.ReferralHowItWorksFragment;
 import com.alltrails.alltrails.ui.referral.invite.ReferralInviteFragment;

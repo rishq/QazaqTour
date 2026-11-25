@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.localfeed.search.ui;
+package com.alltrails.invalid.localmunity.localfeed.search.ui;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -12,7 +12,7 @@ import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.constraintlayout.widget.Guideline;
 import androidx.recyclerview.widget.RecyclerView;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.localfeed.search.ui.LocalFeedSearchFragment;
+import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
 import com.alltrails.alltrails.ui.BaseFragment;
 import defpackage.c55;
 import defpackage.dgh;

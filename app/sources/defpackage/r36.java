@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
 import com.alltrails.alltrails.ui.content.ListId;
 import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;

@@ -3,7 +3,7 @@ package defpackage;
 import android.content.Context;
 import ch.qos.logback.core.net.SyslogConstants;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;

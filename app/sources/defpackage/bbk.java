@@ -69,7 +69,7 @@ public final class bbk extends lwx implements Function2 {
             long r6 = r9.getLocalId()
             k8r r9 = r4.f
             if (r9 == 0) goto L5a
-            com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType$Map r1 = new com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType$Map
+            com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$Map r1 = new com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$Map
             r1.<init>(r6)
             r8.h = r6
             r8.i = r3

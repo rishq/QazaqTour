@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.connections.connectpage;
+package com.alltrails.invalid.localmunity.connections.connectpage;
 
 import android.content.Context;
 import android.os.Bundle;
@@ -13,7 +13,7 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.alltrails.alltrails.ui.BaseFragment;
 import defpackage.a01;
 import defpackage.ai;

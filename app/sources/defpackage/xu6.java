@@ -2,7 +2,7 @@ package defpackage;
 
 import ch.qos.logback.classic.Level;
 import com.alltrails.alltrails.apiclient.IAllTrailsMapCreationService;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.model.rpc.response.WaypointCollectionResponse;
 import java.util.List;
 import kotlin.collections.CollectionsKt;

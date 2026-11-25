@@ -3,7 +3,7 @@
     android:tag="layout/ratings_breakdown_0"
     android:layout_width="match_parent"
     android:layout_height="wrap_content">
-    <com.alltrails.alltrails.component.RatingView
+    <com.alltrails.invalid.localponent.RatingView
         android:id="@+id/rating_breakdown_view"
         android:tag="binding_1"
         android:layout_width="match_parent"

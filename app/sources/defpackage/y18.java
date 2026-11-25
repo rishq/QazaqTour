@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostActivity;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
 import com.alltrails.alltrails.ui.saved.SavedActivity;
 import com.alltrails.alltrails.ui.trail.recordings.RecordingExtendedListActivity;
 import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;

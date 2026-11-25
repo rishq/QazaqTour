@@ -9,7 +9,7 @@ import android.net.NetworkInfo;
 import android.os.Build;
 import android.view.View;
 import androidx.health.platform.client.proto.a;
-import com.alltrails.alltrails.community.feed.review.AddOrEditReviewBottomSheet;
+import com.alltrails.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
 import com.alltrails.cmty.collab.lists.ui.decisiondrawer.CollabListDecisionDrawerFragment;
 import java.io.EOFException;
 import java.nio.ByteBuffer;

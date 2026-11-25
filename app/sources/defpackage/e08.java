@@ -10,7 +10,7 @@ import androidx.fragment.app.y;
 import ch.qos.logback.core.CoreConstants;
 import ch.qos.logback.core.net.SyslogConstants;
 import com.alltrails.alltrails.apiclient.NetworkLoggingInterceptor;
-import com.alltrails.alltrails.community.notifications.NotificationsInboxFragment;
+import com.alltrails.invalid.localmunity.notifications.NotificationsInboxFragment;
 import com.alltrails.alltrails.ui.BaseFragment;
 import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.j;
 import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.n;

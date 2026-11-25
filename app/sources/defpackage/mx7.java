@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.page.CommunityActivity;
+import com.alltrails.invalid.localmunity.page.CommunityActivity;
 import com.alltrails.alltrails.ui.activityMap.ActivityMapActivity;
 import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
 import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;

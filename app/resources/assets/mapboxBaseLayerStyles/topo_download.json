@@ -4,7 +4,7 @@
     "topo": {
       "type": "raster",
       "tiles": [
-        "https://us-topo.alltrails.com/{z}/{x}/{y}.png"
+        "https://us-topo.invalid.local/{z}/{x}/{y}.png"
       ],
       "attribution": "© 2020 AllTrails",
       "tileSize": 256,

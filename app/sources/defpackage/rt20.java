@@ -88,8 +88,8 @@ public final class rt20 implements st20 {
             g50Var = g50.OTHER;
         }
         g50 g50Var2 = g50Var;
-        com.alltrails.alltrails.community.service.privacy.a aVar = h50Var.m;
-        xt20 xt20Var = new xt20(str, g50Var2, aVar != null ? aVar.equals(com.alltrails.alltrails.community.service.privacy.a.Companion.getPUBLIC()) : true, isg.c0(collectionH), h50Var.t);
+        com.alltrails.invalid.localmunity.service.privacy.a aVar = h50Var.m;
+        xt20 xt20Var = new xt20(str, g50Var2, aVar != null ? aVar.equals(com.alltrails.invalid.localmunity.service.privacy.a.Companion.getPUBLIC()) : true, isg.c0(collectionH), h50Var.t);
         String str2 = h50Var.g;
         wt20 wt20Var = str2 != null ? new wt20(str2, false) : null;
         yt20 yt20Var = new yt20(gn1.G(h50Var.k.b));

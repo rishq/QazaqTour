@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.res.Resources;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
-import com.alltrails.alltrails.community.service.feed.models.a;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
 import java.util.ArrayList;
 import java.util.Iterator;
 

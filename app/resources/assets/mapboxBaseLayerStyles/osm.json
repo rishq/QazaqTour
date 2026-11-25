@@ -4,7 +4,7 @@
     "openstreet": {
       "type": "raster",
       "tiles": [
-        "https://tiles-osm.alltrails.com/{z}/{x}/{y}.png"
+        "https://tiles-osm.invalid.local/{z}/{x}/{y}.png"
       ],
       "attribution": "© <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\">OpenStreetMap</a> contributors",
       "tileSize": 256,

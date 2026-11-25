@@ -10,7 +10,7 @@ import androidx.fragment.app.q;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.net.SyslogConstants;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.flyover.FlyoverAnimationView;
 import com.alltrails.alltrails.ui.trail.flyovers.ui.FlyoverFragment;
 import com.alltrails.alltrails.ui.trail.flyovers.ui.b;

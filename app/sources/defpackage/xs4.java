@@ -13,12 +13,12 @@ import ch.qos.logback.core.net.SyslogConstants;
 import com.alltrails.alltrails.BasePhotoUploadFragment;
 import com.alltrails.alltrails.R;
 import com.alltrails.alltrails.StartActivity;
-import com.alltrails.alltrails.community.connections.connectionrequestspage.ConnectionRequestsFragment;
-import com.alltrails.alltrails.community.connections.friendsuggestionspage.FriendSuggestionsFragment;
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostActivity;
-import com.alltrails.alltrails.community.page.CommunityActivity;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
-import com.alltrails.alltrails.component.ProgressDialogFragment;
+import com.alltrails.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
+import com.alltrails.invalid.localmunity.connections.friendsuggestionspage.FriendSuggestionsFragment;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity;
+import com.alltrails.invalid.localmunity.page.CommunityActivity;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ProgressDialogFragment;
 import com.alltrails.alltrails.track.recorder.LiveShareNotificationService;
 import com.alltrails.alltrails.track.service.TrackRecorderService;
 import com.alltrails.alltrails.ui.FullscreenActivity;
@@ -1190,7 +1190,7 @@ public final class xs4 implements AppsFlyerConversionListener, llh, p61, bn9 {
             hm2 hm2Var = (hm2) this.e;
             Continuation continuation = null;
             try {
-                AppsFlyerLib.getInstance().setOneLinkCustomDomain("app.alltrails.com");
+                AppsFlyerLib.getInstance().setOneLinkCustomDomain("invalid.local.inv");
                 AppsFlyerLib.getInstance().init(r7v.a, this, context.getApplicationContext());
                 HashMap map = new HashMap();
                 map.put("customData", Braze.INSTANCE.getInstance(((xk3) ((wk3) this.d)).a).getDeviceId());

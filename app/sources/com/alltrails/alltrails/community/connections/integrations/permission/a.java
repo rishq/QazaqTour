@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.connections.integrations.permission;
+package com.alltrails.invalid.localmunity.connections.integrations.permission;
 
 import defpackage.a6x;
 import defpackage.a930;

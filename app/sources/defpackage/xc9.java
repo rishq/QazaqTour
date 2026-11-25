@@ -3,7 +3,7 @@ package defpackage;
 import android.util.SparseIntArray;
 import ch.qos.logback.core.util.FileSize;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import io.netty.handler.codec.http.multipart.DefaultHttpDataFactory;
 
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */

@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.component.ProgressDialogFragment;
+import com.alltrails.invalid.localponent.ProgressDialogFragment;
 import com.alltrails.alltrails.ui.dialog.AttributeSelectionDialog;
 import com.alltrails.alltrails.ui.map.EditWaypointFragment;
 

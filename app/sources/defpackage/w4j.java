@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.alltrails.alltrails.community.localfeed.search.ui.LocalFeedSearchFragment;
+import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.functions.Function2;

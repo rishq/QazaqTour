@@ -4,7 +4,7 @@
     "ign-plan": {
       "type": "raster",
       "tiles": [
-        "https://ign-france-plan.alltrails.com/{z}/{x}/{y}.png"
+        "https://ign-france-plan.invalid.local/{z}/{x}/{y}.png"
       ],
       "attribution": "© IGN - 2025 - Copying and reproduction prohibited",
       "tileSize": 256,

@@ -4,7 +4,7 @@ import android.content.Intent;
 import android.net.Uri;
 import androidx.fragment.app.q;
 import androidx.media3.exoplayer.ExoPlayer;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
 import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
 import com.google.android.gms.dynamite.descriptors.com.google.android.gms.measurement.dynamite.ModuleDescriptor;

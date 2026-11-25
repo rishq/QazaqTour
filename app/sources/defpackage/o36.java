@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import android.content.Intent;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.alltrails.alltrails.ui.referral.ReferralActivity;
 import kotlin.Unit;
 import kotlin.collections.a;

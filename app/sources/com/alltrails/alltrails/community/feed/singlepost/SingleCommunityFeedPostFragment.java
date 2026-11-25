@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.feed.singlepost;
+package com.alltrails.invalid.localmunity.feed.singlepost;
 
 import android.content.Context;
 import android.os.Bundle;
@@ -9,8 +9,8 @@ import android.view.inputmethod.InputMethodManager;
 import androidx.appcompat.widget.Toolbar;
 import androidx.fragment.app.q;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
-import com.alltrails.alltrails.community.service.feed.models.a;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
 import com.alltrails.alltrails.ui.BaseFragment;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;

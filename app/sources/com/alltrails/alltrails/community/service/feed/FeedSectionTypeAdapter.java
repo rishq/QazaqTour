@@ -1,7 +1,7 @@
-package com.alltrails.alltrails.community.service.feed;
+package com.alltrails.invalid.localmunity.service.feed;
 
 import ch.qos.logback.core.CoreConstants;
-import com.alltrails.alltrails.community.service.feed.models.a;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
 import com.google.gson.JsonDeserializationContext;
 import com.google.gson.JsonDeserializer;
 import com.google.gson.JsonElement;

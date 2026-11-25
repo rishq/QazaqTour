@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import com.alltrails.alltrails.ui.BaseFragment;
 import com.alltrails.infra.db.database.content.DatabaseContent;
 import com.alltrails.infra.db.database.logging.DatabaseLogging;

@@ -2,8 +2,8 @@ package defpackage;
 
 import android.content.Context;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.connectionrequestspage.ConnectionRequestsFragment;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
 import com.alltrails.byot.ui.CustomRouteEditorActivity;
 import io.ktor.server.application.ServerConfigBuilder;

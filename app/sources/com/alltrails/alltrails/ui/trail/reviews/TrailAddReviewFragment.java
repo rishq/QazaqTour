@@ -10,7 +10,7 @@ import androidx.compose.ui.platform.ComposeView;
 import androidx.fragment.app.q;
 import androidx.recyclerview.widget.RecyclerView;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.BaseFragment;
 import com.alltrails.alltrails.ui.trail.reviews.TrailAddReviewFragment;
 import defpackage.agz;

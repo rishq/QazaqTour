@@ -4,7 +4,7 @@ import android.graphics.Bitmap;
 import android.view.View;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.alltrails.alltrails.StartActivity;
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
 import com.alltrails.alltrails.ui.saved.SavedActivity;
 import com.alltrails.model.rpc.response.ReviewCollectionResponse;
 import com.mapbox.bindgen.Expected;

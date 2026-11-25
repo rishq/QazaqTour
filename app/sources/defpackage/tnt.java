@@ -702,7 +702,7 @@ public final class tnt implements t5e, OnCompleteListener, es30, nz30, up40, zt4
         }
         Throwable thB = gct.b(objA);
         if (thB == null) {
-            return new xew((com.alltrails.alltrails.community.service.feed.models.a) objA);
+            return new xew((com.alltrails.invalid.localmunity.service.feed.models.a) objA);
         }
         y.i("SingleFeedPostRepository", "Problem loading single feed post", thB);
         return wew.a;

@@ -15,12 +15,12 @@ import androidx.fragment.app.y;
 import androidx.preference.Preference;
 import androidx.viewpager2.widget.ViewPager2;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.activitytabs.ActivityTabsFragment;
-import com.alltrails.alltrails.community.connections.integrations.permission.ConnectPermissionPromptFragment;
-import com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.alltrails.community.feedpages.tabs.CommunityTab;
-import com.alltrails.alltrails.community.page.CommunityActivity;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.activitytabs.ActivityTabsFragment;
+import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
+import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab;
+import com.alltrails.invalid.localmunity.page.CommunityActivity;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
 import com.alltrails.alltrails.ui.authentication.authbottomsheet.AuthBottomSheetFragment;
 import com.alltrails.alltrails.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
 import com.alltrails.cmty.collab.lists.ui.collaboratorsdrawer.CollaboratorsDrawerFragment;
@@ -767,7 +767,7 @@ public final class fl extends lwx implements Function2 {
                 vo6 vo6Var30 = vo6.COROUTINE_SUSPENDED;
                 hzg.W(obj);
                 boolean zBooleanValue3 = bool.booleanValue();
-                final com.alltrails.alltrails.community.connections.integrations.permission.a aVar4 = (com.alltrails.alltrails.community.connections.integrations.permission.a) this.j;
+                final com.alltrails.invalid.localmunity.connections.integrations.permission.a aVar4 = (com.alltrails.invalid.localmunity.connections.integrations.permission.a) this.j;
                 b6x b6xVar = aVar4.d;
                 if (zBooleanValue3) {
                     final byte b = i == true ? (byte) 1 : (byte) 0;
@@ -775,7 +775,7 @@ public final class fl extends lwx implements Function2 {
                         @Override // kotlin.jvm.functions.Function1
                         public final Object invoke(Object obj12) {
                             byte b2 = b;
-                            com.alltrails.alltrails.community.connections.integrations.permission.a aVar5 = aVar4;
+                            com.alltrails.invalid.localmunity.connections.integrations.permission.a aVar5 = aVar4;
                             switch (b2) {
                                 case 0:
                                     pw5 pw5Var = aVar5.f;
@@ -798,7 +798,7 @@ public final class fl extends lwx implements Function2 {
                         @Override // kotlin.jvm.functions.Function1
                         public final Object invoke(Object obj12) {
                             byte b3 = b2;
-                            com.alltrails.alltrails.community.connections.integrations.permission.a aVar5 = aVar4;
+                            com.alltrails.invalid.localmunity.connections.integrations.permission.a aVar5 = aVar4;
                             switch (b3) {
                                 case 0:
                                     pw5 pw5Var = aVar5.f;

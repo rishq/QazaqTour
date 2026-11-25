@@ -12,7 +12,7 @@ import androidx.fragment.app.a;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
 import com.alltrails.alltrails.ui.areas.AreaTrailListActivity;
 import com.alltrails.alltrails.ui.homepage.HomepageActivity;
 import com.alltrails.alltrails.ui.list.bottomsheet.ListItemIncompatiblePrivacyLevelDialog;

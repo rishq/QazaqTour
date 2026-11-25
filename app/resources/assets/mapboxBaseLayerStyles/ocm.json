@@ -4,7 +4,7 @@
     "opencycle": {
       "type": "raster",
       "tiles": [
-        "https://tiles-ocm.alltrails.com/{z}/{x}/{y}.png"
+        "https://tiles-ocm.invalid.local/{z}/{x}/{y}.png"
       ],
       "attribution": "© <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\">OpenStreetMap</a> contributors",
       "tileSize": 256,

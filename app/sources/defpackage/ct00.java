@@ -84,7 +84,7 @@ public final class ct00 implements add {
             int i2 = TripAssistantActivity.k;
             String websiteHost = ri1.a.c().getWebsiteHost();
             if (StringsKt.T(websiteHost)) {
-                websiteHost = "alltrails.com";
+                websiteHost = "invalid.local";
             }
             d0f.V0(tripAssistantActivity, null, str2, u.k("https://", websiteHost, "/trip-assistant?taskId=", str, "&utm_campaign=mobile-android"), null, new gl00((byte) 6), new wi00((byte) 11), 18);
         } else {

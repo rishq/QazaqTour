@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.res.Resources;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import java.util.ArrayList;
 import java.util.Map;
 import kotlin.Unit;

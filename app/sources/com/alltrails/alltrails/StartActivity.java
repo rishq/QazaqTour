@@ -11,7 +11,7 @@ import androidx.core.content.FileProvider;
 import ch.qos.logback.classic.Level;
 import com.alltrails.alltrails.StartActivity;
 import com.alltrails.alltrails.app.AllTrailsApplication;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import defpackage.a10;
 import defpackage.a3x;
 import defpackage.ag10;
@@ -2474,11 +2474,11 @@ public final class StartActivity extends z13 implements hu5 {
                     }
                     String host = data.getHost();
                     if ((host != null && host.length() != 0) || !Intrinsics.f(data.getQueryParameter("af_deeplink"), "true")) {
-                        if (!CollectionsKt.O(data.getHost(), iz4.j("alltrails.onelink.me", "app.alltrails.com"))) {
+                        if (!CollectionsKt.O(data.getHost(), iz4.j("invalid.local.invali", "invalid.local.inv"))) {
                             a3xVar.h = data;
                             a3xVar.p = 1;
                             String host2 = data.getHost();
-                            if (host2 != null && host2.hashCode() == 462123516 && host2.equals("ablink.email.alltrails.com")) {
+                            if (host2 != null && host2.hashCode() == 462123516 && host2.equals("ablink.email.invalid.local")) {
                                 lk3 lk3Var = (lk3) this.F1.getValue();
                                 String string3 = data.toString();
                                 string3.getClass();

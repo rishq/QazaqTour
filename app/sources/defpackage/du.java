@@ -6,7 +6,7 @@ import android.view.View;
 import android.view.inputmethod.InputMethodManager;
 import android.widget.TextView;
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.community.notifications.NotificationsInboxFragment;
+import com.alltrails.invalid.localmunity.notifications.NotificationsInboxFragment;
 import com.alltrails.alltrails.ui.user.editprofile.EditProfileFragment;
 import com.alltrails.alltrails.ui.util.LocationPromptFragment;
 import com.alltrails.cmty.saving.ui.SaveToListItem;

@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.sharing.MapShareFragment;
 import java.util.Collections;
 import java.util.List;

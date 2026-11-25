@@ -4,7 +4,7 @@ import android.os.Bundle;
 import androidx.paging.compose.PagingPlaceholderKey;
 import ch.qos.logback.core.CoreConstants;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import com.alltrails.infra.ui.compose.map.layer.menu.component.dialog.LayerMenuOfflineDialog;
 import java.util.List;
 import java.util.Map;

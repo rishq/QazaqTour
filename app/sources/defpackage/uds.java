@@ -1,7 +1,7 @@
 package defpackage;
 
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
 import com.alltrails.alltrails.ui.user.contentlist.UserContentListActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import kotlin.Unit;

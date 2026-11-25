@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
 import kotlin.coroutines.Continuation;
 

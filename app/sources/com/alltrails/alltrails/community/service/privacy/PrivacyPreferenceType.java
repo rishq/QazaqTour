@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.service.privacy;
+package com.alltrails.invalid.localmunity.service.privacy;
 
 import defpackage.c7r;
 import defpackage.d6e;
@@ -191,7 +191,7 @@ public abstract class PrivacyPreferenceType implements Serializable {
             return d6e.j(this.localId, "List(localId=", ")");
         }
 
-        /* JADX INFO: renamed from: com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType$List$a, reason: from kotlin metadata */
+        /* JADX INFO: renamed from: com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$List$a, reason: from kotlin metadata */
         /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
         public static final class Companion {
             public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -255,7 +255,7 @@ public abstract class PrivacyPreferenceType implements Serializable {
             return d6e.j(this.localId, "Map(localId=", ")");
         }
 
-        /* JADX INFO: renamed from: com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType$Map$a, reason: from kotlin metadata */
+        /* JADX INFO: renamed from: com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$Map$a, reason: from kotlin metadata */
         /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
         public static final class Companion {
             public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
@@ -319,7 +319,7 @@ public abstract class PrivacyPreferenceType implements Serializable {
             return d6e.j(this.localId, "Recording(localId=", ")");
         }
 
-        /* JADX INFO: renamed from: com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType$Recording$a, reason: from kotlin metadata */
+        /* JADX INFO: renamed from: com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$Recording$a, reason: from kotlin metadata */
         /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
         public static final class Companion {
             public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {

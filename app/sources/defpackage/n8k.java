@@ -3,7 +3,7 @@ package defpackage;
 import android.text.TextUtils;
 import com.alltrails.alltrails.apiclient.EndpointUpdateMapMetadata;
 import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.track.util.MapVerifier;
 import com.alltrails.model.rpc.response.MapPhotoCollectionResponse;
 import com.mapbox.bindgen.Expected;

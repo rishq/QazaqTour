@@ -5,7 +5,7 @@ import androidx.databinding.DataBinderMapperImpl;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.c;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.feed.models.a;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
 import com.alltrails.alltrails.ui.BaseFragment;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;

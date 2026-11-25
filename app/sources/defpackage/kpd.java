@@ -7,7 +7,7 @@ import android.view.MenuItem;
 import android.widget.PopupMenu;
 import android.widget.Toast;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
 import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
 import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;

@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.feed.singlepost;
+package com.alltrails.invalid.localmunity.feed.singlepost;
 
 import android.os.Bundle;
 import android.view.MenuItem;

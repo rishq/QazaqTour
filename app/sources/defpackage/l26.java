@@ -4,7 +4,7 @@ import android.content.Context;
 import android.view.MenuItem;
 import android.widget.Toast;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
 import com.alltrails.alltrails.ui.map.MapPageContext;
 import com.alltrails.alltrails.ui.settings.contacts.sync.ContactSettingsFragment;

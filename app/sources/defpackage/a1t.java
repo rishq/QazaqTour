@@ -2,7 +2,7 @@ package defpackage;
 
 import androidx.fragment.app.Fragment;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.settings.contacts.remove.RemoveContactsFragment;
 import com.alltrails.alltrails.ui.settings.contacts.remove.RemoveContactsSuccessfulFragment;
 

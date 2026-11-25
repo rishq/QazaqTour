@@ -6,7 +6,7 @@ import android.view.View;
 import android.widget.ImageView;
 import androidx.databinding.DataBinderMapperImpl;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.feed.models.a;
+import com.alltrails.invalid.localmunity.service.feed.models.a;
 import java.util.Arrays;
 import kotlin.Unit;
 import kotlin.coroutines.Continuation;

@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.activitytabs;
+package com.alltrails.invalid.localmunity.activitytabs;
 
 import android.content.Context;
 import android.os.Bundle;
@@ -7,7 +7,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.compose.ui.platform.ComposeView;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.activitytabs.ActivityTabsFragment;
+import com.alltrails.invalid.localmunity.activitytabs.ActivityTabsFragment;
 import com.alltrails.alltrails.ui.BaseFragment;
 import defpackage.dl;
 import defpackage.eh4;
@@ -86,7 +86,7 @@ public final class ActivityTabsFragment extends BaseFragment implements v9n {
                 /*
                     r5 = this;
                     byte r0 = r2
-                    com.alltrails.alltrails.community.activitytabs.ActivityTabsFragment r5 = r5.c
+                    com.alltrails.invalid.localmunity.activitytabs.ActivityTabsFragment r5 = r5.c
                     switch(r0) {
                         case 0: goto L59;
                         default: goto L7;
@@ -169,7 +169,7 @@ public final class ActivityTabsFragment extends BaseFragment implements v9n {
                 /*
                     r5 = this;
                     byte r0 = r2
-                    com.alltrails.alltrails.community.activitytabs.ActivityTabsFragment r5 = r5.c
+                    com.alltrails.invalid.localmunity.activitytabs.ActivityTabsFragment r5 = r5.c
                     switch(r0) {
                         case 0: goto L59;
                         default: goto L7;

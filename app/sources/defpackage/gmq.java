@@ -1,7 +1,7 @@
 package defpackage;
 
 import android.app.Activity;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
 import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
 import com.alltrails.cmty.saving.ui.SaveToListItem;
 import io.netty.handler.codec.http.HttpConstants;
@@ -303,7 +303,7 @@ public final class gmq extends lwx implements Function2 {
                     hzg.W(obj);
                     x7r x7rVar = (x7r) z6rVar.h.getValue();
                     PrivacyPreferenceType privacyPreferenceType = x7rVar.a;
-                    com.alltrails.alltrails.community.service.privacy.a aVar = x7rVar.b;
+                    com.alltrails.invalid.localmunity.service.privacy.a aVar = x7rVar.b;
                     if (((t7r) gmqVar.k) == t7r.Save) {
                         gmqVar.i = true;
                         if (z6rVar.D6(privacyPreferenceType, aVar, l, gmqVar) == vo6Var4) {
@@ -330,7 +330,7 @@ public final class gmq extends lwx implements Function2 {
                 try {
                     if (!z10) {
                         hzg.W(obj);
-                        com.alltrails.alltrails.community.service.privacy.a aVar2 = (com.alltrails.alltrails.community.service.privacy.a) obj2;
+                        com.alltrails.invalid.localmunity.service.privacy.a aVar2 = (com.alltrails.invalid.localmunity.service.privacy.a) obj2;
                         ect ectVar = gct.c;
                         z420 z420Var = m9rVar.d;
                         gmqVar.k = null;

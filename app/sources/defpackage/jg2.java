@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Intent;
 import androidx.fragment.app.q;
-import com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment;
+import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
 import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
 import com.alltrails.alltrails.ui.sharing.BaseShareFragment;
 import com.alltrails.denali.compose.dialog.ComposeToastHost;

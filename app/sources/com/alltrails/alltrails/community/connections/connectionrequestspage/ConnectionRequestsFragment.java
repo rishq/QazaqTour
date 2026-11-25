@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.connections.connectionrequestspage;
+package com.alltrails.invalid.localmunity.connections.connectionrequestspage;
 
 import android.os.Bundle;
 import android.view.LayoutInflater;

@@ -3,7 +3,7 @@ package defpackage;
 import ch.qos.logback.classic.Level;
 import com.alltrails.alltrails.apiclient.IAllTrailsMapCreationService;
 import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.model.rpc.response.MapCollectionResponse;
 import java.text.Normalizer;
 import java.util.ArrayList;

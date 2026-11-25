@@ -258,8 +258,8 @@
                 <data android:scheme="http"/>
                 <data android:host="@string/deep_linking_host"/>
                 <data android:host="@string/deep_linking_host_legacy"/>
-                <data android:host="alltrails.com"/>
-                <data android:host="www.alltrails.com"/>
+                <data android:host="invalid.local"/>
+                <data android:host="www.invalid.local"/>
                 <data android:pathPrefix="/pro/signup"/>
                 <data android:pathPattern="/../pro/signup.*"/>
                 <data android:pathPattern="/..-../pro/signup.*"/>
@@ -347,7 +347,7 @@
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data android:scheme="https"/>
                 <data android:scheme="http"/>
-                <data android:host="ablink.email.alltrails.com"/>
+                <data android:host="ablink.email.invalid.local"/>
                 <data android:pathPrefix="/uni"/>
             </intent-filter>
             <intent-filter>
@@ -364,7 +364,7 @@
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustNothing"/>
         <activity
-            android:name="com.alltrails.alltrails.community.page.CommunityActivity"
+            android:name="com.alltrails.invalid.localmunity.page.CommunityActivity"
             android:launchMode="singleTop"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustNothing"/>
@@ -436,8 +436,8 @@
                 <data android:scheme="http"/>
                 <data android:host="@string/deep_linking_host"/>
                 <data android:host="@string/deep_linking_host_legacy"/>
-                <data android:host="alltrails.com"/>
-                <data android:host="www.alltrails.com"/>
+                <data android:host="invalid.local"/>
+                <data android:host="www.invalid.local"/>
                 <data android:pathPrefix="/users/auth/garmin_connect/callback"/>
             </intent-filter>
         </activity>
@@ -454,8 +454,8 @@
                 <data android:scheme="http"/>
                 <data android:host="@string/deep_linking_host"/>
                 <data android:host="@string/deep_linking_host_legacy"/>
-                <data android:host="alltrails.com"/>
-                <data android:host="www.alltrails.com"/>
+                <data android:host="invalid.local"/>
+                <data android:host="www.invalid.local"/>
                 <data android:pathPrefix="/users/auth/coros/"/>
                 <data android:pathPrefix="/users/auth/garmin_connect/oauth2/"/>
             </intent-filter>
@@ -519,7 +519,7 @@
             android:name="com.alltrails.alltrails.track.recorder.LiveShareNotificationService"
             android:exported="false"/>
         <activity
-            android:name="com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostActivity"
+            android:name="com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustResize"/>
         <activity

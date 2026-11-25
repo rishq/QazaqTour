@@ -11,7 +11,7 @@ import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import ch.qos.logback.core.net.SyslogConstants;
 import ch.qos.logback.core.util.FileSize;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.sharing.MapShareFragment;
 import com.alltrails.infra.parks.downloads.worker.ParkImagePreCacheWorker;
 import com.alltrails.review.flow.ui.ReviewFlowConfig;

@@ -76,7 +76,7 @@ public final class jpg extends lwx implements Function1 {
                 }
                 hzg.W(obj);
                 lpv lpvVar2 = this.j.a;
-                String strL = rr4.l("/api/alltrails/lists_ui/", this.k);
+                String strL = rr4.l("xxxxxxxxxxxxxxxlists_ui/", this.k);
                 this.i = true;
                 Object objC = lpvVar2.c(strL, this);
                 return objC == vo6Var2 ? vo6Var2 : objC;

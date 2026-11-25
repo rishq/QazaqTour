@@ -4,7 +4,7 @@
     "worldtopo": {
       "type": "raster",
       "tiles": [
-        "https://tiles-wtopo.alltrails.com/{z}/{y}/{x}.png"
+        "https://tiles-wtopo.invalid.local/{z}/{y}/{x}.png"
       ],
       "attribution": "Copyright © 2013 ESRI",
       "tileSize": 256,

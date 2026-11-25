@@ -5,7 +5,7 @@ import android.content.IntentFilter;
 import android.location.Location;
 import android.os.Bundle;
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.community.localfeed.search.ui.LocalFeedSearchFragment;
+import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
 import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
 import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
 import com.alltrails.model.MapIdentifier;

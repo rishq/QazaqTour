@@ -8,7 +8,7 @@ import android.view.MotionEvent;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.classic.spi.CallerData;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import com.alltrails.alltrails.ui.saved.SavedActivity;
 import com.mapbox.geojson.LineString;
 import com.mapbox.geojson.Point;

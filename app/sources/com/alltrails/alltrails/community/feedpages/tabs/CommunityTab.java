@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.feedpages.tabs;
+package com.alltrails.invalid.localmunity.feedpages.tabs;
 
 import android.os.Parcel;
 import android.os.Parcelable;
@@ -44,7 +44,7 @@ public interface CommunityTab extends Parcelable {
             this.c = z;
         }
 
-        @Override // com.alltrails.alltrails.community.feedpages.tabs.CommunityTab
+        @Override // com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab
         public final int a0() {
             return R.string.community;
         }
@@ -125,7 +125,7 @@ public interface CommunityTab extends Parcelable {
             }
         }
 
-        @Override // com.alltrails.alltrails.community.feedpages.tabs.CommunityTab
+        @Override // com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab
         public final int a0() {
             return R.string.following_feed;
         }
@@ -164,7 +164,7 @@ public interface CommunityTab extends Parcelable {
             }
         }
 
-        @Override // com.alltrails.alltrails.community.feedpages.tabs.CommunityTab
+        @Override // com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab
         public final int a0() {
             return R.string.my_posts;
         }
@@ -203,7 +203,7 @@ public interface CommunityTab extends Parcelable {
             }
         }
 
-        @Override // com.alltrails.alltrails.community.feedpages.tabs.CommunityTab
+        @Override // com.alltrails.invalid.localmunity.feedpages.tabs.CommunityTab
         public final int a0() {
             return R.string.you;
         }

@@ -2,7 +2,7 @@ package defpackage;
 
 import androidx.health.platform.client.error.ErrorStatus;
 import androidx.health.platform.client.proto.k;
-import com.alltrails.alltrails.community.connections.friendsuggestionspage.FriendSuggestionsFragment;
+import com.alltrails.invalid.localmunity.connections.friendsuggestionspage.FriendSuggestionsFragment;
 import com.alltrails.alltrails.ui.gdpremailsignup.GdprEmailSignupFragment;
 import com.alltrails.alltrails.ui.list.createactivity.CreateListFragment;
 import com.alltrails.alltrails.ui.map.mapviewcontrols.gallery.GalleryPagerFragment;

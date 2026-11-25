@@ -1,6 +1,6 @@
 package com.alltrails.shared.privacy.level.domain.android;
 
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
 import defpackage.a7r;
 import defpackage.am8;
 import defpackage.bm8;

@@ -2,7 +2,7 @@ package defpackage;
 
 import android.graphics.Bitmap;
 import android.view.View;
-import com.alltrails.alltrails.community.feed.community.PagedCommunityFeedFragment;
+import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
 import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function1;

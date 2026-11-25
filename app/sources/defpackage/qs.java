@@ -7,7 +7,7 @@ import android.graphics.Rect;
 import android.net.Uri;
 import android.view.ViewGroup;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
 import com.alltrails.cmty.saving.ui.SaveToListItem;
 import com.canhub.cropper.CropImageActivity;
 import com.canhub.cropper.CropImageOptions;

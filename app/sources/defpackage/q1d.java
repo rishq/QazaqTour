@@ -215,7 +215,7 @@ public final class q1d extends lwx implements Function2 {
                 hzg.W(obj);
                 dfn dfnVar = (dfn) ((zt9) obj2).c;
                 sb60 sb60Var = new sb60(ye20.POST, dfnVar.e.a);
-                sb60Var.d(HttpAuthHeader.Parameters.OAuthCallback, "https://alpha.mostpaths.com/users/auth/garmin_connect/callback");
+                sb60Var.d(HttpAuthHeader.Parameters.OAuthCallback, "https://invalid.local.inval/users/auth/garmin_connect/callback");
                 dfnVar.a(sb60Var, "");
                 dfnVar.b(sb60Var);
                 mbt mbtVarC = dfnVar.c(sb60Var);

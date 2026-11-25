@@ -45,7 +45,7 @@ public final class smf implements gio {
             k530.f("Heatmap overlay layer already present");
             return;
         }
-        zac zacVar = new zac(u.p(rr4.w("https://", this.b, ".alltrails.com/wmts/static/heatmaps/", this.d.b.getTileSlug(), "/"), this.d.a.getTileSlug(), "/{z}/{x}/{y}.png"), (byte) 12);
+        zac zacVar = new zac(u.p(rr4.w("https://", this.b, ".invalid.local/wmts/static/heatmaps/", this.d.b.getTileSlug(), "/"), this.d.a.getTileSlug(), "/{z}/{x}/{y}.png"), (byte) 12);
         oxr oxrVar = new oxr("overlay.heatmaps");
         zacVar.invoke(oxrVar);
         mdg mdgVarA = oxrVar.a();

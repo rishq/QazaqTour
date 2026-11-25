@@ -5,9 +5,9 @@ import androidx.activity.ComponentActivity;
 import androidx.fragment.app.a;
 import androidx.fragment.app.y;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.connectionrequestspage.ConnectionRequestsFragment;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
-import com.alltrails.alltrails.community.connections.friendsuggestionspage.FriendSuggestionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.friendsuggestionspage.FriendSuggestionsFragment;
 import com.alltrails.alltrails.ui.connections.ConnectionsListOverflowFragment;
 import com.alltrails.alltrails.ui.user.followlists.FollowListsFragment;
 

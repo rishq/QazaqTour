@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.page.CommunityActivity;
+import com.alltrails.invalid.localmunity.page.CommunityActivity;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function0;
 import kotlin.jvm.internal.Intrinsics;

@@ -5,7 +5,7 @@ import android.graphics.PointF;
 import androidx.core.app.NotificationManagerCompat;
 import androidx.fragment.app.q;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.alltrails.alltrails.ui.homepage.hybrid.compose.ExploreFragment;
 import com.alltrails.infra.map.area.download.AreaDownloadWorker;
 import com.mapbox.bindgen.Value;

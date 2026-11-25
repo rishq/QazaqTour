@@ -2,8 +2,8 @@ package defpackage;
 
 import android.media.AudioAttributes;
 import android.speech.tts.TextToSpeech;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.recordingdetail.edit.RecordingEditActivity;
 import com.alltrails.alltrails.ui.settings.privacy.chooser.PrivacyPreferenceChooserBottomSheetFragment;
 import com.alltrails.growth.plus.upsell.ui.modular.ProUpgradeActivity;

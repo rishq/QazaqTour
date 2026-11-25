@@ -3,7 +3,7 @@ package defpackage;
 import android.app.Activity;
 import android.graphics.Rect;
 import com.alltrails.alltrails.apiclient.IAllTrailsMapCreationService;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsArgs;
 import com.alltrails.alltrails.ui.map.mapviewcontrols.bottomsheet.mapoptions.MapOptionsConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.navigator.NavigatorComposeFragment;

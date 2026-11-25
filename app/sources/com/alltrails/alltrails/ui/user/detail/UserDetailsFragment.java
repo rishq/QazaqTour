@@ -20,7 +20,7 @@ import androidx.fragment.app.q;
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 import androidx.viewpager2.widget.ViewPager2;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;
 import com.alltrails.bannertoolbar.BannerToolbar;
 import com.alltrails.bannertoolbar.BannerToolbarItemCard;

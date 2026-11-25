@@ -4,7 +4,7 @@ import android.content.Context;
 import android.os.Bundle;
 import android.view.GestureDetector;
 import android.view.ViewConfiguration;
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
 import com.google.android.gms.common.GoogleApiAvailability;
 import com.google.android.gms.internal.ads.zzazw;
 import com.google.android.gms.location.LastLocationRequest;

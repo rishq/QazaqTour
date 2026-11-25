@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.notifications;
+package com.alltrails.invalid.localmunity.notifications;
 
 import android.content.Context;
 import android.os.Bundle;

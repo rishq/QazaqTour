@@ -5,7 +5,7 @@ import android.view.View;
 import android.view.ViewParent;
 import android.view.Window;
 import com.alltrails.alltrails.StartActivity;
-import com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment;
+import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
 import com.alltrails.alltrails.ui.settings.AllTrailsSettingsFragment;
 import com.alltrails.alltrails.ui.sharing.MapShareFragment;
 import com.alltrails.alltrails.ui.user.detail.UserDetailsFragment;

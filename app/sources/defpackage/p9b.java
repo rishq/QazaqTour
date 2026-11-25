@@ -6,7 +6,7 @@ import androidx.fragment.app.q;
 import ch.qos.logback.classic.Level;
 import ch.qos.logback.core.CoreConstants;
 import com.alltrails.alltrails.apiclient.IAllTrailsService;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.sharing.MapShareFragment;
 import java.io.IOException;
 import java.util.ArrayList;

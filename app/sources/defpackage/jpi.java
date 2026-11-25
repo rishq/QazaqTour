@@ -325,7 +325,7 @@ public final class jpi extends jal implements jjc {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object n0(com.alltrails.alltrails.community.service.privacy.a r14, defpackage.yk6 r15) {
+    public final java.lang.Object n0(com.alltrails.invalid.localmunity.service.privacy.a r14, defpackage.yk6 r15) {
         /*
             r13 = this;
             boolean r0 = r15 instanceof defpackage.hpi
@@ -359,7 +359,7 @@ public final class jpi extends jal implements jjc {
             defpackage.k530.f(r13)
             return r5
         L32:
-            com.alltrails.alltrails.community.service.privacy.a r14 = r0.h
+            com.alltrails.invalid.localmunity.service.privacy.a r14 = r0.h
             defpackage.hzg.W(r15)
         L37:
             r10 = r14
@@ -420,7 +420,7 @@ public final class jpi extends jal implements jjc {
             kotlin.Unit r13 = kotlin.Unit.a
             return r13
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.jpi.n0(com.alltrails.alltrails.community.service.privacy.a, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.jpi.n0(com.alltrails.invalid.localmunity.service.privacy.a, yk6):java.lang.Object");
     }
 
     public final qhn o0(fy10 fy10Var) {

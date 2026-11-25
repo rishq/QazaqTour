@@ -2,7 +2,7 @@ package defpackage;
 
 import android.net.Uri;
 import android.view.InputEvent;
-import com.alltrails.alltrails.community.localfeed.search.ui.LocalFeedSearchFragment;
+import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
 import com.alltrails.alltrails.ui.map.layermenu.MapLayerMenuSheetFragment;
 import com.mapbox.geojson.Point;
 import com.mapbox.maps.MapView;

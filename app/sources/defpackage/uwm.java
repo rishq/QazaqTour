@@ -24,7 +24,7 @@ import androidx.fragment.app.y;
 import ch.qos.logback.classic.net.SyslogAppender;
 import ch.qos.logback.core.net.SyslogConstants;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.map.mapviewcontrols.gallery.GalleryPagerFragment;
 import java.net.UnknownHostException;
 import java.util.ArrayList;

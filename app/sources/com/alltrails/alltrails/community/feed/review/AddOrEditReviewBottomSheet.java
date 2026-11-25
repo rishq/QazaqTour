@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.feed.review;
+package com.alltrails.invalid.localmunity.feed.review;
 
 import android.content.Context;
 import android.content.DialogInterface;
@@ -8,8 +8,8 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.review.AddOrEditReviewBottomSheet;
-import com.alltrails.alltrails.community.page.CommunityActivity;
+import com.alltrails.invalid.localmunity.feed.review.AddOrEditReviewBottomSheet;
+import com.alltrails.invalid.localmunity.page.CommunityActivity;
 import com.alltrails.alltrails.ui.recordingdetail.ReviewConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.user.profile.ProfileActivity;
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment;

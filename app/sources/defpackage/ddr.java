@@ -46,7 +46,7 @@ public final class ddr implements oj8 {
                 break;
             case 3:
                 this.b = s9Var;
-                this.c = iz4.j("alltrails://screen/profile/settings/connected-devices", "https://alpha.alltrails.com/my/profile/settings/connected-devices");
+                this.c = iz4.j("alltrails://screen/profile/settings/connected-devices", "https://alpha.invalid.local/my/profile/settings/connected-devices");
                 this.d = wv7.F(this, new exq((byte) 17));
                 LinkedHashMap linkedHashMap = new LinkedHashMap();
                 Unit unit3 = Unit.a;
@@ -105,7 +105,7 @@ public final class ddr implements oj8 {
                 linkedHashMap4.put("privacy", new ri8(new mi8("true"), "Whether to open the privacy settings", true));
                 Unit unit10 = Unit.a;
                 this.e = sjk.m(linkedHashMap4);
-                this.d = iz4.j("https://www.alltrails.com/my/profile/edit", "https://www.alltrails.com/my/profile/edit?privacy=true", "https://www.alltrails.com/my/profile/delete");
+                this.d = iz4.j("https://www.invalid.local/my/profile/edit", "https://www.invalid.local/my/profile/edit?privacy=true", "https://www.invalid.local/my/profile/delete");
                 break;
             case 9:
                 this.b = s9Var;

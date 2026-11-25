@@ -6,7 +6,7 @@ import androidx.appcompat.widget.AppCompatImageView;
 import androidx.appcompat.widget.AppCompatRadioButton;
 import androidx.databinding.DataBinderMapperImpl;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import kotlin.Unit;
 import kotlin.jvm.internal.Intrinsics;
 

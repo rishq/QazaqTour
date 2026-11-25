@@ -17,10 +17,10 @@ public final /* data */ class NetworkEnvironment$AlphaAlltrails extends a {
     static {
         NetworkEnvironment$AlphaAlltrails networkEnvironment$AlphaAlltrails = new NetworkEnvironment$AlphaAlltrails();
         INSTANCE = networkEnvironment$AlphaAlltrails;
-        apiHost = "alpha.alltrails.com";
-        apiUrl = d6e.B("https://", networkEnvironment$AlphaAlltrails.getApiHost(), "/api/alltrails/");
+        apiHost = "alpha.invalid.local";
+        apiUrl = d6e.B("https://", networkEnvironment$AlphaAlltrails.getApiHost(), "xxxxxxxxxxxxxxx");
         shortName = "alpha";
-        websiteHost = "alpha.alltrails.com";
+        websiteHost = "alpha.invalid.local";
         websiteUrl = d6e.B("https://", networkEnvironment$AlphaAlltrails.getWebsiteHost(), "/");
     }
 

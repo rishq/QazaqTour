@@ -9,7 +9,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.ImageView;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
 import com.alltrails.byot.ui.CustomRouteEditorActivity;
 import java.lang.reflect.Method;
 import java.util.EnumMap;

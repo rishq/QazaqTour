@@ -1,6 +1,6 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.localfeed.search.ui.LocalFeedSearchFragment;
+import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
 import com.alltrails.alltrails.sync.workmanager.liveshare.LiveShareSendMissedDataWorker;
 import com.alltrails.alltrails.ui.ads.InterstitialAdActivity;
 import com.alltrails.alltrails.ui.homepage.HomepageActivity;

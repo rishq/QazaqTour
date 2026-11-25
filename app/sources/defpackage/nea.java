@@ -173,6 +173,6 @@ public interface nea {
         }
     }
 
-    @c6e("/api/alltrails/v2/areas/{area_id}/download-trails")
+    @c6e("xxxxxxxxxxxxxxxv2/areas/{area_id}/download-trails")
     Object a(@pqp("area_id") long j, @itr("after") String str, @itr("u") String str2, @itr("bundle_child_maps_for_parent_trail") boolean z, Continuation<? super lbt<a>> continuation);
 }

@@ -22,7 +22,7 @@ public final class whu {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object a(defpackage.h40 r8, com.alltrails.alltrails.community.service.privacy.a r9, defpackage.yk6 r10) {
+    public final java.lang.Object a(defpackage.h40 r8, com.alltrails.invalid.localmunity.service.privacy.a r9, defpackage.yk6 r10) {
         /*
             r7 = this;
             boolean r0 = r10 instanceof defpackage.vhu
@@ -60,7 +60,7 @@ public final class whu {
             goto L4a
         L35:
             defpackage.hzg.W(r10)
-            com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType$Map r10 = new com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType$Map
+            com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$Map r10 = new com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType$Map
             long r5 = r8.b
             r10.<init>(r5)
             r0.j = r4
@@ -87,6 +87,6 @@ public final class whu {
             kotlin.Unit r7 = kotlin.Unit.a
             return r7
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.whu.a(h40, com.alltrails.alltrails.community.service.privacy.a, yk6):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.whu.a(h40, com.alltrails.invalid.localmunity.service.privacy.a, yk6):java.lang.Object");
     }
 }

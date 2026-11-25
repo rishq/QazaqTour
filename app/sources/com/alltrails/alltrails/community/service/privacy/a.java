@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.service.privacy;
+package com.alltrails.invalid.localmunity.service.privacy;
 
 import defpackage.jwo;
 import defpackage.k530;
@@ -19,7 +19,7 @@ public abstract class a implements Serializable {
     private static final C0032a ON = new C0032a(true);
     private static final C0032a OFF = new C0032a(false);
 
-    /* JADX INFO: renamed from: com.alltrails.alltrails.community.service.privacy.a$a, reason: collision with other inner class name */
+    /* JADX INFO: renamed from: com.alltrails.invalid.localmunity.service.privacy.a$a, reason: collision with other inner class name */
     /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
     public static final class C0032a extends a {
         private final boolean value;
@@ -160,7 +160,7 @@ public abstract class a implements Serializable {
 
         public final a from(u7r u7rVar) {
             u7rVar.getClass();
-            int i = com.alltrails.alltrails.community.service.privacy.b.$EnumSwitchMapping$0[u7rVar.ordinal()];
+            int i = com.alltrails.invalid.localmunity.service.privacy.b.$EnumSwitchMapping$0[u7rVar.ordinal()];
             if (i == 1) {
                 return getPUBLIC();
             }

@@ -7,7 +7,7 @@ import kotlin.jvm.functions.Function1;
 /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
 /* JADX INFO: loaded from: classes4.dex */
 public abstract class x94 {
-    public static final List a = iz4.j(new lcf("Top Picks", "https://images.alltrails.com/eyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTE5NTU2NjQzL2MyN2ZlNDE0ODdkYzRhNGZjMWE2NmRlZjI0ODcwYTZkLmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjIwNDgiLCJoZWlnaHQiOiIyMDQ4IiwiZml0IjoiaW5zaWRlIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19"), new lcf("Hidden Gems", "https://images.alltrails.com/eyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTE5NTU2NjQzL2MyN2ZlNDE0ODdkYzRhNGZjMWE2NmRlZjI0ODcwYTZkLmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjIwNDgiLCJoZWlnaHQiOiIyMDQ4IiwiZml0IjoiaW5zaWRlIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19"), new lcf("Backpacking", "https://www.alltrails.com/api/alltrails/trails/10259625/profile_photo?size=larger_wide"), new lcf("Family Friendly", "https://www.alltrails.com/api/alltrails/v2/trails/10026989/photos/0?key=3p0t5s6b5g4g0e8k3c1j3w7y5c3m4t8i&size=larger_wide"));
+    public static final List a = iz4.j(new lcf("Top Picks", "https://images.invalid.local/eyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTE5NTU2NjQzL2MyN2ZlNDE0ODdkYzRhNGZjMWE2NmRlZjI0ODcwYTZkLmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjIwNDgiLCJoZWlnaHQiOiIyMDQ4IiwiZml0IjoiaW5zaWRlIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19"), new lcf("Hidden Gems", "https://images.invalid.local/eyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTE5NTU2NjQzL2MyN2ZlNDE0ODdkYzRhNGZjMWE2NmRlZjI0ODcwYTZkLmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjIwNDgiLCJoZWlnaHQiOiIyMDQ4IiwiZml0IjoiaW5zaWRlIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19"), new lcf("Backpacking", "https://www.invalid.localxxxxxxxxxxxxxxxtrails/10259625/profile_photo?size=larger_wide"), new lcf("Family Friendly", "https://www.invalid.localxxxxxxxxxxxxxxxv2/trails/10026989/photos/0?key=3p0t5s6b5g4g0e8k3c1j3w7y5c3m4t8i&size=larger_wide"));
 
     /* JADX WARN: Type inference fix 'apply assigned field type' failed
     java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$PrimitiveArg
@@ -131,7 +131,7 @@ public abstract class x94 {
         wceVar.H0(134192159);
         if (wceVar.t0(i & 1, i != 0)) {
             bx9 bx9Var = t94.a;
-            ss4.f.j("https://www.alltrails.com/api/alltrails/trails/10259625/profile_photo?size=larger_wide", f94.c, null, sa4.Bottom, null, oa4.Ghost, o2o.g, wceVar, 806903862, 428);
+            ss4.f.j("https://www.invalid.localxxxxxxxxxxxxxxxtrails/10259625/profile_photo?size=larger_wide", f94.c, null, sa4.Bottom, null, oa4.Ghost, o2o.g, wceVar, 806903862, 428);
         } else {
             wceVar.w0();
         }

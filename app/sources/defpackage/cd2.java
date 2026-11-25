@@ -7,7 +7,7 @@ import androidx.compose.runtime.b;
 import androidx.fragment.app.y;
 import ch.qos.logback.core.net.SyslogConstants;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import com.alltrails.alltrails.ui.homepage.HomepageState;
 import com.bumptech.glide.load.ImageHeaderParser$ImageType;
 import io.ktor.http.ContentType;

@@ -3,7 +3,7 @@ package defpackage;
 import androidx.compose.runtime.snapshots.SnapshotStateList;
 import androidx.compose.ui.tooling.PreviewActivity;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailFragment;
 import com.alltrails.alltrails.ui.report.issue.ReportIssueActivity;
 import com.alltrails.alltrails.ui.settings.privacy.settings.PrivacySettingsFragment;

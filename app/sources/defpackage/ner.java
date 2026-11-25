@@ -2,7 +2,7 @@ package defpackage;
 
 import androidx.fragment.app.Fragment;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.community.CommunityFeedConfiguration;
+import com.alltrails.invalid.localmunity.feed.community.CommunityFeedConfiguration;
 import com.alltrails.alltrails.ui.user.profile.feed.UserProfileFeedFragment;
 import kotlin.Pair;
 

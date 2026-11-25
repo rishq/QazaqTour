@@ -4,7 +4,7 @@ import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import ch.qos.logback.classic.Level;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.component.ConfirmationDialogFragment;
+import com.alltrails.invalid.localponent.ConfirmationDialogFragment;
 import com.alltrails.alltrails.ui.navigator.listdetails.ListDetailsFragment;
 import java.util.ArrayList;
 import java.util.Iterator;

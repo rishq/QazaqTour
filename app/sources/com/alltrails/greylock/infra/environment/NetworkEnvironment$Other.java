@@ -20,7 +20,7 @@ public final /* data */ class NetworkEnvironment$Other extends a {
 
     /* JADX WARN: Illegal instructions before constructor call */
     public /* synthetic */ NetworkEnvironment$Other(String str, String str2, String str3, String str4, String str5, int i, DefaultConstructorMarker defaultConstructorMarker) {
-        String strB = (i & 2) != 0 ? d6e.B("https://", str, "/api/alltrails/") : str2;
+        String strB = (i & 2) != 0 ? d6e.B("https://", str, "xxxxxxxxxxxxxxx") : str2;
         String str6 = (i & 4) != 0 ? str : str3;
         this(str, strB, str6, (i & 8) != 0 ? str : str4, (i & 16) != 0 ? d6e.B("https://", str6, "/") : str5);
     }

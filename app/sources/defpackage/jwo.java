@@ -2,8 +2,8 @@ package defpackage;
 
 import ch.qos.logback.classic.db.names.ColumnName;
 import ch.qos.logback.classic.db.names.DBNameResolver;
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.mapbox.bindgen.Value;
 import com.mapbox.maps.StyleManager;
 import io.embrace.android.embracesdk.internal.instrumentation.HucLiteInstrumentationProvider;

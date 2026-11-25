@@ -7,7 +7,7 @@ import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import androidx.recyclerview.widget.RecyclerView;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
 import com.alltrails.alltrails.ui.navigator.overflowmenu.settings.SettingsFragment;
 import com.alltrails.alltrails.ui.navigator.overflowmenu.settings.units.UnitsFragment;
 import com.alltrails.alltrails.ui.sharing.BaseShareFragment;

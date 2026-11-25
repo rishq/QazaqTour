@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import androidx.fragment.app.Fragment;
-import com.alltrails.alltrails.community.feed.community.PagedCommunityFeedFragment;
+import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
 import com.alltrails.alltrails.ui.observations.ObservationsActivity;
 import com.alltrails.alltrails.ui.settings.advanced.opensource.OpenSourceAttributionFragment;
 import com.alltrails.infra.deeplink.navtypes.LogbookEntryPoint;

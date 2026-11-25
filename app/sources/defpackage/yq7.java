@@ -1837,8 +1837,8 @@ public final class yq7 extends bl20 implements lf7, mf7, lv20, st20, hxa, dio, a
             n3l n3lVar = vieVar.d;
             Double dValueOf2 = n3lVar != null ? Double.valueOf(n3lVar.a) : null;
             g50 g50Var = h50Var.l;
-            com.alltrails.alltrails.community.service.privacy.a aVar = h50Var.m;
-            arrayList2.add(new lr20(j, j2, j3, str8, str10, str12, str14, str16, str18, i3, d, d2, dValueOf2, g50Var, aVar != null ? Boolean.valueOf(aVar.equals(com.alltrails.alltrails.community.service.privacy.a.Companion.getPUBLIC())) : null, h50Var.n));
+            com.alltrails.invalid.localmunity.service.privacy.a aVar = h50Var.m;
+            arrayList2.add(new lr20(j, j2, j3, str8, str10, str12, str14, str16, str18, i3, d, d2, dValueOf2, g50Var, aVar != null ? Boolean.valueOf(aVar.equals(com.alltrails.invalid.localmunity.service.privacy.a.Companion.getPUBLIC())) : null, h50Var.n));
             uid = str19;
         }
         String str20 = uid;

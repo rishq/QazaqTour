@@ -8,7 +8,7 @@ import android.widget.Toast;
 import androidx.fragment.app.q;
 import ch.qos.logback.classic.Level;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.feed.singlepost.SingleCommunityFeedPostFragment;
+import com.alltrails.invalid.localmunity.feed.singlepost.SingleCommunityFeedPostFragment;
 import com.alltrails.alltrails.ui.map.TrackingSaveTrailSelectionListFragment;
 import com.alltrails.alltrails.ui.trail.TrailDetailsFragment;
 import com.userleap.Sprig;

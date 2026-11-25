@@ -202,7 +202,7 @@ public abstract class hrw {
         bxr bxrVar = cxr.b;
         bxrVar.getClass();
         try {
-            return "https://api-v5.alltrails.com/api/alltrails/v3/profile_photos/" + gfj.e0(bxrVar, intRange) + "/image?size=small&key=" + z7v.a("VSVyEmxVWhNSCAQKbj1aG3k0ZlRQJWEbbzV0EX85XAs=") + "&show_placeholder=yes";
+            return "https://invalid.local.invalixxxxxxxxxxxxxxxv3/profile_photos/" + gfj.e0(bxrVar, intRange) + "/image?size=small&key=" + z7v.a("VSVyEmxVWhNSCAQKbj1aG3k0ZlRQJWEbbzV0EX85XAs=") + "&show_placeholder=yes";
         } catch (IllegalArgumentException e) {
             wg3.r(e.getMessage());
             return null;

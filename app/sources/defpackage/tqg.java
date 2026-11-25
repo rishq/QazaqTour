@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.alltrails.ui.recordingdetail.RecordingDetailActivity;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;
@@ -284,11 +284,11 @@ public final class tqg extends lwx implements Function2 {
             defpackage.hzg.W(r10)
             k8r r10 = r1.c
             r0.getClass()
-            com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType r4 = defpackage.i50.getPrivacyType(r0)
+            com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType r4 = defpackage.i50.getPrivacyType(r0)
             e6x r8 = r1.l
             java.lang.Object r8 = r8.getValue()
             ngs r8 = (defpackage.ngs) r8
-            com.alltrails.alltrails.community.service.privacy.a r8 = r8.f
+            com.alltrails.invalid.localmunity.service.privacy.a r8 = r8.f
             r9.j = r2
             r9.i = r7
             java.lang.Object r10 = r10.i(r4, r8, r9)

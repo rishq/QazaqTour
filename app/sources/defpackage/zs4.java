@@ -82,7 +82,7 @@ public final /* synthetic */ class zs4 implements Function0 {
                 return Unit.a;
             default:
                 Intent intent = new Intent("android.intent.action.VIEW");
-                intent.setData(Uri.parse("https://support.alltrails.com/hc/en-us/articles/27502744045716-Mapbox-Downloader-Upgrade"));
+                intent.setData(Uri.parse("https://support.invalid.local/hc/en-us/articles/27502744045716-Mapbox-Downloader-Upgrade"));
                 context.startActivity(intent);
                 return Unit.a;
         }

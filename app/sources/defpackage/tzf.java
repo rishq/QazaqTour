@@ -8,7 +8,7 @@ import androidx.fragment.app.a;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.localfeed.search.ui.LocalFeedSearchFragment;
+import com.alltrails.invalid.localmunity.localfeed.search.ui.LocalFeedSearchFragment;
 import com.alltrails.alltrails.ui.map.util.MapDisplayFragment;
 import com.alltrails.alltrails.ui.map.util.mapcontrols.MapControlsFragment;
 import com.alltrails.alltrails.ui.util.LocationPromptFragment;

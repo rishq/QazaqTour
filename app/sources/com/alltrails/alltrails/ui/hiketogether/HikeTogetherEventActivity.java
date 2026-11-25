@@ -104,7 +104,7 @@ public final class HikeTogetherEventActivity extends z13 {
     public static String K(String str) {
         String websiteHost = ri1.a.c().getWebsiteHost();
         if (StringsKt.T(websiteHost)) {
-            websiteHost = "alltrails.com";
+            websiteHost = "invalid.local";
         }
         return u.k("https://", websiteHost, "/event/", str, "?utm_campaign=mobile-android");
     }

@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import android.net.Uri;
-import com.alltrails.alltrails.community.feed.community.PagedCommunityFeedFragment;
+import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
 import com.alltrails.alltrails.ui.contentlist.collablists.privacy.PrivateContentsInListModalDialog;
 import com.alltrails.alltrails.ui.parks.ParkActivity;
 import com.alltrails.alltrails.ui.parks.ParkActivityNavigationBehavior$MapCtaDestination$NavigateToParkListMap;
@@ -192,7 +192,7 @@ public final /* synthetic */ class o0o implements Function0 {
                 return Unit.a;
             case ct10.DISPLAYSPEED_FIELD_NUMBER /* 27 */:
                 PrivacySettingsFragment privacySettingsFragment = (PrivacySettingsFragment) this.c;
-                com.alltrails.alltrails.community.service.privacy.a aVar = (com.alltrails.alltrails.community.service.privacy.a) this.d;
+                com.alltrails.invalid.localmunity.service.privacy.a aVar = (com.alltrails.invalid.localmunity.service.privacy.a) this.d;
                 vs5 vs5Var = PrivacySettingsFragment.h;
                 m9r m9rVarT = privacySettingsFragment.T();
                 m9rVarT.m.l(null);

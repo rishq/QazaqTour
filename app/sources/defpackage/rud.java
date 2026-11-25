@@ -4,7 +4,7 @@ import android.os.Bundle;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.q;
 import androidx.fragment.app.y;
-import com.alltrails.alltrails.community.connections.friendsuggestionspage.FriendSuggestionsFragment;
+import com.alltrails.invalid.localmunity.connections.friendsuggestionspage.FriendSuggestionsFragment;
 import com.alltrails.ui.alerts.compose.UiAlertDialogFragment;
 import com.alltrails.ui.alerts.compose.UiAlertSnackbarDialogFragment;
 import com.alltrails.ui.alerts.domain.UiAlert$Parameters;

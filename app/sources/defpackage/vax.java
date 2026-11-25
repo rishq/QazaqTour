@@ -1,7 +1,7 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.service.privacy.PrivacyPreferenceType;
-import com.alltrails.alltrails.community.service.privacy.a;
+import com.alltrails.invalid.localmunity.service.privacy.PrivacyPreferenceType;
+import com.alltrails.invalid.localmunity.service.privacy.a;
 import com.alltrails.infra.db.database.user.UserDatabase;
 import io.netty.handler.codec.http.HttpConstants;
 import java.util.ArrayList;

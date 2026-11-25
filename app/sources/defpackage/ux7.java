@@ -1,13 +1,13 @@
 package defpackage;
 
-import com.alltrails.alltrails.community.activitytabs.ActivityTabsFragment;
-import com.alltrails.alltrails.community.connections.connectpage.ConnectionsFragment;
-import com.alltrails.alltrails.community.connections.integrations.permission.ConnectPermissionPromptFragment;
-import com.alltrails.alltrails.community.connections.integrations.suggestions.ConnectSuggestionsFragment;
-import com.alltrails.alltrails.community.feed.community.PagedCommunityFeedFragment;
-import com.alltrails.alltrails.community.feed.community.b;
-import com.alltrails.alltrails.community.feedpages.CommunityFeedPagesFragment;
-import com.alltrails.alltrails.community.notifications.NotificationsInboxFragment;
+import com.alltrails.invalid.localmunity.activitytabs.ActivityTabsFragment;
+import com.alltrails.invalid.localmunity.connections.connectpage.ConnectionsFragment;
+import com.alltrails.invalid.localmunity.connections.integrations.permission.ConnectPermissionPromptFragment;
+import com.alltrails.invalid.localmunity.connections.integrations.suggestions.ConnectSuggestionsFragment;
+import com.alltrails.invalid.localmunity.feed.community.PagedCommunityFeedFragment;
+import com.alltrails.invalid.localmunity.feed.community.b;
+import com.alltrails.invalid.localmunity.feedpages.CommunityFeedPagesFragment;
+import com.alltrails.invalid.localmunity.notifications.NotificationsInboxFragment;
 import com.alltrails.alltrails.ui.connections.ConnectionsListFragment;
 import com.alltrails.alltrails.ui.contentlist.ContentListFragment;
 

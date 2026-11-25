@@ -374,7 +374,7 @@ public final /* synthetic */ class li5 implements y3e {
                 if (wceVar19.t0(iIntValue19 & 1, (iIntValue19 & 17) != 16)) {
                     Object objO1 = wceVar19.o0();
                     if (objO1 == pk5Var) {
-                        objO1 = new oeg("https://www.alltrails.com/api/alltrails/v2/trails/10038928/photos/0?size=larger_wide&key=3p0t5s6b5g4g0e8k3c1j3w7y5c3m4t8i", "", wdg.c, null, null, false, null, false, false, null, null, null, null, null, null, 65528);
+                        objO1 = new oeg("https://www.invalid.localxxxxxxxxxxxxxxxv2/trails/10038928/photos/0?size=larger_wide&key=3p0t5s6b5g4g0e8k3c1j3w7y5c3m4t8i", "", wdg.c, null, null, false, null, false, false, null, null, null, null, null, null, 65528);
                         wceVar19.R0(objO1);
                     }
                     final oeg oegVar = (oeg) objO1;

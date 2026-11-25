@@ -1,4 +1,4 @@
-package com.alltrails.alltrails.community.service.privacy;
+package com.alltrails.invalid.localmunity.service.privacy;
 
 import defpackage.u7r;
 

@@ -7,7 +7,7 @@ import android.os.Environment;
 import android.view.MenuItem;
 import androidx.activity.ComponentActivity;
 import com.alltrails.alltrails.R;
-import com.alltrails.alltrails.community.connections.connectionrequestspage.ConnectionRequestsFragment;
+import com.alltrails.invalid.localmunity.connections.connectionrequestspage.ConnectionRequestsFragment;
 import com.alltrails.alltrails.ui.settings.contacts.sync.ContactSettingsFragment;
 import com.alltrails.alltrails.ui.user.CalorieInfoFragment;
 import com.alltrails.cmty.collab.lists.ui.collaboratorsdrawer.CollaboratorsDrawerFragment;
