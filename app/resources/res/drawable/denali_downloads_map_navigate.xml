@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:height="@dimen/download_navigate_icon_size"
+        android:width="@dimen/download_navigate_icon_size">
+        <shape android:shape="oval">
+            <solid android:color="?attr/denaliColorBackgroundPrimary"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:height="@dimen/download_navigate_drawable_size"
+        android:width="@dimen/download_navigate_drawable_size"
+        android:drawable="@drawable/ic_denali_location"/>
+</layer-list>

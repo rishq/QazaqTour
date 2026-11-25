@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textColor="?attr/denaliColorTextPrimary"
+    android:tag="layout/comment_view_previous_comments_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_12"
+    android:layout_marginBottom="@dimen/space_24"
+    android:text="@string/view_previous_comments"
+    android:layout_marginHorizontal="@dimen/space_24"
+    style="?attr/denaliTextBold200"/>

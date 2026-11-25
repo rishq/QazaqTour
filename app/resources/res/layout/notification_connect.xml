@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/notificationRowContainer"
+    android:tag="layout/notification_connect_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:id="@+id/userImageThumbnail"
+        android:background="@drawable/circular_secondary_background"
+        android:layout_width="@dimen/notification_connect_cta_avatar_size"
+        android:layout_height="@dimen/notification_connect_cta_avatar_size"
+        android:layout_marginTop="@dimen/space_8"
+        android:layout_marginBottom="@dimen/space_8"
+        android:layout_marginStart="@dimen/space_24"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:layout_gravity="center"
+            android:layout_width="@dimen/notification_connect_cta_icon_size"
+            android:layout_height="@dimen/notification_connect_cta_icon_size"
+            android:src="@drawable/ic_denali_connect"
+            android:contentDescription="@string/connect_with_your_community"/>
+    </FrameLayout>
+    <TextView
+        android:id="@+id/primaryText"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/standard_spacing"
+        app:layout_constraintBottom_toTopOf="@+id/secondaryText"
+        app:layout_constraintStart_toEndOf="@+id/userImageThumbnail"
+        app:layout_constraintTop_toTopOf="@+id/userImageThumbnail"
+        app:layout_constraintVertical_chainStyle="packed"
+        style="?attr/denaliTextBold100"/>
+    <TextView
+        android:id="@+id/secondaryText"
+        android:tag="binding_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/standard_spacing"
+        app:layout_constraintBottom_toBottomOf="@+id/userImageThumbnail"
+        app:layout_constraintStart_toEndOf="@+id/userImageThumbnail"
+        app:layout_constraintTop_toBottomOf="@+id/primaryText"
+        app:layout_constraintVertical_chainStyle="packed"
+        style="?attr/denaliText100Secondary"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.facebook.shimmer.ShimmerFrameLayout
+        android:id="@+id/mapShimmer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="?attr/denaliShimmerStyle">
+        <androidx.cardview.widget.CardView
+            android:id="@+id/mapThumbnailLayout"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            app:cardCornerRadius="@dimen/radius_lg"
+            app:cardElevation="0dp">
+            <ImageView
+                android:id="@+id/thumbnailImage"
+                android:background="?attr/denaliColorBackgroundSecondary"
+                android:focusable="true"
+                android:clickable="true"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:foreground="?attr/selectableItemBackground"
+                android:scaleType="centerCrop"
+                android:importantForAccessibility="no"/>
+            <com.alltrails.denali.view.DenaliButtonElevatedMedium
+                android:layout_gravity="end|bottom"
+                android:id="@+id/expandIcon"
+                android:background="@drawable/trail_details_expand"
+                android:layout_width="@dimen/space_48"
+                android:layout_height="@dimen/space_48"
+                android:layout_margin="@dimen/space_16"/>
+        </androidx.cardview.widget.CardView>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+</FrameLayout>

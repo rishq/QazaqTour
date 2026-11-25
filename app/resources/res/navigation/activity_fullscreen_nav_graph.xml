@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/activity_fullscreen_nav_graph"
+    app:startDestination="@+id/fullscreen_home">
+    <fragment
+        android:label="FlyoverFragment"
+        android:name="com.alltrails.alltrails.ui.trail.flyovers.ui.FlyoverFragment"
+        android:id="@+id/flyoverFragment">
+        <argument
+            android:name="trailId"
+            android:defaultValue="0"
+            app:argType="integer"/>
+        <argument
+            android:name="trailName"
+            android:defaultValue="0"
+            app:argType="string"/>
+        <argument
+            android:name="trailLocation"
+            android:defaultValue="0"
+            app:argType="string"/>
+    </fragment>
+    <fragment
+        android:name="com.alltrails.alltrails.ui.FullscreenHomeFragment"
+        android:id="@+id/fullscreen_home">
+        <action
+            android:id="@+id/action_placeholder_to_flyoverFragment"
+            app:destination="@+id/flyoverFragment"
+            app:enterAnim="@anim/slide_up_in"
+            app:exitAnim="@anim/slide_down_out"/>
+    </fragment>
+</navigation>

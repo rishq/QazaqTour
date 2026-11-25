@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.compose.ui.platform.ComposeView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/skeleton_loader_container"
+    android:tag="layout/trail_card_skeleton_loader_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"/>

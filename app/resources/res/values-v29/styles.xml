@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.SplashScreen" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowLayoutInDisplayCutoutMode">1</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+    <style name="Base.Theme.SplashScreen.Light" parent="@style/Base.Theme.SplashScreen">
+    </style>
+    <style name="userleap_browser_theme" parent="@style/Theme.MaterialComponents.DayNight">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="bottomSheetDialogTheme">@style/userleap_bottom_sheet_dialog_theme</item>
+        <item name="colorAccent">@color/userleap_colorAccent</item>
+        <item name="colorControlNormal">@color/userleap_browser_chrome_content</item>
+        <item name="colorPrimary">@color/userleap_colorPrimary</item>
+    </style>
+</resources>

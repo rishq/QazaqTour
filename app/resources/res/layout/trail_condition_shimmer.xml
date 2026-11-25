@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:tag="layout/trail_condition_shimmer_0"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/trail_condition_shimmer_card_height"
+    android:layout_marginEnd="@dimen/space_12"
+    style="?attr/denaliShimmerStyle">
+    <View
+        android:background="@drawable/rounded_greylightdark_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</com.facebook.shimmer.ShimmerFrameLayout>

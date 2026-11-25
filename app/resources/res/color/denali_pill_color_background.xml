@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_selected="true"
+        android:state_pressed="true"
+        android:color="@color/color_interactive_primary_press"/>
+    <item
+        android:state_selected="true"
+        android:state_pressed="false"
+        android:color="@color/color_interactive_primary"/>
+    <item
+        android:state_selected="false"
+        android:state_pressed="false"
+        android:color="@color/color_background_secondary"/>
+    <item
+        android:state_selected="false"
+        android:state_pressed="true"
+        android:color="@color/color_background_secondary_press"/>
+</selector>

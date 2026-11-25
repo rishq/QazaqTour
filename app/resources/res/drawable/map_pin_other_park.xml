@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="37dp"
+    android:width="35dp"
+    android:viewportWidth="35"
+    android:viewportHeight="37">
+    <path
+        android:fillColor="@drawable/_map_pin_other_park__0_res_0x7f08000f"
+        android:pathData="M5.5,33a12,4 0,1 0,24 0a12,4 0,1 0,-24 0z"/>
+    <path
+        android:fillColor="#458134"
+        android:pathData="M17.5,17m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M17.5,17m-12.75,0a12.75,12.75 0,1 1,25.5 0a12.75,12.75 0,1 1,-25.5 0"
+        android:strokeColor="#ffffff"
+        android:strokeWidth="1.5"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M13.5,29L16.257,32.389C16.59,32.796 17.045,33 17.5,33C17.955,33 18.41,32.796 18.743,32.389L21.5,29H13.5Z"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M19,14.828C19,14.828 20.073,15.793 21,15.793C21.5,15.793 22,15.279 22,14.828C22,13.704 19.019,12.7 18.142,10.43C18.042,10.171 17.786,10 17.5,10C17.214,10 16.958,10.171 16.858,10.43C15.981,12.7 13,13.704 13,14.828C13,15.279 13.5,15.793 14,15.793C14.927,15.793 16,14.828 16,14.828C16,17.724 12.5,18.207 12.5,19.655C12.5,20.194 12.995,20.621 13.5,20.621C14.083,20.621 14.698,20.278 15.215,19.915C15.626,19.627 16.202,19.917 16.202,20.407L16.202,24H18.798L18.798,20.407C18.798,19.917 19.374,19.627 19.785,19.915C20.302,20.278 20.917,20.621 21.5,20.621C22.005,20.621 22.5,20.194 22.5,19.655C22.5,18.207 19,17.724 19,14.828Z"/>
+</vector>

@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="accessibility_distance_kilometers_unit_only">
+        <item quantity="one">%1$s kilometer</item>
+        <item quantity="other">%1$s kilometers</item>
+    </plurals>
+    <plurals name="accessibility_distance_miles_unit_only">
+        <item quantity="one">%1$s mile</item>
+        <item quantity="other">%1$s miles</item>
+    </plurals>
+    <plurals name="accessibility_elevation_feet_unit_only">
+        <item quantity="one">%1$s foot</item>
+        <item quantity="other">%1$s feet</item>
+    </plurals>
+    <plurals name="accessibility_elevation_meters_unit_only">
+        <item quantity="one">%1$s meter</item>
+        <item quantity="other">%1$s meters</item>
+    </plurals>
+    <plurals name="accessibility_time_hours_unit_only">
+        <item quantity="one">%1$d hour</item>
+        <item quantity="other">%1$d hours</item>
+    </plurals>
+    <plurals name="accessibility_time_minutes_unit_only">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <plurals name="activities_plural">
+        <item quantity="one">%1$d activity</item>
+        <item quantity="many">%1$d activities</item>
+        <item quantity="other">%1$d activities</item>
+    </plurals>
+    <plurals name="activity_summary_streak_months">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d month</item>
+    </plurals>
+    <plurals name="alert_banner_alerts">
+        <item quantity="one">%1$d alert</item>
+        <item quantity="other">%1$d alerts</item>
+    </plurals>
+    <plurals name="area_card_trails_text">
+        <item quantity="one">%1$d trail</item>
+        <item quantity="other">%1$d trails</item>
+    </plurals>
+    <plurals name="condition_report_sheet_reported_days_ago">
+        <item quantity="one">Reported 1 day ago</item>
+        <item quantity="other">Reported %1$d days ago</item>
+    </plurals>
+    <plurals name="condition_report_sheet_you_reported_days_ago">
+        <item quantity="one">You reported 1 day ago • Public</item>
+        <item quantity="other">You reported %1$d days ago • Public</item>
+    </plurals>
+    <plurals name="custom_routes_list_item_description">
+        <item quantity="zero">@string/custom_routes_list_item_description_zero</item>
+        <item quantity="one">@string/custom_routes_list_item_description_one</item>
+        <item quantity="other">@string/custom_routes_list_item_description_many</item>
+    </plurals>
+    <plurals name="custom_routes_map_list_item_description">
+        <item quantity="zero">@string/custom_routes_map_list_item_description_zero</item>
+        <item quantity="one">@string/custom_routes_map_list_item_description_one</item>
+        <item quantity="other">@string/custom_routes_map_list_item_description_many</item>
+    </plurals>
+    <plurals name="download_area_button_trails_text">
+        <item quantity="one">Download %1$d trail</item>
+        <item quantity="other">Download %1$d trails</item>
+    </plurals>
+    <plurals name="download_group_notification_text">
+        <item quantity="one">%d Download in progress</item>
+        <item quantity="other">%d Downloads in progress</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Fast forward %d second</item>
+        <item quantity="other">Fast forward %d seconds</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Rewind %d second</item>
+        <item quantity="other">Rewind %d seconds</item>
+    </plurals>
+    <plurals name="feature_benefits_entry_banner_days">
+        <item quantity="one">%1s day left</item>
+        <item quantity="other">%1s days left</item>
+    </plurals>
+    <plurals name="feature_benefits_entry_banner_hours">
+        <item quantity="one">%1s hour left</item>
+        <item quantity="other">%1s hours left</item>
+    </plurals>
+    <plurals name="followers_count">
+        <item quantity="one">%s follower</item>
+        <item quantity="many">%s followers</item>
+        <item quantity="other">%s followers</item>
+    </plurals>
+    <plurals name="guides">
+        <item quantity="one">%1$d guide</item>
+        <item quantity="many">%1$d guides</item>
+        <item quantity="other">%1$d guides</item>
+    </plurals>
+    <plurals name="hike_together_attending">
+        <item quantity="one">%d attending</item>
+        <item quantity="other">%d attending</item>
+    </plurals>
+    <plurals name="kilometers">
+        <item quantity="one">kilometer</item>
+        <item quantity="other">kilometers</item>
+    </plurals>
+    <plurals name="list_default_description">
+        <item quantity="other">%1$s saved</item>
+    </plurals>
+    <plurals name="list_item_count">
+        <item quantity="one">%1$s item</item>
+        <item quantity="other">%1$s items</item>
+    </plurals>
+    <plurals name="list_item_map_count">
+        <item quantity="one">%1$d map</item>
+        <item quantity="many">%1$d maps</item>
+        <item quantity="other">%1$d maps</item>
+    </plurals>
+    <plurals name="list_item_recording_count">
+        <item quantity="one">%1$d activity</item>
+        <item quantity="many">%1$d activities</item>
+        <item quantity="other">%1$d activities</item>
+    </plurals>
+    <plurals name="list_item_trail_count">
+        <item quantity="one">%1$d trail</item>
+        <item quantity="many">%1$d trails</item>
+        <item quantity="other">%1$d trails</item>
+    </plurals>
+    <plurals name="list_item_trail_count_string">
+        <item quantity="one">%1$s trail</item>
+        <item quantity="many">%1$s trails</item>
+        <item quantity="other">%1$s trails</item>
+    </plurals>
+    <plurals name="manage_subscription_banner_trial_days">
+        <item quantity="one">There is &lt;b&gt;%1$d day left&lt;/b&gt; in your free trial.</item>
+        <item quantity="other">There are &lt;b&gt;%1$d days left&lt;/b&gt; in your free trial.</item>
+    </plurals>
+    <plurals name="manage_subscription_banner_trial_hours">
+        <item quantity="one">There is &lt;b&gt;%1$d hour left&lt;/b&gt; in your free trial.</item>
+        <item quantity="other">There are &lt;b&gt;%1$d hours left&lt;/b&gt; in your free trial.</item>
+    </plurals>
+    <plurals name="manage_subscription_banner_trial_reminder">
+        <item quantity="one">There are &lt;b&gt;%2$d days left&lt;/b&gt; in your free trial. You&apos;ll get a reminder in %1$d day.</item>
+        <item quantity="other">There are &lt;b&gt;%2$d days left&lt;/b&gt; in your free trial. You&apos;ll get a reminder in %1$d days.</item>
+    </plurals>
+    <plurals name="message_delete_track_confirmation">
+        <item quantity="one">Are you sure you want to delete this activity?</item>
+        <item quantity="many">Are you sure you want to delete these %d activities?</item>
+        <item quantity="other">Are you sure you want to delete these %d activities?</item>
+    </plurals>
+    <plurals name="miles">
+        <item quantity="one">mile</item>
+        <item quantity="other">miles</item>
+    </plurals>
+    <plurals name="months_ago">
+        <item quantity="one">%1$d month ago</item>
+        <item quantity="other">%1$d months ago</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="navigator_segments_show_more">
+        <item quantity="one">Show %1$s more</item>
+        <item quantity="other">Show %1$s more</item>
+    </plurals>
+    <plurals name="nb_reviews">
+        <item quantity="one">%1$d review</item>
+        <item quantity="many">%1$d reviews</item>
+        <item quantity="other">%1$d reviews</item>
+    </plurals>
+    <plurals name="observation_offline_notification_title">
+        <item quantity="one">@string/observation_offline_notification_title_one</item>
+        <item quantity="other">@string/observation_offline_notification_title_other</item>
+    </plurals>
+    <plurals name="observation_sighting">
+        <item quantity="one">Sighting</item>
+        <item quantity="other">Sightings</item>
+    </plurals>
+    <plurals name="observation_sighting_count">
+        <item quantity="one">%d sighting</item>
+        <item quantity="other">%d sightings</item>
+    </plurals>
+    <plurals name="observation_species">
+        <item quantity="one">Species</item>
+        <item quantity="other">Species</item>
+    </plurals>
+    <plurals name="other_lists">
+        <item quantity="one">and 1 other list</item>
+        <item quantity="other">and %1$d other lists</item>
+    </plurals>
+    <plurals name="other_word">
+        <item quantity="one">other</item>
+        <item quantity="other">others</item>
+    </plurals>
+    <plurals name="overlays_selected_prefix">
+        <item quantity="one">Layers button. %1d overlay selected.</item>
+        <item quantity="other">Layers button. %1d overlays selected.</item>
+    </plurals>
+    <plurals name="park_download_education_trail_count">
+        <item quantity="one">%1$d trail</item>
+        <item quantity="other">%1$d trails</item>
+    </plurals>
+    <plurals name="park_list_trails_and_location">
+        <item quantity="one">%1$d trail • %2$s</item>
+        <item quantity="other">%1$d trails • %2$s</item>
+    </plurals>
+    <plurals name="parks">
+        <item quantity="one">%1$d park</item>
+        <item quantity="many">%1$d parks</item>
+        <item quantity="other">%1$d parks</item>
+    </plurals>
+    <plurals name="parks_passport_stamp_share_parks_visited_stack_layout_non_us_locale">
+        <item quantity="one">I visited %1$s US national park!</item>
+        <item quantity="other">I visited %1$s US national parks!</item>
+    </plurals>
+    <plurals name="parks_passport_stamp_share_parks_visited_stack_layout_us_locale">
+        <item quantity="one">I visited %1$s national park!</item>
+        <item quantity="other">I visited %1$s national parks!</item>
+    </plurals>
+    <plurals name="parks_passport_stamp_share_parks_visited_sticker_layout_non_us_locale">
+        <item quantity="one">US national park visited</item>
+        <item quantity="other">US national parks visited</item>
+    </plurals>
+    <plurals name="parks_passport_stamp_share_parks_visited_sticker_layout_us_locale">
+        <item quantity="one">National park visited</item>
+        <item quantity="other">National parks visited</item>
+    </plurals>
+    <plurals name="plural_reviews_mention">
+        <item quantity="one">%1$d review mentioned &quot;%2$s&quot;</item>
+        <item quantity="other">%1$d reviews mentioned &quot;%2$s&quot;</item>
+    </plurals>
+    <plurals name="progress_card_label_completed_count">
+        <item quantity="one">Completed</item>
+        <item quantity="other">Completed</item>
+    </plurals>
+    <plurals name="retention_discount_plan_ends_tout">
+        <item quantity="one">Your plan ends in %1$s day</item>
+        <item quantity="other">Your plan ends in %1$s days</item>
+    </plurals>
+    <plurals name="retention_discount_trial_ends_tout">
+        <item quantity="one">Your trial ends in %1$s day</item>
+        <item quantity="other">Your trial ends in %1$s days</item>
+    </plurals>
+    <plurals name="review_helpful_count_content_description">
+        <item quantity="one">%1$d person found this helpful</item>
+        <item quantity="other">%1$d people found this helpful</item>
+    </plurals>
+    <plurals name="review_photos_pick_or_auto_upload_dialog_photos_subtitle">
+        <item quantity="one">Are you sure you&apos;d like to upload %d photo?</item>
+        <item quantity="other">Are you sure you&apos;d like to upload %d photos?</item>
+    </plurals>
+    <plurals name="reviews_search_filter_show_results_button">
+        <item quantity="one">Show %1$s review</item>
+        <item quantity="other">Show %1$s reviews</item>
+    </plurals>
+    <plurals name="saved_list_progress_button_completed">
+        <item quantity="one">%1$s completed</item>
+        <item quantity="other">%1$s completed</item>
+    </plurals>
+    <plurals name="saved_list_progress_completed">
+        <item quantity="one">%1$s of %2$s completed</item>
+        <item quantity="other">%1$s of %2$s completed</item>
+    </plurals>
+    <plurals name="saved_list_progress_completed_label">
+        <item quantity="one">completed</item>
+        <item quantity="other">completed</item>
+    </plurals>
+    <plurals name="surface_type_summary_others">
+        <item quantity="one">+%1$d</item>
+        <item quantity="other">+%1$d</item>
+    </plurals>
+    <plurals name="trip_assistant_time_of_year_days_summary">
+        <item quantity="one">%1$s day</item>
+        <item quantity="other">%1$s days</item>
+    </plurals>
+    <plurals name="trip_assistant_time_of_year_month_summary">
+        <item quantity="one">%1$s - %2$s day</item>
+        <item quantity="other">%1$s - %2$s days</item>
+    </plurals>
+    <plurals name="user_stats_activities_plural">
+        <item quantity="one">Activity</item>
+        <item quantity="other">Activities</item>
+    </plurals>
+    <plurals name="user_stats_lists_plural">
+        <item quantity="zero">Lists</item>
+        <item quantity="one">List</item>
+        <item quantity="other">Lists</item>
+    </plurals>
+    <plurals name="user_stats_maps_plural">
+        <item quantity="zero">Maps</item>
+        <item quantity="one">Map</item>
+        <item quantity="other">Maps</item>
+    </plurals>
+    <plurals name="weeks_ago">
+        <item quantity="one">%1$d week ago</item>
+        <item quantity="other">%1$d weeks ago</item>
+    </plurals>
+    <plurals name="x_from_y_results_content_description">
+        <item quantity="one">%1$d from %2$d result</item>
+        <item quantity="other">%1$d from %2$d results</item>
+    </plurals>
+    <plurals name="x_out_of_y">
+        <item quantity="one">%1$d / %2$d</item>
+        <item quantity="other">%1$d / %2$d</item>
+    </plurals>
+    <plurals name="x_out_of_y_results">
+        <item quantity="one">%1$d / %2$d result</item>
+        <item quantity="other">%1$d / %2$d results</item>
+    </plurals>
+</resources>

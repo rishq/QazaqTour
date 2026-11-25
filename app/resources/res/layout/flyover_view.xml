@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.mapbox.maps.MapView
+        android:id="@+id/flyoverMapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:mapbox_attributionGravity="end|bottom"
+        app:mapbox_attributionMarginBottom="@dimen/space_8"
+        app:mapbox_attributionMarginRight="@dimen/space_8"
+        app:mapbox_compassEnabled="false"
+        app:mapbox_logoGravity="end|bottom"
+        app:mapbox_logoMarginBottom="@dimen/space_8"
+        app:mapbox_logoMarginRight="@dimen/space_40"/>
+</FrameLayout>

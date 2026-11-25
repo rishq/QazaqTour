@@ -1,0 +1,27 @@
+{
+  "version": 8,
+  "sources": {
+    "osm": {
+      "type": "raster",
+      "tiles": [
+        "http://localhost:{PORT}/osm/{z}/{x}/{y}/1.png"
+      ],
+      "attribution": "© <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\">OpenStreetMap</a> contributors",
+      "tileSize": 256,
+      "maxzoom": 19,
+      "minzoom": 0
+    }
+  },
+  "layers": [
+    {
+      "id": "osm",
+      "type": "raster",
+      "source": "osm",
+      "attribution": "© <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\">OpenStreetMap</a> contributors",
+      "tileSize": 256,
+      "maxzoom": 19,
+      "minzoom": 0
+    }
+  ],
+  "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf"
+}

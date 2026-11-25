@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_share_profile"
+        android:title="@string/profile_menu_share_profile"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_remove_follower"
+        android:title="@string/remove_follower"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_report_block_user"
+        android:title="@string/report_and_block"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_unblock_user"
+        android:title="@string/unblock"
+        app:showAsAction="never"/>
+</menu>

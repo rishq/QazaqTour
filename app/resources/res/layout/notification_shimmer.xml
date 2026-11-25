@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/notification_shimmer_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="?attr/denaliShimmerStyle">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <View
+            android:id="@+id/shimmerThumbnail"
+            android:background="@drawable/circular_secondary_background"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="@dimen/space_16"
+            android:layout_marginVertical="@dimen/space_8"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <View
+            android:id="@+id/firstTextShimmer"
+            android:background="@drawable/rounded_greylightdark_background"
+            android:layout_width="@dimen/notification_shimmer_first_line_width"
+            android:layout_height="@dimen/notification_shimmer_line_height"
+            android:layout_marginTop="@dimen/notification_shimmer_line_margin"
+            android:layout_marginStart="@dimen/standard_spacing"
+            app:layout_constraintStart_toEndOf="@+id/shimmerThumbnail"
+            app:layout_constraintTop_toTopOf="@+id/shimmerThumbnail"/>
+        <View
+            android:id="@+id/secondTextShimmer"
+            android:background="@drawable/rounded_greylightdark_background"
+            android:layout_width="@dimen/notification_shimmer_second_line_width"
+            android:layout_height="@dimen/notification_shimmer_line_height"
+            android:layout_marginTop="@dimen/space_12"
+            android:layout_marginStart="@dimen/standard_spacing"
+            app:layout_constraintStart_toEndOf="@+id/shimmerThumbnail"
+            app:layout_constraintTop_toBottomOf="@+id/firstTextShimmer"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

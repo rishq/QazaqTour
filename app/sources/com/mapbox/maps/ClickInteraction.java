@@ -1,0 +1,196 @@
+package com.mapbox.maps;
+
+import com.mapbox.bindgen.Value;
+import com.mapbox.geojson.Feature;
+import com.mapbox.maps.interactions.FeatureState;
+import com.mapbox.maps.interactions.FeaturesetFeature;
+import defpackage.b40;
+import defpackage.y3e;
+import kotlin.Metadata;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes5.dex */
+@Metadata(d1 = {"\u0000F\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0006\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\u0018\u0000 \u0016*\f\b\u0000\u0010\u0002*\u0006\u0012\u0002\b\u00030\u00012\u00020\u0003:\u0001\u0016Be\b\u0010\u0012\u0006\u0010\u0005\u001a\u00020\u0004\u0012\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u0006\u0012\n\b\u0002\u0010\t\u001a\u0004\u0018\u00010\b\u0012\u0018\u0010\r\u001a\u0014\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\f0\n\u0012 \u0010\u0011\u001a\u001c\u0012\u0004\u0012\u00020\u000f\u0012\u0006\u0012\u0004\u0018\u00010\u0010\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00028\u00000\u000e¢\u0006\u0004\b\u0012\u0010\u0013B\u001d\b\u0012\u0012\u0012\u0010\r\u001a\u000e\u0012\u0004\u0012\u00020\u000b\u0012\u0004\u0012\u00020\f0\u0014¢\u0006\u0004\b\u0012\u0010\u0015¨\u0006\u0017"}, d2 = {"Lcom/mapbox/maps/ClickInteraction;", "Lcom/mapbox/maps/interactions/FeaturesetFeature;", "T", "Lcom/mapbox/maps/MapInteraction;", "Lcom/mapbox/maps/FeaturesetDescriptor;", "featureset", "Lcom/mapbox/bindgen/Value;", "filter", "", "radius", "Lkotlin/Function2;", "Lcom/mapbox/maps/InteractionContext;", "", "onClick", "Lkotlin/Function3;", "Lcom/mapbox/geojson/Feature;", "Lcom/mapbox/maps/FeaturesetFeatureId;", "featuresetFeatureBuilder", "<init>", "(Lcom/mapbox/maps/FeaturesetDescriptor;Lcom/mapbox/bindgen/Value;Ljava/lang/Double;Lkotlin/jvm/functions/Function2;Ly3e;)V", "Lkotlin/Function1;", "(Lkotlin/jvm/functions/Function1;)V", "Companion", "sdk-base_release"}, k = 1, mv = {1, 7, 1}, xi = 48)
+public final class ClickInteraction<T extends FeaturesetFeature<?>> extends MapInteraction {
+
+    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+
+    public ClickInteraction(FeaturesetDescriptor featuresetDescriptor, Value value, Double d, final Function2<? super T, ? super InteractionContext, Boolean> function2, final y3e y3eVar) {
+        featuresetDescriptor.getClass();
+        function2.getClass();
+        y3eVar.getClass();
+        this.coreInteraction = new Interaction(featuresetDescriptor, value, InteractionType.CLICK, new InteractionHandler() { // from class: com.mapbox.maps.ClickInteraction.1
+            @Override // com.mapbox.maps.InteractionHandler
+            public boolean handleBegin(QueriedFeature feature, InteractionContext context) {
+                Feature feature2;
+                context.getClass();
+                if (((feature == null || (feature2 = feature.getFeature()) == null) ? null : feature2.geometry()) == null) {
+                    return false;
+                }
+                Function2<T, InteractionContext, Boolean> function3 = function2;
+                y3e y3eVar2 = y3eVar;
+                Feature feature3 = feature.getFeature();
+                feature3.getClass();
+                FeaturesetFeatureId featuresetFeatureId = feature.getFeaturesetFeatureId();
+                Value state = feature.getState();
+                state.getClass();
+                return ((Boolean) function3.invoke(y3eVar2.invoke(feature3, featuresetFeatureId, state), context)).booleanValue();
+            }
+
+            @Override // com.mapbox.maps.InteractionHandler
+            public void handleChange(InteractionContext context) {
+                context.getClass();
+            }
+
+            @Override // com.mapbox.maps.InteractionHandler
+            public void handleEnd(InteractionContext context) {
+                context.getClass();
+            }
+        }, d);
+    }
+
+    public static final MapInteraction featureset(String str, String str2, Value value, Double d, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+        return INSTANCE.featureset(str, str2, value, d, function2);
+    }
+
+    public static final MapInteraction layer(String str, Value value, Double d, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+        return INSTANCE.layer(str, value, d, function2);
+    }
+
+    public static final ClickInteraction map(Function1<? super InteractionContext, Boolean> function1) {
+        return INSTANCE.map(function1);
+    }
+
+    /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+    @Metadata(d1 = {"\u0000N\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0006\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0001\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0086\u0003\u0018\u00002\u00020\u0001B\u0007\b\u0002¢\u0006\u0002\u0010\u0002JY\u0010\u0003\u001a\u00020\u00042\u0006\u0010\u0005\u001a\u00020\u00062\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u00062\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\t2\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u000b2\u001e\u0010\f\u001a\u001a\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u000f0\u000e\u0012\u0004\u0012\u00020\u0010\u0012\u0004\u0012\u00020\u00110\rH\u0007¢\u0006\u0002\u0010\u0012J(\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u00150\u00142\u0012\u0010\f\u001a\u000e\u0012\u0004\u0012\u00020\u0010\u0012\u0004\u0012\u00020\u00110\u0016H\u0087\u0002¢\u0006\u0002\b\u0017JM\u0010\u0018\u001a\u00020\u00042\u0006\u0010\u0005\u001a\u00020\u00062\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\t2\n\b\u0002\u0010\n\u001a\u0004\u0018\u00010\u000b2\u001e\u0010\f\u001a\u001a\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u000f0\u000e\u0012\u0004\u0012\u00020\u0010\u0012\u0004\u0012\u00020\u00110\rH\u0007¢\u0006\u0002\u0010\u0019¨\u0006\u001a"}, d2 = {"Lcom/mapbox/maps/ClickInteraction$Companion;", "", "()V", "featureset", "Lcom/mapbox/maps/MapInteraction;", "id", "", "importId", "filter", "Lcom/mapbox/bindgen/Value;", "radius", "", "onClick", "Lkotlin/Function2;", "Lcom/mapbox/maps/interactions/FeaturesetFeature;", "Lcom/mapbox/maps/interactions/FeatureState;", "Lcom/mapbox/maps/InteractionContext;", "", "(Ljava/lang/String;Ljava/lang/String;Lcom/mapbox/bindgen/Value;Ljava/lang/Double;Lkotlin/jvm/functions/Function2;)Lcom/mapbox/maps/MapInteraction;", "invoke", "Lcom/mapbox/maps/ClickInteraction;", "", "Lkotlin/Function1;", b40.PRESENTATION_TYPE_MAP, "layer", "(Ljava/lang/String;Lcom/mapbox/bindgen/Value;Ljava/lang/Double;Lkotlin/jvm/functions/Function2;)Lcom/mapbox/maps/MapInteraction;", "sdk-base_release"}, k = 1, mv = {1, 7, 1}, xi = 48)
+    public static final class Companion {
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        public static /* synthetic */ MapInteraction featureset$default(Companion companion, String str, String str2, Value value, Double d, Function2 function2, int i, Object obj) {
+            if ((i & 2) != 0) {
+                str2 = null;
+            }
+            if ((i & 4) != 0) {
+                value = null;
+            }
+            if ((i & 8) != 0) {
+                d = null;
+            }
+            return companion.featureset(str, str2, value, d, function2);
+        }
+
+        public static /* synthetic */ MapInteraction layer$default(Companion companion, String str, Value value, Double d, Function2 function2, int i, Object obj) {
+            if ((i & 2) != 0) {
+                value = null;
+            }
+            if ((i & 4) != 0) {
+                d = null;
+            }
+            return companion.layer(str, value, d, function2);
+        }
+
+        public final MapInteraction featureset(String id, String importId, Value filter, Double radius, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> onClick) {
+            id.getClass();
+            onClick.getClass();
+            return new ClickInteraction(new FeaturesetDescriptor(id, importId, null), filter, radius, onClick, new ClickInteraction$Companion$featureset$1(id, importId));
+        }
+
+        public final MapInteraction layer(String id, Value filter, Double radius, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> onClick) {
+            id.getClass();
+            onClick.getClass();
+            return new ClickInteraction(new FeaturesetDescriptor(null, null, id), filter, radius, onClick, new ClickInteraction$Companion$layer$1(id));
+        }
+
+        public final ClickInteraction map(Function1<? super InteractionContext, Boolean> onClick) {
+            onClick.getClass();
+            return new ClickInteraction(onClick, null);
+        }
+
+        private Companion() {
+        }
+
+        public final MapInteraction layer(String str, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+            str.getClass();
+            function2.getClass();
+            return layer$default(this, str, null, null, function2, 6, null);
+        }
+
+        public final MapInteraction layer(String str, Value value, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+            str.getClass();
+            function2.getClass();
+            return layer$default(this, str, value, null, function2, 4, null);
+        }
+
+        public final MapInteraction featureset(String str, String str2, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+            str.getClass();
+            function2.getClass();
+            return featureset$default(this, str, str2, null, null, function2, 12, null);
+        }
+
+        public final MapInteraction featureset(String str, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+            str.getClass();
+            function2.getClass();
+            return featureset$default(this, str, null, null, null, function2, 14, null);
+        }
+
+        public final MapInteraction featureset(String str, String str2, Value value, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+            str.getClass();
+            function2.getClass();
+            return featureset$default(this, str, str2, value, null, function2, 8, null);
+        }
+    }
+
+    public static final MapInteraction layer(String str, Value value, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+        return INSTANCE.layer(str, value, function2);
+    }
+
+    public static final MapInteraction layer(String str, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+        return INSTANCE.layer(str, function2);
+    }
+
+    public static final MapInteraction featureset(String str, String str2, Value value, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+        return INSTANCE.featureset(str, str2, value, function2);
+    }
+
+    public static final MapInteraction featureset(String str, String str2, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+        return INSTANCE.featureset(str, str2, function2);
+    }
+
+    public static final MapInteraction featureset(String str, Function2<? super FeaturesetFeature<FeatureState>, ? super InteractionContext, Boolean> function2) {
+        return INSTANCE.featureset(str, function2);
+    }
+
+    public /* synthetic */ ClickInteraction(FeaturesetDescriptor featuresetDescriptor, Value value, Double d, Function2 function2, y3e y3eVar, int i, DefaultConstructorMarker defaultConstructorMarker) {
+        this(featuresetDescriptor, (i & 2) != 0 ? null : value, (i & 4) != 0 ? null : d, function2, y3eVar);
+    }
+
+    public /* synthetic */ ClickInteraction(Function1 function1, DefaultConstructorMarker defaultConstructorMarker) {
+        this(function1);
+    }
+
+    private ClickInteraction(final Function1<? super InteractionContext, Boolean> function1) {
+        this.coreInteraction = new Interaction(null, null, InteractionType.CLICK, new InteractionHandler() { // from class: com.mapbox.maps.ClickInteraction.2
+            @Override // com.mapbox.maps.InteractionHandler
+            public boolean handleBegin(QueriedFeature feature, InteractionContext context) {
+                context.getClass();
+                return ((Boolean) function1.invoke(context)).booleanValue();
+            }
+
+            @Override // com.mapbox.maps.InteractionHandler
+            public void handleChange(InteractionContext context) {
+                context.getClass();
+            }
+
+            @Override // com.mapbox.maps.InteractionHandler
+            public void handleEnd(InteractionContext context) {
+                context.getClass();
+            }
+        }, null);
+    }
+}

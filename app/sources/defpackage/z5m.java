@@ -1,0 +1,24 @@
+package defpackage;
+
+import ch.qos.logback.classic.Level;
+import kotlin.coroutines.Continuation;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class z5m extends yk6 {
+    public /* synthetic */ Object h;
+    public int i;
+    public final /* synthetic */ b6m j;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public z5m(b6m b6mVar, Continuation continuation) {
+        super(continuation);
+        this.j = b6mVar;
+    }
+
+    @Override // defpackage.x23
+    public final Object invokeSuspend(Object obj) {
+        this.h = obj;
+        this.i |= Level.ALL_INT;
+        return this.j.collect(null, this);
+    }
+}

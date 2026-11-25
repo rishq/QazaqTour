@@ -1,0 +1,27 @@
+package io.netty.handler.codec.marshalling;
+
+import io.netty.buffer.ByteBuf;
+import io.netty.channel.ChannelHandler;
+import io.netty.channel.ChannelHandlerContext;
+import io.netty.handler.codec.MessageToByteEncoder;
+import org.jboss.marshalling.Marshaller;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes6.dex */
+@ChannelHandler.Sharable
+public class CompatibleMarshallingEncoder extends MessageToByteEncoder<Object> {
+    private final MarshallerProvider provider;
+
+    public CompatibleMarshallingEncoder(MarshallerProvider marshallerProvider) {
+        this.provider = marshallerProvider;
+    }
+
+    @Override // io.netty.handler.codec.MessageToByteEncoder
+    public void encode(ChannelHandlerContext channelHandlerContext, Object obj, ByteBuf byteBuf) throws Exception {
+        Marshaller marshaller = this.provider.getMarshaller(channelHandlerContext);
+        marshaller.start(new ChannelBufferByteOutput(byteBuf));
+        marshaller.writeObject(obj);
+        marshaller.finish();
+        marshaller.close();
+    }
+}

@@ -1,0 +1,31 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes4.dex */
+public final class f80 extends h80 {
+    public final int a;
+
+    public f80(int i) {
+        this.a = i;
+    }
+
+    @Override // defpackage.h80
+    public final int a() {
+        return this.a;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof f80) && this.a == ((f80) obj).a;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.a);
+    }
+
+    public final String toString() {
+        return d6e.h(this.a, "Moderate(value=", ")");
+    }
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="138dp"
+    android:width="138dp"
+    android:viewportWidth="138"
+    android:viewportHeight="138">
+    <group>
+        <clip-path android:pathData="M0,0h138v138h-138z"/>
+        <group>
+            <clip-path android:pathData="M-10,-7h155v181h-155z"/>
+            <path
+                android:fillColor="@drawable/_overlay_snow_depth_background__0_res_0x7f080017"
+                android:pathData="M-10,-7h155v181h-155z"
+                android:strokeAlpha="0.6"
+                android:fillAlpha="0.6"/>
+        </group>
+    </group>
+</vector>

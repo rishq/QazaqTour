@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="?attr/denaliShimmerStyle">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="20dp">
+        <View
+            android:id="@+id/numberOfStarsShimmer"
+            android:layout_width="16dp"
+            android:layout_height="12dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            style="?attr/denaliShimmerStyleSquare"/>
+        <View
+            android:id="@+id/starShimmer"
+            android:layout_width="16dp"
+            android:layout_height="12dp"
+            android:layout_marginStart="@dimen/space_8"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/numberOfStarsShimmer"
+            app:layout_constraintTop_toTopOf="parent"
+            style="?attr/denaliShimmerStyleSquare"/>
+        <View
+            android:id="@+id/ratingProgress"
+            android:layout_width="0dp"
+            android:layout_height="12dp"
+            android:layout_marginStart="@dimen/space_8"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/starShimmer"
+            app:layout_constraintTop_toTopOf="parent"
+            style="?attr/denaliShimmerStyleRounded"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

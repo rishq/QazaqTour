@@ -1,0 +1,25 @@
+{
+  "version": 8,
+  "sources": {
+    "ign-plan": {
+      "type": "raster",
+      "tiles": [
+        "https://ign-france-plan.alltrails.com/{z}/{x}/{y}.png"
+      ],
+      "attribution": "© IGN - 2025 - Copying and reproduction prohibited",
+      "tileSize": 256,
+      "maxzoom": 19,
+      "minzoom": 0
+    }
+  },
+  "layers": [
+    {
+      "id": "ign-plan-layer",
+      "type": "raster",
+      "source": "ign-plan",
+      "attribution": "© IGN - 2025 - Copying and reproduction prohibited",
+      "tileSize": 256
+    }
+  ],
+  "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf"
+}

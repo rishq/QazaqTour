@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/ic_denali_sort"
+        android:id="@+id/menu_filter_sort"
+        android:title="@string/menu_sort_by"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/menu_share_list"
+        android:title="@string/menu_share_list"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_copy_list"
+        android:title="@string/fragment_user_trail_list_copy_button"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/menu_report_and_block"
+        android:title="@string/report_and_block"
+        app:showAsAction="never"/>
+</menu>

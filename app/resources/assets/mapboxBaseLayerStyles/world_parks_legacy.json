@@ -1,0 +1,25 @@
+{
+  "version": 8,
+  "sources": {
+    "worldparks": {
+      "type": "raster",
+      "tiles": [
+        "http://localhost:{PORT}/worldparks/{z}/{x}/{y}/2.png"
+      ],
+      "tileSize": 256,
+      "maxzoom": 19,
+      "minzoom": 0
+    }
+  },
+  "layers": [
+    {
+      "id": "worldparks",
+      "type": "raster",
+      "source": "worldparks",
+      "tileSize": 256,
+      "maxzoom": 19,
+      "minzoom": 0
+    }
+  ],
+  "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf"
+}

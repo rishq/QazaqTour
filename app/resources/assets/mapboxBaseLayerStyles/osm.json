@@ -1,0 +1,27 @@
+{
+  "version": 8,
+  "sources": {
+    "openstreet": {
+      "type": "raster",
+      "tiles": [
+        "https://tiles-osm.alltrails.com/{z}/{x}/{y}.png"
+      ],
+      "attribution": "© <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\">OpenStreetMap</a> contributors",
+      "tileSize": 256,
+      "maxzoom": 19,
+      "minzoom": 0
+    }
+  },
+  "layers": [
+    {
+      "id": "openstreet",
+      "type": "raster",
+      "source": "openstreet",
+      "attribution": "© <a href=\"http://www.openstreetmap.org/copyright\" target=\"_blank\">OpenStreetMap</a> contributors",
+      "tileSize": 256,
+      "maxzoom": 19,
+      "minzoom": 0
+    }
+  ],
+  "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf"
+}

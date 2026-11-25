@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/buildCustomRouteLayout"
+    android:tag="layout/content_list_build_custom_route_item_0"
+    android:background="?attr/denaliColorBackgroundPrimary"
+    android:paddingTop="@dimen/space_16"
+    android:paddingBottom="@dimen/space_16"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="?attr/selectableItemBackground"
+    android:paddingStart="@dimen/space_16"
+    android:paddingEnd="@dimen/space_16">
+    <ImageView
+        android:id="@+id/buildCustomRouteIcon"
+        android:background="@drawable/icon_background_interactive_circle_dark"
+        android:padding="@dimen/space_12"
+        android:layout_width="@dimen/icon_background_size"
+        android:layout_height="@dimen/icon_background_size"
+        android:src="@drawable/ic_denali_draw_path"
+        android:contentDescription="@string/saved_build_custom_route_content_description"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="?attr/denaliColorTextPrimaryInverse"/>
+    <TextView
+        android:ellipsize="end"
+        android:id="@+id/buildCustomRouteText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/saved_build_custom_route"
+        android:maxLines="1"
+        android:layout_marginStart="@dimen/space_16"
+        app:layout_constraintBottom_toBottomOf="@+id/buildCustomRouteIcon"
+        app:layout_constraintStart_toEndOf="@+id/buildCustomRouteIcon"
+        app:layout_constraintTop_toTopOf="@+id/buildCustomRouteIcon"
+        style="?attr/denaliText200"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

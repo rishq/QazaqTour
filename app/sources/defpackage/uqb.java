@@ -1,0 +1,205 @@
+package defpackage;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes3.dex */
+public final class uqb {
+    public static final uqb Activities;
+    public static final uqb AreaId;
+    public static final uqb AreaName;
+    public static final uqb AreaType;
+    public static final uqb AssociatedAreaIds;
+    public static final uqb AvgRating;
+    public static final uqb BackgroundColor;
+    public static final uqb BoundaryPath;
+    public static final uqb CityName;
+    public static final uqb ClusterGeoloc;
+    public static final uqb CountryName;
+    public static final uqb CreatedAt;
+    public static final uqb Description;
+    public static final uqb DifficultyRating;
+    public static final uqb DurationMins;
+    public static final uqb DurationMinsCycling;
+    public static final uqb DurationMinsHiking;
+    public static final uqb DurationMinsMountainBiking;
+    public static final uqb DurationMinsTrailRunning;
+    public static final uqb ElevationGain;
+    public static final uqb ElevationMeters;
+    public static final uqb Exclude;
+    public static final uqb Features;
+    public static final uqb Filters;
+    public static final uqb Geoloc;
+    public static final uqb Guides;
+    public static final uqb HasGuides;
+    public static final uqb Id;
+    public static final uqb IndexedAt;
+    public static final uqb IsClosed;
+    public static final uqb IsInteractive;
+    public static final uqb Lat;
+    public static final uqb Length;
+    public static final uqb Lng;
+    public static final uqb LocationLabel;
+    public static final uqb LocationType;
+    public static final uqb Name;
+    public static final uqb NumPhotos;
+    public static final uqb NumReviews;
+    public static final uqb ObjectId;
+    public static final uqb Overview;
+    public static final uqb ParkDownload;
+    public static final uqb PhotoUrl;
+    public static final uqb PhotosCount;
+    public static final uqb PoiCount;
+    public static final uqb Polyline;
+    public static final uqb Popularity;
+    public static final uqb RouteType;
+    public static final uqb ShortName;
+    public static final uqb Slug;
+    public static final uqb Source;
+    public static final uqb StateName;
+    public static final uqb Subtype;
+    public static final uqb TrailCount;
+    public static final uqb TrailIds;
+    public static final uqb TrailsCount;
+    public static final uqb Type;
+    public static final uqb TypeLabel;
+    public static final uqb VerifiedMapId;
+    public static final /* synthetic */ uqb[] b;
+    public static final /* synthetic */ yra c;
+
+    static {
+        uqb uqbVar = new uqb("Geoloc", 0);
+        Geoloc = uqbVar;
+        uqb uqbVar2 = new uqb("ClusterGeoloc", 1);
+        ClusterGeoloc = uqbVar2;
+        uqb uqbVar3 = new uqb("Activities", 2);
+        Activities = uqbVar3;
+        uqb uqbVar4 = new uqb("AreaId", 3);
+        AreaId = uqbVar4;
+        uqb uqbVar5 = new uqb("AreaName", 4);
+        AreaName = uqbVar5;
+        uqb uqbVar6 = new uqb("AreaType", 5);
+        AreaType = uqbVar6;
+        uqb uqbVar7 = new uqb("AssociatedAreaIds", 6);
+        AssociatedAreaIds = uqbVar7;
+        uqb uqbVar8 = new uqb("AvgRating", 7);
+        AvgRating = uqbVar8;
+        uqb uqbVar9 = new uqb("BackgroundColor", 8);
+        BackgroundColor = uqbVar9;
+        uqb uqbVar10 = new uqb("CityName", 9);
+        CityName = uqbVar10;
+        uqb uqbVar11 = new uqb("CountryName", 10);
+        CountryName = uqbVar11;
+        uqb uqbVar12 = new uqb("CreatedAt", 11);
+        CreatedAt = uqbVar12;
+        uqb uqbVar13 = new uqb("DifficultyRating", 12);
+        DifficultyRating = uqbVar13;
+        uqb uqbVar14 = new uqb("DurationMins", 13);
+        DurationMins = uqbVar14;
+        uqb uqbVar15 = new uqb("DurationMinsHiking", 14);
+        DurationMinsHiking = uqbVar15;
+        uqb uqbVar16 = new uqb("DurationMinsTrailRunning", 15);
+        DurationMinsTrailRunning = uqbVar16;
+        uqb uqbVar17 = new uqb("DurationMinsMountainBiking", 16);
+        DurationMinsMountainBiking = uqbVar17;
+        uqb uqbVar18 = new uqb("DurationMinsCycling", 17);
+        DurationMinsCycling = uqbVar18;
+        uqb uqbVar19 = new uqb("ElevationGain", 18);
+        ElevationGain = uqbVar19;
+        uqb uqbVar20 = new uqb("ElevationMeters", 19);
+        ElevationMeters = uqbVar20;
+        uqb uqbVar21 = new uqb("Exclude", 20);
+        Exclude = uqbVar21;
+        uqb uqbVar22 = new uqb("Features", 21);
+        Features = uqbVar22;
+        uqb uqbVar23 = new uqb("Filters", 22);
+        Filters = uqbVar23;
+        uqb uqbVar24 = new uqb("Guides", 23);
+        Guides = uqbVar24;
+        uqb uqbVar25 = new uqb("HasGuides", 24);
+        HasGuides = uqbVar25;
+        uqb uqbVar26 = new uqb("Id", 25);
+        Id = uqbVar26;
+        uqb uqbVar27 = new uqb("IndexedAt", 26);
+        IndexedAt = uqbVar27;
+        uqb uqbVar28 = new uqb("IsClosed", 27);
+        IsClosed = uqbVar28;
+        uqb uqbVar29 = new uqb("Lat", 28);
+        Lat = uqbVar29;
+        uqb uqbVar30 = new uqb("Length", 29);
+        Length = uqbVar30;
+        uqb uqbVar31 = new uqb("LocationType", 30);
+        LocationType = uqbVar31;
+        uqb uqbVar32 = new uqb("Lng", 31);
+        Lng = uqbVar32;
+        uqb uqbVar33 = new uqb("Name", 32);
+        Name = uqbVar33;
+        uqb uqbVar34 = new uqb("NumPhotos", 33);
+        NumPhotos = uqbVar34;
+        uqb uqbVar35 = new uqb("NumReviews", 34);
+        NumReviews = uqbVar35;
+        uqb uqbVar36 = new uqb("ObjectId", 35);
+        ObjectId = uqbVar36;
+        uqb uqbVar37 = new uqb("Overview", 36);
+        Overview = uqbVar37;
+        uqb uqbVar38 = new uqb("PhotoUrl", 37);
+        PhotoUrl = uqbVar38;
+        uqb uqbVar39 = new uqb("PoiCount", 38);
+        PoiCount = uqbVar39;
+        uqb uqbVar40 = new uqb("Popularity", 39);
+        Popularity = uqbVar40;
+        uqb uqbVar41 = new uqb("RouteType", 40);
+        RouteType = uqbVar41;
+        uqb uqbVar42 = new uqb("TrailCount", 41);
+        TrailCount = uqbVar42;
+        uqb uqbVar43 = new uqb("TrailIds", 42);
+        TrailIds = uqbVar43;
+        uqb uqbVar44 = new uqb("Type", 43);
+        Type = uqbVar44;
+        uqb uqbVar45 = new uqb("VerifiedMapId", 44);
+        VerifiedMapId = uqbVar45;
+        uqb uqbVar46 = new uqb("ShortName", 45);
+        ShortName = uqbVar46;
+        uqb uqbVar47 = new uqb("Source", 46);
+        Source = uqbVar47;
+        uqb uqbVar48 = new uqb("Slug", 47);
+        Slug = uqbVar48;
+        uqb uqbVar49 = new uqb("StateName", 48);
+        StateName = uqbVar49;
+        uqb uqbVar50 = new uqb("Subtype", 49);
+        Subtype = uqbVar50;
+        uqb uqbVar51 = new uqb("LocationLabel", 50);
+        LocationLabel = uqbVar51;
+        uqb uqbVar52 = new uqb("TypeLabel", 51);
+        TypeLabel = uqbVar52;
+        uqb uqbVar53 = new uqb("BoundaryPath", 52);
+        BoundaryPath = uqbVar53;
+        uqb uqbVar54 = new uqb("TrailsCount", 53);
+        TrailsCount = uqbVar54;
+        uqb uqbVar55 = new uqb("ParkDownload", 54);
+        ParkDownload = uqbVar55;
+        uqb uqbVar56 = new uqb("IsInteractive", 55);
+        IsInteractive = uqbVar56;
+        uqb uqbVar57 = new uqb("Description", 56);
+        Description = uqbVar57;
+        uqb uqbVar58 = new uqb("PhotosCount", 57);
+        PhotosCount = uqbVar58;
+        uqb uqbVar59 = new uqb("Polyline", 58);
+        Polyline = uqbVar59;
+        uqb[] uqbVarArr = {uqbVar, uqbVar2, uqbVar3, uqbVar4, uqbVar5, uqbVar6, uqbVar7, uqbVar8, uqbVar9, uqbVar10, uqbVar11, uqbVar12, uqbVar13, uqbVar14, uqbVar15, uqbVar16, uqbVar17, uqbVar18, uqbVar19, uqbVar20, uqbVar21, uqbVar22, uqbVar23, uqbVar24, uqbVar25, uqbVar26, uqbVar27, uqbVar28, uqbVar29, uqbVar30, uqbVar31, uqbVar32, uqbVar33, uqbVar34, uqbVar35, uqbVar36, uqbVar37, uqbVar38, uqbVar39, uqbVar40, uqbVar41, uqbVar42, uqbVar43, uqbVar44, uqbVar45, uqbVar46, uqbVar47, uqbVar48, uqbVar49, uqbVar50, uqbVar51, uqbVar52, uqbVar53, uqbVar54, uqbVar55, uqbVar56, uqbVar57, uqbVar58, uqbVar59};
+        b = uqbVarArr;
+        c = new yra(uqbVarArr);
+    }
+
+    public static wra getEntries() {
+        return c;
+    }
+
+    public static uqb valueOf(String str) {
+        return (uqb) Enum.valueOf(uqb.class, str);
+    }
+
+    public static uqb[] values() {
+        return (uqb[]) b.clone();
+    }
+}

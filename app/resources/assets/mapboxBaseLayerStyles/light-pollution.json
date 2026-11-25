@@ -1,0 +1,111 @@
+{
+    "version": 8,
+    "name": "Light Pollution",
+    "metadata": {
+        "mapbox:autocomposite": true,
+        "mapbox:type": "template",
+        "mapbox:sdk-support": {
+            "js": "0.50.0",
+            "android": "6.7.0",
+            "ios": "4.6.0"
+        }
+    },
+    "center": [
+        -121.87650026610385,
+        37.794461794349175
+    ],
+    "zoom": 7.7639206238026786,
+    "bearing": 0,
+    "pitch": 0,
+    "sources": {
+        "mapbox://alltrails.c46rlaah": {
+            "url": "mapbox://alltrails.c46rlaah",
+            "type": "raster",
+            "tileSize": 256
+        },
+        "mapbox://alltrails.7slffyz8": {
+            "url": "mapbox://alltrails.7slffyz8",
+            "type": "raster",
+            "tileSize": 256
+        },
+        "mapbox://alltrails.06vhgmq8": {
+            "url": "mapbox://alltrails.06vhgmq8",
+            "type": "raster",
+            "tileSize": 256
+        },
+        "mapbox://alltrails.cx7n5dj6": {
+            "url": "mapbox://alltrails.cx7n5dj6",
+            "type": "raster",
+            "tileSize": 256
+        },
+        "mapbox://alltrails.115oblid": {
+            "url": "mapbox://alltrails.115oblid",
+            "type": "raster",
+            "tileSize": 256
+        },
+        "mapbox://alltrails.35b2ujbw": {
+            "url": "mapbox://alltrails.35b2ujbw",
+            "type": "raster",
+            "tileSize": 256
+        }
+    },
+    "sprite": "mapbox://sprites/alltrails/cjvzvxr4f1oa41ct09tqtsjvp/ck2u8j60r58fu0sgyxrigm3cu",
+    "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf",
+    "layers": [
+        {
+            "id": "alltrails-c46rlaah",
+            "type": "raster",
+            "source": "mapbox://alltrails.c46rlaah",
+            "layout": {},
+            "paint": {}
+        },
+        {
+            "id": "alltrails-7slffyz8",
+            "type": "raster",
+            "source": "mapbox://alltrails.7slffyz8",
+            "layout": {},
+            "paint": {}
+        },
+        {
+            "id": "alltrails-06vhgmq8",
+            "type": "raster",
+            "source": "mapbox://alltrails.06vhgmq8",
+            "layout": {},
+            "paint": {
+                "raster-opacity": 1
+            }
+        },
+        {
+            "id": "alltrails-cx7n5dj6",
+            "type": "raster",
+            "source": "mapbox://alltrails.cx7n5dj6",
+            "layout": {},
+            "paint": {
+                "raster-opacity": 1
+            }
+        },
+        {
+            "id": "alltrails-115oblid",
+            "type": "raster",
+            "source": "mapbox://alltrails.115oblid",
+            "layout": {},
+            "paint": {
+                "raster-opacity": 1
+            }
+        },
+        {
+            "id": "alltrails-35b2ujbw",
+            "type": "raster",
+            "source": "mapbox://alltrails.35b2ujbw",
+            "layout": {},
+            "paint": {}
+        }
+    ],
+    "created": "2019-05-22T23:55:29.826Z",
+    "modified": "2019-05-26T17:32:37.500Z",
+    "id": "cjvzvxr4f1oa41ct09tqtsjvp",
+    "owner": "alltrails",
+    "visibility": "private",
+    "protected": true,
+    "draft": false
+}

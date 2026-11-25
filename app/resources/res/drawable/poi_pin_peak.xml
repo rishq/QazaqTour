@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="37dp"
+    android:width="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="37">
+    <path
+        android:fillColor="@drawable/_poi_pin_peak__0_res_0x7f08003a"
+        android:pathData="M6,33a12,4 0,1 0,24 0a12,4 0,1 0,-24 0z"/>
+    <path
+        android:fillColor="@color/poi_pin_background"
+        android:pathData="M18,17m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M18,17m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0"
+        android:strokeColor="@color/poi_pin_stroke"
+        android:strokeWidth="2"/>
+    <path
+        android:fillColor="@color/poi_pin_stroke"
+        android:pathData="M13,29L16.446,32.813C16.863,33.271 17.431,33.5 18,33.5C18.569,33.5 19.137,33.271 19.554,32.813L23,29H13Z"/>
+    <path
+        android:fillColor="@color/poi_pin_stroke"
+        android:pathData="M20.937,11.11C20.697,10.599 19.969,10.599 19.73,11.11L16.791,17.38L15.073,13.769C14.832,13.262 14.111,13.262 13.869,13.769L10.328,21.214C10.118,21.657 10.441,22.167 10.93,22.167H15.413V22.142C15.47,22.159 15.531,22.167 15.595,22.167H25.071C25.559,22.167 25.882,21.66 25.675,21.218L20.937,11.11ZM15.015,21.167L16.282,18.466L16.215,18.497L14.472,14.831L11.458,21.167H15.015ZM16.12,21.167L20.333,12.179L24.547,21.167H16.12Z"
+        android:fillType="evenOdd"/>
+</vector>

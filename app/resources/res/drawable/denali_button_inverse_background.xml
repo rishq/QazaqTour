@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:enterFadeDuration="200"
+    android:exitFadeDuration="200">
+    <item
+        android:state_enabled="true"
+        android:state_pressed="true">
+        <shape>
+            <solid android:color="?attr/denaliColorBackgroundPrimary"/>
+            <corners android:radius="@dimen/radius_round"/>
+        </shape>
+    </item>
+    <item android:state_enabled="true">
+        <layer-list>
+            <item>
+                <shape>
+                    <stroke
+                        android:width="@dimen/borders_weight_md"
+                        android:color="?attr/denaliColorBorderInteractive"/>
+                    <corners android:radius="@dimen/radius_round"/>
+                </shape>
+            </item>
+            <item
+                android:top="@dimen/borders_weight_md"
+                android:bottom="@dimen/borders_weight_md"
+                android:start="@dimen/borders_weight_md"
+                android:end="@dimen/borders_weight_md">
+                <ripple android:color="?attr/denaliColorBackgroundPrimary">
+                    <item>
+                        <shape>
+                            <solid android:color="?attr/denaliColorTransparent"/>
+                            <corners android:radius="@dimen/radius_round"/>
+                        </shape>
+                    </item>
+                </ripple>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_enabled="false">
+        <shape>
+            <solid android:color="?attr/denaliColorBackgroundDisabled"/>
+            <corners android:radius="@dimen/radius_round"/>
+        </shape>
+    </item>
+</selector>

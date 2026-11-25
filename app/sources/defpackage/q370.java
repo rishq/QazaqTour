@@ -1,0 +1,13 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes5.dex */
+public final class q370 {
+    public final z270 a;
+    public final y270 b;
+
+    public /* synthetic */ q370(z270 z270Var, y270 y270Var) {
+        this.a = z270Var;
+        this.b = y270Var;
+    }
+}

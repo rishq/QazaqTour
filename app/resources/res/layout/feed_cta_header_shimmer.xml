@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/feed_cta_header_shimmer_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="?attr/denaliShimmerStyle">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:paddingBottom="@dimen/space_8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/space_24">
+        <View
+            android:id="@+id/shimmerTitle"
+            android:background="@drawable/rounded_greylightdark_background"
+            android:layout_width="150dp"
+            android:layout_height="@dimen/space_32"
+            android:layout_marginTop="@dimen/space_24"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <View
+            android:id="@+id/shimmerSubtitle"
+            android:background="@drawable/rounded_greylightdark_background"
+            android:layout_width="250dp"
+            android:layout_height="@dimen/space_32"
+            android:layout_marginTop="@dimen/space_8"
+            app:layout_constraintStart_toStartOf="@+id/shimmerTitle"
+            app:layout_constraintTop_toBottomOf="@+id/shimmerTitle"/>
+        <View
+            android:id="@+id/shimmerButton"
+            android:background="@drawable/circular_greylightdark_background"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_48"
+            android:layout_marginTop="@dimen/space_24"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

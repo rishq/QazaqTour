@@ -1,0 +1,139 @@
+package io.ktor.http.content;
+
+import com.appsflyer.AppsFlyerProperties;
+import defpackage.hzg;
+import defpackage.k530;
+import defpackage.lwx;
+import defpackage.pf8;
+import defpackage.vbh;
+import defpackage.vo6;
+import io.ktor.http.ContentType;
+import io.ktor.http.HttpStatusCode;
+import io.ktor.utils.io.ByteWriteChannel;
+import io.ktor.utils.io.jvm.javaio.BlockingKt;
+import java.io.Closeable;
+import java.io.OutputStream;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes5.dex */
+@Metadata(d1 = {"\u0000>\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u000e\u0018\u00002\u00020\u0001BP\u0012'\u0010\b\u001a#\b\u0001\u0012\u0004\u0012\u00020\u0003\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00050\u0004\u0012\u0006\u0012\u0004\u0018\u00010\u00060\u0002¢\u0006\u0002\b\u0007\u0012\u0006\u0010\n\u001a\u00020\t\u0012\n\b\u0002\u0010\f\u001a\u0004\u0018\u00010\u000b\u0012\n\b\u0002\u0010\u000e\u001a\u0004\u0018\u00010\r¢\u0006\u0004\b\u000f\u0010\u0010J\u0018\u0010\u0013\u001a\u00020\u00052\u0006\u0010\u0012\u001a\u00020\u0011H\u0096@¢\u0006\u0004\b\u0013\u0010\u0014R5\u0010\b\u001a#\b\u0001\u0012\u0004\u0012\u00020\u0003\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00050\u0004\u0012\u0006\u0012\u0004\u0018\u00010\u00060\u0002¢\u0006\u0002\b\u00078\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\b\u0010\u0015R\u001a\u0010\n\u001a\u00020\t8\u0016X\u0096\u0004¢\u0006\f\n\u0004\b\n\u0010\u0016\u001a\u0004\b\u0017\u0010\u0018R\u001c\u0010\f\u001a\u0004\u0018\u00010\u000b8\u0016X\u0096\u0004¢\u0006\f\n\u0004\b\f\u0010\u0019\u001a\u0004\b\u001a\u0010\u001bR\u001c\u0010\u000e\u001a\u0004\u0018\u00010\r8\u0016X\u0096\u0004¢\u0006\f\n\u0004\b\u000e\u0010\u001c\u001a\u0004\b\u001d\u0010\u001e¨\u0006\u001f"}, d2 = {"Lio/ktor/http/content/OutputStreamContent;", "Lio/ktor/http/content/OutgoingContent$WriteChannelContent;", "Lkotlin/Function2;", "Ljava/io/OutputStream;", "Lkotlin/coroutines/Continuation;", "", "", "Lr5c;", "body", "Lio/ktor/http/ContentType;", "contentType", "Lio/ktor/http/HttpStatusCode;", "status", "", "contentLength", "<init>", "(Lkotlin/jvm/functions/Function2;Lio/ktor/http/ContentType;Lio/ktor/http/HttpStatusCode;Ljava/lang/Long;)V", "Lio/ktor/utils/io/ByteWriteChannel;", AppsFlyerProperties.CHANNEL, "writeTo", "(Lio/ktor/utils/io/ByteWriteChannel;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", "Lkotlin/jvm/functions/Function2;", "Lio/ktor/http/ContentType;", "getContentType", "()Lio/ktor/http/ContentType;", "Lio/ktor/http/HttpStatusCode;", "getStatus", "()Lio/ktor/http/HttpStatusCode;", "Ljava/lang/Long;", "getContentLength", "()Ljava/lang/Long;", "ktor-http"}, k = 1, mv = {2, 1, 0}, xi = 48)
+public final class OutputStreamContent extends OutgoingContent.WriteChannelContent {
+    private final Function2<OutputStream, Continuation<? super Unit>, Object> body;
+    private final Long contentLength;
+    private final ContentType contentType;
+    private final HttpStatusCode status;
+
+    /* JADX INFO: renamed from: io.ktor.http.content.OutputStreamContent$writeTo$2, reason: invalid class name */
+    /* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+    @Metadata(d1 = {"\u0000\u0006\n\u0000\n\u0002\u0010\u0002\u0010\u0000\u001a\u00020\u0001H\n"}, d2 = {"<anonymous>", ""}, k = 3, mv = {2, 1, 0}, xi = 48)
+    @pf8(c = "io.ktor.http.content.OutputStreamContent$writeTo$2", f = "OutputStreamContent.kt", l = {30}, m = "invokeSuspend")
+    public static final class AnonymousClass2 extends lwx implements Function1<Continuation<? super Unit>, Object> {
+        final /* synthetic */ ByteWriteChannel $channel;
+        Object L$0;
+        int label;
+        final /* synthetic */ OutputStreamContent this$0;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public AnonymousClass2(ByteWriteChannel byteWriteChannel, OutputStreamContent outputStreamContent, Continuation<? super AnonymousClass2> continuation) {
+            super(1, continuation);
+            this.$channel = byteWriteChannel;
+            this.this$0 = outputStreamContent;
+        }
+
+        @Override // defpackage.x23
+        public final Continuation<Unit> create(Continuation<?> continuation) {
+            return new AnonymousClass2(this.$channel, this.this$0, continuation);
+        }
+
+        @Override // kotlin.jvm.functions.Function1
+        public final Object invoke(Continuation<? super Unit> continuation) {
+            return ((AnonymousClass2) create(continuation)).invokeSuspend(Unit.a);
+        }
+
+        @Override // defpackage.x23
+        public final Object invokeSuspend(Object obj) {
+            Throwable th;
+            Closeable closeable;
+            vo6 vo6Var = vo6.COROUTINE_SUSPENDED;
+            int i = this.label;
+            if (i == 0) {
+                hzg.W(obj);
+                OutputStream outputStream = BlockingKt.toOutputStream(this.$channel);
+                try {
+                    Function2 function2 = this.this$0.body;
+                    this.L$0 = outputStream;
+                    this.label = 1;
+                    if (function2.invoke(outputStream, this) == vo6Var) {
+                        return vo6Var;
+                    }
+                    closeable = outputStream;
+                } catch (Throwable th2) {
+                    th = th2;
+                    closeable = outputStream;
+                    throw th;
+                }
+            } else {
+                if (i != 1) {
+                    k530.f("call to 'resume' before 'invoke' with coroutine");
+                    return null;
+                }
+                closeable = (Closeable) this.L$0;
+                try {
+                    hzg.W(obj);
+                } catch (Throwable th3) {
+                    th = th3;
+                    try {
+                        throw th;
+                    } catch (Throwable th4) {
+                        vbh.o(closeable, th);
+                        throw th4;
+                    }
+                }
+            }
+            Unit unit = Unit.a;
+            vbh.o(closeable, null);
+            return Unit.a;
+        }
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public OutputStreamContent(Function2<? super OutputStream, ? super Continuation<? super Unit>, ? extends Object> function2, ContentType contentType, HttpStatusCode httpStatusCode, Long l) {
+        function2.getClass();
+        contentType.getClass();
+        this.body = function2;
+        this.contentType = contentType;
+        this.status = httpStatusCode;
+        this.contentLength = l;
+    }
+
+    @Override // io.ktor.http.content.OutgoingContent
+    public Long getContentLength() {
+        return this.contentLength;
+    }
+
+    @Override // io.ktor.http.content.OutgoingContent
+    public ContentType getContentType() {
+        return this.contentType;
+    }
+
+    @Override // io.ktor.http.content.OutgoingContent
+    public HttpStatusCode getStatus() {
+        return this.status;
+    }
+
+    @Override // io.ktor.http.content.OutgoingContent.WriteChannelContent
+    public Object writeTo(ByteWriteChannel byteWriteChannel, Continuation<? super Unit> continuation) {
+        Object objWithBlocking = BlockingBridgeKt.withBlocking(new AnonymousClass2(byteWriteChannel, this, null), continuation);
+        return objWithBlocking == vo6.COROUTINE_SUSPENDED ? objWithBlocking : Unit.a;
+    }
+
+    public /* synthetic */ OutputStreamContent(Function2 function2, ContentType contentType, HttpStatusCode httpStatusCode, Long l, int i, DefaultConstructorMarker defaultConstructorMarker) {
+        this(function2, contentType, (i & 4) != 0 ? null : httpStatusCode, (i & 8) != 0 ? null : l);
+    }
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:height="40dp"
+        android:width="40dp"
+        android:drawable="@drawable/pill_icon_background"/>
+    <item
+        android:gravity="center"
+        android:height="24dp"
+        android:width="24dp">
+        <vector
+            android:height="24dp"
+            android:width="24dp"
+            android:viewportWidth="24"
+            android:viewportHeight="24">
+            <path
+                android:fillColor="@color/poi_pin_stroke"
+                android:pathData="M22 7.84l-1.55-1.16a0.8 0.8 0 0 0-0.25-0.12A4 4 0 0 0 16.34 3a3.87 3.87 0 0 0-3 1.44L1.42 18.77a0.77 0.77 0 0 0-0.1 0.8A0.75 0.75 0 0 0 2 20h8.75v4h1.5v-4h0.53a7.62 7.62 0 0 0 7.47-7.75v-1.94a0.6 0.6 0 0 0 0.21-0.11L22 9a0.74 0.74 0 0 0 0.3-0.6 0.75 0.75 0 0 0-0.3-0.56m-3.25 4.41a6.13 6.13 0 0 1-6 6.25H6l9.32-5.07a0.74 0.74 0 0 0 0.3-1 0.76 0.76 0 0 0-1-0.31L4.18 17.8 14.5 5.39a2.36 2.36 0 0 1 1.84-0.89 2.48 2.48 0 0 1 2.41 2.55z"/>
+        </vector>
+    </item>
+</layer-list>

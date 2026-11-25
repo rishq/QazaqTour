@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="22dp">
+    <TextView
+        android:id="@+id/splitDistanceUnit"
+        android:layout_width="44dp"
+        android:layout_height="match_parent"
+        style="?attr/denaliText100Secondary"/>
+    <TextView
+        android:id="@+id/splitPaceOrSpeedLabel"
+        android:layout_width="60dp"
+        android:layout_height="match_parent"
+        style="?attr/denaliText100Secondary"/>
+    <View
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"/>
+    <TextView
+        android:id="@+id/splitElevationGain"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:minWidth="60dp"
+        android:text="@string/map_stat_desc_elevation_gain"
+        style="?attr/denaliText100Secondary"/>
+</LinearLayout>

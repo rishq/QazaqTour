@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="16dp"
+    android:width="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <path
+        android:fillColor="?attr/denaliColorTextPrimary"
+        android:pathData="m9.208,8.125 l4.817,-4.818a0.765,0.765 0,1 0,-1.082 -1.082L8.125,7.042 3.307,2.225a0.765,0.765 0,1 0,-1.082 1.082l4.817,4.818 -4.817,4.818a0.765,0.765 0,1 0,1.082 1.082l4.818,-4.817 4.818,4.817a0.763,0.763 0,0 0,1.082 0c0.3,-0.299 0.3,-0.783 0,-1.082L9.208,8.125z"
+        android:fillType="evenOdd"/>
+</vector>

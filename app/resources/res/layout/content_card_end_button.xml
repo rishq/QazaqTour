@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/contentCardEndButtonContainer"
+    android:tag="layout/content_card_end_button_0"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/contentCardEndButton"
+        android:background="@drawable/circular_secondary_background"
+        android:padding="@dimen/space_12"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:foreground="@drawable/circular_ripple"
+        android:src="@drawable/ic_denali_arrow_sq"
+        android:contentDescription="@string/see_more"
+        android:elevation="@dimen/cardview_default_elevation"
+        android:backgroundTint="?attr/denaliColorBackgroundPrimary"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="?attr/denaliColorTextPrimary"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

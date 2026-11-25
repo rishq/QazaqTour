@@ -1,0 +1,74 @@
+package io.netty.handler.codec.spdy;
+
+import defpackage.i1f;
+import defpackage.k530;
+import io.netty.buffer.ByteBuf;
+import io.netty.buffer.ByteBufAllocator;
+import io.netty.buffer.ByteBufUtil;
+import io.netty.buffer.Unpooled;
+import io.netty.util.internal.ObjectUtil;
+import java.util.Set;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes6.dex */
+public class SpdyHeaderBlockRawEncoder extends SpdyHeaderBlockEncoder {
+    private final int version;
+
+    public SpdyHeaderBlockRawEncoder(SpdyVersion spdyVersion) {
+        this.version = ((SpdyVersion) ObjectUtil.checkNotNull(spdyVersion, "version")).version();
+    }
+
+    private static void setLengthField(ByteBuf byteBuf, int i, int i2) {
+        byteBuf.setInt(i, i2);
+    }
+
+    private static void writeLengthField(ByteBuf byteBuf, int i) {
+        byteBuf.writeInt(i);
+    }
+
+    @Override // io.netty.handler.codec.spdy.SpdyHeaderBlockEncoder
+    public ByteBuf encode(ByteBufAllocator byteBufAllocator, SpdyHeadersFrame spdyHeadersFrame) throws Exception {
+        Set<CharSequence> setNames = spdyHeadersFrame.headers().names();
+        int size = setNames.size();
+        if (size == 0) {
+            return Unpooled.EMPTY_BUFFER;
+        }
+        if (size > 65535) {
+            k530.l("header block contains too many headers");
+            return null;
+        }
+        ByteBuf byteBufHeapBuffer = byteBufAllocator.heapBuffer();
+        writeLengthField(byteBufHeapBuffer, size);
+        for (CharSequence charSequence : setNames) {
+            writeLengthField(byteBufHeapBuffer, charSequence.length());
+            ByteBufUtil.writeAscii(byteBufHeapBuffer, charSequence);
+            int iWriterIndex = byteBufHeapBuffer.writerIndex();
+            writeLengthField(byteBufHeapBuffer, 0);
+            int i = 0;
+            for (CharSequence charSequence2 : spdyHeadersFrame.headers().getAll(charSequence)) {
+                int length = charSequence2.length();
+                if (length > 0) {
+                    ByteBufUtil.writeAscii(byteBufHeapBuffer, charSequence2);
+                    byteBufHeapBuffer.writeByte(0);
+                    i += length + 1;
+                }
+            }
+            if (i != 0) {
+                i--;
+            }
+            if (i > 65535) {
+                i1f.i(charSequence, "header exceeds allowable length: ");
+                return null;
+            }
+            if (i > 0) {
+                setLengthField(byteBufHeapBuffer, iWriterIndex, i);
+                byteBufHeapBuffer.writerIndex(byteBufHeapBuffer.writerIndex() - 1);
+            }
+        }
+        return byteBufHeapBuffer;
+    }
+
+    @Override // io.netty.handler.codec.spdy.SpdyHeaderBlockEncoder
+    public void end() {
+    }
+}

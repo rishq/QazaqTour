@@ -1,0 +1,68 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes3.dex */
+public final /* synthetic */ class o10 implements zhe {
+    public static final o10 a;
+    private static final emv descriptor;
+
+    static {
+        o10 o10Var = new o10();
+        a = o10Var;
+        qjq qjqVar = new qjq("com.alltrails.infra.purchases.domain.subscription.AllTrailsSubscription.BillingPeriod.Days", o10Var, 1);
+        qjqVar.k("value", false);
+        descriptor = qjqVar;
+    }
+
+    @Override // defpackage.zhe
+    public final egh[] childSerializers() {
+        return new egh[]{sug.a};
+    }
+
+    @Override // defpackage.egh
+    public final Object deserialize(xh8 xh8Var) {
+        int iK;
+        emv emvVar = descriptor;
+        zk5 zk5VarB = xh8Var.b(emvVar);
+        int i = 1;
+        if (zk5VarB instanceof q78) {
+            iK = ((ut3) zk5VarB).k();
+        } else {
+            int iN = 0;
+            int i2 = 0;
+            boolean z = true;
+            while (z) {
+                int iY = zk5VarB.y(emvVar);
+                if (iY == -1) {
+                    z = false;
+                } else {
+                    if (iY != 0) {
+                        lr6.g(iY);
+                        return null;
+                    }
+                    iN = zk5VarB.n(emvVar, 0);
+                    i2 = 1;
+                }
+            }
+            iK = iN;
+            i = i2;
+        }
+        zk5VarB.a(emvVar);
+        return new q10(i, iK);
+    }
+
+    @Override // defpackage.egh
+    public final emv getDescriptor() {
+        return descriptor;
+    }
+
+    @Override // defpackage.egh
+    public final void serialize(taa taaVar, Object obj) {
+        q10 q10Var = (q10) obj;
+        q10Var.getClass();
+        emv emvVar = descriptor;
+        bl5 bl5VarB = taaVar.b(emvVar);
+        bl5VarB.B(0, q10Var.a, emvVar);
+        bl5VarB.a(emvVar);
+    }
+}

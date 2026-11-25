@@ -1,0 +1,27 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes3.dex */
+public final class iv4 implements lv4 {
+    public final ss00 a;
+
+    public iv4(ss00 ss00Var) {
+        ss00Var.getClass();
+        this.a = ss00Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof iv4) && this.a == ((iv4) obj).a;
+    }
+
+    public final int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public final String toString() {
+        return "ShowSnackbar(type=" + this.a + ")";
+    }
+}

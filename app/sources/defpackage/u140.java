@@ -1,0 +1,36 @@
+package defpackage;
+
+import android.os.BadParcelableException;
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes5.dex */
+public abstract class u140 {
+    public static final /* synthetic */ int a = 0;
+
+    static {
+        u140.class.getClassLoader();
+    }
+
+    public static Parcelable a(Parcel parcel) {
+        Parcelable.Creator creator = Bundle.CREATOR;
+        if (parcel.readInt() == 0) {
+            return null;
+        }
+        return (Parcelable) creator.createFromParcel(parcel);
+    }
+
+    public static void b(Parcel parcel) {
+        int iDataAvail = parcel.dataAvail();
+        if (iDataAvail > 0) {
+            throw new BadParcelableException(fbu.f(iDataAvail, "Parcel data not fully consumed, unread size: "));
+        }
+    }
+
+    public static void c(Parcel parcel, Bundle bundle) {
+        parcel.writeInt(1);
+        bundle.writeToParcel(parcel, 0);
+    }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/ic_denali_search_filled"
+        android:id="@+id/navigation_explore"
+        android:orderInCategory="1"
+        android:title="@string/navigation_menu_explore"/>
+    <item
+        android:icon="@drawable/ic_denali_heart_subtle"
+        android:id="@+id/navigation_saved"
+        android:orderInCategory="3"
+        android:title="@string/saved"/>
+    <item
+        android:icon="@drawable/ic_denali_location_subtle"
+        android:id="@+id/navigation_record"
+        android:orderInCategory="4"
+        android:title="@string/navigate"/>
+    <item
+        android:icon="@drawable/ic_denali_activity_line_subtle"
+        android:id="@+id/navigation_community"
+        android:orderInCategory="5"
+        android:title="@string/community_activity_tab_title"/>
+</menu>

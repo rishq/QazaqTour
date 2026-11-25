@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="37dp"
+    android:width="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="37">
+    <path
+        android:fillColor="@drawable/_waypoint_pin_landmark_default__0_res_0x7f080059"
+        android:pathData="M6,33a12,4 0,1 0,24 0a12,4 0,1 0,-24 0z"/>
+    <path
+        android:fillColor="?attr/waypointPinBodyColor"
+        android:pathData="M18,17m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M18,17m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0"
+        android:strokeColor="#ffffff"
+        android:strokeWidth="2"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M13,29L16.446,32.813C16.863,33.271 17.431,33.5 18,33.5C18.569,33.5 19.137,33.271 19.554,32.813L23,29H13Z"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M19.366,11.844C19.743,10.796 21.236,10.822 21.576,11.883L25.003,22.578C25.176,23.116 24.774,23.666 24.21,23.666H18.016C18.013,23.666 18.009,23.667 18.006,23.667H11.804C11.231,23.667 10.827,23.099 11.017,22.557L13.61,15.17C13.966,14.155 15.39,14.122 15.793,15.12L16.498,16.87L14.418,22.666H15.481L17.061,18.264L17.062,18.265L19.366,11.844Z"/>
+</vector>

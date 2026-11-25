@@ -1,0 +1,11 @@
+package defpackage;
+
+import androidx.compose.runtime.b;
+import java.util.LinkedHashMap;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes3.dex */
+public final class lf8 {
+    public final uhl a = b.d("", vlf.t);
+    public final LinkedHashMap b = new LinkedHashMap();
+}

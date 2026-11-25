@@ -1,0 +1,20 @@
+package defpackage;
+
+import android.R;
+
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class avr {
+    public static final int[] a = {R.attr.selectableItemBackground, com.alltrails.alltrails.R.attr.selectableItemBackground};
+    public static final int[] b = {R.attr.summaryOn, R.attr.summaryOff, R.attr.disableDependentsState, com.alltrails.alltrails.R.attr.disableDependentsState, com.alltrails.alltrails.R.attr.summaryOff, com.alltrails.alltrails.R.attr.summaryOn};
+    public static final int[] c = {R.attr.dialogTitle, R.attr.dialogMessage, R.attr.dialogIcon, R.attr.positiveButtonText, R.attr.negativeButtonText, R.attr.dialogLayout, com.alltrails.alltrails.R.attr.dialogIcon, com.alltrails.alltrails.R.attr.dialogLayout, com.alltrails.alltrails.R.attr.dialogMessage, com.alltrails.alltrails.R.attr.dialogTitle, com.alltrails.alltrails.R.attr.negativeButtonText, com.alltrails.alltrails.R.attr.positiveButtonText};
+    public static final int[] d = {com.alltrails.alltrails.R.attr.useSimpleSummaryProvider};
+    public static final int[] e = {R.attr.entries, R.attr.entryValues, com.alltrails.alltrails.R.attr.entries, com.alltrails.alltrails.R.attr.entryValues, com.alltrails.alltrails.R.attr.useSimpleSummaryProvider};
+    public static final int[] f = {R.attr.entries, R.attr.entryValues, com.alltrails.alltrails.R.attr.entries, com.alltrails.alltrails.R.attr.entryValues};
+    public static final int[] g = {R.attr.icon, R.attr.persistent, R.attr.enabled, R.attr.layout, R.attr.title, R.attr.selectable, R.attr.key, R.attr.summary, R.attr.order, R.attr.widgetLayout, R.attr.dependency, R.attr.defaultValue, R.attr.shouldDisableView, R.attr.fragment, R.attr.singleLineTitle, R.attr.iconSpaceReserved, com.alltrails.alltrails.R.attr.allowDividerAbove, com.alltrails.alltrails.R.attr.allowDividerBelow, com.alltrails.alltrails.R.attr.defaultValue, com.alltrails.alltrails.R.attr.dependency, com.alltrails.alltrails.R.attr.enableCopying, com.alltrails.alltrails.R.attr.enabled, com.alltrails.alltrails.R.attr.fragment, com.alltrails.alltrails.R.attr.icon, com.alltrails.alltrails.R.attr.iconSpaceReserved, com.alltrails.alltrails.R.attr.isPreferenceVisible, com.alltrails.alltrails.R.attr.key, com.alltrails.alltrails.R.attr.layout, com.alltrails.alltrails.R.attr.order, com.alltrails.alltrails.R.attr.persistent, com.alltrails.alltrails.R.attr.selectable, com.alltrails.alltrails.R.attr.shouldDisableView, com.alltrails.alltrails.R.attr.singleLineTitle, com.alltrails.alltrails.R.attr.summary, com.alltrails.alltrails.R.attr.title, com.alltrails.alltrails.R.attr.widgetLayout};
+    public static final int[] h = {R.attr.layout, R.attr.divider, R.attr.dividerHeight, com.alltrails.alltrails.R.attr.allowDividerAfterLastItem};
+    public static final int[] i = {R.attr.orderingFromXml, com.alltrails.alltrails.R.attr.initialExpandedChildrenCount, com.alltrails.alltrails.R.attr.orderingFromXml};
+    public static final int[] j = {R.attr.maxWidth, R.attr.maxHeight, com.alltrails.alltrails.R.attr.maxHeight, com.alltrails.alltrails.R.attr.maxWidth};
+    public static final int[] k = {R.attr.layout, R.attr.max, com.alltrails.alltrails.R.attr.adjustable, com.alltrails.alltrails.R.attr.min, com.alltrails.alltrails.R.attr.seekBarIncrement, com.alltrails.alltrails.R.attr.showSeekBarValue, com.alltrails.alltrails.R.attr.updatesContinuously};
+    public static final int[] l = {R.attr.summaryOn, R.attr.summaryOff, R.attr.disableDependentsState, R.attr.switchTextOn, R.attr.switchTextOff, com.alltrails.alltrails.R.attr.disableDependentsState, com.alltrails.alltrails.R.attr.summaryOff, com.alltrails.alltrails.R.attr.summaryOn, com.alltrails.alltrails.R.attr.switchTextOff, com.alltrails.alltrails.R.attr.switchTextOn};
+    public static final int[] m = {R.attr.summaryOn, R.attr.summaryOff, R.attr.disableDependentsState, R.attr.switchTextOn, R.attr.switchTextOff, com.alltrails.alltrails.R.attr.disableDependentsState, com.alltrails.alltrails.R.attr.summaryOff, com.alltrails.alltrails.R.attr.summaryOn, com.alltrails.alltrails.R.attr.switchTextOff, com.alltrails.alltrails.R.attr.switchTextOn};
+}

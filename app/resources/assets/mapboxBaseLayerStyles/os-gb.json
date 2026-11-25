@@ -1,0 +1,23 @@
+{
+  "version": 8,
+  "sources": {
+    "os-gb": {
+      "type": "raster",
+      "tiles": [
+        "https://{baseOverlaysURL}/wmts/overlay/osLeisureUK/{z}/{x}/{y}.png"
+      ],
+      "attribution": "© OS - 2025 - Copying and reproduction prohibited",
+      "tileSize": 256,
+      "maxzoom": 19,
+      "minzoom": 0
+    }
+  },
+  "layers": [
+    {
+      "id": "os-gb-layer",
+      "type": "raster",
+      "source": "os-gb"
+    }
+  ],
+  "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf"
+}

@@ -1,0 +1,24 @@
+package defpackage;
+
+import ch.qos.logback.classic.Level;
+import kotlin.coroutines.Continuation;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class hto extends yk6 {
+    public /* synthetic */ Object h;
+    public int i;
+    public final /* synthetic */ cto j;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public hto(cto ctoVar, Continuation continuation) {
+        super(continuation);
+        this.j = ctoVar;
+    }
+
+    @Override // defpackage.x23
+    public final Object invokeSuspend(Object obj) {
+        this.h = obj;
+        this.i |= Level.ALL_INT;
+        return this.j.emit(null, this);
+    }
+}

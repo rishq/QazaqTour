@@ -1,0 +1,25 @@
+{
+  "version": 8,
+  "sources": {
+    "worldtopo": {
+      "type": "raster",
+      "tiles": [
+        "https://tiles-wtopo.alltrails.com/{z}/{y}/{x}.png"
+      ],
+      "attribution": "Copyright © 2013 ESRI",
+      "tileSize": 256,
+      "maxzoom": 19
+    }
+  },
+  "layers": [
+    {
+      "id": "worldtopo",
+      "type": "raster",
+      "source": "worldtopo",
+      "attribution": "Copyright © 2013 ESRI",
+      "tileSize": 256,
+      "maxzoom": 19
+    }
+  ],
+  "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf"
+}

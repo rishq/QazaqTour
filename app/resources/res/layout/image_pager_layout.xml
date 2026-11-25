@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/imagePagerContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.recyclerview.widget.RecyclerView
+        android:orientation="horizontal"
+        android:id="@+id/imagePager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <View
+        android:layout_gravity="bottom"
+        android:id="@+id/gradient"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/gradient_height"/>
+    <ru.tinkoff.scrollingpagerindicator.ScrollingPagerIndicator
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/imagePagerIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/space_8"
+        android:layout_marginBottom="@dimen/space_16"
+        style="@style/scrollingPagerIndicatorForMagicImagePagerStyle"/>
+</FrameLayout>

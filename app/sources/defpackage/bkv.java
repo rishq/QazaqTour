@@ -1,0 +1,43 @@
+package defpackage;
+
+import com.alltrails.alltrails.R;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes4.dex */
+public final class bkv implements kkv {
+    public static final bkv a = new bkv();
+    public static final pa9 b = new pa9(R.drawable.coros_alltrails);
+    public static final zjv c = new zjv(R.string.connect);
+
+    @Override // defpackage.kkv
+    public final int a() {
+        return R.string.send_to_coros_not_connected_title;
+    }
+
+    @Override // defpackage.kkv
+    public final akv b() {
+        return c;
+    }
+
+    @Override // defpackage.kkv
+    public final int c() {
+        return R.string.send_to_coros_not_connected_description;
+    }
+
+    @Override // defpackage.kkv
+    public final qa9 d() {
+        return b;
+    }
+
+    public final boolean equals(Object obj) {
+        return this == obj || (obj instanceof bkv);
+    }
+
+    public final int hashCode() {
+        return -834191975;
+    }
+
+    public final String toString() {
+        return "Coros";
+    }
+}

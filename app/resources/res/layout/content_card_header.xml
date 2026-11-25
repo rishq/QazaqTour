@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/contentCardHeaderShimmer"
+    android:tag="layout/content_card_header_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_4"
+    style="?attr/denaliShimmerStyle">
+    <TextView
+        android:id="@+id/contentCardHeaderTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:foreground="@drawable/shimmered_item_rounded_when_disabled"
+        style="?attr/denaliHeading400"/>
+    <TextView
+        android:layout_gravity="end|center_vertical"
+        android:id="@+id/contentCardHeaderSort"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/best_match"
+        android:drawablePadding="@dimen/space_8"
+        app:drawableEndCompat="@drawable/ic_denali_sort_16"
+        style="?attr/denaliText100"/>
+</com.facebook.shimmer.ShimmerFrameLayout>

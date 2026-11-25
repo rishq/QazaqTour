@@ -1,0 +1,22 @@
+package defpackage;
+
+import android.net.Uri;
+import androidx.media3.common.a;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes2.dex */
+public final class wvf {
+    public final Uri a;
+    public final a b;
+    public final String c;
+    public final String d;
+    public final String e;
+
+    public wvf(Uri uri, a aVar, String str, String str2, String str3) {
+        this.a = uri;
+        this.b = aVar;
+        this.c = str;
+        this.d = str2;
+        this.e = str3;
+    }
+}

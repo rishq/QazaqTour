@@ -1,0 +1,91 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
+/* JADX INFO: loaded from: classes.dex */
+public final class y29 {
+    public static final float A;
+    public static final float B;
+    public static final float C;
+    public static final float D;
+    public static final float E;
+    public static final float F;
+    public static final float G;
+    public static final float H;
+    public static final float I;
+    public static final float J;
+    public static final float K;
+    public static final float L;
+    public static final y29 a = new y29();
+    public static final long b = roy.f(11.0d);
+    public static final long c = roy.f(13.0d);
+    public static final long d = roy.f(14.0d);
+    public static final long e = roy.f(16.0d);
+    public static final long f = roy.f(20.0d);
+    public static final long g = roy.f(28.0d);
+    public static final long h = roy.f(35.0d);
+    public static final long i = roy.f(48.0d);
+    public static final long j = roy.f(60.0d);
+    public static final float k;
+    public static final float l;
+    public static final float m;
+    public static final float n;
+    public static final float o;
+    public static final float p;
+    public static final float q;
+    public static final float r;
+    public static final float s;
+    public static final float t;
+    public static final float u;
+    public static final float v;
+    public static final float w;
+    public static final float x;
+    public static final float y;
+    public static final float z;
+
+    static {
+        roy.f(0.25d);
+        roy.f(0.25d);
+        roy.f(0.2d);
+        roy.f(0.2d);
+        roy.f(0.1d);
+        roy.f(0.0d);
+        roy.f(0.0d);
+        roy.f(0.0d);
+        long jF = roy.f(0.1d);
+        roy.a(jF);
+        roy.l(1095216660480L & jF, -qoy.c(jF));
+        k = 4.0f;
+        l = 8.0f;
+        m = 16.0f;
+        n = 24.0f;
+        o = 9999.0f;
+        p = 16.0f;
+        q = 12.0f;
+        r = 16.0f;
+        s = 48.0f;
+        roy.f(16.0d);
+        roy.f(20.0d);
+        roy.f(24.0d);
+        roy.f(32.0d);
+        roy.f(48.0d);
+        t = 36.0f;
+        u = 48.0f;
+        v = 56.0f;
+        w = 8.0f;
+        x = 2.0f;
+        y = 32.0f;
+        z = 40.0f;
+        A = 4.0f;
+        B = 6.0f;
+        C = 8.0f;
+        D = 12.0f;
+        E = 16.0f;
+        F = 20.0f;
+        G = 24.0f;
+        H = 36.0f;
+        I = 48.0f;
+        J = 64.0f;
+        K = 96.0f;
+        L = 24.0f;
+    }
+}

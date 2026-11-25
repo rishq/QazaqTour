@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ads="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/trail_detail_ad_layout"
+    android:visibility="gone"
+    android:descendantFocusability="blocksDescendants"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:layout_gravity="center"
+        android:id="@+id/trail_detail_ad_label"
+        android:padding="@dimen/space_8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/fragment_trail_detail_ad_label"
+        style="?attr/denaliText100"/>
+    <FrameLayout
+        android:id="@+id/trail_detail_ad_view_holder"
+        android:descendantFocusability="blocksDescendants"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.google.android.gms.ads.admanager.AdManagerAdView
+            android:layout_gravity="center"
+            android:id="@+id/trail_details_ad_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            ads:adSize="MEDIUM_RECTANGLE"
+            ads:adUnitId="@string/ad_unit_trail_detail_medium_rectangle"/>
+    </FrameLayout>
+    <com.alltrails.denali.view.DenaliButtonPrimarySmall
+        android:layout_gravity="center"
+        android:id="@+id/trail_detail_ad_pro_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_16"
+        android:text="@string/fragment_trail_detail_ads_pro_upsell"/>
+    <com.alltrails.denali.view.DenaliButtonAccentSmall
+        android:layout_gravity="center"
+        android:id="@+id/trail_detail_ad_pro_button_accent"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_16"
+        android:text="@string/fragment_trail_detail_ads_pro_upsell"/>
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="37dp"
+    android:width="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="37">
+    <path
+        android:fillColor="@drawable/_waypoint_pin_default__0_res_0x7f080055"
+        android:pathData="M18 29A12 4 0 1 0 18 37 12 4 0 1 0 18 29z"/>
+    <group>
+        <path
+            android:fillColor="#ff81b0fb"
+            android:pathData="M18 5A12 12 0 1 0 18 29 12 12 0 1 0 18 5z"/>
+        <path
+            android:pathData="M18 4A13 13 0 1 0 18 30 13 13 0 1 0 18 4z"
+            android:strokeColor="#ffffffff"
+            android:strokeWidth="2"/>
+    </group>
+    <path
+        android:fillColor="#ffffffff"
+        android:pathData="M13 29l3.45 3.81c0.41 0.46 0.98 0.69 1.55 0.69 0.57 0 1.14-0.23 1.55-0.69L23 29H13Z"/>
+    <path
+        android:fillColor="#ffffffff"
+        android:pathData="M13 10.33c-0.18 0-0.33 0.15-0.33 0.34v13c0 0.27 0.22 0.5 0.5 0.5 0.27 0 0.5-0.23 0.5-0.5v-4.03c0-0.38 0.06-0.65 0.16-0.84 0.1-0.2 0.25-0.34 0.46-0.47 0.45-0.28 1.15-0.43 2.14-0.6l0.46-0.07c1.9-0.3 4.47-0.72 7.2-2.39 0.2-0.12 0.29-0.35 0.22-0.56-0.06-0.22-0.25-0.37-0.48-0.37-0.6 0-1.27-0.2-2.02-0.57-0.62-0.3-1.25-0.68-1.94-1.08L19.4 12.4c-1.66-0.98-3.58-2.02-5.73-2.07H13Z"/>
+</vector>

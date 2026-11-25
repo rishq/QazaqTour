@@ -1,0 +1,3 @@
+# Set the version of the WebSDK being bundled with the Android SDK here...
+
+websdk=2.55.3

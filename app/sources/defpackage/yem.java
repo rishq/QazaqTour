@@ -1,0 +1,24 @@
+package defpackage;
+
+import ch.qos.logback.classic.Level;
+import kotlin.coroutines.Continuation;
+
+/* JADX INFO: loaded from: classes5.dex */
+public final class yem extends yk6 {
+    public /* synthetic */ Object h;
+    public int i;
+    public final /* synthetic */ ubk j;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public yem(ubk ubkVar, Continuation continuation) {
+        super(continuation);
+        this.j = ubkVar;
+    }
+
+    @Override // defpackage.x23
+    public final Object invokeSuspend(Object obj) {
+        this.h = obj;
+        this.i |= Level.ALL_INT;
+        return this.j.collect(null, this);
+    }
+}

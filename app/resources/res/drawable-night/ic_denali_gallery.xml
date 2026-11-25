@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/color_text_primary"
+        android:pathData="M12.217 6.889a1.333 1.333 0 1 1-2.667 0 1.333 1.333 0 0 1 2.667 0"/>
+    <path
+        android:fillColor="@color/color_text_primary"
+        android:pathData="M8 1.25A2.75 2.75 0 0 0 5.25 4v12A2.75 2.75 0 0 0 8 18.75h12A2.75 2.75 0 0 0 22.75 16V4A2.75 2.75 0 0 0 20 1.25zM6.75 4c0-0.69 0.56-1.25 1.25-1.25h12c0.69 0 1.25 0.56 1.25 1.25v6.842l-1.588-1.585a2.25 2.25 0 0 0-3.18 0l-3.797 3.793-1.573-1.563a2.25 2.25 0 0 0-3.177 0.005L6.75 12.677zm0 10.798V16c0 0.69 0.56 1.25 1.25 1.25h12c0.69 0 1.25-0.56 1.25-1.25v-3.039l-2.648-2.642a0.75 0.75 0 0 0-1.06 0l-4.326 4.32a0.75 0.75 0 0 1-1.058 0.001l-2.103-2.089a0.75 0.75 0 0 0-1.06 0.002z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="@color/color_text_primary"
+        android:pathData="M2 5.25A0.75 0.75 0 0 1 2.75 6v14A1.25 1.25 0 0 0 4 21.25h14a0.75 0.75 0 0 1 0 1.5H4A2.75 2.75 0 0 1 1.25 20V6A0.75 0.75 0 0 1 2 5.25"/>
+</vector>

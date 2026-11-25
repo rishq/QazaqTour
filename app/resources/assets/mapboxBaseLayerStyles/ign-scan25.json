@@ -1,0 +1,25 @@
+{
+  "version": 8,
+  "sources": {
+    "ign-scan25": {
+      "type": "raster",
+      "tiles": [
+        "https://ign-france-scan25.alltrails.com/{z}/{x}/{y}.jpeg"
+      ],
+      "attribution": "© IGN - 2025 - Copying and reproduction prohibited",
+      "tileSize": 256,
+      "maxzoom": 16,
+      "minzoom": 0
+    }
+  },
+  "layers": [
+    {
+      "id": "ign-scan25-layer",
+      "type": "raster",
+      "source": "ign-scan25",
+      "attribution": "© IGN - 2025 - Copying and reproduction prohibited",
+      "tileSize": 256
+    }
+  ],
+  "glyphs": "mapbox://fonts/alltrails/{fontstack}/{range}.pbf"
+}
