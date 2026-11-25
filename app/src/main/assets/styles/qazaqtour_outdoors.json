@@ -1,0 +1,56 @@
+{
+  "version": 8,
+  "name": "QazaqTour Outdoors Clean",
+  "sources": {
+    "composite": {
+      "url": "mapbox://mapbox.mapbox-streets-v8",
+      "type": "vector"
+    },
+    "terrain": {
+      "url": "mapbox://mapbox.mapbox-terrain-v2",
+      "type": "vector"
+    }
+  },
+  "sprite": "mapbox://sprites/mapbox/outdoors-v12",
+  "glyphs": "mapbox://fonts/mapbox/{fontstack}/{range}.pbf",
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "#eef0e8"
+      }
+    },
+    {
+      "id": "landuse_park",
+      "type": "fill",
+      "source": "composite",
+      "source-layer": "landuse",
+      "filter": ["==", "class", "park"],
+      "paint": {
+        "fill-color": "#c8df9f",
+        "fill-opacity": 0.6
+      }
+    },
+    {
+      "id": "water",
+      "type": "fill",
+      "source": "composite",
+      "source-layer": "water",
+      "paint": {
+        "fill-color": "#a0cfdf"
+      }
+    },
+    {
+      "id": "contour",
+      "type": "line",
+      "source": "terrain",
+      "source-layer": "contour",
+      "paint": {
+        "line-color": "#d0be9f",
+        "line-width": 1,
+        "line-opacity": 0.5
+      }
+    }
+  ]
+}

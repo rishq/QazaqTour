@@ -1,0 +1,86 @@
+package com.qazaqtour.app.core.di
+
+import androidx.room.Room
+import com.qazaqtour.app.BuildConfig
+import com.qazaqtour.app.core.data.local.QazaqTourDatabase
+import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
+import com.qazaqtour.app.core.data.remote.GeminiApi
+import com.qazaqtour.app.core.data.repository.TrackingRepository
+import com.qazaqtour.app.core.data.repository.TrailRepository
+import com.qazaqtour.app.core.domain.util.TrackMetricsCalculator
+import com.qazaqtour.app.feature.advisor.AiAdvisorViewModel
+import com.qazaqtour.app.feature.advisor.AiTrailAdvisor
+import com.qazaqtour.app.feature.auth.AuthViewModel
+import com.qazaqtour.app.feature.catalog.CatalogViewModel
+import com.qazaqtour.app.feature.detail.TrailDetailViewModel
+import com.qazaqtour.app.feature.map.MapViewModel
+import com.qazaqtour.app.feature.profile.ProfileViewModel
+import com.qazaqtour.app.feature.tracker.TrackerViewModel
+import kotlinx.serialization.json.Json
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.OkHttpClient
+import okhttp3.logging.HttpLoggingInterceptor
+import org.koin.android.ext.koin.androidContext
+import org.koin.core.module.dsl.viewModel
+import org.koin.dsl.module
+import retrofit2.Retrofit
+import retrofit2.converter.kotlinx.serialization.asConverterFactory
+import java.util.concurrent.TimeUnit
+
+val appModule = module {
+
+    // Database & DataStore
+    single {
+        Room.databaseBuilder(
+            androidContext(),
+            QazaqTourDatabase::class.java,
+            "qazaqtour_offline.db"
+        ).fallbackToDestructiveMigration().build()
+    }
+    single { get<QazaqTourDatabase>().trailDao() }
+    single { get<QazaqTourDatabase>().trackDao() }
+    single { UserPreferencesDataStore(androidContext()) }
+
+    // Repositories
+    single { TrailRepository(androidContext(), get()) }
+    single { TrackingRepository(get()) }
+    factory { TrackMetricsCalculator() }
+
+    // Networking & Gemini API
+    single {
+        val logging = HttpLoggingInterceptor().apply {
+            level = HttpLoggingInterceptor.Level.BODY
+        }
+        OkHttpClient.Builder()
+            .addInterceptor(logging)
+            .connectTimeout(15, TimeUnit.SECONDS)
+            .readTimeout(20, TimeUnit.SECONDS)
+            .build()
+    }
+
+    single {
+        val json = Json { ignoreUnknownKeys = true }
+        Retrofit.Builder()
+            .baseUrl("https://generativelanguage.googleapis.com/")
+            .client(get())
+            .addConverterFactory(json.asConverterFactory("application/json".toMediaType()))
+            .build()
+            .create(GeminiApi::class.java)
+    }
+
+    single {
+        AiTrailAdvisor(
+            api = get(),
+            apiKey = BuildConfig.GEMINI_API_KEY
+        )
+    }
+
+    // ViewModels
+    viewModel { AuthViewModel(get()) }
+    viewModel { CatalogViewModel(get()) }
+    viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get()) }
+    viewModel { MapViewModel(get()) }
+    viewModel { TrackerViewModel(get()) }
+    viewModel { ProfileViewModel(get(), get(), get()) }
+    viewModel { AiAdvisorViewModel(get(), get()) }
+}

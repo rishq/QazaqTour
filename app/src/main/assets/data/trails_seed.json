@@ -1,0 +1,162 @@
+[
+  {
+    "id": "bao-lake-trail",
+    "name": "Большое Алматинское Озеро (БАО)",
+    "region": "ALMATY",
+    "difficulty": "MODERATE",
+    "distanceKm": 14.5,
+    "elevationGainMeters": 980,
+    "durationMinutes": 320,
+    "description": "Классический высокогорный маршрут по ущелью реки Большая Алматинка до живописного бирюзового озера на высоте 2511 м. Дорога асфальтирована до трубы, далее переход по экологической тропе.",
+    "imageResName": "bao_lake",
+    "gpxAssetPath": "gpx/bao_lake.gpx",
+    "infrastructure": {
+      "hasCellSignal": false,
+      "hasRestrooms": true,
+      "hasWaterSource": true,
+      "ecoFeeKzt": 500,
+      "offlineReady": true
+    },
+    "isSavedOffline": true
+  },
+  {
+    "id": "kok-zhailau-pass",
+    "name": "Урочище Кок-Жайляу",
+    "region": "ALMATY",
+    "difficulty": "EASY",
+    "distanceKm": 8.2,
+    "elevationGainMeters": 650,
+    "durationMinutes": 180,
+    "description": "Популярнейший пешеходный маршрут от остановки Просвещенец до высокогорного плато с панорамным видом на пик Кумбель и город Алматы. Идеально для утренней прогулки.",
+    "imageResName": "kok_zhailau",
+    "gpxAssetPath": "gpx/kok_zhailau.gpx",
+    "infrastructure": {
+      "hasCellSignal": true,
+      "hasRestrooms": false,
+      "hasWaterSource": true,
+      "ecoFeeKzt": 500,
+      "offlineReady": true
+    },
+    "isSavedOffline": true
+  },
+  {
+    "id": "furmanov-peak",
+    "name": "Пик Фурманова и Панорама",
+    "region": "ALMATY",
+    "difficulty": "HARD",
+    "distanceKm": 12.0,
+    "elevationGainMeters": 1250,
+    "durationMinutes": 390,
+    "description": "Знаменитые качели над облаками на высоте 2600 м и дальнейший подъем на гребень пика Фурманова (3053 м). Крутой подъем требует трекинговых палок и хорошей выносливости.",
+    "imageResName": "furmanov",
+    "gpxAssetPath": "gpx/furmanov.gpx",
+    "infrastructure": {
+      "hasCellSignal": false,
+      "hasRestrooms": false,
+      "hasWaterSource": true,
+      "ecoFeeKzt": 500,
+      "offlineReady": true
+    },
+    "isSavedOffline": false
+  },
+  {
+    "id": "kolsay-lake-1-to-2",
+    "name": "Тропа от Первого до Второго озера Кольсай",
+    "region": "KOLSAY",
+    "difficulty": "MODERATE",
+    "distanceKm": 16.0,
+    "elevationGainMeters": 540,
+    "durationMinutes": 360,
+    "description": "Таежная тропа вдоль реки Кольсай среди тянь-шанских елей. На всем протяжении маршрута от Верхнего Кольсая мобильная связь отсутствует. Обязательна регистрация на кордоне.",
+    "imageResName": "kolsay_lakes",
+    "gpxAssetPath": "gpx/kolsay.gpx",
+    "infrastructure": {
+      "hasCellSignal": false,
+      "hasRestrooms": true,
+      "hasWaterSource": true,
+      "ecoFeeKzt": 850,
+      "offlineReady": true
+    },
+    "isSavedOffline": true
+  },
+  {
+    "id": "charyn-valley-of-castles",
+    "name": "Чарынский Каньон: Долина Замков",
+    "region": "KOLSAY",
+    "difficulty": "EASY",
+    "distanceKm": 4.5,
+    "elevationGainMeters": 150,
+    "durationMinutes": 90,
+    "description": "Прогулка по дну древнего каньона из красного песчаника до реки Чарын и реликтовой ясеневой рощи. Высокая температура летом, обязательно брать запас питьевой воды.",
+    "imageResName": "charyn_canyon",
+    "gpxAssetPath": "gpx/charyn.gpx",
+    "infrastructure": {
+      "hasCellSignal": true,
+      "hasRestrooms": true,
+      "hasWaterSource": false,
+      "ecoFeeKzt": 850,
+      "offlineReady": true
+    },
+    "isSavedOffline": false
+  },
+  {
+    "id": "burabay-okzhetpes",
+    "name": "Вокруг озера Боровое и скала Окжетпес",
+    "region": "BURABAY",
+    "difficulty": "EASY",
+    "distanceKm": 11.0,
+    "elevationGainMeters": 120,
+    "durationMinutes": 180,
+    "description": "Живописная закольцованная тропа среди соснового бора и гранитных скал. Виды на скалу Жумбактас, чистый воздух и отличная туристическая инфраструктура.",
+    "imageResName": "burabay_borovoe",
+    "gpxAssetPath": "gpx/burabay.gpx",
+    "infrastructure": {
+      "hasCellSignal": true,
+      "hasRestrooms": true,
+      "hasWaterSource": true,
+      "ecoFeeKzt": 350,
+      "offlineReady": true
+    },
+    "isSavedOffline": true
+  },
+  {
+    "id": "bozzhyra-tract",
+    "name": "Урочище Бозжыра: Клыки плато Устюрт",
+    "region": "MANGYSTAU",
+    "difficulty": "HARD",
+    "distanceKm": 7.8,
+    "elevationGainMeters": 380,
+    "durationMinutes": 240,
+    "description": "Фантастический марсианский ландшафт меловых чинков на полуострове Мангышлак. Маршрут проходит по краю обрыва к знаменитым известняковым пикам-клыкам. Полная автономия.",
+    "imageResName": "bozzhyra",
+    "gpxAssetPath": "gpx/bozzhyra.gpx",
+    "infrastructure": {
+      "hasCellSignal": false,
+      "hasRestrooms": false,
+      "hasWaterSource": false,
+      "ecoFeeKzt": 0,
+      "offlineReady": true
+    },
+    "isSavedOffline": false
+  },
+  {
+    "id": "katon-karagay-belukha",
+    "name": "Тропа к подножию горы Белуха",
+    "region": "EAST_KZ",
+    "difficulty": "HARD",
+    "distanceKm": 38.0,
+    "elevationGainMeters": 1600,
+    "durationMinutes": 1200,
+    "description": "Многодневный высокогорный маршрут по Катон-Карагайскому национальному парку. Кедровые леса, водопад Кокколь и потрясающие ледники высшей точки Алтая.",
+    "imageResName": "katon_karagay",
+    "gpxAssetPath": "gpx/katon.gpx",
+    "infrastructure": {
+      "hasCellSignal": false,
+      "hasRestrooms": false,
+      "hasWaterSource": true,
+      "ecoFeeKzt": 1200,
+      "offlineReady": true
+    },
+    "isSavedOffline": false
+  }
+]

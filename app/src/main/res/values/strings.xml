@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">QazaqTour</string>
+    <string name="tagline">Экотуризм и горные маршруты Казахстана</string>
+    <string name="nav_catalog">Каталог</string>
+    <string name="nav_map">Карта</string>
+    <string name="nav_tracker">Трекер</string>
+    <string name="nav_profile">Профиль</string>
+</resources>

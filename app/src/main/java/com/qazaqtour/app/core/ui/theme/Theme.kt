@@ -1,0 +1,81 @@
+package com.qazaqtour.app.core.ui.theme
+
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Typography
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.sp
+
+val MountainGreenPrimary = Color(0xFF1B5E20)
+val MountainGreenSecondary = Color(0xFF2E7D32)
+val MountainGreenTertiary = Color(0xFF4CAF50)
+val SkyBlueAccent = Color(0xFF0288D1)
+val WarmSand = Color(0xFFF9F7F1)
+val SurfaceCard = Color(0xFFFFFFFF)
+val TextDark = Color(0xFF1C1B1F)
+val TextMuted = Color(0xFF616161)
+val EcoRed = Color(0xFFD32F2F)
+
+private val LightColorScheme = lightColorScheme(
+    primary = MountainGreenPrimary,
+    secondary = MountainGreenSecondary,
+    tertiary = SkyBlueAccent,
+    background = WarmSand,
+    surface = SurfaceCard,
+    onPrimary = Color.White,
+    onSecondary = Color.White,
+    onBackground = TextDark,
+    onSurface = TextDark
+)
+
+private val DarkColorScheme = darkColorScheme(
+    primary = MountainGreenTertiary,
+    secondary = MountainGreenSecondary,
+    tertiary = SkyBlueAccent,
+    background = Color(0xFF121212),
+    surface = Color(0xFF1E1E1E),
+    onPrimary = Color.Black,
+    onSecondary = Color.White,
+    onBackground = Color(0xFFE0E0E0),
+    onSurface = Color(0xFFE0E0E0)
+)
+
+val QazaqTourTypography = Typography(
+    headlineMedium = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Bold,
+        fontSize = 24.sp,
+        lineHeight = 32.sp
+    ),
+    titleLarge = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 20.sp,
+        lineHeight = 26.sp
+    ),
+    bodyMedium = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Normal,
+        fontSize = 14.sp,
+        lineHeight = 20.sp
+    )
+)
+
+@Composable
+fun QazaqTourTheme(
+    darkTheme: Boolean = isSystemInDarkTheme(),
+    content: @Composable () -> Unit
+) {
+    val colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme
+    MaterialTheme(
+        colorScheme = colorScheme,
+        typography = QazaqTourTypography,
+        content = content
+    )
+}
