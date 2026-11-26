@@ -2,8 +2,20 @@
 <gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Урочище Бозжыра: Клыки плато Устюрт</name></metadata>
   <trk><name>Урочище Бозжыра: Клыки плато Устюрт</name><trkseg>
-    <trkpt lat="43.415" lon="54.072"><ele>1800</ele></trkpt>
-    <trkpt lat="43.4230" lon="54.0810"><ele>1990</ele></trkpt>
-    <trkpt lat="43.4310" lon="54.0900"><ele>2180</ele></trkpt>
+    <trkpt lat="43.415" lon="54.072"><ele>45.0</ele></trkpt>
+    <trkpt lat="43.4162" lon="54.0735"><ele>94.0</ele></trkpt>
+    <trkpt lat="43.4174" lon="54.075"><ele>58.0</ele></trkpt>
+    <trkpt lat="43.4186" lon="54.0765"><ele>36.0</ele></trkpt>
+    <trkpt lat="43.4198" lon="54.078"><ele>29.0</ele></trkpt>
+    <trkpt lat="43.421" lon="54.0795"><ele>30.0</ele></trkpt>
+    <trkpt lat="43.4222" lon="54.081"><ele>33.0</ele></trkpt>
+    <trkpt lat="43.4234" lon="54.0825"><ele>36.0</ele></trkpt>
+    <trkpt lat="43.4246" lon="54.084"><ele>38.0</ele></trkpt>
+    <trkpt lat="43.4258" lon="54.0855"><ele>41.0</ele></trkpt>
+    <trkpt lat="43.427" lon="54.087"><ele>51.0</ele></trkpt>
+    <trkpt lat="43.4282" lon="54.0885"><ele>57.0</ele></trkpt>
+    <trkpt lat="43.4294" lon="54.09"><ele>54.0</ele></trkpt>
+    <trkpt lat="43.4306" lon="54.0915"><ele>58.0</ele></trkpt>
+    <trkpt lat="43.4318" lon="54.093"><ele>59.0</ele></trkpt>
   </trkseg></trk>
 </gpx>

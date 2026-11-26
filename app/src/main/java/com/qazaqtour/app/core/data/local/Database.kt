@@ -14,6 +14,7 @@ import com.qazaqtour.app.core.domain.model.Difficulty
 import com.qazaqtour.app.core.domain.model.GeoPoint
 import com.qazaqtour.app.core.domain.model.ParkInfrastructure
 import com.qazaqtour.app.core.domain.model.Region
+import com.qazaqtour.app.core.domain.model.RoutePoint
 import com.qazaqtour.app.core.domain.model.Trail
 import kotlinx.coroutines.flow.Flow
 import kotlinx.serialization.encodeToString
@@ -33,6 +34,8 @@ data class TrailEntity(
     val gpxAssetPath: String,
     val startLat: Double = 43.1333,
     val startLon: Double = 76.9455,
+    val imageUrlsJson: String = "[]",
+    val routePointsJson: String = "[]",
     val hasCellSignal: Boolean,
     val hasRestrooms: Boolean,
     val hasWaterSource: Boolean,
@@ -40,50 +43,62 @@ data class TrailEntity(
     val offlineReady: Boolean,
     val isSavedOffline: Boolean
 ) {
-    fun toDomain(): Trail = Trail(
-        id = id,
-        name = name,
-        region = runCatching { Region.valueOf(region) }.getOrDefault(Region.ALMATY),
-        difficulty = runCatching { Difficulty.valueOf(difficulty) }.getOrDefault(Difficulty.EASY),
-        distanceKm = distanceKm,
-        elevationGainMeters = elevationGainMeters,
-        durationMinutes = durationMinutes,
-        description = description,
-        imageResName = imageResName,
-        gpxAssetPath = gpxAssetPath,
-        startLat = startLat,
-        startLon = startLon,
-        infrastructure = ParkInfrastructure(
-            hasCellSignal = hasCellSignal,
-            hasRestrooms = hasRestrooms,
-            hasWaterSource = hasWaterSource,
-            ecoFeeKzt = ecoFeeKzt,
-            offlineReady = offlineReady
-        ),
-        isSavedOffline = isSavedOffline
-    )
+    fun toDomain(): Trail {
+        val json = Json { ignoreUnknownKeys = true }
+        val urls = runCatching { json.decodeFromString<List<String>>(imageUrlsJson) }.getOrDefault(emptyList())
+        val pts = runCatching { json.decodeFromString<List<RoutePoint>>(routePointsJson) }.getOrDefault(emptyList())
+        return Trail(
+            id = id,
+            name = name,
+            region = runCatching { Region.valueOf(region) }.getOrDefault(Region.ALMATY),
+            difficulty = runCatching { Difficulty.valueOf(difficulty) }.getOrDefault(Difficulty.EASY),
+            distanceKm = distanceKm,
+            elevationGainMeters = elevationGainMeters,
+            durationMinutes = durationMinutes,
+            description = description,
+            imageResName = imageResName,
+            gpxAssetPath = gpxAssetPath,
+            startLat = startLat,
+            startLon = startLon,
+            imageUrls = urls,
+            routePoints = pts,
+            infrastructure = ParkInfrastructure(
+                hasCellSignal = hasCellSignal,
+                hasRestrooms = hasRestrooms,
+                hasWaterSource = hasWaterSource,
+                ecoFeeKzt = ecoFeeKzt,
+                offlineReady = offlineReady
+            ),
+            isSavedOffline = isSavedOffline
+        )
+    }
 
     companion object {
-        fun fromDomain(trail: Trail): TrailEntity = TrailEntity(
-            id = trail.id,
-            name = trail.name,
-            region = trail.region.name,
-            difficulty = trail.difficulty.name,
-            distanceKm = trail.distanceKm,
-            elevationGainMeters = trail.elevationGainMeters,
-            durationMinutes = trail.durationMinutes,
-            description = trail.description,
-            imageResName = trail.imageResName,
-            gpxAssetPath = trail.gpxAssetPath,
-            startLat = trail.startLat,
-            startLon = trail.startLon,
-            hasCellSignal = trail.infrastructure.hasCellSignal,
-            hasRestrooms = trail.infrastructure.hasRestrooms,
-            hasWaterSource = trail.infrastructure.hasWaterSource,
-            ecoFeeKzt = trail.infrastructure.ecoFeeKzt,
-            offlineReady = trail.infrastructure.offlineReady,
-            isSavedOffline = trail.isSavedOffline
-        )
+        fun fromDomain(trail: Trail): TrailEntity {
+            val json = Json { ignoreUnknownKeys = true }
+            return TrailEntity(
+                id = trail.id,
+                name = trail.name,
+                region = trail.region.name,
+                difficulty = trail.difficulty.name,
+                distanceKm = trail.distanceKm,
+                elevationGainMeters = trail.elevationGainMeters,
+                durationMinutes = trail.durationMinutes,
+                description = trail.description,
+                imageResName = trail.imageResName,
+                gpxAssetPath = trail.gpxAssetPath,
+                startLat = trail.startLat,
+                startLon = trail.startLon,
+                imageUrlsJson = json.encodeToString(trail.imageUrls),
+                routePointsJson = json.encodeToString(trail.routePoints),
+                hasCellSignal = trail.infrastructure.hasCellSignal,
+                hasRestrooms = trail.infrastructure.hasRestrooms,
+                hasWaterSource = trail.infrastructure.hasWaterSource,
+                ecoFeeKzt = trail.infrastructure.ecoFeeKzt,
+                offlineReady = trail.infrastructure.offlineReady,
+                isSavedOffline = trail.isSavedOffline
+            )
+        }
     }
 }
 
@@ -154,7 +169,7 @@ class Converters {
 
 @Database(
     entities = [TrailEntity::class, RecordedTrackEntity::class, EcoReportEntity::class],
-    version = 2,
+    version = 3,
     exportSchema = false
 )
 @TypeConverters(Converters::class)

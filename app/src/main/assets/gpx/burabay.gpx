@@ -2,8 +2,20 @@
 <gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Вокруг озера Боровое и скала Окжетпес</name></metadata>
   <trk><name>Вокруг озера Боровое и скала Окжетпес</name><trkseg>
-    <trkpt lat="53.0844" lon="70.2733"><ele>1800</ele></trkpt>
-    <trkpt lat="53.0924" lon="70.2823"><ele>1860</ele></trkpt>
-    <trkpt lat="53.1004" lon="70.2913"><ele>1920</ele></trkpt>
+    <trkpt lat="53.0844" lon="70.2733"><ele>320.0</ele></trkpt>
+    <trkpt lat="53.0856" lon="70.2748"><ele>320.0</ele></trkpt>
+    <trkpt lat="53.0868" lon="70.2763"><ele>320.0</ele></trkpt>
+    <trkpt lat="53.088" lon="70.2778"><ele>320.0</ele></trkpt>
+    <trkpt lat="53.0892" lon="70.2793"><ele>331.0</ele></trkpt>
+    <trkpt lat="53.0904" lon="70.2808"><ele>349.0</ele></trkpt>
+    <trkpt lat="53.0916" lon="70.2823"><ele>352.0</ele></trkpt>
+    <trkpt lat="53.0928" lon="70.2838"><ele>336.0</ele></trkpt>
+    <trkpt lat="53.094" lon="70.2853"><ele>332.0</ele></trkpt>
+    <trkpt lat="53.0952" lon="70.2868"><ele>329.0</ele></trkpt>
+    <trkpt lat="53.0964" lon="70.2883"><ele>326.0</ele></trkpt>
+    <trkpt lat="53.0976" lon="70.2898"><ele>317.0</ele></trkpt>
+    <trkpt lat="53.0988" lon="70.2913"><ele>298.0</ele></trkpt>
+    <trkpt lat="53.1" lon="70.2928"><ele>298.0</ele></trkpt>
+    <trkpt lat="53.1012" lon="70.2943"><ele>298.0</ele></trkpt>
   </trkseg></trk>
 </gpx>

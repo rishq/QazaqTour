@@ -2,8 +2,20 @@
 <gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Алтын-Емель — Поющий Бархан</name></metadata>
   <trk><name>Алтын-Емель — Поющий Бархан</name><trkseg>
-    <trkpt lat="43.8833" lon="78.5667"><ele>1800</ele></trkpt>
-    <trkpt lat="43.8913" lon="78.5757"><ele>1875</ele></trkpt>
-    <trkpt lat="43.8993" lon="78.5847"><ele>1950</ele></trkpt>
+    <trkpt lat="43.8833" lon="78.5667"><ele>594.0</ele></trkpt>
+    <trkpt lat="43.8845" lon="78.5682"><ele>605.0</ele></trkpt>
+    <trkpt lat="43.8857" lon="78.5697"><ele>616.0</ele></trkpt>
+    <trkpt lat="43.8869" lon="78.5712"><ele>644.0</ele></trkpt>
+    <trkpt lat="43.8881" lon="78.5727"><ele>675.0</ele></trkpt>
+    <trkpt lat="43.8893" lon="78.5742"><ele>738.0</ele></trkpt>
+    <trkpt lat="43.8905" lon="78.5757"><ele>737.0</ele></trkpt>
+    <trkpt lat="43.8917" lon="78.5772"><ele>737.0</ele></trkpt>
+    <trkpt lat="43.8929" lon="78.5787"><ele>765.0</ele></trkpt>
+    <trkpt lat="43.8941" lon="78.5802"><ele>772.0</ele></trkpt>
+    <trkpt lat="43.8953" lon="78.5817"><ele>764.0</ele></trkpt>
+    <trkpt lat="43.8965" lon="78.5832"><ele>774.0</ele></trkpt>
+    <trkpt lat="43.8977" lon="78.5847"><ele>775.0</ele></trkpt>
+    <trkpt lat="43.8989" lon="78.5862"><ele>773.0</ele></trkpt>
+    <trkpt lat="43.9001" lon="78.5877"><ele>780.0</ele></trkpt>
   </trkseg></trk>
 </gpx>

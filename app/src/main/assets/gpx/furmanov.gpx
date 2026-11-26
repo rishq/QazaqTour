@@ -2,8 +2,20 @@
 <gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
   <metadata><name>Пик Фурманова и Панорама</name></metadata>
   <trk><name>Пик Фурманова и Панорама</name><trkseg>
-    <trkpt lat="43.149" lon="77.081"><ele>1800</ele></trkpt>
-    <trkpt lat="43.1570" lon="77.0900"><ele>2425</ele></trkpt>
-    <trkpt lat="43.1650" lon="77.0990"><ele>3050</ele></trkpt>
+    <trkpt lat="43.149" lon="77.081"><ele>2286.0</ele></trkpt>
+    <trkpt lat="43.1502" lon="77.0825"><ele>2267.0</ele></trkpt>
+    <trkpt lat="43.1514" lon="77.084"><ele>2334.0</ele></trkpt>
+    <trkpt lat="43.1526" lon="77.0855"><ele>2451.0</ele></trkpt>
+    <trkpt lat="43.1538" lon="77.087"><ele>2360.0</ele></trkpt>
+    <trkpt lat="43.155" lon="77.0885"><ele>2325.0</ele></trkpt>
+    <trkpt lat="43.1562" lon="77.09"><ele>2309.0</ele></trkpt>
+    <trkpt lat="43.1574" lon="77.0915"><ele>2250.0</ele></trkpt>
+    <trkpt lat="43.1586" lon="77.093"><ele>2233.0</ele></trkpt>
+    <trkpt lat="43.1598" lon="77.0945"><ele>2230.0</ele></trkpt>
+    <trkpt lat="43.161" lon="77.096"><ele>2333.0</ele></trkpt>
+    <trkpt lat="43.1622" lon="77.0975"><ele>2391.0</ele></trkpt>
+    <trkpt lat="43.1634" lon="77.099"><ele>2385.0</ele></trkpt>
+    <trkpt lat="43.1646" lon="77.1005"><ele>2319.0</ele></trkpt>
+    <trkpt lat="43.1658" lon="77.102"><ele>2252.0</ele></trkpt>
   </trkseg></trk>
 </gpx>

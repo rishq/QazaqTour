@@ -37,6 +37,13 @@ data class ParkInfrastructure(
     val offlineReady: Boolean
 )
 
+@Serializable
+data class RoutePoint(
+    val lat: Double,
+    val lon: Double,
+    val ele: Double
+)
+
 /**
  * Core hiking trail domain entity.
  */
@@ -54,6 +61,8 @@ data class Trail(
     val gpxAssetPath: String,
     val startLat: Double = 43.1333,
     val startLon: Double = 76.9455,
+    val imageUrls: List<String> = emptyList(),
+    val routePoints: List<RoutePoint> = emptyList(),
     val infrastructure: ParkInfrastructure,
     val isSavedOffline: Boolean = false
 )

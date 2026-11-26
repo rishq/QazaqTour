@@ -5,6 +5,7 @@ import com.qazaqtour.app.BuildConfig
 import com.qazaqtour.app.core.data.local.QazaqTourDatabase
 import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.data.remote.GeminiApi
+import com.qazaqtour.app.core.data.remote.OverpassApi
 import com.qazaqtour.app.core.data.remote.WeatherApi
 import com.qazaqtour.app.core.data.repository.TrackingRepository
 import com.qazaqtour.app.core.data.repository.TrailRepository
@@ -81,6 +82,16 @@ val appModule = module {
     }
 
     single {
+        val json = Json { ignoreUnknownKeys = true }
+        Retrofit.Builder()
+            .baseUrl("https://overpass-api.de/")
+            .client(get())
+            .addConverterFactory(json.asConverterFactory("application/json".toMediaType()))
+            .build()
+            .create(OverpassApi::class.java)
+    }
+
+    single {
         AiTrailAdvisor(
             api = get(),
             apiKey = BuildConfig.GEMINI_API_KEY
@@ -91,7 +102,7 @@ val appModule = module {
     viewModel { AuthViewModel(get()) }
     viewModel { CatalogViewModel(get()) }
     viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get()) }
-    viewModel { MapViewModel(get()) }
+    viewModel { MapViewModel(get(), get()) }
     viewModel { TrackerViewModel(get()) }
     viewModel { ProfileViewModel(get(), get(), get()) }
     viewModel { AiAdvisorViewModel(get(), get()) }

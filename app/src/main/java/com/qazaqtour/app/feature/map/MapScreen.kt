@@ -39,6 +39,7 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.viewModelScope
+import com.qazaqtour.app.core.data.remote.OverpassApi
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.MapPoi
 import com.qazaqtour.app.core.domain.model.Trail
@@ -70,14 +71,15 @@ data class MapUiState(
 )
 
 class MapViewModel(
-    private val trailRepository: TrailRepository
+    private val trailRepository: TrailRepository,
+    private val overpassApi: OverpassApi
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(MapUiState())
     val uiState: StateFlow<MapUiState> = _uiState.asStateFlow()
 
     init {
-        loadDefaultPois()
+        loadLivePois(43.1333, 76.9455)
     }
 
     fun selectTrail(trailId: String) {
@@ -91,6 +93,7 @@ class MapViewModel(
                         centerLon = trail.startLon
                     )
                 }
+                loadLivePois(trail.startLat, trail.startLon)
             }
         }
     }
@@ -99,14 +102,37 @@ class MapViewModel(
         _uiState.update { it.copy(isTopoDetailed = !it.isTopoDetailed) }
     }
 
-    private fun loadDefaultPois() {
-        val almatyPois = listOf(
-            MapPoi("poi-1", "Родник Ак-Булак", "WATER", 43.1250, 76.9480),
-            MapPoi("poi-2", "Зона сотовой связи Kcell/Beeline", "CELL_ZONE", 43.1400, 76.9550),
-            MapPoi("poi-3", "Санитарная зона нацпарка", "RESTROOM", 43.1180, 76.9380),
-            MapPoi("poi-4", "Смотровая площадка БАО", "VIEWPOINT", 43.0520, 76.9820)
-        )
-        _uiState.update { it.copy(pois = almatyPois) }
+    private fun loadLivePois(lat: Double, lon: Double) {
+        viewModelScope.launch {
+            val d = 0.08
+            val query = "[out:json][timeout:10];(" +
+                "node[\"natural\"=\"spring\"](${lat - d},${lon - d},${lat + d},${lon + d});" +
+                "node[\"tourism\"=\"viewpoint\"](${lat - d},${lon - d},${lat + d},${lon + d});" +
+                "node[\"amenity\"=\"toilets\"](${lat - d},${lon - d},${lat + d},${lon + d});" +
+                ");out body 20;"
+            runCatching {
+                overpassApi.queryPois(query).elements
+            }.onSuccess { elements ->
+                val livePois = elements.mapNotNull { el ->
+                    val elLat = el.lat ?: return@mapNotNull null
+                    val elLon = el.lon ?: return@mapNotNull null
+                    val cat = when {
+                        el.tags["natural"] == "spring" -> "WATER"
+                        el.tags["amenity"] == "toilets" -> "RESTROOM"
+                        else -> "VIEWPOINT"
+                    }
+                    val name = el.tags["name"] ?: when (cat) {
+                        "WATER" -> "Родник"
+                        "RESTROOM" -> "Туалет"
+                        else -> "Смотровая точка"
+                    }
+                    MapPoi("osm-${el.id}", name, cat, elLat, elLon)
+                }
+                if (livePois.isNotEmpty()) {
+                    _uiState.update { it.copy(pois = livePois) }
+                }
+            }
+        }
     }
 }
 
@@ -259,10 +285,11 @@ fun MapScreen(
 }
 
 private fun buildTrailGeoJson(trail: Trail?, lat: Double, lon: Double): String {
-    val endLat = lat + 0.018
-    val endLon = lon + 0.022
-    val midLat = lat + 0.010
-    val midLon = lon + 0.008
+    val coords = if (trail != null && trail.routePoints.size >= 2) {
+        trail.routePoints.joinToString(",") { "[${it.lon}, ${it.lat}]" }
+    } else {
+        "[$lon, $lat], [${lon + 0.008}, ${lat + 0.010}], [${lon + 0.022}, ${lat + 0.018}]"
+    }
     val name = trail?.name ?: "Маршрут"
     return """
         {
@@ -273,11 +300,7 @@ private fun buildTrailGeoJson(trail: Trail?, lat: Double, lon: Double): String {
               "properties": { "name": "$name" },
               "geometry": {
                 "type": "LineString",
-                "coordinates": [
-                  [$lon, $lat],
-                  [$midLon, $midLat],
-                  [$endLon, $endLat]
-                ]
+                "coordinates": [$coords]
               }
             }
           ]

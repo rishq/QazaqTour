@@ -49,6 +49,7 @@ import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.Trail
 import com.qazaqtour.app.core.ui.components.DifficultyBadge
+import com.qazaqtour.app.core.ui.components.ElevationPoint
 import com.qazaqtour.app.core.ui.components.ElevationProfileChart
 import com.qazaqtour.app.core.ui.components.InfrastructureRow
 import com.qazaqtour.app.core.ui.components.LoadingView
@@ -232,12 +233,19 @@ fun TrailDetailScreen(
 
                     Spacer(modifier = Modifier.height(16.dp))
 
-                    // Elevation Profile
-                    val elevationProfile = generateElevationProfile(
-                        distanceKm = trail.distanceKm,
-                        startAltitude = 1800.0,
-                        elevationGainMeters = trail.elevationGainMeters
-                    )
+                    // Elevation Profile (real DEM elevations from routePoints when present)
+                    val elevationProfile = if (trail.routePoints.size >= 2) {
+                        val step = trail.distanceKm / (trail.routePoints.size - 1)
+                        trail.routePoints.mapIndexed { idx, pt ->
+                            ElevationPoint(distanceKm = step * idx, altitudeMeters = pt.ele)
+                        }
+                    } else {
+                        generateElevationProfile(
+                            distanceKm = trail.distanceKm,
+                            startAltitude = 1800.0,
+                            elevationGainMeters = trail.elevationGainMeters
+                        )
+                    }
                     ElevationProfileChart(elevationPoints = elevationProfile)
 
                     Spacer(modifier = Modifier.height(16.dp))
@@ -253,7 +261,10 @@ fun TrailDetailScreen(
                     Spacer(modifier = Modifier.height(16.dp))
 
                     // Photo Gallery
-                    TrailPhotoGallery(trailName = trail.name)
+                    TrailPhotoGallery(
+                        trailName = trail.name,
+                        imageUrls = trail.imageUrls
+                    )
 
                     Spacer(modifier = Modifier.height(16.dp))
 
