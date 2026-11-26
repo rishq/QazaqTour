@@ -46,6 +46,7 @@ import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.qazaqtour.app.core.data.local.CommunityStore
 import com.qazaqtour.app.core.data.repository.TrackingRepository
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.Difficulty
@@ -53,6 +54,7 @@ import com.qazaqtour.app.core.domain.model.GeoPoint
 import com.qazaqtour.app.core.domain.model.Region
 import com.qazaqtour.app.core.domain.model.TrackMetrics
 import com.qazaqtour.app.core.domain.util.TrackMetricsCalculator
+import com.qazaqtour.app.core.domain.util.VoiceGuide
 import com.qazaqtour.app.core.ui.theme.EcoRed
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
@@ -215,6 +217,7 @@ class TrackerViewModel(
                 category = "LITTER",
                 note = "Эко-сигнал с маршрута"
             )
+            CommunityStore.logEcoReport()
             _uiState.update { it.copy(saveMessage = "Эко-сигнал зафиксирован по вашим GPS-координатам!") }
         }
     }
@@ -227,6 +230,10 @@ fun TrackerScreen(
 ) {
     val state by viewModel.uiState.collectAsState()
     val context = LocalContext.current
+    val voiceGuide = androidx.compose.runtime.remember { VoiceGuide(context) }
+    androidx.compose.runtime.DisposableEffect(Unit) {
+        onDispose { voiceGuide.shutdown() }
+    }
 
     val permissionLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.RequestMultiplePermissions()
@@ -245,6 +252,7 @@ fun TrackerScreen(
         ) == PackageManager.PERMISSION_GRANTED
 
         if (hasLocation) {
+            voiceGuide.speak("Запись маршрута начата. Удачного похода!")
             viewModel.startTracking(context)
         } else {
             val perms = buildList {
@@ -413,7 +421,10 @@ fun TrackerScreen(
                     }
 
                     Button(
-                        onClick = { viewModel.stopAndSaveTracking(context, publishToCatalog = true) },
+                        onClick = {
+                            voiceGuide.speak("Запись маршрута завершена и сохранена.")
+                            viewModel.stopAndSaveTracking(context, publishToCatalog = true)
+                        },
                         modifier = Modifier.weight(1f).height(56.dp),
                         shape = RoundedCornerShape(16.dp),
                         colors = ButtonDefaults.buttonColors(containerColor = EcoRed)

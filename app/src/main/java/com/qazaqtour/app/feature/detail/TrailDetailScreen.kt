@@ -21,6 +21,7 @@ import androidx.compose.material.icons.filled.CloudDownload
 import androidx.compose.material.icons.filled.DownloadDone
 import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.Share
+import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
@@ -30,13 +31,19 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -46,6 +53,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.qazaqtour.app.core.data.local.CommunityStore
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.Trail
 import com.qazaqtour.app.core.ui.components.DifficultyBadge
@@ -101,6 +109,7 @@ class TrailDetailViewModel(
         viewModelScope.launch {
             val newStatus = !trail.isSavedOffline
             trailRepository.toggleSavedOffline(trail.id, newStatus)
+            CommunityStore.logSave(trail.name, newStatus)
             _uiState.update {
                 it.copy(
                     trailState = UiState.Success(trail.copy(isSavedOffline = newStatus)),
@@ -145,6 +154,12 @@ fun TrailDetailScreen(
             is UiState.Empty -> Unit
             is UiState.Success -> {
                 val trail = result.data
+                LaunchedEffect(trail.id) {
+                    CommunityStore.logView(trail.name)
+                }
+                val reviews = CommunityStore.reviewsFor(trail.id)
+                var newRating by remember { mutableIntStateOf(5) }
+                var newReviewText by remember { mutableStateOf("") }
                 Column(
                     modifier = Modifier
                         .fillMaxSize()
@@ -368,6 +383,74 @@ fun TrailDetailScreen(
                                 color = MountainGreenPrimary,
                                 modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)
                             )
+                        }
+                    }
+
+                    Spacer(modifier = Modifier.height(20.dp))
+
+                    // Reviews & Ratings Section
+                    Card(
+                        modifier = Modifier.fillMaxWidth(),
+                        shape = RoundedCornerShape(16.dp),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
+                    ) {
+                        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            val avg = if (reviews.isEmpty()) 0.0 else reviews.sumOf { it.rating }.toDouble() / reviews.size
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Text("Отзывы туристов (${reviews.size})", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                if (reviews.isNotEmpty()) {
+                                    Text("★ ${String.format(java.util.Locale.US, "%.1f", avg)}", fontWeight = FontWeight.Bold, color = Color(0xFFF57F17))
+                                }
+                            }
+
+                            reviews.forEach { rev ->
+                                Column(modifier = Modifier.fillMaxWidth()) {
+                                    Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
+                                        Text("${rev.author} · ${"★".repeat(rev.rating)}", fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                                        Text(rev.date, fontSize = 11.sp, color = TextMuted)
+                                    }
+                                    Text(rev.text, fontSize = 13.sp, color = TextMuted)
+                                }
+                            }
+
+                            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                                Text("Оценка:", fontSize = 12.sp, color = TextMuted)
+                                (1..5).forEach { star ->
+                                    IconButton(onClick = { newRating = star }, modifier = Modifier.size(28.dp)) {
+                                        Icon(
+                                            Icons.Default.Star,
+                                            contentDescription = "$star",
+                                            tint = if (star <= newRating) Color(0xFFFFB300) else Color.LightGray,
+                                            modifier = Modifier.size(20.dp)
+                                        )
+                                    }
+                                }
+                            }
+
+                            OutlinedTextField(
+                                value = newReviewText,
+                                onValueChange = { newReviewText = it },
+                                placeholder = { Text("Напишите отзыв о маршруте...", fontSize = 13.sp) },
+                                modifier = Modifier.fillMaxWidth(),
+                                shape = RoundedCornerShape(12.dp)
+                            )
+
+                            OutlinedButton(
+                                onClick = {
+                                    if (newReviewText.isNotBlank()) {
+                                        CommunityStore.addReview(trail.id, trail.name, "Турист", newRating, newReviewText.trim())
+                                        newReviewText = ""
+                                    }
+                                },
+                                modifier = Modifier.fillMaxWidth(),
+                                shape = RoundedCornerShape(12.dp)
+                            ) {
+                                Text("Оставить отзыв")
+                            }
                         }
                     }
                 }
