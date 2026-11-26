@@ -1,0 +1,50 @@
+# Прогресс реализации профиля AllTrails (PROGRESS.md)
+
+## Фаза 0: Подготовка (Завершена)
+- **Статус:** Выполнено.
+- **Ветка:** `feature/profile` создана из актуального `main`.
+- **Базовая сборка и тесты:** `./gradlew testDebugUnitTest assembleDebug` — BUILD SUCCESSFUL (46 tasks up-to-date/passed).
+- **Инвентарь использования:**
+  - **Единицы измерения ("км", "м", "ч", "мин"):**
+    - `CommonComponents.kt`: `"${trail.distanceKm} км"`, `"↗ ${trail.elevationGainMeters} м"`
+    - `ElevationProfileChart.kt`: `"0 км"`, `"${(minAlt + 50).toInt()} м"`, `"${maxDist} км"`, `"Профиль высоты"`
+    - `WeatherWidget.kt`: `"💨 ${weather.windKmH} км/ч"`
+    - `AiTrailAdvisor.kt`: `"${it.distanceKm} км"`, `"${it.durationMinutes} мин"`
+    - `TrailDetailScreen.kt`: `"${trail.distanceKm} км"`, `"+${trail.elevationGainMeters} м"`, `"${trail.durationMinutes / 60} ч"`
+    - `MapScreen.kt`: `"${state.activeTrail?.distanceKm} км • +${state.activeTrail?.elevationGainMeters} м"`
+    - `ProfileScreen.kt`: `"+$totalElev м"`, `"%.1f км"`, `"${track.distanceKm} км • +${track.elevationGainMeters} м • ${track.durationSeconds / 60} мин"`
+    - `TrackerScreen.kt`: `"ВРЕМЯ В ПУТИ"`, `"КИЛОМЕТРЫ"`, `"НАБОР ВЫСОТЫ (М)"`, `accuracyMeters?.toInt()}м`
+  - **`displayName`:**
+    - `Models.kt`: `Region(val displayName: String)`, `Difficulty(val displayName: String)`
+    - `CommonComponents.kt`: `difficulty.displayName`, `trail.region.displayName`
+    - `AiTrailAdvisor.kt`: `it.region.displayName`, `it.difficulty.displayName`, эвристика поиска
+    - `AuthScreen.kt`: `diff.displayName`
+    - `CatalogScreen.kt`: чипы региона/сложности, snackbar поиска OSM
+    - `TrailDetailScreen.kt`: `trail.region.displayName`, share-текст
+  - **`CommunityStore`:**
+    - `TrailDetailScreen.kt`: `logSave`, `logView`, `reviewsFor`, `addReview`
+    - `ProfileScreen.kt`: вкладка "Лента", счетчик `CommunityStore.activity`
+    - `TrackerScreen.kt`: `CommunityStore.logEcoReport()`
+  - **`userNameFlow`, `fitnessLevelFlow`:**
+    - `UserPreferencesDataStore.kt`: объявлены ключи и потоки
+    - `ProfileScreen.kt`: `userPreferencesDataStore.userNameFlow`
+    - `AuthViewModel.kt`: сохранение профиля
+
+---
+
+## Таблица статусов фаз
+| Фаза | Название | Статус | Коммит | Примечание |
+|---|---|---|---|---|
+| Фаза 0 | Подготовка | ВЫПОЛНЕНО | feat(profile): phase 0 preparation & inventory | Базовые тесты пройдены |
+| Фаза 1 | Локализация: инфраструктура и строки | В ПРОЦЕССЕ | | |
+| Фаза 2 | База данных v4 и миграция | ОЖИДАЕТ | | |
+| Фаза 3 | Чистая доменная логика + тесты | ОЖИДАЕТ | | |
+| Фаза 4 | Репозитории, инициализатор, замена CommunityStore | ОЖИДАЕТ | | |
+| Фаза 5 | Профиль: шапка, статистика, вкладки, ред. | ОЖИДАЕТ | | |
+| Фаза 6 | Экран активности и трекер | ОЖИДАЕТ | | |
+| Фаза 7 | Списки и пройденные | ОЖИДАЕТ | | |
+| Фаза 8 | Отзывы и фото | ОЖИДАЕТ | | |
+| Фаза 9 | Достижения | ОЖИДАЕТ | | |
+| Фаза 10 | Настройки (язык, единицы, экспорт, удаление) | ОЖИДАЕТ | | |
+| Фаза 11 | Локализация контента (маршруты, AI, TTS, уведомление) | ОЖИДАЕТ | | |
+| Фаза 12 | Финал и DoD | ОЖИДАЕТ | | |
