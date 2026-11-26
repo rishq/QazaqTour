@@ -302,25 +302,31 @@ private fun FloatingIslandBottomBar(
                     Column(
                         modifier = Modifier
                             .weight(1f)
-                            .clip(RoundedCornerShape(22.dp))
-                            .background(pillColor)
                             .clickable(
                                 interactionSource = remember { MutableInteractionSource() },
                                 indication = null
                             ) { onItemClick(item) }
-                            .padding(vertical = 7.dp),
+                            .padding(vertical = 4.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.Center
                     ) {
-                        item.icon?.let { icon ->
-                            Icon(
-                                imageVector = icon,
-                                contentDescription = item.title,
-                                tint = contentColor,
-                                modifier = Modifier
-                                    .size(21.dp)
-                                    .scale(scale)
-                            )
+                        Box(
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(14.dp))
+                                .background(pillColor)
+                                .padding(horizontal = 14.dp, vertical = 4.dp),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            item.icon?.let { icon ->
+                                Icon(
+                                    imageVector = icon,
+                                    contentDescription = item.title,
+                                    tint = contentColor,
+                                    modifier = Modifier
+                                        .size(20.dp)
+                                        .scale(scale)
+                                )
+                            }
                         }
                         Spacer(modifier = Modifier.height(2.dp))
                         Text(

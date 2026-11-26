@@ -3,7 +3,10 @@ package com.qazaqtour.app.core.data.remote
 import kotlinx.serialization.Serializable
 import retrofit2.http.Field
 import retrofit2.http.FormUrlEncoded
+import retrofit2.http.GET
+import retrofit2.http.Header
 import retrofit2.http.POST
+import retrofit2.http.Query
 import retrofit2.http.Url
 
 @Serializable
@@ -27,9 +30,18 @@ data class OverpassElement(
     val tags: Map<String, String> = emptyMap()
 )
 
+@Serializable
+data class NominatimPlace(
+    @kotlinx.serialization.SerialName("place_id") val placeId: Long,
+    val lat: String,
+    val lon: String,
+    val name: String = "",
+    @kotlinx.serialization.SerialName("display_name") val displayName: String = ""
+)
+
 /**
- * Live OpenStreetMap Overpass API client to fetch real national park POIs
- * and discover new hiking trails in Kazakhstan regions.
+ * Live OpenStreetMap Overpass & Nominatim API client to fetch real national park POIs
+ * and rapidly discover new hiking locations in Kazakhstan regions.
  */
 interface OverpassApi {
     @FormUrlEncoded
@@ -39,4 +51,13 @@ interface OverpassApi {
     @FormUrlEncoded
     @POST
     suspend fun queryPoisAtUrl(@Url url: String, @Field("data") query: String): OverpassResponse
+
+    @GET("https://nominatim.openstreetmap.org/search")
+    suspend fun searchPlaces(
+        @Query("q") query: String,
+        @Query("format") format: String = "json",
+        @Query("limit") limit: Int = 6,
+        @Query("accept-language") lang: String = "ru",
+        @Header("User-Agent") userAgent: String = "QazaqTour/1.0"
+    ): List<NominatimPlace>
 }
