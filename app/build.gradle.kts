@@ -111,7 +111,7 @@ dependencies {
 
     // Maps & Location
     implementation(libs.play.services.location)
-    implementation(libs.mapbox.maps.compose)
+    implementation(libs.maplibre.android.sdk)
 
     // Unit Testing
     testImplementation(libs.junit)

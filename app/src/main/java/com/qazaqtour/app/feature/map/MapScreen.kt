@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.map
 
+import android.graphics.Color as AndroidColor
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -18,28 +19,26 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.viewinterop.AndroidView
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.ViewModel
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.viewModelScope
-import com.mapbox.geojson.Point
-import com.mapbox.maps.Style
-import com.mapbox.maps.extension.compose.MapEffect
-import com.mapbox.maps.extension.compose.MapboxMap
-import com.mapbox.maps.extension.compose.animation.viewport.rememberMapViewportState
-import com.mapbox.maps.extension.compose.style.MapStyle
-import com.mapbox.maps.extension.style.layers.addLayer
-import com.mapbox.maps.extension.style.layers.generated.lineLayer
-import com.mapbox.maps.extension.style.layers.properties.generated.LineCap
-import com.mapbox.maps.extension.style.layers.properties.generated.LineJoin
-import com.mapbox.maps.extension.style.sources.addSource
-import com.mapbox.maps.extension.style.sources.generated.geoJsonSource
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.MapPoi
 import com.qazaqtour.app.core.domain.model.Trail
@@ -49,11 +48,23 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import org.maplibre.android.MapLibre
+import org.maplibre.android.camera.CameraPosition
+import org.maplibre.android.camera.CameraUpdateFactory
+import org.maplibre.android.geometry.LatLng
+import org.maplibre.android.maps.MapLibreMap
+import org.maplibre.android.maps.MapView
+import org.maplibre.android.maps.Style
+import org.maplibre.android.style.layers.CircleLayer
+import org.maplibre.android.style.layers.LineLayer
+import org.maplibre.android.style.layers.Property
+import org.maplibre.android.style.layers.PropertyFactory
+import org.maplibre.android.style.sources.GeoJsonSource
 
 data class MapUiState(
     val activeTrail: Trail? = null,
     val pois: List<MapPoi> = emptyList(),
-    val isSatellite: Boolean = false,
+    val isTopoDetailed: Boolean = false,
     val centerLat: Double = 43.1333,
     val centerLon: Double = 76.9455
 )
@@ -85,7 +96,7 @@ class MapViewModel(
     }
 
     fun toggleMapStyle() {
-        _uiState.update { it.copy(isSatellite = !it.isSatellite) }
+        _uiState.update { it.copy(isTopoDetailed = !it.isTopoDetailed) }
     }
 
     private fun loadDefaultPois() {
@@ -105,51 +116,84 @@ fun MapScreen(
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsState()
+    val context = LocalContext.current
+    val lifecycleOwner = LocalLifecycleOwner.current
 
-    val mapViewportState = rememberMapViewportState {
-        setCameraOptions {
-            center(Point.fromLngLat(state.centerLon, state.centerLat))
-            zoom(11.5)
+    remember { MapLibre.getInstance(context) }
+    val mapView = remember { MapView(context) }
+    var mapLibreMap by remember { mutableStateOf<MapLibreMap?>(null) }
+
+    DisposableEffect(lifecycleOwner, mapView) {
+        val observer = LifecycleEventObserver { _, event ->
+            when (event) {
+                Lifecycle.Event.ON_START -> mapView.onStart()
+                Lifecycle.Event.ON_RESUME -> mapView.onResume()
+                Lifecycle.Event.ON_PAUSE -> mapView.onPause()
+                Lifecycle.Event.ON_STOP -> mapView.onStop()
+                Lifecycle.Event.ON_DESTROY -> mapView.onDestroy()
+                else -> Unit
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose {
+            lifecycleOwner.lifecycle.removeObserver(observer)
+            mapView.onDestroy()
         }
     }
 
+    val styleUrl = if (state.isTopoDetailed) {
+        "https://tiles.openfreemap.org/styles/liberty"
+    } else {
+        "asset://styles/qazaqtour_outdoors.json"
+    }
+
     val trailGeoJson = buildTrailGeoJson(state.activeTrail, state.centerLat, state.centerLon)
+    val poisGeoJson = buildPoisGeoJson(state.pois)
+
+    LaunchedEffect(mapLibreMap, styleUrl, trailGeoJson, state.centerLat, state.centerLon) {
+        val map = mapLibreMap ?: return@LaunchedEffect
+        map.animateCamera(
+            CameraUpdateFactory.newCameraPosition(
+                CameraPosition.Builder()
+                    .target(LatLng(state.centerLat, state.centerLon))
+                    .zoom(12.0)
+                    .build()
+            )
+        )
+        map.setStyle(Style.Builder().fromUri(styleUrl)) { style ->
+            style.addSource(GeoJsonSource("trail-source", trailGeoJson))
+            style.addLayer(
+                LineLayer("trail-layer", "trail-source").withProperties(
+                    PropertyFactory.lineColor(AndroidColor.parseColor("#2E7D32")),
+                    PropertyFactory.lineWidth(4.5f),
+                    PropertyFactory.lineCap(Property.LINE_CAP_ROUND),
+                    PropertyFactory.lineJoin(Property.LINE_JOIN_ROUND)
+                )
+            )
+            style.addSource(GeoJsonSource("pois-source", poisGeoJson))
+            style.addLayer(
+                CircleLayer("pois-layer", "pois-source").withProperties(
+                    PropertyFactory.circleColor(AndroidColor.parseColor("#0288D1")),
+                    PropertyFactory.circleRadius(7f),
+                    PropertyFactory.circleStrokeColor(AndroidColor.WHITE),
+                    PropertyFactory.circleStrokeWidth(2f)
+                )
+            )
+        }
+    }
 
     Box(modifier = modifier.fillMaxSize()) {
-        MapboxMap(
-            modifier = Modifier.fillMaxSize(),
-            mapViewportState = mapViewportState,
-            style = {
-                MapStyle(
-                    style = if (state.isSatellite) Style.SATELLITE_STREETS
-                    else "asset://styles/qazaqtour_outdoors.json"
-                )
-            }
-        ) {
-            MapEffect(state.centerLat, state.centerLon) { mapView ->
-                mapViewportState.setCameraOptions {
-                    center(Point.fromLngLat(state.centerLon, state.centerLat))
-                    zoom(12.0)
-                }
-                mapView.mapboxMap.getStyle { style ->
-                    if (style.styleSourceExists("trail-source")) {
-                        style.removeStyleLayer("trail-layer")
-                        style.removeStyleSource("trail-source")
+        AndroidView(
+            factory = {
+                mapView.apply {
+                    getMapAsync { map ->
+                        mapLibreMap = map
                     }
-                    style.addSource(geoJsonSource("trail-source") { data(trailGeoJson) })
-                    style.addLayer(
-                        lineLayer("trail-layer", "trail-source") {
-                            lineColor("#2E7D32")
-                            lineWidth(4.5)
-                            lineCap(LineCap.ROUND)
-                            lineJoin(LineJoin.ROUND)
-                        }
-                    )
                 }
-            }
-        }
+            },
+            modifier = Modifier.fillMaxSize()
+        )
 
-        // Top Trail Header if selected
         if (state.activeTrail != null) {
             Surface(
                 modifier = Modifier
@@ -180,7 +224,6 @@ fun MapScreen(
             }
         }
 
-        // Map Control Floating Buttons
         Column(
             modifier = Modifier
                 .align(Alignment.BottomEnd)
@@ -198,10 +241,12 @@ fun MapScreen(
 
             FloatingActionButton(
                 onClick = {
-                    mapViewportState.setCameraOptions {
-                        center(Point.fromLngLat(state.centerLon, state.centerLat))
-                        zoom(12.5)
-                    }
+                    mapLibreMap?.animateCamera(
+                        CameraUpdateFactory.newLatLngZoom(
+                            LatLng(state.centerLat, state.centerLon),
+                            12.5
+                        )
+                    )
                 },
                 containerColor = MountainGreenPrimary,
                 contentColor = Color.White,
@@ -238,4 +283,17 @@ private fun buildTrailGeoJson(trail: Trail?, lat: Double, lon: Double): String {
           ]
         }
     """.trimIndent()
+}
+
+private fun buildPoisGeoJson(pois: List<MapPoi>): String {
+    val features = pois.joinToString(",") { poi ->
+        """
+        {
+          "type": "Feature",
+          "properties": { "name": "${poi.name}", "category": "${poi.category}" },
+          "geometry": { "type": "Point", "coordinates": [${poi.longitude}, ${poi.latitude}] }
+        }
+        """.trimIndent()
+    }
+    return """{"type":"FeatureCollection","features":[$features]}"""
 }

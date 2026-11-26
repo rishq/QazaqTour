@@ -15,7 +15,7 @@ okhttp = "4.12.0"
 kotlinxSerialization = "1.7.3"
 kotlinxCoroutines = "1.9.0"
 playServicesLocation = "21.3.0"
-mapbox = "11.8.0"
+maplibre = "11.6.1"
 junit = "4.13.2"
 coil = "2.7.0"
 splashScreen = "1.0.1"
@@ -56,7 +56,7 @@ kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-
 
 # Location & Maps
 play-services-location = { group = "com.google.android.gms", name = "play-services-location", version.ref = "playServicesLocation" }
-mapbox-maps-compose = { group = "com.mapbox.extension", name = "maps-compose", version.ref = "mapbox" }
+maplibre-android-sdk = { group = "org.maplibre.gl", name = "android-sdk", version.ref = "maplibre" }
 
 # Testing
 junit = { group = "junit", name = "junit", version.ref = "junit" }
