@@ -50,14 +50,14 @@ fun FavoritesScreen(
             .padding(16.dp)
     ) {
         Text(
-            text = "Сохраненные маршруты ⭐",
+            text = "Сохраненные маршруты",
             fontSize = 22.sp,
             fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.onBackground
         )
         Spacer(modifier = Modifier.height(4.dp))
         Text(
-            text = "Доступны офлайн в горах без связи",
+            text = "Доступны оффлайн в горах без связи",
             fontSize = 13.sp,
             color = TextMuted
         )
