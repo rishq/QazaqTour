@@ -370,11 +370,17 @@ fun TrackerScreen(
                 onClick = viewModel::reportEcoIncident,
                 modifier = Modifier.fillMaxWidth().height(48.dp),
                 shape = RoundedCornerShape(12.dp),
+                contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 12.dp),
                 colors = ButtonDefaults.outlinedButtonColors(contentColor = EcoRed)
             ) {
                 Icon(Icons.Default.ReportProblem, contentDescription = null, modifier = Modifier.size(18.dp))
-                Spacer(modifier = Modifier.size(8.dp))
-                Text("Эко-сигнал: сообщить о мусоре / поломке", fontWeight = FontWeight.SemiBold)
+                Spacer(modifier = Modifier.size(6.dp))
+                Text(
+                    "Сообщить о мусоре / поломке",
+                    fontSize = 13.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    maxLines = 1
+                )
             }
 
             if (!state.isRecording) {

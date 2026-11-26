@@ -1,6 +1,24 @@
 package com.qazaqtour.app.navigation
 
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.Bookmark
@@ -8,21 +26,27 @@ import androidx.compose.material.icons.filled.Landscape
 import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.Timeline
 import androidx.compose.material3.Icon
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
-import kotlinx.coroutines.launch
-import org.koin.compose.koinInject
-import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
 import androidx.navigation.NavType
@@ -31,6 +55,8 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
+import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.feature.advisor.AiAdvisorSheet
 import com.qazaqtour.app.feature.advisor.AiAdvisorViewModel
 import com.qazaqtour.app.feature.auth.AuthScreen
@@ -48,14 +74,16 @@ import com.qazaqtour.app.feature.profile.ProfileScreen
 import com.qazaqtour.app.feature.profile.ProfileViewModel
 import com.qazaqtour.app.feature.tracker.TrackerScreen
 import com.qazaqtour.app.feature.tracker.TrackerViewModel
+import kotlinx.coroutines.launch
 import org.koin.androidx.compose.koinViewModel
+import org.koin.compose.koinInject
 import org.koin.core.parameter.parametersOf
 
-sealed class Screen(val route: String, val title: String, val icon: androidx.compose.ui.graphics.vector.ImageVector? = null) {
+sealed class Screen(val route: String, val title: String, val icon: ImageVector? = null) {
     data object Onboarding : Screen("onboarding", "Добро пожаловать")
     data object Auth : Screen("auth", "Вход")
     data object Catalog : Screen("catalog", "Каталог", Icons.Default.Landscape)
-    data object Favorites : Screen("favorites", "Сохраненные", Icons.Default.Bookmark)
+    data object Favorites : Screen("favorites", "Избранное", Icons.Default.Bookmark)
     data object Map : Screen("map?trailId={trailId}", "Карта", Icons.Default.Map) {
         fun createRoute(trailId: String? = null): String =
             if (trailId != null) "map?trailId=$trailId" else "map"
@@ -86,7 +114,7 @@ fun QazaqTourAppNavigation(
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = navBackStackEntry?.destination?.route
 
-    androidx.compose.runtime.LaunchedEffect(onboardingSeen) {
+    LaunchedEffect(onboardingSeen) {
         if (!onboardingSeen && currentRoute == Screen.Catalog.route) {
             navController.navigate(Screen.Onboarding.route) {
                 popUpTo(Screen.Catalog.route) { inclusive = true }
@@ -99,26 +127,20 @@ fun QazaqTourAppNavigation(
     Scaffold(
         bottomBar = {
             if (showBottomBar) {
-                NavigationBar {
-                    BottomNavItems.forEach { item ->
-                        val selected = currentRoute == item.route
-                        NavigationBarItem(
-                            selected = selected,
-                            onClick = {
-                                val targetRoute = if (item is Screen.Map) Screen.Map.createRoute() else item.route
-                                navController.navigate(targetRoute) {
-                                    popUpTo(navController.graph.findStartDestination().id) {
-                                        saveState = true
-                                    }
-                                    launchSingleTop = true
-                                    restoreState = true
-                                }
-                            },
-                            icon = { item.icon?.let { Icon(it, contentDescription = item.title) } },
-                            label = { Text(item.title) }
-                        )
+                FloatingIslandBottomBar(
+                    items = BottomNavItems,
+                    currentRoute = currentRoute,
+                    onItemClick = { item ->
+                        val targetRoute = if (item is Screen.Map) Screen.Map.createRoute() else item.route
+                        navController.navigate(targetRoute) {
+                            popUpTo(navController.graph.findStartDestination().id) {
+                                saveState = true
+                            }
+                            launchSingleTop = true
+                            restoreState = true
+                        }
                     }
-                }
+                )
             }
         }
     ) { innerPadding ->
@@ -181,7 +203,7 @@ fun QazaqTourAppNavigation(
             ) { backStackEntry ->
                 val mapViewModel: MapViewModel = koinViewModel()
                 val trailId = backStackEntry.arguments?.getString("trailId")
-                androidx.compose.runtime.LaunchedEffect(trailId) {
+                LaunchedEffect(trailId) {
                     if (trailId != null) {
                         mapViewModel.selectTrail(trailId)
                     }
@@ -226,6 +248,92 @@ fun QazaqTourAppNavigation(
                 viewModel = advisorViewModel,
                 onDismiss = { showAiAdvisor = false }
             )
+        }
+    }
+}
+
+@Composable
+private fun FloatingIslandBottomBar(
+    items: List<Screen>,
+    currentRoute: String?,
+    onItemClick: (Screen) -> Unit
+) {
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .navigationBarsPadding()
+            .padding(horizontal = 14.dp, vertical = 10.dp),
+        contentAlignment = Alignment.Center
+    ) {
+        Surface(
+            modifier = Modifier.fillMaxWidth(),
+            shape = RoundedCornerShape(28.dp),
+            color = MaterialTheme.colorScheme.surface.copy(alpha = 0.97f),
+            shadowElevation = 10.dp,
+            border = BorderStroke(0.5.dp, Color.Black.copy(alpha = 0.08f))
+        ) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 6.dp, vertical = 6.dp),
+                horizontalArrangement = Arrangement.SpaceEvenly,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                items.forEach { item ->
+                    val selected = currentRoute == item.route
+                    val pillColor by animateColorAsState(
+                        targetValue = if (selected) MountainGreenPrimary.copy(alpha = 0.14f) else Color.Transparent,
+                        animationSpec = spring(stiffness = Spring.StiffnessMediumLow),
+                        label = "pillColor"
+                    )
+                    val contentColor by animateColorAsState(
+                        targetValue = if (selected) MountainGreenPrimary else Color(0xFF6B7280),
+                        label = "contentColor"
+                    )
+                    val scale by animateFloatAsState(
+                        targetValue = if (selected) 1.06f else 1f,
+                        animationSpec = spring(
+                            dampingRatio = Spring.DampingRatioMediumBouncy,
+                            stiffness = Spring.StiffnessMedium
+                        ),
+                        label = "scale"
+                    )
+
+                    Column(
+                        modifier = Modifier
+                            .weight(1f)
+                            .clip(RoundedCornerShape(22.dp))
+                            .background(pillColor)
+                            .clickable(
+                                interactionSource = remember { MutableInteractionSource() },
+                                indication = null
+                            ) { onItemClick(item) }
+                            .padding(vertical = 7.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.Center
+                    ) {
+                        item.icon?.let { icon ->
+                            Icon(
+                                imageVector = icon,
+                                contentDescription = item.title,
+                                tint = contentColor,
+                                modifier = Modifier
+                                    .size(21.dp)
+                                    .scale(scale)
+                            )
+                        }
+                        Spacer(modifier = Modifier.height(2.dp))
+                        Text(
+                            text = item.title,
+                            fontSize = 10.sp,
+                            fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+                            color = contentColor,
+                            maxLines = 1,
+                            softWrap = false
+                        )
+                    }
+                }
+            }
         }
     }
 }

@@ -35,7 +35,13 @@ class TrailRepository(
     private val json = Json { ignoreUnknownKeys = true }
 
     val allTrails: Flow<List<Trail>> = trailDao.getAllTrails().map { list ->
-        list.map { it.toDomain() }
+        list.map { it.toDomain() }.sortedBy { trail ->
+            when {
+                trail.id.startsWith("osm-") -> 1
+                trail.id.startsWith("user-") -> 2
+                else -> 0
+            }
+        }
     }
 
     val savedTrails: Flow<List<Trail>> = trailDao.getSavedTrails().map { list ->
@@ -68,17 +74,17 @@ class TrailRepository(
     suspend fun discoverTrailsFromOsm(region: Region): Result<Int> = withContext(Dispatchers.IO) {
         runCatching {
             val bbox = when (region) {
-                Region.ALMATY -> "43.00,76.70,43.30,77.30"
-                Region.KOLSAY -> "42.90,78.20,43.45,79.20"
-                Region.BURABAY -> "52.95,70.10,53.20,70.45"
-                Region.MANGYSTAU -> "43.30,53.90,43.60,54.30"
-                Region.EAST_KZ -> "49.50,86.20,49.90,86.90"
+                Region.ALMATY -> "43.05,76.80,43.25,77.20"
+                Region.KOLSAY -> "42.90,78.20,43.40,79.15"
+                Region.BURABAY -> "53.00,70.15,53.15,70.40"
+                Region.MANGYSTAU -> "43.35,53.95,43.55,54.25"
+                Region.EAST_KZ -> "49.55,86.30,49.85,86.80"
             }
-            val query = "[out:json][timeout:10];way[\"highway\"=\"path\"][\"name\"]($bbox);out geom 8;"
+            val query = "[out:json][timeout:6];way[\"highway\"=\"path\"][\"name\"]($bbox);out geom 6;"
             val mirrors = listOf(
-                "https://overpass.kumi.systems/api/interpreter",
+                "https://overpass-api.de/api/interpreter",
                 "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-                "https://overpass-api.de/api/interpreter"
+                "https://overpass.kumi.systems/api/interpreter"
             )
             var elements: List<com.qazaqtour.app.core.data.remote.OverpassElement> = emptyList()
             var lastError: Throwable? = null

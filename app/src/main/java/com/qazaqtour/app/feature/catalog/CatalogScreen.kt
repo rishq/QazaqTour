@@ -386,14 +386,18 @@ fun CatalogScreen(
                                 OutlinedButton(
                                     onClick = viewModel::discoverMoreFromOsm,
                                     enabled = !state.isDiscoveringOsm,
-                                    modifier = Modifier.height(38.dp),
-                                    contentPadding = PaddingValues(horizontal = 16.dp, vertical = 6.dp),
+                                    modifier = Modifier.height(40.dp),
+                                    contentPadding = PaddingValues(horizontal = 18.dp, vertical = 0.dp),
                                     shape = RoundedCornerShape(10.dp)
                                 ) {
                                     if (state.isDiscoveringOsm) {
-                                        CircularProgressIndicator(modifier = Modifier.height(16.dp))
+                                        CircularProgressIndicator(
+                                            modifier = Modifier.size(18.dp),
+                                            strokeWidth = 2.dp,
+                                            color = MountainGreenPrimary
+                                        )
                                     } else {
-                                        Text("Найти еще тропы", fontSize = 13.sp)
+                                        Text("Найти еще тропы", fontSize = 13.sp, maxLines = 1)
                                     }
                                 }
                             }
