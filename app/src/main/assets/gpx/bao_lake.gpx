@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Большое Алматинское Озеро (БАО)</name></metadata>
+  <trk><name>Большое Алматинское Озеро (БАО)</name><trkseg>
+    <trkpt lat="43.0508" lon="76.985"><ele>1800</ele></trkpt>
+    <trkpt lat="43.0588" lon="76.9940"><ele>2290</ele></trkpt>
+    <trkpt lat="43.0668" lon="77.0030"><ele>2780</ele></trkpt>
+  </trkseg></trk>
+</gpx>

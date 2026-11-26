@@ -52,6 +52,8 @@ data class Trail(
     val description: String,
     val imageResName: String,
     val gpxAssetPath: String,
+    val startLat: Double = 43.1333,
+    val startLon: Double = 76.9455,
     val infrastructure: ParkInfrastructure,
     val isSavedOffline: Boolean = false
 )

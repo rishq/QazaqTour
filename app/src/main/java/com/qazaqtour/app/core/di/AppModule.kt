@@ -5,6 +5,7 @@ import com.qazaqtour.app.BuildConfig
 import com.qazaqtour.app.core.data.local.QazaqTourDatabase
 import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.data.remote.GeminiApi
+import com.qazaqtour.app.core.data.remote.WeatherApi
 import com.qazaqtour.app.core.data.repository.TrackingRepository
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.util.TrackMetricsCalculator
@@ -67,6 +68,16 @@ val appModule = module {
             .addConverterFactory(json.asConverterFactory("application/json".toMediaType()))
             .build()
             .create(GeminiApi::class.java)
+    }
+
+    single {
+        val json = Json { ignoreUnknownKeys = true }
+        Retrofit.Builder()
+            .baseUrl("https://api.open-meteo.com/")
+            .client(get())
+            .addConverterFactory(json.asConverterFactory("application/json".toMediaType()))
+            .build()
+            .create(WeatherApi::class.java)
     }
 
     single {

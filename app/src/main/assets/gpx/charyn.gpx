@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Чарынский Каньон: Долина Замков</name></metadata>
+  <trk><name>Чарынский Каньон: Долина Замков</name><trkseg>
+    <trkpt lat="43.3522" lon="79.0789"><ele>1800</ele></trkpt>
+    <trkpt lat="43.3602" lon="79.0879"><ele>1875</ele></trkpt>
+    <trkpt lat="43.3682" lon="79.0969"><ele>1950</ele></trkpt>
+  </trkseg></trk>
+</gpx>

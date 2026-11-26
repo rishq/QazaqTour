@@ -17,7 +17,9 @@
       "ecoFeeKzt": 500,
       "offlineReady": true
     },
-    "isSavedOffline": true
+    "isSavedOffline": true,
+    "startLat": 43.0508,
+    "startLon": 76.985
   },
   {
     "id": "kok-zhailau-pass",
@@ -37,7 +39,9 @@
       "ecoFeeKzt": 500,
       "offlineReady": true
     },
-    "isSavedOffline": true
+    "isSavedOffline": true,
+    "startLat": 43.1333,
+    "startLon": 76.9455
   },
   {
     "id": "furmanov-peak",
@@ -57,7 +61,9 @@
       "ecoFeeKzt": 500,
       "offlineReady": true
     },
-    "isSavedOffline": false
+    "isSavedOffline": false,
+    "startLat": 43.149,
+    "startLon": 77.081
   },
   {
     "id": "kolsay-lake-1-to-2",
@@ -77,7 +83,9 @@
       "ecoFeeKzt": 850,
       "offlineReady": true
     },
-    "isSavedOffline": true
+    "isSavedOffline": true,
+    "startLat": 42.9875,
+    "startLon": 78.3247
   },
   {
     "id": "charyn-valley-of-castles",
@@ -97,7 +105,9 @@
       "ecoFeeKzt": 850,
       "offlineReady": true
     },
-    "isSavedOffline": false
+    "isSavedOffline": false,
+    "startLat": 43.3522,
+    "startLon": 79.0789
   },
   {
     "id": "burabay-okzhetpes",
@@ -117,7 +127,9 @@
       "ecoFeeKzt": 350,
       "offlineReady": true
     },
-    "isSavedOffline": true
+    "isSavedOffline": true,
+    "startLat": 53.0844,
+    "startLon": 70.2733
   },
   {
     "id": "bozzhyra-tract",
@@ -137,7 +149,9 @@
       "ecoFeeKzt": 0,
       "offlineReady": true
     },
-    "isSavedOffline": false
+    "isSavedOffline": false,
+    "startLat": 43.415,
+    "startLon": 54.072
   },
   {
     "id": "katon-karagay-belukha",
@@ -157,7 +171,9 @@
       "ecoFeeKzt": 1200,
       "offlineReady": true
     },
-    "isSavedOffline": false
+    "isSavedOffline": false,
+    "startLat": 49.7081,
+    "startLon": 86.5886
   },
   {
     "id": "trail_aksu_zhabagly",
@@ -177,7 +193,9 @@
       "ecoFeeKzt": 1515,
       "offlineReady": true
     },
-    "isSavedOffline": false
+    "isSavedOffline": false,
+    "startLat": 42.3411,
+    "startLon": 70.6122
   },
   {
     "id": "trail_altyn_emel",
@@ -197,7 +215,9 @@
       "ecoFeeKzt": 942,
       "offlineReady": true
     },
-    "isSavedOffline": false
+    "isSavedOffline": false,
+    "startLat": 43.8833,
+    "startLon": 78.5667
   },
   {
     "id": "trail_turgen",
@@ -217,7 +237,9 @@
       "ecoFeeKzt": 743,
       "offlineReady": true
     },
-    "isSavedOffline": false
+    "isSavedOffline": false,
+    "startLat": 43.285,
+    "startLon": 77.673
   },
   {
     "id": "trail_kaindy",
@@ -237,6 +259,8 @@
       "ecoFeeKzt": 1061,
       "offlineReady": true
     },
-    "isSavedOffline": false
+    "isSavedOffline": false,
+    "startLat": 42.9845,
+    "startLon": 78.4658
   }
 ]

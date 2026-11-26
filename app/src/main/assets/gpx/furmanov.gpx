@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Пик Фурманова и Панорама</name></metadata>
+  <trk><name>Пик Фурманова и Панорама</name><trkseg>
+    <trkpt lat="43.149" lon="77.081"><ele>1800</ele></trkpt>
+    <trkpt lat="43.1570" lon="77.0900"><ele>2425</ele></trkpt>
+    <trkpt lat="43.1650" lon="77.0990"><ele>3050</ele></trkpt>
+  </trkseg></trk>
+</gpx>

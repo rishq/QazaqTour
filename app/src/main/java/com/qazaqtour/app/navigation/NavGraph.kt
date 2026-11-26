@@ -13,10 +13,15 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import kotlinx.coroutines.launch
+import org.koin.compose.koinInject
+import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
@@ -74,9 +79,20 @@ val BottomNavItems = listOf(
 fun QazaqTourAppNavigation(
     navController: NavHostController = rememberNavController()
 ) {
+    val prefs: UserPreferencesDataStore = koinInject()
+    val onboardingSeen by prefs.onboardingSeenFlow.collectAsState(initial = true)
+    val scope = rememberCoroutineScope()
     var showAiAdvisor by remember { mutableStateOf(false) }
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = navBackStackEntry?.destination?.route
+
+    androidx.compose.runtime.LaunchedEffect(onboardingSeen) {
+        if (!onboardingSeen && currentRoute == Screen.Catalog.route) {
+            navController.navigate(Screen.Onboarding.route) {
+                popUpTo(Screen.Catalog.route) { inclusive = true }
+            }
+        }
+    }
 
     val showBottomBar = currentRoute in BottomNavItems.map { it.route }
 
@@ -114,6 +130,7 @@ fun QazaqTourAppNavigation(
             composable(Screen.Onboarding.route) {
                 OnboardingScreen(
                     onFinish = {
+                        scope.launch { prefs.setOnboardingSeen() }
                         navController.navigate(Screen.Catalog.route) {
                             popUpTo(Screen.Onboarding.route) { inclusive = true }
                         }

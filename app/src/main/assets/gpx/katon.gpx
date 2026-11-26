@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Тропа к подножию горы Белуха</name></metadata>
+  <trk><name>Тропа к подножию горы Белуха</name><trkseg>
+    <trkpt lat="49.7081" lon="86.5886"><ele>1800</ele></trkpt>
+    <trkpt lat="49.7161" lon="86.5976"><ele>2600</ele></trkpt>
+    <trkpt lat="49.7241" lon="86.6066"><ele>3400</ele></trkpt>
+  </trkseg></trk>
+</gpx>

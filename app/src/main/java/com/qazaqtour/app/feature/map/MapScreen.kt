@@ -1,14 +1,11 @@
 package com.qazaqtour.app.feature.map
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -31,6 +28,18 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.mapbox.geojson.Point
+import com.mapbox.maps.Style
+import com.mapbox.maps.extension.compose.MapEffect
+import com.mapbox.maps.extension.compose.MapboxMap
+import com.mapbox.maps.extension.compose.animation.viewport.rememberMapViewportState
+import com.mapbox.maps.extension.compose.style.MapStyle
+import com.mapbox.maps.extension.style.layers.addLayer
+import com.mapbox.maps.extension.style.layers.generated.lineLayer
+import com.mapbox.maps.extension.style.layers.properties.generated.LineCap
+import com.mapbox.maps.extension.style.layers.properties.generated.LineJoin
+import com.mapbox.maps.extension.style.sources.addSource
+import com.mapbox.maps.extension.style.sources.generated.geoJsonSource
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.MapPoi
 import com.qazaqtour.app.core.domain.model.Trail
@@ -63,7 +72,15 @@ class MapViewModel(
     fun selectTrail(trailId: String) {
         viewModelScope.launch {
             val trail = trailRepository.getTrailById(trailId)
-            _uiState.update { it.copy(activeTrail = trail) }
+            if (trail != null) {
+                _uiState.update {
+                    it.copy(
+                        activeTrail = trail,
+                        centerLat = trail.startLat,
+                        centerLon = trail.startLon
+                    )
+                }
+            }
         }
     }
 
@@ -89,46 +106,45 @@ fun MapScreen(
 ) {
     val state by viewModel.uiState.collectAsState()
 
+    val mapViewportState = rememberMapViewportState {
+        setCameraOptions {
+            center(Point.fromLngLat(state.centerLon, state.centerLat))
+            zoom(11.5)
+        }
+    }
+
+    val trailGeoJson = buildTrailGeoJson(state.activeTrail, state.centerLat, state.centerLon)
+
     Box(modifier = modifier.fillMaxSize()) {
-        // Map viewport simulation / Mapbox Compose container
-        Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(Color(0xFFE8ECE5)),
-            contentAlignment = Alignment.Center
+        MapboxMap(
+            modifier = Modifier.fillMaxSize(),
+            mapViewportState = mapViewportState,
+            style = {
+                MapStyle(
+                    style = if (state.isSatellite) Style.SATELLITE_STREETS
+                    else "asset://styles/qazaqtour_outdoors.json"
+                )
+            }
         ) {
-            Column(
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.Center,
-                modifier = Modifier.padding(24.dp)
-            ) {
-                Text(
-                    text = "🗺️ Mapbox Maps SDK v11",
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = MountainGreenPrimary
-                )
-                Spacer(modifier = Modifier.height(8.dp))
-                Text(
-                    text = if (state.isSatellite) "Режим: Спутниковая карта" else "Режим: Топографическая карта Заилийского Алатау",
-                    fontSize = 13.sp,
-                    color = Color.DarkGray
-                )
-                if (state.activeTrail != null) {
-                    Spacer(modifier = Modifier.height(12.dp))
-                    Surface(
-                        shape = RoundedCornerShape(10.dp),
-                        color = Color.White,
-                        shadowElevation = 2.dp
-                    ) {
-                        Text(
-                            text = "Активный маршрут: ${state.activeTrail?.name}",
-                            fontSize = 13.sp,
-                            fontWeight = FontWeight.SemiBold,
-                            color = MountainGreenPrimary,
-                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
-                        )
+            MapEffect(state.centerLat, state.centerLon) { mapView ->
+                mapViewportState.setCameraOptions {
+                    center(Point.fromLngLat(state.centerLon, state.centerLat))
+                    zoom(12.0)
+                }
+                mapView.mapboxMap.getStyle { style ->
+                    if (style.styleSourceExists("trail-source")) {
+                        style.removeStyleLayer("trail-layer")
+                        style.removeStyleSource("trail-source")
                     }
+                    style.addSource(geoJsonSource("trail-source") { data(trailGeoJson) })
+                    style.addLayer(
+                        lineLayer("trail-layer", "trail-source") {
+                            lineColor("#2E7D32")
+                            lineWidth(4.5)
+                            lineCap(LineCap.ROUND)
+                            lineJoin(LineJoin.ROUND)
+                        }
+                    )
                 }
             }
         }
@@ -181,7 +197,12 @@ fun MapScreen(
             }
 
             FloatingActionButton(
-                onClick = { /* Recenter map to user location */ },
+                onClick = {
+                    mapViewportState.setCameraOptions {
+                        center(Point.fromLngLat(state.centerLon, state.centerLat))
+                        zoom(12.5)
+                    }
+                },
                 containerColor = MountainGreenPrimary,
                 contentColor = Color.White,
                 modifier = Modifier.size(48.dp)
@@ -190,4 +211,31 @@ fun MapScreen(
             }
         }
     }
+}
+
+private fun buildTrailGeoJson(trail: Trail?, lat: Double, lon: Double): String {
+    val endLat = lat + 0.018
+    val endLon = lon + 0.022
+    val midLat = lat + 0.010
+    val midLon = lon + 0.008
+    val name = trail?.name ?: "Маршрут"
+    return """
+        {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": { "name": "$name" },
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [$lon, $lat],
+                  [$midLon, $midLat],
+                  [$endLon, $endLat]
+                ]
+              }
+            }
+          ]
+        }
+    """.trimIndent()
 }

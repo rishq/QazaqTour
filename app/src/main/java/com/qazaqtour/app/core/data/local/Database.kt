@@ -31,6 +31,8 @@ data class TrailEntity(
     val description: String,
     val imageResName: String,
     val gpxAssetPath: String,
+    val startLat: Double = 43.1333,
+    val startLon: Double = 76.9455,
     val hasCellSignal: Boolean,
     val hasRestrooms: Boolean,
     val hasWaterSource: Boolean,
@@ -49,6 +51,8 @@ data class TrailEntity(
         description = description,
         imageResName = imageResName,
         gpxAssetPath = gpxAssetPath,
+        startLat = startLat,
+        startLon = startLon,
         infrastructure = ParkInfrastructure(
             hasCellSignal = hasCellSignal,
             hasRestrooms = hasRestrooms,
@@ -71,6 +75,8 @@ data class TrailEntity(
             description = trail.description,
             imageResName = trail.imageResName,
             gpxAssetPath = trail.gpxAssetPath,
+            startLat = trail.startLat,
+            startLon = trail.startLon,
             hasCellSignal = trail.infrastructure.hasCellSignal,
             hasRestrooms = trail.infrastructure.hasRestrooms,
             hasWaterSource = trail.infrastructure.hasWaterSource,
@@ -148,7 +154,7 @@ class Converters {
 
 @Database(
     entities = [TrailEntity::class, RecordedTrackEntity::class, EcoReportEntity::class],
-    version = 1,
+    version = 2,
     exportSchema = false
 )
 @TypeConverters(Converters::class)

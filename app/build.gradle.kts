@@ -22,7 +22,13 @@ android {
             useSupportLibrary = true
         }
 
-        val geminiKey: String = project.findProperty("GEMINI_API_KEY")?.toString() ?: ""
+        val localProps = java.util.Properties().apply {
+            val f = rootProject.file("local.properties")
+            if (f.exists()) f.inputStream().use { load(it) }
+        }
+        val geminiKey: String = localProps.getProperty("GEMINI_API_KEY")
+            ?: project.findProperty("GEMINI_API_KEY")?.toString()
+            ?: ""
         buildConfigField("String", "GEMINI_API_KEY", "\"${geminiKey}\"")
     }
 

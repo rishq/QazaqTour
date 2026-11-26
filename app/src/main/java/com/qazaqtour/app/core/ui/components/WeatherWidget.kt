@@ -13,28 +13,61 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.qazaqtour.app.core.data.remote.WeatherApi
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
+import org.koin.compose.koinInject
 import java.util.Calendar
+import kotlin.math.roundToInt
 
 /**
- * Offline-friendly weather widget for trail detail screen.
- * Estimates mountain conditions based on altitude and current month.
+ * Live weather widget backed by Open-Meteo API with automatic offline fallback
+ * based on trail altitude and current month when there is no cell coverage.
  */
 @Composable
 fun WeatherWidget(
+    latitude: Double,
+    longitude: Double,
     elevationMeters: Int,
     regionName: String,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    weatherApi: WeatherApi = koinInject()
 ) {
-    val weather = remember(elevationMeters, regionName) {
-        estimateWeather(elevationMeters)
+    var weather by remember(latitude, longitude, elevationMeters) {
+        mutableStateOf(estimateOfflineWeather(elevationMeters))
+    }
+
+    LaunchedEffect(latitude, longitude) {
+        runCatching {
+            weatherApi.getCurrentWeather(latitude, longitude).current
+        }.onSuccess { dto ->
+            if (dto != null) {
+                val (emoji, condition) = mapWmoCode(dto.weatherCode)
+                val temp = dto.temperature2m.roundToInt()
+                val feels = dto.apparentTemperature.roundToInt()
+                val wind = dto.windSpeed10m.roundToInt()
+                val warning = buildWarning(temp, elevationMeters, wind)
+                weather = TrailWeather(
+                    emoji = emoji,
+                    condition = condition,
+                    tempCelsius = temp,
+                    feelsLike = feels,
+                    windKmH = wind,
+                    isLive = true,
+                    warning = warning
+                )
+            }
+        }
     }
 
     Card(
@@ -43,11 +76,22 @@ fun WeatherWidget(
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
-            Text(
-                text = "Погода на маршруте",
-                fontSize = 16.sp,
-                fontWeight = FontWeight.Bold
-            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = "Погода на маршруте",
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    text = if (weather.isLive) "Open-Meteo Live" else "Офлайн-оценка",
+                    fontSize = 11.sp,
+                    color = if (weather.isLive) MountainGreenPrimary else TextMuted
+                )
+            }
             Spacer(modifier = Modifier.height(8.dp))
 
             Row(
@@ -65,14 +109,14 @@ fun WeatherWidget(
                 }
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text("💨 ${weather.windKmH} км/ч", fontSize = 13.sp)
-                    Text("UV: ${weather.uvIndex}", fontSize = 11.sp, color = TextMuted)
+                    Text(regionName, fontSize = 11.sp, color = TextMuted)
                 }
             }
 
             if (weather.warning != null) {
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(
-                    text = weather.warning,
+                    text = weather.warning!!,
                     fontSize = 12.sp,
                     fontWeight = FontWeight.SemiBold,
                     color = MountainGreenPrimary
@@ -88,11 +132,29 @@ data class TrailWeather(
     val tempCelsius: Int,
     val feelsLike: Int,
     val windKmH: Int,
-    val uvIndex: Int,
+    val isLive: Boolean,
     val warning: String?
 )
 
-private fun estimateWeather(elevationMeters: Int): TrailWeather {
+private fun mapWmoCode(code: Int): Pair<String, String> = when (code) {
+    0 -> "☀️" to "Ясно"
+    1, 2 -> "🌤️" to "Малооблачно"
+    3 -> "☁️" to "Облачно"
+    45, 48 -> "🌫️" to "Туман"
+    51, 53, 55, 61, 63, 65 -> "🌧️" to "Дождь"
+    71, 73, 75, 77, 85, 86 -> "❄️" to "Снег"
+    95, 96, 99 -> "⛈️" to "Гроза"
+    else -> "⛅" to "Переменная"
+}
+
+private fun buildWarning(temp: Int, elevationMeters: Int, wind: Int): String? = when {
+    temp < -5 -> "⚠️ Мороз! Возьмите теплую одежду, термос и запасные батарейки."
+    elevationMeters > 3000 -> "⚠️ Высокогорье: возможна горная болезнь. Акклиматизация обязательна."
+    wind > 20 -> "⚠️ Сильный ветер на хребте. Не рекомендуется выходить на открытые гребни."
+    else -> null
+}
+
+private fun estimateOfflineWeather(elevationMeters: Int): TrailWeather {
     val month = Calendar.getInstance().get(Calendar.MONTH) + 1
     val baseTemp = when (month) {
         in 1..2 -> -8
@@ -107,28 +169,14 @@ private fun estimateWeather(elevationMeters: Int): TrailWeather {
         12 -> -5
         else -> 15
     }
-
     val altitudeOffset = ((elevationMeters - 1000).coerceAtLeast(0) * 6.5 / 1000).toInt()
     val temp = baseTemp - altitudeOffset
     val feelsLike = temp - 3
     val wind = if (elevationMeters > 2500) 25 else if (elevationMeters > 1500) 15 else 8
-    val uv = if (month in 5..8 && elevationMeters > 2000) 8 else if (month in 5..8) 6 else 3
-
     val (emoji, condition) = when {
         month in 11..12 || month in 1..3 -> "❄️" to "Снег"
-        month in 4..5 && elevationMeters > 2500 -> "🌨️" to "Снег на вершине"
         month in 6..8 -> "☀️" to "Ясно"
-        month in 9..10 -> "⛅" to "Переменная облачность"
-        else -> "🌤️" to "Малооблачно"
+        else -> "⛅" to "Переменная облачность"
     }
-
-    val warning = when {
-        temp < -5 -> "⚠️ Мороз! Возьмите теплую одежду, термос и запасные батарейки."
-        elevationMeters > 3000 -> "⚠️ Высокогорье: возможна горная болезнь. Акклиматизация обязательна."
-        wind > 20 -> "⚠️ Сильный ветер на хребте. Не рекомендуется выходить на открытые гребни."
-        uv > 7 -> "☀️ Высокий UV-индекс! Используйте солнцезащитный крем SPF50+ и головной убор."
-        else -> null
-    }
-
-    return TrailWeather(emoji, condition, temp, feelsLike, wind, uv, warning)
+    return TrailWeather(emoji, condition, temp, feelsLike, wind, isLive = false, warning = buildWarning(temp, elevationMeters, wind))
 }

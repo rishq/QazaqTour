@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Урочище Бозжыра: Клыки плато Устюрт</name></metadata>
+  <trk><name>Урочище Бозжыра: Клыки плато Устюрт</name><trkseg>
+    <trkpt lat="43.415" lon="54.072"><ele>1800</ele></trkpt>
+    <trkpt lat="43.4230" lon="54.0810"><ele>1990</ele></trkpt>
+    <trkpt lat="43.4310" lon="54.0900"><ele>2180</ele></trkpt>
+  </trkseg></trk>
+</gpx>

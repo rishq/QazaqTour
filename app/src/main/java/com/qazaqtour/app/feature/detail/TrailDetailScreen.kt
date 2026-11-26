@@ -244,6 +244,8 @@ fun TrailDetailScreen(
 
                     // Weather
                     WeatherWidget(
+                        latitude = trail.startLat,
+                        longitude = trail.startLon,
                         elevationMeters = trail.elevationGainMeters + 1800,
                         regionName = trail.region.displayName
                     )

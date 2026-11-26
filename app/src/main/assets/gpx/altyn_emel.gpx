@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Алтын-Емель — Поющий Бархан</name></metadata>
+  <trk><name>Алтын-Емель — Поющий Бархан</name><trkseg>
+    <trkpt lat="43.8833" lon="78.5667"><ele>1800</ele></trkpt>
+    <trkpt lat="43.8913" lon="78.5757"><ele>1875</ele></trkpt>
+    <trkpt lat="43.8993" lon="78.5847"><ele>1950</ele></trkpt>
+  </trkseg></trk>
+</gpx>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Урочище Кок-Жайляу</name></metadata>
+  <trk><name>Урочище Кок-Жайляу</name><trkseg>
+    <trkpt lat="43.1333" lon="76.9455"><ele>1800</ele></trkpt>
+    <trkpt lat="43.1413" lon="76.9545"><ele>2125</ele></trkpt>
+    <trkpt lat="43.1493" lon="76.9635"><ele>2450</ele></trkpt>
+  </trkseg></trk>
+</gpx>

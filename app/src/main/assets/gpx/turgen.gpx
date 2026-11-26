@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Тургеньское ущелье — Водопад Медвежий</name></metadata>
+  <trk><name>Тургеньское ущелье — Водопад Медвежий</name><trkseg>
+    <trkpt lat="43.285" lon="77.673"><ele>1800</ele></trkpt>
+    <trkpt lat="43.2930" lon="77.6820"><ele>2140</ele></trkpt>
+    <trkpt lat="43.3010" lon="77.6910"><ele>2480</ele></trkpt>
+  </trkseg></trk>
+</gpx>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Тропа от Первого до Второго озера Кольсай</name></metadata>
+  <trk><name>Тропа от Первого до Второго озера Кольсай</name><trkseg>
+    <trkpt lat="42.9875" lon="78.3247"><ele>1800</ele></trkpt>
+    <trkpt lat="42.9955" lon="78.3337"><ele>2070</ele></trkpt>
+    <trkpt lat="43.0035" lon="78.3427"><ele>2340</ele></trkpt>
+  </trkseg></trk>
+</gpx>
