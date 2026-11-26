@@ -35,7 +35,11 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
@@ -71,7 +75,7 @@ class AiTrailAdvisor(
             Ты — опытный горный гид QazaqTour по Казахстану.
             Подбери туристу 1-2 подходящих маршрута СТРОГО из списка ниже.
             Укажи ориентировочное время, уровень сложности, наличие связи и 2 коротких совета по безопасности/снаряжению.
-            Отвечай дружелюбно, структурированно и кратко на русском языке.
+            Отвечай дружелюбно, структурированно и кратко на русском языке. Не используй Markdown-разметку и звездочки (**).
             
             Каталог маршрутов:
             $context
@@ -260,7 +264,7 @@ fun AiAdvisorSheet(
                     colors = CardDefaults.cardColors(containerColor = Color(0xFFF1F8E9))
                 ) {
                     Text(
-                        text = state.recommendation.orEmpty(),
+                        text = formatAdvisorText(state.recommendation.orEmpty()),
                         fontSize = 13.sp,
                         lineHeight = 20.sp,
                         color = Color(0xFF1B5E20),
@@ -270,6 +274,25 @@ fun AiAdvisorSheet(
             }
 
             Spacer(modifier = Modifier.height(24.dp))
+        }
+    }
+}
+
+private fun formatAdvisorText(raw: String): AnnotatedString {
+    val cleaned = raw
+        .replace(Regex("(?m)^\\s*[*-]\\s+"), "• ")
+        .replace(Regex("(?m)^#{1,3}\\s+"), "")
+    return buildAnnotatedString {
+        val parts = cleaned.split("**")
+        parts.forEachIndexed { index, segment ->
+            val text = segment.replace("*", "")
+            if (index % 2 == 1) {
+                withStyle(SpanStyle(fontWeight = FontWeight.Bold)) {
+                    append(text)
+                }
+            } else {
+                append(text)
+            }
         }
     }
 }
