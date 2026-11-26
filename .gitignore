@@ -4,3 +4,4 @@ client/local.properties
 client/build/
 .gradle/
 *.idsig
+*.log
