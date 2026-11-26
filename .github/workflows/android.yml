@@ -21,9 +21,6 @@ jobs:
           distribution: 'temurin'
           cache: gradle
 
-      - name: Install Android SDK 36
-        run: sdkmanager "platforms;android-36"
-
       - name: Make gradlew executable
         run: chmod +x gradlew
 
