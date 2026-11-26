@@ -1,5 +1,11 @@
 package com.qazaqtour.app.ui
 
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -123,6 +129,22 @@ fun AppNavigation() {
             navController = navController,
             startDestination = AppDestination.MAP.route,
             modifier = Modifier.padding(padding),
+            enterTransition = {
+                slideInHorizontally(tween(280, easing = FastOutSlowInEasing)) { it / 6 } +
+                    fadeIn(tween(200))
+            },
+            exitTransition = {
+                slideOutHorizontally(tween(280, easing = FastOutSlowInEasing)) { -it / 12 } +
+                    fadeOut(tween(160))
+            },
+            popEnterTransition = {
+                slideInHorizontally(tween(280, easing = FastOutSlowInEasing)) { -it / 6 } +
+                    fadeIn(tween(200))
+            },
+            popExitTransition = {
+                slideOutHorizontally(tween(280, easing = FastOutSlowInEasing)) { it / 12 } +
+                    fadeOut(tween(160))
+            },
         ) {
             composable(AppDestination.MAP.route) {
                 MapScreen(
