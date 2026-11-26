@@ -17,11 +17,13 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExtendedFloatingActionButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -57,7 +59,9 @@ data class CatalogUiState(
     val searchQuery: String = "",
     val selectedRegion: Region? = null,
     val selectedDifficulty: Difficulty? = null,
-    val trailsState: UiState<List<Trail>> = UiState.Loading
+    val trailsState: UiState<List<Trail>> = UiState.Loading,
+    val isDiscoveringOsm: Boolean = false,
+    val discoveryMessage: String? = null
 )
 
 class CatalogViewModel(
@@ -67,6 +71,8 @@ class CatalogViewModel(
     private val _searchQuery = MutableStateFlow("")
     private val _selectedRegion = MutableStateFlow<Region?>(null)
     private val _selectedDifficulty = MutableStateFlow<Difficulty?>(null)
+    private val _isDiscoveringOsm = MutableStateFlow(false)
+    private val _discoveryMessage = MutableStateFlow<String?>(null)
     private val _uiState = MutableStateFlow(CatalogUiState())
     val uiState: StateFlow<CatalogUiState> = _uiState.asStateFlow()
 
@@ -100,7 +106,9 @@ class CatalogViewModel(
                     searchQuery = query,
                     selectedRegion = region,
                     selectedDifficulty = diff,
-                    trailsState = if (filtered.isEmpty()) UiState.Empty else UiState.Success(filtered)
+                    trailsState = if (filtered.isEmpty()) UiState.Empty else UiState.Success(filtered),
+                    isDiscoveringOsm = _isDiscoveringOsm.value,
+                    discoveryMessage = _discoveryMessage.value
                 )
             }.catch { e ->
                 _uiState.update { it.copy(trailsState = UiState.Error(e.message ?: "Ошибка загрузки")) }
@@ -125,6 +133,26 @@ class CatalogViewModel(
     fun retry() {
         viewModelScope.launch {
             trailRepository.seedDatabaseIfEmpty()
+        }
+    }
+
+    fun discoverMoreFromOsm() {
+        val targetRegion = _selectedRegion.value ?: Region.ALMATY
+        viewModelScope.launch {
+            _isDiscoveringOsm.value = true
+            _discoveryMessage.value = null
+            _uiState.update { it.copy(isDiscoveringOsm = true, discoveryMessage = null) }
+            val result = trailRepository.discoverTrailsFromOsm(targetRegion)
+            val msg = result.fold(
+                onSuccess = { count ->
+                    if (count > 0) "Добавлено $count маршрутов из OpenStreetMap (${targetRegion.displayName})"
+                    else "Новых троп в регионе ${targetRegion.displayName} не найдено"
+                },
+                onFailure = { "Не удалось связаться с OpenStreetMap. Проверьте сеть." }
+            )
+            _isDiscoveringOsm.value = false
+            _discoveryMessage.value = msg
+            _uiState.update { it.copy(isDiscoveringOsm = false, discoveryMessage = msg) }
         }
     }
 }
@@ -238,6 +266,32 @@ fun CatalogScreen(
                                 trail = trail,
                                 onClick = { onTrailClick(trail.id) }
                             )
+                        }
+                        item {
+                            Column(
+                                modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                if (state.discoveryMessage != null) {
+                                    Text(
+                                        text = state.discoveryMessage.orEmpty(),
+                                        fontSize = 12.sp,
+                                        color = MountainGreenPrimary
+                                    )
+                                }
+                                OutlinedButton(
+                                    onClick = viewModel::discoverMoreFromOsm,
+                                    enabled = !state.isDiscoveringOsm,
+                                    modifier = Modifier.fillMaxWidth(),
+                                    shape = RoundedCornerShape(12.dp)
+                                ) {
+                                    if (state.isDiscoveringOsm) {
+                                        CircularProgressIndicator(modifier = Modifier.height(18.dp))
+                                    } else {
+                                        Text("🌐 Найти еще тропы (OpenStreetMap)")
+                                    }
+                                }
+                            }
                         }
                     }
                 }

@@ -45,7 +45,7 @@ val appModule = module {
     single { UserPreferencesDataStore(androidContext()) }
 
     // Repositories
-    single { TrailRepository(androidContext(), get()) }
+    single { TrailRepository(androidContext(), get(), get()) }
     single { TrackingRepository(get()) }
     factory { TrackMetricsCalculator() }
 
@@ -103,7 +103,7 @@ val appModule = module {
     viewModel { CatalogViewModel(get()) }
     viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get()) }
     viewModel { MapViewModel(get(), get()) }
-    viewModel { TrackerViewModel(get()) }
+    viewModel { TrackerViewModel(get(), get()) }
     viewModel { ProfileViewModel(get(), get(), get()) }
     viewModel { AiAdvisorViewModel(get(), get()) }
     viewModel { FavoritesViewModel(get()) }

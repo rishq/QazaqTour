@@ -11,16 +11,24 @@ data class OverpassResponse(
 )
 
 @Serializable
+data class OverpassLatLon(
+    val lat: Double,
+    val lon: Double
+)
+
+@Serializable
 data class OverpassElement(
     val id: Long,
     val lat: Double? = null,
     val lon: Double? = null,
+    val center: OverpassLatLon? = null,
+    val geometry: List<OverpassLatLon> = emptyList(),
     val tags: Map<String, String> = emptyMap()
 )
 
 /**
  * Live OpenStreetMap Overpass API client to fetch real national park POIs
- * (springs/water, toilets, viewpoints, peaks) around any trailhead.
+ * and discover new hiking trails in Kazakhstan regions.
  */
 interface OverpassApi {
     @FormUrlEncoded

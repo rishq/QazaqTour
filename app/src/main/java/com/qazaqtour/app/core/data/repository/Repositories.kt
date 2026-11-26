@@ -6,8 +6,13 @@ import com.qazaqtour.app.core.data.local.RecordedTrackEntity
 import com.qazaqtour.app.core.data.local.TrackDao
 import com.qazaqtour.app.core.data.local.TrailDao
 import com.qazaqtour.app.core.data.local.TrailEntity
+import com.qazaqtour.app.core.data.remote.OverpassApi
+import com.qazaqtour.app.core.domain.model.Difficulty
 import com.qazaqtour.app.core.domain.model.GeoPoint
+import com.qazaqtour.app.core.domain.model.ParkInfrastructure
 import com.qazaqtour.app.core.domain.model.RecordedTrack
+import com.qazaqtour.app.core.domain.model.Region
+import com.qazaqtour.app.core.domain.model.RoutePoint
 import com.qazaqtour.app.core.domain.model.Trail
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -16,10 +21,16 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
+import kotlin.math.asin
+import kotlin.math.cos
+import kotlin.math.roundToInt
+import kotlin.math.sin
+import kotlin.math.sqrt
 
 class TrailRepository(
     private val context: Context,
-    private val trailDao: TrailDao
+    private val trailDao: TrailDao,
+    private val overpassApi: OverpassApi
 ) {
     private val json = Json { ignoreUnknownKeys = true }
 
@@ -48,6 +59,115 @@ class TrailRepository(
             val seedTrails: List<Trail> = json.decodeFromString(jsonString)
             trailDao.insertAll(seedTrails.map { TrailEntity.fromDomain(it) })
         }
+    }
+
+    /**
+     * Discovers additional real hiking trails from OpenStreetMap Overpass API
+     * for the given Kazakhstan region and caches them into Room for offline use.
+     */
+    suspend fun discoverTrailsFromOsm(region: Region): Result<Int> = withContext(Dispatchers.IO) {
+        runCatching {
+            val bbox = when (region) {
+                Region.ALMATY -> "43.00,76.70,43.30,77.30"
+                Region.KOLSAY -> "42.90,78.20,43.45,79.20"
+                Region.BURABAY -> "52.95,70.10,53.20,70.45"
+                Region.MANGYSTAU -> "43.30,53.90,43.60,54.30"
+                Region.EAST_KZ -> "49.50,86.20,49.90,86.90"
+            }
+            val query = "[out:json][timeout:12];way[\"highway\"~\"path|track\"][\"name\"]($bbox);out geom 10;"
+            val elements = overpassApi.queryPois(query).elements
+
+            val discovered = elements.mapNotNull { el ->
+                val name = el.tags["name"]?.takeIf { it.isNotBlank() } ?: return@mapNotNull null
+                if (el.geometry.size < 2) return@mapNotNull null
+                val pts = el.geometry.take(40).map { RoutePoint(it.lat, it.lon, 1800.0) }
+                val distKm = computePathDistanceKm(pts).coerceAtLeast(1.0)
+                val estMinutes = (distKm * 22).roundToInt().coerceAtLeast(30)
+                Trail(
+                    id = "osm-${el.id}",
+                    name = name,
+                    region = region,
+                    difficulty = if (distKm > 12.0) Difficulty.HARD else if (distKm > 6.0) Difficulty.MODERATE else Difficulty.EASY,
+                    distanceKm = (distKm * 10).roundToInt() / 10.0,
+                    elevationGainMeters = 350,
+                    durationMinutes = estMinutes,
+                    description = "Маршрут загружен из открытой базы OpenStreetMap (${region.displayName}).",
+                    imageResName = "osm_trail",
+                    gpxAssetPath = "",
+                    startLat = pts.first().lat,
+                    startLon = pts.first().lon,
+                    routePoints = pts,
+                    infrastructure = ParkInfrastructure(
+                        hasCellSignal = false,
+                        hasRestrooms = false,
+                        hasWaterSource = false,
+                        ecoFeeKzt = 0,
+                        offlineReady = true
+                    ),
+                    isSavedOffline = false
+                )
+            }
+            if (discovered.isNotEmpty()) {
+                trailDao.insertAll(discovered.map { TrailEntity.fromDomain(it) })
+            }
+            discovered.size
+        }
+    }
+
+    /**
+     * Publishes a user-recorded GPS track as a reusable trail in the catalog (BYOT).
+     */
+    suspend fun publishRecordedTrackAsTrail(
+        title: String,
+        region: Region,
+        difficulty: Difficulty,
+        distanceKm: Double,
+        elevationGainMeters: Int,
+        durationMinutes: Int,
+        points: List<GeoPoint>
+    ): Trail = withContext(Dispatchers.IO) {
+        val routePoints = points.map { RoutePoint(it.latitude, it.longitude, it.altitudeMeters) }
+        val firstPt = routePoints.firstOrNull()
+        val trail = Trail(
+            id = "user-${System.currentTimeMillis()}",
+            name = title.ifBlank { "Мой горный маршрут" },
+            region = region,
+            difficulty = difficulty,
+            distanceKm = ((distanceKm * 10).roundToInt() / 10.0).coerceAtLeast(0.1),
+            elevationGainMeters = elevationGainMeters,
+            durationMinutes = durationMinutes.coerceAtLeast(10),
+            description = "Пользовательский маршрут, записанный с помощью GPS-трекера QazaqTour.",
+            imageResName = "user_trail",
+            gpxAssetPath = "",
+            startLat = firstPt?.lat ?: 43.1333,
+            startLon = firstPt?.lon ?: 76.9455,
+            routePoints = routePoints,
+            infrastructure = ParkInfrastructure(
+                hasCellSignal = false,
+                hasRestrooms = false,
+                hasWaterSource = false,
+                ecoFeeKzt = 0,
+                offlineReady = true
+            ),
+            isSavedOffline = true
+        )
+        trailDao.insertAll(listOf(TrailEntity.fromDomain(trail)))
+        trail
+    }
+
+    private fun computePathDistanceKm(pts: List<RoutePoint>): Double {
+        var total = 0.0
+        for (i in 1 until pts.size) {
+            val a = pts[i - 1]
+            val b = pts[i]
+            val dLat = Math.toRadians(b.lat - a.lat)
+            val dLon = Math.toRadians(b.lon - a.lon)
+            val h = sin(dLat / 2) * sin(dLat / 2) +
+                cos(Math.toRadians(a.lat)) * cos(Math.toRadians(b.lat)) *
+                sin(dLon / 2) * sin(dLon / 2)
+            total += 2 * 6371.0 * asin(sqrt(h))
+        }
+        return total
     }
 }
 

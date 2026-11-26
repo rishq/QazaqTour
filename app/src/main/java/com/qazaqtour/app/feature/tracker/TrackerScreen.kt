@@ -47,7 +47,10 @@ import androidx.core.content.ContextCompat
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.core.data.repository.TrackingRepository
+import com.qazaqtour.app.core.data.repository.TrailRepository
+import com.qazaqtour.app.core.domain.model.Difficulty
 import com.qazaqtour.app.core.domain.model.GeoPoint
+import com.qazaqtour.app.core.domain.model.Region
 import com.qazaqtour.app.core.domain.model.TrackMetrics
 import com.qazaqtour.app.core.domain.util.TrackMetricsCalculator
 import com.qazaqtour.app.core.ui.theme.EcoRed
@@ -73,7 +76,8 @@ data class TrackerUiState(
 )
 
 class TrackerViewModel(
-    private val trackingRepository: TrackingRepository
+    private val trackingRepository: TrackingRepository,
+    private val trailRepository: TrailRepository
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(TrackerUiState())
@@ -155,7 +159,7 @@ class TrackerViewModel(
         _uiState.update { it.copy(isPaused = nextPaused) }
     }
 
-    fun stopAndSaveTracking(context: Context) {
+    fun stopAndSaveTracking(context: Context, publishToCatalog: Boolean = false) {
         val stopIntent = Intent(context, TrackingForegroundService::class.java).apply {
             action = TrackingForegroundService.ACTION_STOP
         }
@@ -165,20 +169,32 @@ class TrackerViewModel(
             val points = TrackingForegroundService.recordedPoints.value
             val distKm = _uiState.value.metrics.distanceMeters / 1000.0
             val elevM = _uiState.value.metrics.elevationGainMeters.toInt()
+            val title = "Поход ${java.text.SimpleDateFormat("dd.MM HH:mm", Locale.getDefault()).format(startedAtMillis)}"
             trackingRepository.saveRecordedTrack(
-                title = "Поход ${java.text.SimpleDateFormat("dd.MM HH:mm", Locale.getDefault()).format(startedAtMillis)}",
+                title = title,
                 distanceKm = distKm,
                 elevationGainMeters = elevM,
                 durationSeconds = _uiState.value.elapsedSeconds,
                 startedAtMillis = startedAtMillis,
                 points = points
             )
+            if (publishToCatalog) {
+                trailRepository.publishRecordedTrackAsTrail(
+                    title = title,
+                    region = Region.ALMATY,
+                    difficulty = if (distKm > 10.0) Difficulty.HARD else Difficulty.MODERATE,
+                    distanceKm = distKm,
+                    elevationGainMeters = elevM,
+                    durationMinutes = (_uiState.value.elapsedSeconds / 60).toInt(),
+                    points = points
+                )
+            }
             TrackingForegroundService.clearPoints()
             _uiState.update {
                 it.copy(
                     isRecording = false,
                     isPaused = false,
-                    saveMessage = "Трек успешно сохранен в профиль!"
+                    saveMessage = if (publishToCatalog) "Трек сохранен и опубликован в Каталог!" else "Трек успешно сохранен в профиль!"
                 )
             }
         }
@@ -391,7 +407,7 @@ fun TrackerScreen(
                     }
 
                     Button(
-                        onClick = { viewModel.stopAndSaveTracking(context) },
+                        onClick = { viewModel.stopAndSaveTracking(context, publishToCatalog = true) },
                         modifier = Modifier.weight(1f).height(56.dp),
                         shape = RoundedCornerShape(16.dp),
                         colors = ButtonDefaults.buttonColors(containerColor = EcoRed)
