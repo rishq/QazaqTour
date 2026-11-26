@@ -282,13 +282,14 @@ fun CatalogScreen(
                                 OutlinedButton(
                                     onClick = viewModel::discoverMoreFromOsm,
                                     enabled = !state.isDiscoveringOsm,
-                                    modifier = Modifier.fillMaxWidth(),
-                                    shape = RoundedCornerShape(12.dp)
+                                    modifier = Modifier.height(38.dp),
+                                    contentPadding = PaddingValues(horizontal = 16.dp, vertical = 6.dp),
+                                    shape = RoundedCornerShape(10.dp)
                                 ) {
                                     if (state.isDiscoveringOsm) {
-                                        CircularProgressIndicator(modifier = Modifier.height(18.dp))
+                                        CircularProgressIndicator(modifier = Modifier.height(16.dp))
                                     } else {
-                                        Text("Найти еще тропы")
+                                        Text("Найти еще тропы", fontSize = 13.sp)
                                     }
                                 }
                             }

@@ -90,9 +90,21 @@ class AiTrailAdvisor(
     }
 
     private fun fallbackOfflineRecommendation(query: String, catalog: List<Trail>): String {
-        val match = catalog.firstOrNull {
-            it.name.contains(query, ignoreCase = true) || it.region.displayName.contains(query, ignoreCase = true)
-        } ?: catalog.firstOrNull() ?: return "Маршруты временно недоступны."
+        val q = query.lowercase()
+        val match = catalog.maxByOrNull { t ->
+            var score = 0
+            if (t.name.lowercase().contains(q) || t.region.displayName.lowercase().contains(q)) score += 10
+            if (q.contains("легк") || q.contains("сем") || q.contains("дет")) {
+                if (t.difficulty.name == "EASY") score += 5
+            }
+            if (q.contains("сложн") || q.contains("высок") || q.contains("пик")) {
+                if (t.difficulty.name == "HARD") score += 5
+            }
+            if (q.contains("бураба") && t.region.name == "BURABAY") score += 8
+            if ((q.contains("кольс") || q.contains("чарын")) && t.region.name == "KOLSAY") score += 8
+            if (q.contains("алмат") && t.region.name == "ALMATY") score += 6
+            score
+        } ?: return "Маршруты временно недоступны."
 
         return """
             🏔️ Локальная рекомендация (Офлайн-режим):

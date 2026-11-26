@@ -21,7 +21,7 @@ data class GeminiResponse(val candidates: List<GeminiCandidate> = emptyList())
 data class GeminiCandidate(val content: GeminiContent)
 
 interface GeminiApi {
-    @POST("v1beta/models/gemini-flash-latest:generateContent")
+    @POST("v1beta/models/gemini-flash-lite-latest:generateContent")
     suspend fun generateContent(
         @Query("key") apiKey: String,
         @Body body: GeminiRequest
