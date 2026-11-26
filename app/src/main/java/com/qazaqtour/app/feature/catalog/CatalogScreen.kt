@@ -167,6 +167,8 @@ fun CatalogScreen(
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsState()
+    var filtersExpanded by remember { mutableStateOf(false) }
+    val hasActiveFilters = state.selectedRegion != null || state.selectedDifficulty != null
 
     Scaffold(
         modifier = modifier.fillMaxSize(),
@@ -199,64 +201,139 @@ fun CatalogScreen(
                 .padding(padding)
                 .padding(horizontal = 16.dp)
         ) {
-            Spacer(modifier = Modifier.height(12.dp))
+            Spacer(modifier = Modifier.height(10.dp))
 
             Text(
-                text = "Маршруты Казахстана 🏔️",
-                fontSize = 24.sp,
+                text = "Маршруты",
+                fontSize = 22.sp,
                 fontWeight = FontWeight.Bold,
                 color = MaterialTheme.colorScheme.onBackground
             )
 
-            Spacer(modifier = Modifier.height(12.dp))
+            Spacer(modifier = Modifier.height(10.dp))
 
-            OutlinedTextField(
-                value = state.searchQuery,
-                onValueChange = viewModel::onSearchQueryChanged,
-                placeholder = { Text("Поиск тропы, озера, каньона...") },
-                leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
+            // Compact Search Bar + Collapsible Filter Toggle
+            Row(
                 modifier = Modifier.fillMaxWidth(),
-                shape = RoundedCornerShape(14.dp),
-                singleLine = true
-            )
-
-            Spacer(modifier = Modifier.height(12.dp))
-
-            // Regions Chips
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState()),
+                verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                Region.entries.forEach { reg ->
-                    FilterChip(
-                        selected = state.selectedRegion == reg,
-                        onClick = { viewModel.onRegionSelected(reg) },
-                        label = { Text(reg.displayName) }
-                    )
+                Surface(
+                    modifier = Modifier
+                        .weight(1f)
+                        .height(44.dp),
+                    shape = RoundedCornerShape(12.dp),
+                    color = MaterialTheme.colorScheme.surface,
+                    shadowElevation = 1.dp
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .padding(horizontal = 12.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Icon(
+                            Icons.Default.Search,
+                            contentDescription = null,
+                            tint = Color.Gray,
+                            modifier = Modifier.size(18.dp)
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Box(
+                            modifier = Modifier.weight(1f),
+                            contentAlignment = Alignment.CenterStart
+                        ) {
+                            if (state.searchQuery.isEmpty()) {
+                                Text(
+                                    text = "Поиск троп и локаций...",
+                                    fontSize = 14.sp,
+                                    color = Color.Gray,
+                                    maxLines = 1
+                                )
+                            }
+                            BasicTextField(
+                                value = state.searchQuery,
+                                onValueChange = viewModel::onSearchQueryChanged,
+                                singleLine = true,
+                                textStyle = TextStyle(
+                                    fontSize = 14.sp,
+                                    color = MaterialTheme.colorScheme.onSurface
+                                ),
+                                cursorBrush = SolidColor(MountainGreenPrimary),
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                        if (state.searchQuery.isNotEmpty()) {
+                            IconButton(
+                                onClick = { viewModel.onSearchQueryChanged("") },
+                                modifier = Modifier.size(24.dp)
+                            ) {
+                                Icon(
+                                    Icons.Default.Close,
+                                    contentDescription = "Очистить",
+                                    tint = Color.Gray,
+                                    modifier = Modifier.size(16.dp)
+                                )
+                            }
+                        }
+                    }
+                }
+
+                Surface(
+                    onClick = { filtersExpanded = !filtersExpanded },
+                    modifier = Modifier.size(44.dp),
+                    shape = RoundedCornerShape(12.dp),
+                    color = if (filtersExpanded || hasActiveFilters) MountainGreenPrimary else MaterialTheme.colorScheme.surface,
+                    shadowElevation = 1.dp
+                ) {
+                    Box(contentAlignment = Alignment.Center) {
+                        Icon(
+                            Icons.Default.Tune,
+                            contentDescription = "Фильтры",
+                            tint = if (filtersExpanded || hasActiveFilters) Color.White else MaterialTheme.colorScheme.onSurface,
+                            modifier = Modifier.size(20.dp)
+                        )
+                    }
                 }
             }
 
-            Spacer(modifier = Modifier.height(8.dp))
+            AnimatedVisibility(visible = filtersExpanded) {
+                Column(modifier = Modifier.padding(top = 8.dp)) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .horizontalScroll(rememberScrollState()),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Region.entries.forEach { reg ->
+                            FilterChip(
+                                selected = state.selectedRegion == reg,
+                                onClick = { viewModel.onRegionSelected(reg) },
+                                label = { Text(reg.displayName, fontSize = 12.sp) }
+                            )
+                        }
+                    }
 
-            // Difficulty Chips
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState()),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                Difficulty.entries.forEach { diff ->
-                    FilterChip(
-                        selected = state.selectedDifficulty == diff,
-                        onClick = { viewModel.onDifficultySelected(diff) },
-                        label = { Text(diff.displayName) }
-                    )
+                    Spacer(modifier = Modifier.height(4.dp))
+
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .horizontalScroll(rememberScrollState()),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Difficulty.entries.forEach { diff ->
+                            FilterChip(
+                                selected = state.selectedDifficulty == diff,
+                                onClick = { viewModel.onDifficultySelected(diff) },
+                                label = { Text(diff.displayName, fontSize = 12.sp) }
+                            )
+                        }
+                    }
                 }
             }
 
-            Spacer(modifier = Modifier.height(12.dp))
+            Spacer(modifier = Modifier.height(10.dp))
 
             when (val result = state.trailsState) {
                 is UiState.Loading -> LoadingView()
