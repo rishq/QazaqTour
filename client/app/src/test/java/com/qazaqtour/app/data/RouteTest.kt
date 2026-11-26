@@ -44,7 +44,7 @@ class RouteTest {
         val tracker = RouteTracker(route)
         tracker.start(1_000)
         tracker.addLocation(0.0, 0.0, 100.0, 1.2f, 5f, 1_000)
-        tracker.addLocation(0.0, 0.001, 110.0, 1.2f, 5f, 61_000)
+        tracker.addLocation(0.0, 0.001, 110.0, 1.2f, 5f, 2_000)
         tracker.tick(61_000, autoPause = false)
         val moving = tracker.snapshot(61_000)
 
@@ -141,5 +141,126 @@ class RouteTest {
         assertEquals(30, route.durationFor("Хайкинг"))
         assertEquals(34, route.durationFor("Прогулка"))
         assertEquals(14, route.durationFor("Велосипед"))
+    }
+
+    private val loopRoute = HikingRoute(
+        id = "loop",
+        placeId = "kolsai",
+        name = "Кольцо",
+        subtitle = "Тест",
+        description = "Тест",
+        activity = "Hiking",
+        difficulty = "Лёгкий",
+        durationMin = 20,
+        ascentM = 0,
+        descentM = 0,
+        points = listOf(
+            RoutePoint(0.0, 0.0, 100),
+            RoutePoint(0.0, 0.001, 100),
+            RoutePoint(0.001, 0.001, 100),
+            RoutePoint(0.001, 0.0, 100),
+            RoutePoint(0.0, 0.0, 100),
+        ),
+        steps = listOf(
+            RouteStep(0.0, "Старт"),
+            RouteStep(111.0, "Поверните направо"),
+        ),
+    )
+
+    @Test
+    fun loopRouteFirstFixStaysAtStart() {
+        // The finish segment is physically closer than the start segment here.
+        val global = nearestOnRoute(loopRoute, 0.00005, -0.00002)
+        assertTrue(global.progressM > 400.0)
+
+        val hinted = nearestOnRoute(loopRoute, 0.00005, -0.00002, hintProgressM = 0.0)
+        assertTrue(hinted.progressM < 30.0)
+
+        val tracker = RouteTracker(loopRoute)
+        tracker.start(0)
+        tracker.addLocation(0.00005, -0.00002, 100.0, 0f, 8f, 1_000)
+        val snapshot = tracker.snapshot(1_000)
+        assertTrue(snapshot.progressM < 30.0)
+        assertTrue(snapshot.remainingM > 400.0)
+        assertFalse(snapshot.arrived)
+    }
+
+    @Test
+    fun firstInstructionIsShownAtTheStart() {
+        assertEquals(0, route.stepAt(0.0)?.first)
+        assertEquals(1, route.stepAt(6.0)?.first)
+        assertEquals(1, route.stepAt(50.0)?.first)
+    }
+
+    @Test
+    fun flatNoisyAltitudeDoesNotInflateAscent() {
+        val tracker = RouteTracker(route)
+        tracker.start(0)
+        var lon = 0.0
+        repeat(200) { i ->
+            val elevation = if (i % 2 == 0) 100.0 else 102.0
+            lon += 2.0 / 111_320.0
+            tracker.addLocation(0.0, lon, elevation, 1.0f, 5f, 1_000L + i * 1_000L)
+        }
+        assertEquals(0.0, tracker.snapshot(200_000).ascentM, 0.001)
+    }
+
+    @Test
+    fun sustainedClimbCountsAsAscent() {
+        val tracker = RouteTracker(route)
+        tracker.start(0)
+        tracker.addLocation(0.0, 0.0, 100.0, 1f, 5f, 1_000)
+        tracker.addLocation(0.0, 0.0005, 106.0, 1f, 5f, 2_000)
+        assertEquals(6.0, tracker.snapshot(2_000).ascentM, 0.01)
+    }
+
+    @Test
+    fun standingAltitudeDriftDoesNotCountAsAscent() {
+        val tracker = RouteTracker(route)
+        tracker.start(0)
+        tracker.addLocation(0.0, 0.0, 100.0, 0f, 5f, 1_000)
+        var now = 2_000L
+        repeat(10) { i ->
+            tracker.addLocation(0.000005, 0.000005, 100.7 + i * 0.7, 0f, 5f, now)
+            now += 1_000
+        }
+        assertEquals(0.0, tracker.snapshot(now).ascentM, 0.001)
+
+        // The first step after a long standstill adopts the drifted altitude
+        // as the new baseline instead of booking it as a climb.
+        tracker.addLocation(0.0, 0.0005, 107.0, 1f, 5f, now + 30_000)
+        val snapshot = tracker.snapshot(now + 30_000)
+        assertEquals(0.0, snapshot.ascentM, 0.001)
+        assertEquals(55.6, snapshot.distanceM, 2.0)
+    }
+
+    @Test
+    fun slowWalkingStillAddsDistance() {
+        val tracker = RouteTracker(route)
+        tracker.start(0)
+        tracker.addLocation(0.0, 0.0, 100.0, 1f, 5f, 1_000)
+        var now = 2_000L
+        repeat(10) { i ->
+            tracker.addLocation(0.0, (i + 1) * 1.0 / 111_320.0, 100.0, 1f, 5f, now)
+            now += 1_000
+        }
+        assertEquals(10.0, tracker.snapshot(now).distanceM, 0.2)
+    }
+
+    @Test
+    fun autoPauseReleasesAfterWalking() {
+        val tracker = RouteTracker(route)
+        tracker.start(0)
+        tracker.addLocation(0.0, 0.0, 100.0, 0f, 5f, 1_000)
+        tracker.tick(40_000, autoPause = true)
+        assertTrue(tracker.snapshot(40_000).autoPaused)
+
+        var now = 41_000L
+        repeat(8) { i ->
+            tracker.addLocation(0.0, (i + 1) * 1.4 / 111_320.0, 100.0, 1.4f, 5f, now)
+            now += 1_000
+        }
+        assertFalse(tracker.snapshot(now).autoPaused)
+        assertFalse(tracker.snapshot(now).paused)
     }
 }

@@ -8,6 +8,13 @@ import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.roundToInt
 
+private const val PROGRESS_BACK_M = 40.0
+private const val PROGRESS_AHEAD_M = 250.0
+private const val MOVE_EPSILON_M = 1.2
+private const val AUTO_RESUME_DISTANCE_M = 8.0
+private const val ASCENT_NOISE_M = 5.0
+private const val STANDING_RESET_MS = 30_000L
+
 data class RoutePoint(
     val latitude: Double,
     val longitude: Double,
@@ -55,7 +62,10 @@ data class HikingRoute(
     }
 
     fun stepAt(progressM: Double): Pair<Int, RouteStep>? {
-        val index = steps.indexOfFirst { it.atM > progressM + 5.0 }
+        // The first step sits at 0 m and is only "next" until the route starts.
+        val index = steps.indexOfFirst {
+            it.atM > progressM + 5.0 || (it.atM <= 0.0 && progressM < 5.0)
+        }
         if (index < 0) return null
         return index to steps[index]
     }
@@ -89,8 +99,17 @@ fun haversineMeters(lat1: Double, lon1: Double, lat2: Double, lon2: Double): Dou
 /**
  * Projects a GPS point onto the route. Works in a local metre plane around the
  * point, which is accurate enough for distances of a few kilometres.
+ *
+ * [hintProgressM] limits the search to the stretch around the last known
+ * progress: on a loop the finish line lies next to the start, and a global
+ * search would snap the first fix to the end of the route.
  */
-fun nearestOnRoute(route: HikingRoute, latitude: Double, longitude: Double): RouteHit {
+fun nearestOnRoute(
+    route: HikingRoute,
+    latitude: Double,
+    longitude: Double,
+    hintProgressM: Double? = null,
+): RouteHit {
     val metresPerLon = 111_320.0 * cos(Math.toRadians(latitude))
     fun x(p: RoutePoint) = (p.longitude - longitude) * metresPerLon
     fun y(p: RoutePoint) = (p.latitude - latitude) * 110_540.0
@@ -98,6 +117,13 @@ fun nearestOnRoute(route: HikingRoute, latitude: Double, longitude: Double): Rou
     var bestOff = Double.MAX_VALUE
     var bestProgress = 0.0
     for (i in 0 until route.points.lastIndex) {
+        if (hintProgressM != null) {
+            val segmentStart = route.cumulativeM[i]
+            val segmentEnd = route.cumulativeM[i + 1]
+            if (segmentEnd < hintProgressM - PROGRESS_BACK_M ||
+                segmentStart > hintProgressM + PROGRESS_AHEAD_M
+            ) continue
+        }
         val a = route.points[i]
         val b = route.points[i + 1]
         val ax = x(a)
@@ -115,6 +141,9 @@ fun nearestOnRoute(route: HikingRoute, latitude: Double, longitude: Double): Rou
             bestProgress = route.cumulativeM[i] +
                 t * (route.cumulativeM[i + 1] - route.cumulativeM[i])
         }
+    }
+    if (bestOff == Double.MAX_VALUE && hintProgressM != null) {
+        return nearestOnRoute(route, latitude, longitude)
     }
     return RouteHit(bestProgress, bestOff)
 }
@@ -149,6 +178,7 @@ class RouteTracker(private val route: HikingRoute) {
     private var lastElevationM: Double? = null
     private var offRouteSinceMs: Long? = null
     private var lastMovementAtMs = 0L
+    private var pauseAnchor: RoutePoint? = null
 
     var elapsedMs = 0L
         private set
@@ -190,6 +220,7 @@ class RouteTracker(private val route: HikingRoute) {
         paused = true
         autoPaused = automatic
         pauseStartedAtMs = nowMs
+        pauseAnchor = lastPoint
     }
 
     fun resume(nowMs: Long) {
@@ -198,7 +229,28 @@ class RouteTracker(private val route: HikingRoute) {
         paused = false
         autoPaused = false
         pauseStartedAtMs = null
+        pauseAnchor = null
         lastMovementAtMs = nowMs
+    }
+
+    /**
+     * Counts only sustained climbs: GPS altitude wobbles by a few metres, so a
+     * gain is committed once it leaves that noise band, and descents move the
+     * baseline down so the next climb is measured from the valley.
+     */
+    private fun updateAscent(elevationM: Double, allowGain: Boolean = true) {
+        val baseline = lastElevationM
+        if (baseline == null) {
+            lastElevationM = elevationM
+            return
+        }
+        val delta = elevationM - baseline
+        if (delta >= ASCENT_NOISE_M && allowGain) {
+            ascentM += delta
+            lastElevationM = elevationM
+        } else if (delta < 0.0) {
+            lastElevationM = elevationM
+        }
     }
 
     fun addLocation(
@@ -212,7 +264,7 @@ class RouteTracker(private val route: HikingRoute) {
         if (accuracyM > 80f) return
         val point = RoutePoint(latitude, longitude, elevationM?.roundToInt() ?: 0)
         val previous = lastPoint
-        val hit = nearestOnRoute(route, latitude, longitude)
+        val hit = nearestOnRoute(route, latitude, longitude, progressM)
         offRouteM = hit.offRouteM
         if (hit.offRouteM > 60.0) {
             if (offRouteSinceMs == null) offRouteSinceMs = nowMs
@@ -222,11 +274,11 @@ class RouteTracker(private val route: HikingRoute) {
 
         if (previous != null) {
             val moved = haversineMeters(previous, point)
-            if (moved < 1.2) {
-                lastPoint = point
-                if (paused) {
-                    lastElevationM = elevationM ?: route.elevationAt(hit.progressM).toDouble()
-                }
+            if (moved < MOVE_EPSILON_M) {
+                // Keep lastPoint, so a slow walk still accumulates into distance.
+                // A micro-fix never adds ascent: standing GPS drift must not count.
+                val elevation = elevationM ?: route.elevationAt(hit.progressM).toDouble()
+                if (paused) lastElevationM = elevation else updateAscent(elevation, allowGain = false)
                 return
             }
             if (moved > 250.0) {
@@ -234,18 +286,23 @@ class RouteTracker(private val route: HikingRoute) {
                 lastPoint = point
                 return
             }
-            if (autoPaused && moved > 4.0) {
-                resume(nowMs)
+            if (autoPaused) {
+                val anchor = pauseAnchor
+                if (anchor != null && haversineMeters(anchor, point) > AUTO_RESUME_DISTANCE_M) {
+                    resume(nowMs)
+                }
             }
             if (!paused) {
                 distanceM += moved
                 progressM = max(progressM, hit.progressM.coerceAtMost(route.totalM))
                 val elevation = elevationM ?: route.elevationAt(progressM).toDouble()
-                lastElevationM?.let { previousElevation ->
-                    val delta = elevation - previousElevation
-                    if (delta > 1.5) ascentM += delta
+                if (nowMs - lastMovementAtMs > STANDING_RESET_MS) {
+                    // First step after a long standstill: the altitude reached by
+                    // standing drift becomes the baseline instead of ascent.
+                    lastElevationM = elevation
+                } else {
+                    updateAscent(elevation)
                 }
-                lastElevationM = elevation
                 lastMovementAtMs = nowMs
             } else {
                 // Rebase altitude during the pause so its gain is not counted on resume.
