@@ -7,15 +7,12 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
@@ -74,21 +71,35 @@ private class MapLifecycleFlags {
     var resumed = false
 }
 
-private data class CityLabel(val name: String, val latitude: Double, val longitude: Double)
+private data class CityLabel(
+    val name: String,
+    val latitude: Double,
+    val longitude: Double,
+    val major: Boolean = false,
+)
 
 private val CITIES = listOf(
-    CityLabel("Астана", 51.1694, 71.4491),
-    CityLabel("Алматы", 43.2389, 76.8897),
-    CityLabel("Шымкент", 42.3417, 69.5901),
-    CityLabel("Караганда", 49.8047, 73.1094),
-    CityLabel("Актобе", 50.2839, 57.1670),
-    CityLabel("Атырау", 47.1167, 51.9333),
-    CityLabel("Павлодар", 52.2873, 76.9674),
-    CityLabel("Семей", 50.4111, 80.2275),
-    CityLabel("Кызылорда", 44.8488, 65.4823),
-    CityLabel("Костанай", 53.2144, 63.6246),
-    CityLabel("Уральск", 51.1983, 51.3685),
-    CityLabel("Талдыкорган", 45.0156, 78.3739),
+    CityLabel("Астана", 51.1694, 71.4491, true),
+    CityLabel("Алматы", 43.2389, 76.8897, true),
+    CityLabel("Шымкент", 42.3417, 69.5901, true),
+    CityLabel("Караганда", 49.8047, 73.1094, true),
+    CityLabel("Актобе", 50.2839, 57.1670, true),
+    CityLabel("Атырау", 47.1167, 51.9333, true),
+    CityLabel("Павлодар", 52.2873, 76.9674, true),
+    CityLabel("Семей", 50.4111, 80.2275, true),
+    CityLabel("Кызылорда", 44.8488, 65.4823, true),
+    CityLabel("Костанай", 53.2144, 63.6246, true),
+    CityLabel("Уральск", 51.1983, 51.3685, true),
+    CityLabel("Талдыкорган", 45.0156, 78.3739, true),
+    CityLabel("Капчагай", 43.8667, 77.0667),
+    CityLabel("Есик", 43.3556, 77.4639),
+    CityLabel("Шелек", 43.5961, 78.2497),
+    CityLabel("Баканас", 44.8083, 76.2667),
+    CityLabel("Сарканд", 45.4100, 79.9167),
+    CityLabel("Жаркент", 44.1667, 80.0000),
+    CityLabel("Нарынкол", 42.7167, 80.1833),
+    CityLabel("Балхаш", 46.8431, 74.9800),
+    CityLabel("Ушарал", 46.1667, 80.9333),
 )
 
 private data class PinCluster(val places: List<Place>, val point: Offset)
@@ -286,6 +297,10 @@ private fun MapOverlay(
     val cityDot = 5.dp
     val cityDotPx = with(density) { cityDot.toPx() }
     val labelTop = with(density) { 150.dp.toPx() }
+    val labelHeight = with(density) { 15.dp.toPx() }
+    val charWidth = with(density) { 6.5.dp.toPx() }
+    val labelGap = with(density) { 9.dp.toPx() }
+    val pinReach = pinPx / 2f + with(density) { 6.dp.toPx() }
 
     val clusters = remember(cameraTick, places) {
         clusterPlaces(map, places, clusterGap)
@@ -293,24 +308,47 @@ private fun MapOverlay(
     val cityPoints = remember(cameraTick) {
         CITIES.map { it to map.projection.toScreenLocation(LatLng(it.latitude, it.longitude)) }
     }
+    val zoom = remember(cameraTick) { map.cameraPosition.zoom }
 
     cityPoints.forEach { (city, point) ->
-        if (point.y < labelTop) return@forEach
-        Row(
-            modifier = Modifier.offset {
-                IntOffset(point.x.roundToInt(), (point.y - cityDotPx / 2f).roundToInt())
-            },
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Box(Modifier.size(cityDot).clip(CircleShape).background(Color(0xFF6B7A70)))
-            Spacer(Modifier.width(4.dp))
-            Text(
-                text = city.name,
-                fontSize = 11.sp,
-                color = Color(0xFF33403A),
-                style = TextStyle(shadow = Shadow(Color.White, Offset.Zero, 6f)),
-            )
+        if (point.y < labelTop || (!city.major && zoom < 6.0)) return@forEach
+        val width = city.name.length * charWidth
+        val top = point.y - labelHeight / 2f
+        val bottom = point.y + labelHeight / 2f
+        val hitsPin = { left: Float ->
+            clusters.any { cluster ->
+                cluster.point.x + pinReach > left &&
+                    cluster.point.x - pinReach < left + width &&
+                    cluster.point.y + pinReach > top &&
+                    cluster.point.y - pinReach < bottom
+            }
         }
+        val labelLeft = when {
+            !hitsPin(point.x + labelGap) -> point.x + labelGap
+            !hitsPin(point.x - labelGap - width) -> point.x - labelGap - width
+            else -> return@forEach
+        }
+        Box(
+            modifier = Modifier
+                .offset {
+                    IntOffset(
+                        (point.x - cityDotPx / 2f).roundToInt(),
+                        (point.y - cityDotPx / 2f).roundToInt(),
+                    )
+                }
+                .size(cityDot)
+                .clip(CircleShape)
+                .background(Color(0xFF6B7A70)),
+        )
+        Text(
+            text = city.name,
+            fontSize = 11.sp,
+            color = Color(0xFF33403A),
+            style = TextStyle(shadow = Shadow(Color.White, Offset.Zero, 6f)),
+            modifier = Modifier.offset {
+                IntOffset(labelLeft.roundToInt(), (point.y - labelHeight / 2f).roundToInt())
+            },
+        )
     }
 
     clusters.forEach { cluster ->
