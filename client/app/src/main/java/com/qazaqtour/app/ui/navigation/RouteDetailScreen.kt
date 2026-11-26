@@ -17,12 +17,17 @@ import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.Crossfade
+import androidx.compose.animation.core.animate
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.Orientation
+import androidx.compose.foundation.gestures.draggable
+import androidx.compose.foundation.gestures.rememberDraggableState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -74,9 +79,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -90,8 +97,11 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.qazaqtour.app.data.HikingRoute
@@ -113,6 +123,8 @@ import com.qazaqtour.app.ui.theme.OutlineWarm
 import com.qazaqtour.app.ui.theme.Terracotta
 import com.qazaqtour.app.ui.theme.TextPrimary
 import com.qazaqtour.app.ui.theme.TextSecondary
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.launch
 import java.util.Locale
 import kotlin.math.roundToInt
 
@@ -337,15 +349,49 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
         val previewHeight = (maxHeight * 0.50f).coerceIn(300.dp, 360.dp)
         val configHeight = maxHeight * 0.90f
         val activeHeight = (maxHeight * 0.58f).coerceIn(330.dp, 410.dp)
-        val panelHeight by animateDpAsState(
-            targetValue = when (phase) {
-                RoutePhase.PREVIEW -> previewHeight
-                RoutePhase.CONFIG -> configHeight
-                RoutePhase.ACTIVE -> activeHeight
-            },
-            animationSpec = tween(320),
-            label = "route-panel",
-        )
+        val density = LocalDensity.current
+        val previewPx = with(density) { previewHeight.toPx() }
+        val configPx = with(density) { configHeight.toPx() }
+        val activePx = with(density) { activeHeight.toPx() }
+        val maxStretchPx = with(density) { 56.dp.toPx() }
+
+        fun targetPx(target: RoutePhase): Float = when (target) {
+            RoutePhase.PREVIEW -> previewPx
+            RoutePhase.CONFIG -> configPx
+            RoutePhase.ACTIVE -> activePx
+        }
+
+        val scope = rememberCoroutineScope()
+        var panelPx by remember { mutableFloatStateOf(previewPx) }
+        var panelJob by remember { mutableStateOf<Job?>(null) }
+        var releaseVelocity by remember { mutableFloatStateOf(0f) }
+
+        fun settlePanel(target: Float, velocity: Float = 0f) {
+            panelJob?.cancel()
+            panelJob = scope.launch {
+                animate(
+                    initialValue = panelPx,
+                    targetValue = target,
+                    initialVelocity = velocity,
+                    animationSpec = spring(dampingRatio = 0.86f, stiffness = 450f),
+                ) { value, _ -> panelPx = value }
+            }
+        }
+
+        LaunchedEffect(phase) {
+            val velocity = releaseVelocity
+            releaseVelocity = 0f
+            settlePanel(targetPx(phase), velocity)
+        }
+
+        val panelDrag = rememberDraggableState { delta ->
+            val raw = panelPx - delta
+            panelPx = when {
+                raw < previewPx -> previewPx - ((previewPx - raw) * 0.25f).coerceAtMost(maxStretchPx)
+                raw > configPx -> configPx + ((raw - configPx) * 0.25f).coerceAtMost(maxStretchPx)
+                else -> raw
+            }
+        }
         val navBarBottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
 
         Box(modifier = Modifier.fillMaxSize()) {
@@ -459,7 +505,11 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
                 modifier = Modifier
                     .align(Alignment.BottomCenter)
                     .fillMaxWidth()
-                    .height(panelHeight),
+                    .layout { measurable, constraints ->
+                        val height = panelPx.roundToInt().coerceIn(0, constraints.maxHeight)
+                        val placeable = measurable.measure(Constraints.fixed(constraints.maxWidth, height))
+                        layout(constraints.maxWidth, height) { placeable.place(0, 0) }
+                    },
                 color = Panel,
                 shape = RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp),
                 shadowElevation = 18.dp,
@@ -473,68 +523,102 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
                                 RoutePhase.ACTIVE -> Unit
                             }
                         },
+                        modifier = if (phase != RoutePhase.ACTIVE) {
+                            Modifier.draggable(
+                                state = panelDrag,
+                                orientation = Orientation.Vertical,
+                                onDragStarted = {
+                                    panelJob?.cancel()
+                                    releaseVelocity = 0f
+                                },
+                                onDragStopped = { velocity ->
+                                    val expandVelocity = -velocity
+                                    val target = when {
+                                        expandVelocity > 800f -> RoutePhase.CONFIG
+                                        expandVelocity < -800f -> RoutePhase.PREVIEW
+                                        panelPx > (previewPx + configPx) / 2f -> RoutePhase.CONFIG
+                                        else -> RoutePhase.PREVIEW
+                                    }
+                                    if (target == phase) {
+                                        settlePanel(targetPx(target), expandVelocity)
+                                    } else {
+                                        releaseVelocity = expandVelocity
+                                        phase = target
+                                    }
+                                },
+                            )
+                        } else {
+                            Modifier
+                        },
                     )
-                    when (phase) {
-                        RoutePhase.PREVIEW -> PreviewContent(
-                            route = route,
-                            place = place,
-                            activity = activity,
-                            downloaded = downloaded,
-                            onClose = ::onBackAction,
-                            onMore = { showMore = true },
-                            onActivity = { showActivityPicker = true },
-                            onDownload = {
-                                downloaded = !downloaded
-                                Toast.makeText(
-                                    context,
-                                    if (downloaded) "Маршрут доступен офлайн" else "Отметка снята",
-                                    Toast.LENGTH_SHORT,
-                                ).show()
-                            },
-                            onStart = { phase = RoutePhase.CONFIG },
-                            bottomPadding = navBarBottom,
-                        )
+                    Crossfade(
+                        targetState = phase,
+                        animationSpec = tween(180),
+                        label = "route-phase",
+                        modifier = Modifier.fillMaxSize(),
+                    ) { current ->
+                        when (current) {
+                            RoutePhase.PREVIEW -> PreviewContent(
+                                route = route,
+                                place = place,
+                                activity = activity,
+                                downloaded = downloaded,
+                                onClose = ::onBackAction,
+                                onMore = { showMore = true },
+                                onActivity = { showActivityPicker = true },
+                                onDownload = {
+                                    downloaded = !downloaded
+                                    Toast.makeText(
+                                        context,
+                                        if (downloaded) "Маршрут доступен офлайн" else "Отметка снята",
+                                        Toast.LENGTH_SHORT,
+                                    ).show()
+                                },
+                                onStart = { phase = RoutePhase.CONFIG },
+                                bottomPadding = navBarBottom,
+                            )
 
-                        RoutePhase.CONFIG -> ConfigContent(
-                            route = route,
-                            activity = activity,
-                            snapshot = snapshot,
-                            liveShare = liveShare,
-                            turnByTurn = turnByTurn,
-                            wrongTurn = wrongTurn,
-                            voice = voice,
-                            autoPause = autoPause,
-                            keepScreenOn = keepScreenOn,
-                            onClose = { phase = RoutePhase.PREVIEW },
-                            onActivity = { showActivityPicker = true },
-                            onLiveShare = {
-                                liveShare = it
-                                if (it) shareLocation()
-                            },
-                            onTurnByTurn = { turnByTurn = it },
-                            onWrongTurn = { wrongTurn = it },
-                            onVoice = { voice = it },
-                            onAutoPause = { autoPause = it },
-                            onKeepScreenOn = { keepScreenOn = it },
-                            onStart = ::requestStart,
-                            bottomPadding = navBarBottom,
-                        )
+                            RoutePhase.CONFIG -> ConfigContent(
+                                route = route,
+                                activity = activity,
+                                snapshot = snapshot,
+                                liveShare = liveShare,
+                                turnByTurn = turnByTurn,
+                                wrongTurn = wrongTurn,
+                                voice = voice,
+                                autoPause = autoPause,
+                                keepScreenOn = keepScreenOn,
+                                onClose = { phase = RoutePhase.PREVIEW },
+                                onActivity = { showActivityPicker = true },
+                                onLiveShare = {
+                                    liveShare = it
+                                    if (it) shareLocation()
+                                },
+                                onTurnByTurn = { turnByTurn = it },
+                                onWrongTurn = { wrongTurn = it },
+                                onVoice = { voice = it },
+                                onAutoPause = { autoPause = it },
+                                onKeepScreenOn = { keepScreenOn = it },
+                                onStart = ::requestStart,
+                                bottomPadding = navBarBottom,
+                            )
 
-                        RoutePhase.ACTIVE -> ActiveContent(
-                            route = route,
-                            snapshot = snapshot,
-                            wrongTurn = wrongTurn,
-                            hasFix = location != null,
-                            onShare = ::shareLocation,
-                            onPauseToggle = {
-                                val now = SystemClock.elapsedRealtime()
-                                if (snapshot.paused) tracker.resume(now) else tracker.pause(now)
-                                snapshot = tracker.snapshot(now)
-                            },
-                            onFinish = ::finishSession,
-                            onClose = { showFinishConfirm = true },
-                            bottomPadding = navBarBottom,
-                        )
+                            RoutePhase.ACTIVE -> ActiveContent(
+                                route = route,
+                                snapshot = snapshot,
+                                wrongTurn = wrongTurn,
+                                hasFix = location != null,
+                                onShare = ::shareLocation,
+                                onPauseToggle = {
+                                    val now = SystemClock.elapsedRealtime()
+                                    if (snapshot.paused) tracker.resume(now) else tracker.pause(now)
+                                    snapshot = tracker.snapshot(now)
+                                },
+                                onFinish = ::finishSession,
+                                onClose = { showFinishConfirm = true },
+                                bottomPadding = navBarBottom,
+                            )
+                        }
                     }
                 }
             }
@@ -609,11 +693,11 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
 }
 
 @Composable
-private fun SheetHandle(onClick: () -> Unit) {
+private fun SheetHandle(onClick: () -> Unit, modifier: Modifier = Modifier) {
     Box(
-        modifier = Modifier
+        modifier = modifier
             .fillMaxWidth()
-            .height(22.dp)
+            .height(36.dp)
             .clickable(onClick = onClick),
         contentAlignment = Alignment.Center,
     ) {
