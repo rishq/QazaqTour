@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?><!-- Explicit keep rules for Embrace resources, required after the AGP 8.4 upgrade. -->
-<resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@string/emb_app_id,@string/emb_build_flavor,@string/emb_build_id,@string/emb_build_type,@string/emb_ndk_enabled,@string/emb_ndk_symbols"
-    tools:shrinkMode="strict" />

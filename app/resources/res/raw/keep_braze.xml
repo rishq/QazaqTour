@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Explicit keep rules for Braze resources, required after the AGP 8.4 upgrade. -->
-<resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@string/com_appboy_*,
-           @bool/com_appboy_*,
-           @drawable/com_appboy_*"
-    tools:shrinkMode="strict" />

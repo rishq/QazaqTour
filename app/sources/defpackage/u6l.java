@@ -1,9 +1,0 @@
-package defpackage;
-
-/* JADX INFO: compiled from: r8-map-id-20df60fc40ae2f5bee5b696c3ab74fa9a1dd65eb46982cc78a763d2eb7022cda */
-/* JADX INFO: loaded from: classes4.dex */
-public interface u6l {
-    s6l a(Object obj, int i, int i2, bbo bboVar);
-
-    boolean b(Object obj);
-}

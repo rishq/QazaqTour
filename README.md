@@ -1,23 +1,25 @@
 # QazaqTour
 
-Android application sources and packaged split-APK build.
+Offline-first Android guide to Kazakhstan trails: MapLibre vector map with bundled tiles, six hiking routes with GPS tracking and voice prompts, and rich place cards. Russian UI.
 
 ## Structure
 
-- `app/` — Java sources and decoded resources
-- `dist/` — signed APK set:
-  - `base.apk` (application label: QazaqTour)
-  - `split_config.arm64_v8a.apk` — native libraries
-  - `split_config.xxhdpi.apk` — density resources
+- `client/` — Android app (Kotlin, Jetpack Compose, Material 3)
+- `download_tiles.py` — fetches the bundled OpenFreeMap vector tiles
+- `download_photos.py` — fetches place photos from Wikimedia Commons
+- `photo_credits.json` — photo sources and licenses
 
-All APKs in `dist/` are signed with the same key and must be installed together.
-Installing only `base.apk` will fail at runtime.
+## Build
 
-## Install
-
-With a device connected and USB debugging enabled:
+Requirements: JDK 17 and Android SDK 36.
 
 ```powershell
-cd dist
-powershell -ExecutionPolicy Bypass -File .\install.ps1
+cd client
+.\gradlew.bat :app:testDebugUnitTest :app:assembleDebug
 ```
+
+APK: `client/app/build/outputs/apk/debug/app-debug.apk`.
+
+## CI
+
+`.github/workflows/android.yml` runs unit tests and builds the debug APK on every push and pull request.
