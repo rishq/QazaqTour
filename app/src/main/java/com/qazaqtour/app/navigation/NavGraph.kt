@@ -67,6 +67,7 @@ import com.qazaqtour.app.feature.detail.TrailDetailScreen
 import com.qazaqtour.app.feature.detail.TrailDetailViewModel
 import com.qazaqtour.app.feature.favorites.FavoritesScreen
 import com.qazaqtour.app.feature.favorites.FavoritesViewModel
+import com.qazaqtour.app.feature.help.HelpScreen
 import com.qazaqtour.app.feature.map.MapScreen
 import com.qazaqtour.app.feature.map.MapViewModel
 import com.qazaqtour.app.feature.onboarding.OnboardingScreen
@@ -90,6 +91,7 @@ sealed class Screen(val route: String, val title: String, val icon: ImageVector?
     }
     data object Tracker : Screen("tracker", "Трекер", Icons.Default.Timeline)
     data object Profile : Screen("profile", "Профиль", Icons.Default.AccountCircle)
+    data object Help : Screen("help", "Помощь и SOS")
     data object Detail : Screen("detail/{trailId}", "Детали") {
         fun createRoute(trailId: String) = "detail/$trailId"
     }
@@ -222,8 +224,15 @@ fun QazaqTourAppNavigation(
                     viewModel = profileViewModel,
                     onTrailClick = { trailId ->
                         navController.navigate(Screen.Detail.createRoute(trailId))
+                    },
+                    onHelpClick = {
+                        navController.navigate(Screen.Help.route)
                     }
                 )
+            }
+
+            composable(Screen.Help.route) {
+                HelpScreen(onBackClick = { navController.popBackStack() })
             }
 
             composable(

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.qazaqtour.app.core.domain.model.TrailModelTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-26T23:08:34" hostname="CLASSIFIED" time="0.011">
+  <properties/>
+  <testcase name="ParkInfrastructure should detect offline and no-signal warnings correctly" classname="com.qazaqtour.app.core.domain.model.TrailModelTest" time="0.003"/>
+  <testcase name="Difficulty enum should provide correct user-facing labels" classname="com.qazaqtour.app.core.domain.model.TrailModelTest" time="0.004"/>
+  <testcase name="Region enum should map Kazakhstan destinations correctly" classname="com.qazaqtour.app.core.domain.model.TrailModelTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

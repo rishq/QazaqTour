@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.qazaqtour.app.core.domain.util.TrackMetricsCalculatorTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-26T23:08:34" hostname="CLASSIFIED" time="0.003">
+  <properties/>
+  <testcase name="processPoint should ignore micro-steps under 2 meters to filter stationary GPS drift" classname="com.qazaqtour.app.core.domain.util.TrackMetricsCalculatorTest" time="0.001"/>
+  <testcase name="processPoint should ignore fixes with accuracy worse than 25 meters" classname="com.qazaqtour.app.core.domain.util.TrackMetricsCalculatorTest" time="0.0"/>
+  <testcase name="elevation hysteresis should filter altitude noise smaller than 3 meters" classname="com.qazaqtour.app.core.domain.util.TrackMetricsCalculatorTest" time="0.001"/>
+  <testcase name="processPoint should calculate accurate distance between Shymbulak and Talgar Pass" classname="com.qazaqtour.app.core.domain.util.TrackMetricsCalculatorTest" time="0.001"/>
+  <testcase name="elevation hysteresis should accumulate real elevation gain exceeding 3 meters" classname="com.qazaqtour.app.core.domain.util.TrackMetricsCalculatorTest" time="0.0"/>
+  <testcase name="reset should zero out metrics and clear previous anchor points" classname="com.qazaqtour.app.core.domain.util.TrackMetricsCalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

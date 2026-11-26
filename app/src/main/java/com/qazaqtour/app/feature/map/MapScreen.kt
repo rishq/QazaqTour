@@ -170,7 +170,7 @@ fun MapScreen(
     val styleUrl = if (state.isTopoDetailed) {
         "https://tiles.openfreemap.org/styles/liberty"
     } else {
-        "asset://styles/qazaqtour_outdoors.json"
+        "asset://map/demo-style.json"
     }
 
     val trailGeoJson = buildTrailGeoJson(state.activeTrail, state.centerLat, state.centerLon)

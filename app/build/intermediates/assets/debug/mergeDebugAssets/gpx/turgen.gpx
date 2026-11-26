@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Тургеньское ущелье — Водопад Медвежий</name></metadata>
+  <trk><name>Тургеньское ущелье — Водопад Медвежий</name><trkseg>
+    <trkpt lat="43.285" lon="77.673"><ele>1350.0</ele></trkpt>
+    <trkpt lat="43.2862" lon="77.6745"><ele>1404.0</ele></trkpt>
+    <trkpt lat="43.2874" lon="77.676"><ele>1482.0</ele></trkpt>
+    <trkpt lat="43.2886" lon="77.6775"><ele>1601.0</ele></trkpt>
+    <trkpt lat="43.2898" lon="77.679"><ele>1602.0</ele></trkpt>
+    <trkpt lat="43.291" lon="77.6805"><ele>1646.0</ele></trkpt>
+    <trkpt lat="43.2922" lon="77.682"><ele>1750.0</ele></trkpt>
+    <trkpt lat="43.2934" lon="77.6835"><ele>1732.0</ele></trkpt>
+    <trkpt lat="43.2946" lon="77.685"><ele>1826.0</ele></trkpt>
+    <trkpt lat="43.2958" lon="77.6865"><ele>1815.0</ele></trkpt>
+    <trkpt lat="43.297" lon="77.688"><ele>1859.0</ele></trkpt>
+    <trkpt lat="43.2982" lon="77.6895"><ele>1946.0</ele></trkpt>
+    <trkpt lat="43.2994" lon="77.691"><ele>2069.0</ele></trkpt>
+    <trkpt lat="43.3006" lon="77.6925"><ele>2004.0</ele></trkpt>
+    <trkpt lat="43.3018" lon="77.694"><ele>2083.0</ele></trkpt>
+  </trkseg></trk>
+</gpx>

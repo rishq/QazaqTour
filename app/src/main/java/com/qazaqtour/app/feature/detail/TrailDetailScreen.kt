@@ -51,6 +51,7 @@ import com.qazaqtour.app.core.domain.model.Trail
 import com.qazaqtour.app.core.ui.components.DifficultyBadge
 import com.qazaqtour.app.core.ui.components.ElevationPoint
 import com.qazaqtour.app.core.ui.components.ElevationProfileChart
+import com.qazaqtour.app.core.ui.components.ExternalMapsRow
 import com.qazaqtour.app.core.ui.components.InfrastructureRow
 import com.qazaqtour.app.core.ui.components.LoadingView
 import com.qazaqtour.app.core.ui.components.TrailPhotoGallery
@@ -314,6 +315,20 @@ fun TrailDetailScreen(
                             Text(if (trail.isSavedOffline) "Сохранено" else "Скачать GPX")
                         }
                     }
+
+                    Spacer(modifier = Modifier.height(12.dp))
+
+                    Text(
+                        text = "Построить маршрут до старта:",
+                        fontSize = 12.sp,
+                        color = TextMuted
+                    )
+                    Spacer(modifier = Modifier.height(6.dp))
+                    ExternalMapsRow(
+                        latitude = trail.startLat,
+                        longitude = trail.startLon,
+                        label = trail.name
+                    )
 
                     Spacer(modifier = Modifier.height(12.dp))
 

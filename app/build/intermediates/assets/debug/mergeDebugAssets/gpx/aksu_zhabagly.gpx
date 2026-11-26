@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="QazaqTour" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Аксу-Жабаглы — Каньон Аксу</name></metadata>
+  <trk><name>Аксу-Жабаглы — Каньон Аксу</name><trkseg>
+    <trkpt lat="42.3411" lon="70.6122"><ele>2364.0</ele></trkpt>
+    <trkpt lat="42.3423" lon="70.6137"><ele>2500.0</ele></trkpt>
+    <trkpt lat="42.3435" lon="70.6152"><ele>2599.0</ele></trkpt>
+    <trkpt lat="42.3447" lon="70.6167"><ele>2644.0</ele></trkpt>
+    <trkpt lat="42.3459" lon="70.6182"><ele>2581.0</ele></trkpt>
+    <trkpt lat="42.3471" lon="70.6197"><ele>2586.0</ele></trkpt>
+    <trkpt lat="42.3483" lon="70.6212"><ele>2602.0</ele></trkpt>
+    <trkpt lat="42.3495" lon="70.6227"><ele>2576.0</ele></trkpt>
+    <trkpt lat="42.3507" lon="70.6242"><ele>2690.0</ele></trkpt>
+    <trkpt lat="42.3519" lon="70.6257"><ele>2630.0</ele></trkpt>
+    <trkpt lat="42.3531" lon="70.6272"><ele>2624.0</ele></trkpt>
+    <trkpt lat="42.3543" lon="70.6287"><ele>2563.0</ele></trkpt>
+    <trkpt lat="42.3555" lon="70.6302"><ele>2484.0</ele></trkpt>
+    <trkpt lat="42.3567" lon="70.6317"><ele>2354.0</ele></trkpt>
+    <trkpt lat="42.3579" lon="70.6332"><ele>2416.0</ele></trkpt>
+  </trkseg></trk>
+</gpx>

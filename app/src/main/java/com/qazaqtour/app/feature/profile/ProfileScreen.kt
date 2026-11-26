@@ -18,10 +18,12 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.DownloadDone
 import androidx.compose.material.icons.filled.History
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Tab
 import androidx.compose.material3.TabRow
 import androidx.compose.material3.Text
@@ -82,6 +84,7 @@ class ProfileViewModel(
 fun ProfileScreen(
     viewModel: ProfileViewModel,
     onTrailClick: (String) -> Unit,
+    onHelpClick: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsState()
@@ -101,26 +104,36 @@ fun ProfileScreen(
         // User Profile Header
         Row(
             modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
         ) {
-            Icon(
-                Icons.Default.AccountCircle,
-                contentDescription = null,
-                tint = MountainGreenPrimary,
-                modifier = Modifier.size(54.dp)
-            )
-            Spacer(modifier = Modifier.size(12.dp))
-            Column {
-                Text(
-                    text = userName,
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(
+                    Icons.Default.AccountCircle,
+                    contentDescription = null,
+                    tint = MountainGreenPrimary,
+                    modifier = Modifier.size(54.dp)
                 )
-                Text(
-                    text = "Паспорт горного туриста РК",
-                    fontSize = 12.sp,
-                    color = TextMuted
-                )
+                Spacer(modifier = Modifier.size(12.dp))
+                Column {
+                    Text(
+                        text = userName,
+                        fontSize = 20.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+                    Text(
+                        text = "Паспорт горного туриста РК",
+                        fontSize = 12.sp,
+                        color = TextMuted
+                    )
+                }
+            }
+            OutlinedButton(
+                onClick = onHelpClick,
+                shape = RoundedCornerShape(12.dp),
+                colors = ButtonDefaults.outlinedButtonColors(contentColor = Color(0xFFB3402F))
+            ) {
+                Text("SOS", fontWeight = FontWeight.Bold, fontSize = 12.sp)
             }
         }
 

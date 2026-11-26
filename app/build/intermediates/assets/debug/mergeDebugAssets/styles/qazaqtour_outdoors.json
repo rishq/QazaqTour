@@ -1,0 +1,23 @@
+{
+  "version": 8,
+  "name": "QazaqTour Outdoors MapLibre",
+  "sources": {
+    "osm-topo": {
+      "type": "raster",
+      "tiles": [
+        "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+      ],
+      "tileSize": 256,
+      "attribution": "© OpenStreetMap contributors"
+    }
+  },
+  "layers": [
+    {
+      "id": "osm-base",
+      "type": "raster",
+      "source": "osm-topo",
+      "minzoom": 0,
+      "maxzoom": 19
+    }
+  ]
+}
