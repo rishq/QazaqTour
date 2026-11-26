@@ -13,10 +13,10 @@ import org.junit.Test
 class CatalogFilterTest {
 
     private val trails = listOf(
-        Trail("1", "Большое Алматинское Озеро", Region.ALMATY, Difficulty.MODERATE, 14.5, 980, 320, "Озеро в горах", "", "", ParkInfrastructure(false, true, true, 500, true)),
-        Trail("2", "Кок-Жайляу", Region.ALMATY, Difficulty.EASY, 8.2, 650, 180, "Панорамное плато", "", "", ParkInfrastructure(true, false, true, 500, true)),
-        Trail("3", "Чарынский Каньон", Region.KOLSAY, Difficulty.EASY, 4.5, 150, 90, "Долина замков", "", "", ParkInfrastructure(true, true, false, 850, true)),
-        Trail("4", "Пик Белуха", Region.EAST_KZ, Difficulty.HARD, 38.0, 1600, 1200, "Высочайшая точка Алтая", "", "", ParkInfrastructure(false, false, true, 1200, true))
+        Trail("1", "Большое Алматинское Озеро", Region.ALMATY, Difficulty.MODERATE, 14.5, 980, 320, "Озеро в горах", "", "", infrastructure = ParkInfrastructure(false, true, true, 500, true)),
+        Trail("2", "Кок-Жайляу", Region.ALMATY, Difficulty.EASY, 8.2, 650, 180, "Панорамное плато", "", "", infrastructure = ParkInfrastructure(true, false, true, 500, true)),
+        Trail("3", "Чарынский Каньон", Region.KOLSAY, Difficulty.EASY, 4.5, 150, 90, "Долина замков", "", "", infrastructure = ParkInfrastructure(true, true, false, 850, true)),
+        Trail("4", "Пик Белуха", Region.EAST_KZ, Difficulty.HARD, 38.0, 1600, 1200, "Высочайшая точка Алтая", "", "", infrastructure = ParkInfrastructure(false, false, true, 1200, true))
     )
 
     @Test

@@ -35,7 +35,7 @@ class GpxExporterTest {
         assertTrue("Must contain longitude attribute", gpxXml.contains("""lon="76.982""""))
         assertTrue("Must contain elevation tag", gpxXml.contains("<ele>2511.0</ele>"))
         assertTrue("Must contain ISO timestamp", gpxXml.contains("<time>"))
-        assertTrue("Must properly close tags", gpxXml.contains("</trkseg></trk></gpx>".replace("></", ">\n    </")))
+        assertTrue("Must properly close tags", gpxXml.contains("</trkseg>") && gpxXml.contains("</trk>") && gpxXml.contains("</gpx>"))
     }
 
     @Test

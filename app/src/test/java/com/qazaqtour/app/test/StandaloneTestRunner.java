@@ -65,7 +65,7 @@ public class StandaloneTestRunner {
             try {
                 File seedFile = new File("app/src/main/assets/data/trails_seed.json");
                 assertTrue("trails_seed.json must exist in assets", seedFile.exists());
-                String jsonContent = Files.readString(seedFile.toPath(), java.nio.charset.StandardCharsets.UTF_8);
+                String jsonContent = new String(Files.readAllBytes(seedFile.toPath()), java.nio.charset.StandardCharsets.UTF_8);
                 assertTrue("Must contain БАО", jsonContent.contains("Большое Алматинское Озеро (БАО)"));
                 assertTrue("Must contain Кок-Жайляу", jsonContent.contains("Урочище Кок-Жайляу"));
                 assertTrue("Must contain Кольсай", jsonContent.contains("Тропа от Первого до Второго озера Кольсай"));
