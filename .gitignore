@@ -1,8 +1,24 @@
-client/.gradle/
-client/app/build/
-client/local.properties
-client/build/
+# Gradle
 .gradle/
+client/.gradle/
+client/build/
+client/app/build/
+client/.kotlin/
+local.properties
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.apk
+*.aab
 *.idsig
+*.jks
+*.keystore
+
+# Local scratch
 *.log
 ui2.xml

@@ -1,8 +1,0 @@
-package com.braze.ui;
-
-/* JADX INFO: loaded from: classes4.dex */
-public abstract class R$string {
-    public static int com_braze_feed_connection_error_title = 2131952114;
-    public static int com_braze_image_is_read_tag_key = 2131952116;
-    public static int com_braze_image_resize_tag_key = 2131952118;
-}

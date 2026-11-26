@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools"
-           tools:keep="@raw/*,@drawable/ic_weather_*,@drawable/carousel_*,@drawable/*_full_color,@drawable/*_monochrome,@string/recording_name_*,@layout/libraries_social_licenses_*,@array/android_wear_capabilities,@layout/license_menu_fragment,@drawable/ic_denali_*"
-           tools:shrinkMode="strict"/>
-

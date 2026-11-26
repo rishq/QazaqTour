@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Explicit keep rules for Firebase resources, required after the AGP 8.4 upgrade. -->
-<resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@string/com.google.firebase.crashlytics_*"
-    tools:shrinkMode="strict" />
