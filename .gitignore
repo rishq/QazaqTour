@@ -1,0 +1,6 @@
+client/.gradle/
+client/app/build/
+client/local.properties
+client/build/
+.gradle/
+*.idsig
