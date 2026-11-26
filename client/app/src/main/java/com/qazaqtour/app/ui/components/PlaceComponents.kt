@@ -45,6 +45,8 @@ import androidx.compose.ui.unit.sp
 import com.qazaqtour.app.R
 import com.qazaqtour.app.data.PLACE_CATEGORIES
 import com.qazaqtour.app.data.Place
+import com.qazaqtour.app.data.ReviewStore
+import com.qazaqtour.app.data.averageRating
 import com.qazaqtour.app.ui.theme.Forest
 import com.qazaqtour.app.ui.theme.ForestDark
 import com.qazaqtour.app.ui.theme.ForestLight
@@ -91,6 +93,22 @@ fun TagPill(text: String) {
             text = text,
             style = MaterialTheme.typography.labelSmall,
             color = ForestDark,
+            modifier = Modifier.padding(horizontal = 9.dp, vertical = 4.dp),
+        )
+    }
+}
+
+@Composable
+fun RatingPill(rating: Double, count: Int, modifier: Modifier = Modifier) {
+    Surface(
+        modifier = modifier,
+        shape = RoundedCornerShape(50),
+        color = Color(0xFFFFF0D2),
+    ) {
+        Text(
+            text = "★ ${"%.1f".format(rating)} · $count",
+            style = MaterialTheme.typography.labelSmall,
+            color = Color(0xFF7A4B12),
             modifier = Modifier.padding(horizontal = 9.dp, vertical = 4.dp),
         )
     }
@@ -182,6 +200,7 @@ fun PlaceMiniCard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val reviews = ReviewStore.forPlace(place.id)
     Card(
         onClick = onClick,
         modifier = modifier.width(244.dp),
@@ -207,12 +226,20 @@ fun PlaceMiniCard(
                 overflow = TextOverflow.Ellipsis,
             )
             Spacer(Modifier.height(4.dp))
-            Text(
-                text = "🚗 ${place.driveTime}",
-                style = MaterialTheme.typography.bodySmall,
-                color = TextSecondary,
-                maxLines = 1,
-            )
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
+                if (reviews.isNotEmpty()) {
+                    RatingPill(averageRating(reviews), reviews.size)
+                }
+                Text(
+                    text = "🚗 ${place.driveTime}",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = TextSecondary,
+                    maxLines = 1,
+                )
+            }
             Spacer(Modifier.height(2.dp))
             Text(
                 text = place.region,
@@ -230,6 +257,7 @@ fun PlaceListCard(
     place: Place,
     onClick: () -> Unit,
 ) {
+    val reviews = ReviewStore.forPlace(place.id)
     Card(
         onClick = onClick,
         shape = RoundedCornerShape(24.dp),
@@ -281,8 +309,14 @@ fun PlaceListCard(
                 overflow = TextOverflow.Ellipsis,
             )
             Spacer(Modifier.height(10.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                place.tags.take(3).forEach { TagPill(it) }
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                if (reviews.isNotEmpty()) {
+                    RatingPill(averageRating(reviews), reviews.size)
+                }
+                place.tags.take(2).forEach { TagPill(it) }
             }
             Spacer(Modifier.height(12.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {

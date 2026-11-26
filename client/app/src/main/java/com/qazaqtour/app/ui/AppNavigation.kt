@@ -3,6 +3,7 @@ package com.qazaqtour.app.ui
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.List
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Place
@@ -30,6 +31,9 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.qazaqtour.app.data.PlaceRepository
+import com.qazaqtour.app.data.ReviewStore
+import com.qazaqtour.app.data.SessionStore
+import com.qazaqtour.app.ui.help.HelpScreen
 import com.qazaqtour.app.ui.map.MapScreen
 import com.qazaqtour.app.ui.place.PlaceCardScreen
 import com.qazaqtour.app.ui.places.PlacesListScreen
@@ -47,15 +51,24 @@ enum class AppDestination(
     LIST("list", "Места", Icons.Default.List),
     PROFILE("profile", "Профиль", Icons.Default.Person),
     CARD("card/{placeId}", "Место", Icons.Default.Place),
+    HELP("help", "Помощь", Icons.Default.Info),
 }
 
 @Composable
 fun AppNavigation() {
     val navController: NavHostController = rememberNavController()
     val currentRoute = navController.currentBackStackEntryAsState().value?.destination?.route
+    val repository = remember { PlaceRepository() }
     var savedIds by rememberSaveable { mutableStateOf(emptyList<String>()) }
     val savedPlaces = remember(savedIds) {
-        PlaceRepository().all().filter { it.id in savedIds }
+        repository.all().filter { it.id in savedIds }
+    }
+    val viewedPlaces = SessionStore.viewedIds.mapNotNull { repository.byId(it) }
+    val activity = SessionStore.activity.toList()
+    val myReviewCount = ReviewStore.reviews.count { it.author == "Вы" }
+    val openPlace: (String) -> Unit = { id ->
+        repository.byId(id)?.let { SessionStore.view(it) }
+        navController.navigate("card/$id")
     }
     val topLevelRoutes = listOf(
         AppDestination.MAP.route,
@@ -108,7 +121,7 @@ fun AppNavigation() {
         ) {
             composable(AppDestination.MAP.route) {
                 MapScreen(
-                    onPlaceClick = { id -> navController.navigate("card/$id") },
+                    onPlaceClick = openPlace,
                     onSearchClick = {
                         navController.navigate(AppDestination.LIST.route) {
                             launchSingleTop = true
@@ -117,12 +130,16 @@ fun AppNavigation() {
                 )
             }
             composable(AppDestination.LIST.route) {
-                PlacesListScreen(onPlaceClick = { id -> navController.navigate("card/$id") })
+                PlacesListScreen(onPlaceClick = openPlace)
             }
             composable(AppDestination.PROFILE.route) {
                 ProfileScreen(
                     savedPlaces = savedPlaces,
-                    onPlaceClick = { id -> navController.navigate("card/$id") },
+                    viewedPlaces = viewedPlaces,
+                    activity = activity,
+                    myReviewCount = myReviewCount,
+                    onPlaceClick = openPlace,
+                    onHelpClick = { navController.navigate(AppDestination.HELP.route) },
                 )
             }
             composable(AppDestination.CARD.route) { entry ->
@@ -137,8 +154,13 @@ fun AppNavigation() {
                         } else {
                             savedIds - placeId
                         }
+                        repository.byId(placeId)?.let { SessionStore.save(it, saved) }
                     },
+                    onHelpClick = { navController.navigate(AppDestination.HELP.route) },
                 )
+            }
+            composable(AppDestination.HELP.route) {
+                HelpScreen(onBack = { navController.popBackStack() })
             }
         }
     }

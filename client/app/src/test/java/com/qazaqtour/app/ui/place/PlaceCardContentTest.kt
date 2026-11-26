@@ -16,7 +16,7 @@ class PlaceCardContentTest {
             "Парковка",
             "Туалеты",
             "Развлечения",
-            "Погода",
+            "Климат",
         )
         assertTrue(expected.all { sections.containsKey(it) })
         assertTrue(expected.all { !sections[it].isNullOrBlank() })
@@ -34,6 +34,6 @@ class PlaceCardContentTest {
 
         assertEquals("нет данных", sections["Вход"])
         assertEquals("нет данных", sections["Туалеты"])
-        assertEquals("нет данных", sections["Погода"])
+        assertEquals("нет данных", sections["Климат"])
     }
 }

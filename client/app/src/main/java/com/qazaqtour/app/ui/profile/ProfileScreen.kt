@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -44,6 +45,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.qazaqtour.app.data.ActivityItem
 import com.qazaqtour.app.data.Place
 import com.qazaqtour.app.ui.components.EmptyState
 import com.qazaqtour.app.ui.components.SectionDivider
@@ -52,10 +54,18 @@ import com.qazaqtour.app.ui.theme.ForestDark
 import com.qazaqtour.app.ui.theme.ForestLight
 import com.qazaqtour.app.ui.theme.TextSecondary
 
+private val HelpCardColor = Color(0xFFF8E7DC)
+private val HelpTextColor = Color(0xFF7A3A1C)
+private val HelpSubtextColor = Color(0xFF8A5A42)
+
 @Composable
 fun ProfileScreen(
     savedPlaces: List<Place> = emptyList(),
+    viewedPlaces: List<Place> = emptyList(),
+    activity: List<ActivityItem> = emptyList(),
+    myReviewCount: Int = 0,
     onPlaceClick: (String) -> Unit = {},
+    onHelpClick: () -> Unit = {},
 ) {
     var showLogin by remember { mutableStateOf(false) }
 
@@ -99,7 +109,7 @@ fun ProfileScreen(
                         Column {
                             Text("Гость", style = MaterialTheme.typography.titleLarge)
                             Text(
-                                "Войдите, чтобы сохранять места",
+                                "Сохранения хранятся на этом устройстве",
                                 style = MaterialTheme.typography.bodySmall,
                                 color = TextSecondary,
                             )
@@ -117,21 +127,58 @@ fun ProfileScreen(
         }
 
         item {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
+            Card(
+                shape = RoundedCornerShape(20.dp),
+                colors = CardDefaults.cardColors(containerColor = Color.White),
+                elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
             ) {
-                Text("Сохранённые", style = MaterialTheme.typography.titleLarge)
-                if (savedPlaces.isNotEmpty()) {
-                    Text(
-                        "${savedPlaces.size}",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = Forest,
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(vertical = 14.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Stat("🔖", "${savedPlaces.size}", "Сохранено")
+                    Stat("👀", "${viewedPlaces.size}", "Просмотрено")
+                    Stat("⭐", "$myReviewCount", "Отзывы")
+                }
+            }
+        }
+
+        item {
+            Card(
+                onClick = onHelpClick,
+                shape = RoundedCornerShape(20.dp),
+                colors = CardDefaults.cardColors(containerColor = HelpCardColor),
+                elevation = CardDefaults.cardElevation(defaultElevation = 0.dp),
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text("🆘", fontSize = 24.sp)
+                    Spacer(Modifier.width(12.dp))
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            "Экстренная помощь",
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.SemiBold,
+                            color = HelpTextColor,
+                        )
+                        Text(
+                            "112 · контакты · правила посещения",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = HelpSubtextColor,
+                        )
+                    }
+                    Icon(
+                        imageVector = Icons.Default.KeyboardArrowRight,
+                        contentDescription = null,
+                        tint = HelpSubtextColor,
                     )
                 }
             }
         }
+
+        item { SectionHeader("Сохранённые", savedPlaces.size) }
 
         if (savedPlaces.isEmpty()) {
             item {
@@ -147,8 +194,60 @@ fun ProfileScreen(
                 }
             }
         } else {
-            items(savedPlaces, key = { it.id }) { place ->
-                SavedPlaceRow(place = place, onClick = { onPlaceClick(place.id) })
+            items(savedPlaces, key = { "saved-${it.id}" }) { place ->
+                PlaceRow(place = place, onClick = { onPlaceClick(place.id) })
+            }
+        }
+
+        item { SectionHeader("История", viewedPlaces.size) }
+
+        if (viewedPlaces.isEmpty()) {
+            item {
+                Card(
+                    shape = RoundedCornerShape(20.dp),
+                    colors = CardDefaults.cardColors(containerColor = Color.White),
+                ) {
+                    EmptyState(
+                        emoji = "🕘",
+                        title = "История пуста",
+                        text = "Открытые места появятся здесь.",
+                    )
+                }
+            }
+        } else {
+            items(viewedPlaces, key = { "history-${it.id}" }) { place ->
+                PlaceRow(place = place, onClick = { onPlaceClick(place.id) })
+            }
+        }
+
+        item { SectionHeader("Активность", activity.size) }
+
+        if (activity.isEmpty()) {
+            item {
+                Card(
+                    shape = RoundedCornerShape(20.dp),
+                    colors = CardDefaults.cardColors(containerColor = Color.White),
+                ) {
+                    EmptyState(
+                        emoji = "✨",
+                        title = "Пока тихо",
+                        text = "Здесь появятся сохранения, отзывы и сообщения.",
+                    )
+                }
+            }
+        } else {
+            item {
+                Card(
+                    shape = RoundedCornerShape(20.dp),
+                    colors = CardDefaults.cardColors(containerColor = Color.White),
+                ) {
+                    Column(modifier = Modifier.padding(horizontal = 14.dp, vertical = 4.dp)) {
+                        activity.take(8).forEachIndexed { index, entry ->
+                            if (index > 0) SectionDivider()
+                            ActivityRow(entry)
+                        }
+                    }
+                }
             }
         }
 
@@ -166,7 +265,7 @@ fun ProfileScreen(
                     SectionDivider()
                     AboutRow("📚", "Источники данных", "Гос-/нацпарки, демо")
                     SectionDivider()
-                    AboutRow("ℹ️", "Версия", "0.2 · хакатон-макет")
+                    AboutRow("ℹ️", "Версия", "0.3 · хакатон-макет")
                 }
             }
         }
@@ -185,7 +284,54 @@ fun ProfileScreen(
 }
 
 @Composable
-private fun SavedPlaceRow(
+private fun RowScope.Stat(emoji: String, value: String, label: String) {
+    Column(
+        modifier = Modifier.weight(1f),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(2.dp),
+    ) {
+        Text(emoji, fontSize = 18.sp)
+        Text(
+            value,
+            style = MaterialTheme.typography.titleLarge,
+            fontWeight = FontWeight.SemiBold,
+        )
+        Text(label, style = MaterialTheme.typography.labelSmall, color = TextSecondary)
+    }
+}
+
+@Composable
+private fun SectionHeader(title: String, count: Int) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.SpaceBetween,
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(title, style = MaterialTheme.typography.titleLarge)
+        if (count > 0) {
+            Text(
+                "$count",
+                style = MaterialTheme.typography.labelLarge,
+                color = Forest,
+            )
+        }
+    }
+}
+
+@Composable
+private fun ActivityRow(item: ActivityItem) {
+    Row(
+        modifier = Modifier.fillMaxWidth().padding(vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(item.emoji, fontSize = 18.sp)
+        Spacer(Modifier.width(10.dp))
+        Text(item.text, style = MaterialTheme.typography.bodyMedium)
+    }
+}
+
+@Composable
+private fun PlaceRow(
     place: Place,
     onClick: () -> Unit,
 ) {
