@@ -145,10 +145,10 @@ class CatalogViewModel(
             val result = trailRepository.discoverTrailsFromOsm(targetRegion)
             val msg = result.fold(
                 onSuccess = { count ->
-                    if (count > 0) "Добавлено $count маршрутов из OpenStreetMap (${targetRegion.displayName})"
+                    if (count > 0) "Добавлено $count маршрутов (${targetRegion.displayName})"
                     else "Новых троп в регионе ${targetRegion.displayName} не найдено"
                 },
-                onFailure = { "Не удалось связаться с OpenStreetMap. Проверьте сеть." }
+                onFailure = { "Не удалось загрузить маршруты. Попробуйте позже." }
             )
             _isDiscoveringOsm.value = false
             _discoveryMessage.value = msg
@@ -288,7 +288,7 @@ fun CatalogScreen(
                                     if (state.isDiscoveringOsm) {
                                         CircularProgressIndicator(modifier = Modifier.height(18.dp))
                                     } else {
-                                        Text("🌐 Найти еще тропы (OpenStreetMap)")
+                                        Text("Найти еще тропы")
                                     }
                                 }
                             }

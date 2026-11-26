@@ -4,6 +4,7 @@ import kotlinx.serialization.Serializable
 import retrofit2.http.Field
 import retrofit2.http.FormUrlEncoded
 import retrofit2.http.POST
+import retrofit2.http.Url
 
 @Serializable
 data class OverpassResponse(
@@ -34,4 +35,8 @@ interface OverpassApi {
     @FormUrlEncoded
     @POST("api/interpreter")
     suspend fun queryPois(@Field("data") query: String): OverpassResponse
+
+    @FormUrlEncoded
+    @POST
+    suspend fun queryPoisAtUrl(@Url url: String, @Field("data") query: String): OverpassResponse
 }

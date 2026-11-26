@@ -74,8 +74,27 @@ class TrailRepository(
                 Region.MANGYSTAU -> "43.30,53.90,43.60,54.30"
                 Region.EAST_KZ -> "49.50,86.20,49.90,86.90"
             }
-            val query = "[out:json][timeout:12];way[\"highway\"~\"path|track\"][\"name\"]($bbox);out geom 10;"
-            val elements = overpassApi.queryPois(query).elements
+            val query = "[out:json][timeout:10];way[\"highway\"=\"path\"][\"name\"]($bbox);out geom 8;"
+            val mirrors = listOf(
+                "https://overpass.kumi.systems/api/interpreter",
+                "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+                "https://overpass-api.de/api/interpreter"
+            )
+            var elements: List<com.qazaqtour.app.core.data.remote.OverpassElement> = emptyList()
+            var lastError: Throwable? = null
+            for (mirror in mirrors) {
+                val attempt = runCatching { overpassApi.queryPoisAtUrl(mirror, query).elements }
+                if (attempt.isSuccess) {
+                    elements = attempt.getOrDefault(emptyList())
+                    lastError = null
+                    break
+                } else {
+                    lastError = attempt.exceptionOrNull()
+                }
+            }
+            if (lastError != null && elements.isEmpty()) {
+                throw lastError
+            }
 
             val discovered = elements.mapNotNull { el ->
                 val name = el.tags["name"]?.takeIf { it.isNotBlank() } ?: return@mapNotNull null
