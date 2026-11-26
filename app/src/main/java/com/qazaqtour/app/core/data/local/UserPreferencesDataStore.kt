@@ -18,6 +18,11 @@ class UserPreferencesDataStore(private val context: Context) {
     private val KEY_USER_NAME = stringPreferencesKey("user_name")
     private val KEY_FITNESS_LEVEL = stringPreferencesKey("fitness_level")
     private val KEY_ONBOARDING_SEEN = booleanPreferencesKey("onboarding_seen")
+    private val KEY_LANGUAGE = stringPreferencesKey("app_language")
+
+    val languageFlow: Flow<String> = context.dataStore.data.map { prefs ->
+        prefs[KEY_LANGUAGE] ?: "ru"
+    }
 
     val isGuestFlow: Flow<Boolean> = context.dataStore.data.map { prefs ->
         prefs[KEY_IS_GUEST] ?: false
@@ -46,6 +51,12 @@ class UserPreferencesDataStore(private val context: Context) {
     suspend fun setOnboardingSeen() {
         context.dataStore.edit { prefs ->
             prefs[KEY_ONBOARDING_SEEN] = true
+        }
+    }
+
+    suspend fun setLanguage(langCode: String) {
+        context.dataStore.edit { prefs ->
+            prefs[KEY_LANGUAGE] = langCode
         }
     }
 }

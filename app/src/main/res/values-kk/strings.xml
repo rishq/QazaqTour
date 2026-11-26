@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QazaqTour</string>
+    <string name="nav_catalog">Каталог</string>
+    <string name="nav_favorites">Сақталған</string>
+    <string name="nav_map">Карта</string>
+    <string name="nav_tracker">Трекер</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="catalog_title">Қазақстан маршруттары</string>
+    <string name="search_hint">Соқпақ, көл, шатқал іздеу...</string>
+    <string name="ai_guide">AI Гид</string>
+    <string name="start_tracking">Саяхатты жазуды бастау</string>
+    <string name="stop_tracking">Аяқтау</string>
+    <string name="pause_tracking">Кідірту</string>
+</resources>
