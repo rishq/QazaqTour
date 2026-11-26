@@ -1,0 +1,56 @@
+{
+  "kolsai": {
+    "title": "File:Kolsai lake.jpg",
+    "artist": "Katariyakartikey",
+    "license": "CC0",
+    "file": "photo_kolsai.jpg",
+    "size": 260699,
+    "w": 1200,
+    "h": 900
+  },
+  "borovoe": {
+    "title": "File:Lake Burabai 2.jpg",
+    "artist": "Kul-Tegin Makishev",
+    "license": "CC BY-SA 4.0",
+    "file": "photo_borovoe.jpg",
+    "size": 199627,
+    "w": 1200,
+    "h": 800
+  },
+  "tamgaly": {
+    "title": "File:Tamgaly-Tas Petroglyphs.JPG",
+    "artist": "Stomac",
+    "license": "CC BY 3.0",
+    "file": "photo_tamgaly.jpg",
+    "size": 322593,
+    "w": 1200,
+    "h": 800
+  },
+  "charyn": {
+    "title": "File:Charyn Canyon, Kazakhstan 01.jpg",
+    "artist": "Bgag",
+    "license": "CC0",
+    "file": "photo_charyn.jpg",
+    "size": 286505,
+    "w": 1200,
+    "h": 674
+  },
+  "issyk": {
+    "title": "File:Озеро Иссык летом.jpg",
+    "artist": "Fukurukudzu",
+    "license": "CC BY-SA 4.0",
+    "file": "photo_issyk.jpg",
+    "size": 125057,
+    "w": 1200,
+    "h": 798
+  },
+  "dune": {
+    "title": "File:Алтын-Эмель, Поющий бархан.jpg",
+    "artist": "Tagonika",
+    "license": "CC BY-SA 4.0",
+    "file": "photo_dune.jpg",
+    "size": 72797,
+    "w": 1200,
+    "h": 900
+  }
+}

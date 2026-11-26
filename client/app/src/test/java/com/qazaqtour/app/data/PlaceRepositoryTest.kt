@@ -10,20 +10,30 @@ class PlaceRepositoryTest {
 
     @Test
     fun repositoryContainsKolsai() {
-        assertTrue(repository.all().any { it.name == "Кольсай" })
+        assertTrue(repository.all().any { it.name == "Кольсайские озёра" })
     }
 
     @Test
     fun byIdReturnsKolsai() {
         val place = repository.byId("kolsai")
         assertNotNull(place)
-        assertEquals("Кольсай", place!!.name)
+        assertEquals("Кольсайские озёра", place!!.name)
+    }
+
+    @Test
+    fun demoHasSixPlaces() {
+        assertEquals(6, repository.all().size)
     }
 
     @Test
     fun cardFieldsArePresent() {
         val place = repository.byId("kolsai")!!
         val fields = listOf(
+            place.region,
+            place.category,
+            place.description,
+            place.driveTime,
+            place.bestSeason,
             place.howToGet,
             place.withoutCar,
             place.entranceFee,
@@ -32,7 +42,9 @@ class PlaceRepositoryTest {
             place.activities,
             place.weather,
             place.source,
+            place.photoCredit,
         )
         assertTrue(fields.all { it.isNotBlank() })
+        assertTrue(place.tags.isNotEmpty())
     }
 }
