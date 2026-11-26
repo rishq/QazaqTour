@@ -8,9 +8,13 @@ class AppNavigationTest {
     @Test
     fun destinationsIncludeCardWithIdArgument() {
         assertEquals(
-            listOf("map", "list", "profile", "card/{placeId}", "help"),
+            listOf(
+                "map", "list", "navigation", "profile",
+                "card/{placeId}", "route/{routeId}", "help",
+            ),
             AppDestination.entries.map { it.route },
         )
         assertTrue(AppDestination.CARD.route.contains("{placeId}"))
+        assertTrue(AppDestination.ROUTE.route.contains("{routeId}"))
     }
 }

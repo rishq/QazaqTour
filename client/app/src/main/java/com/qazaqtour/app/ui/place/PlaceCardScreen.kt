@@ -66,6 +66,7 @@ import com.qazaqtour.app.ui.components.PlacePhoto
 import com.qazaqtour.app.ui.components.SaveButton
 import com.qazaqtour.app.ui.components.SectionCard
 import com.qazaqtour.app.ui.components.SectionDivider
+import com.qazaqtour.app.ui.navigation.ExternalMapsRow
 import com.qazaqtour.app.ui.theme.Forest
 import com.qazaqtour.app.ui.theme.ForestDark
 import com.qazaqtour.app.ui.theme.ForestLight
@@ -160,6 +161,20 @@ fun PlaceCardScreen(
                     InfoRow("🚗", "На машине", place.howToGet)
                     SectionDivider()
                     InfoRow("🚌", "Без машины", place.withoutCar)
+                    SectionDivider()
+                    Column(modifier = Modifier.padding(vertical = 12.dp)) {
+                        Text(
+                            "Открыть в карте",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = TextSecondary,
+                        )
+                        Spacer(Modifier.height(8.dp))
+                        ExternalMapsRow(
+                            latitude = place.latitude,
+                            longitude = place.longitude,
+                            label = place.name,
+                        )
+                    }
                 }
 
                 SectionCard(title = "На месте") {

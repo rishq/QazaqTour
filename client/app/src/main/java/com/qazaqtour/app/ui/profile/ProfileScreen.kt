@@ -45,7 +45,6 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.qazaqtour.app.data.ActivityItem
 import com.qazaqtour.app.data.Place
 import com.qazaqtour.app.ui.components.EmptyState
 import com.qazaqtour.app.ui.components.SectionDivider
@@ -62,7 +61,6 @@ private val HelpSubtextColor = Color(0xFF8A5A42)
 fun ProfileScreen(
     savedPlaces: List<Place> = emptyList(),
     viewedPlaces: List<Place> = emptyList(),
-    activity: List<ActivityItem> = emptyList(),
     myReviewCount: Int = 0,
     onPlaceClick: (String) -> Unit = {},
     onHelpClick: () -> Unit = {},
@@ -220,37 +218,6 @@ fun ProfileScreen(
             }
         }
 
-        item { SectionHeader("Активность", activity.size) }
-
-        if (activity.isEmpty()) {
-            item {
-                Card(
-                    shape = RoundedCornerShape(20.dp),
-                    colors = CardDefaults.cardColors(containerColor = Color.White),
-                ) {
-                    EmptyState(
-                        emoji = "✨",
-                        title = "Пока тихо",
-                        text = "Здесь появятся сохранения, отзывы и сообщения.",
-                    )
-                }
-            }
-        } else {
-            item {
-                Card(
-                    shape = RoundedCornerShape(20.dp),
-                    colors = CardDefaults.cardColors(containerColor = Color.White),
-                ) {
-                    Column(modifier = Modifier.padding(horizontal = 14.dp, vertical = 4.dp)) {
-                        activity.take(8).forEachIndexed { index, entry ->
-                            if (index > 0) SectionDivider()
-                            ActivityRow(entry)
-                        }
-                    }
-                }
-            }
-        }
-
         item {
             Text("О приложении", style = MaterialTheme.typography.titleLarge)
         }
@@ -265,7 +232,7 @@ fun ProfileScreen(
                     SectionDivider()
                     AboutRow("📚", "Источники данных", "Гос-/нацпарки, демо")
                     SectionDivider()
-                    AboutRow("ℹ️", "Версия", "0.3 · хакатон-макет")
+                    AboutRow("ℹ️", "Версия", "0.4 · хакатон-макет")
                 }
             }
         }
@@ -315,18 +282,6 @@ private fun SectionHeader(title: String, count: Int) {
                 color = Forest,
             )
         }
-    }
-}
-
-@Composable
-private fun ActivityRow(item: ActivityItem) {
-    Row(
-        modifier = Modifier.fillMaxWidth().padding(vertical = 10.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Text(item.emoji, fontSize = 18.sp)
-        Spacer(Modifier.width(10.dp))
-        Text(item.text, style = MaterialTheme.typography.bodyMedium)
     }
 }
 

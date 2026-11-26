@@ -7,6 +7,7 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.List
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Place
+import androidx.compose.material.icons.filled.Send
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -35,6 +36,8 @@ import com.qazaqtour.app.data.ReviewStore
 import com.qazaqtour.app.data.SessionStore
 import com.qazaqtour.app.ui.help.HelpScreen
 import com.qazaqtour.app.ui.map.MapScreen
+import com.qazaqtour.app.ui.navigation.NavigationScreen
+import com.qazaqtour.app.ui.navigation.RouteDetailScreen
 import com.qazaqtour.app.ui.place.PlaceCardScreen
 import com.qazaqtour.app.ui.places.PlacesListScreen
 import com.qazaqtour.app.ui.profile.ProfileScreen
@@ -49,8 +52,10 @@ enum class AppDestination(
 ) {
     MAP("map", "Карта", Icons.Default.Place),
     LIST("list", "Места", Icons.Default.List),
+    NAVIGATION("navigation", "Маршруты", Icons.Default.Send),
     PROFILE("profile", "Профиль", Icons.Default.Person),
     CARD("card/{placeId}", "Место", Icons.Default.Place),
+    ROUTE("route/{routeId}", "Маршрут", Icons.Default.Send),
     HELP("help", "Помощь", Icons.Default.Info),
 }
 
@@ -64,7 +69,6 @@ fun AppNavigation() {
         repository.all().filter { it.id in savedIds }
     }
     val viewedPlaces = SessionStore.viewedIds.mapNotNull { repository.byId(it) }
-    val activity = SessionStore.activity.toList()
     val myReviewCount = ReviewStore.reviews.count { it.author == "Вы" }
     val openPlace: (String) -> Unit = { id ->
         repository.byId(id)?.let { SessionStore.view(it) }
@@ -73,6 +77,7 @@ fun AppNavigation() {
     val topLevelRoutes = listOf(
         AppDestination.MAP.route,
         AppDestination.LIST.route,
+        AppDestination.NAVIGATION.route,
         AppDestination.PROFILE.route,
     )
     val showBottomBar = currentRoute == null || currentRoute in topLevelRoutes
@@ -132,11 +137,21 @@ fun AppNavigation() {
             composable(AppDestination.LIST.route) {
                 PlacesListScreen(onPlaceClick = openPlace)
             }
+            composable(AppDestination.NAVIGATION.route) {
+                NavigationScreen(
+                    onRouteClick = { routeId -> navController.navigate("route/$routeId") },
+                )
+            }
+            composable(AppDestination.ROUTE.route) { entry ->
+                RouteDetailScreen(
+                    routeId = entry.arguments?.getString("routeId").orEmpty(),
+                    onBack = { navController.popBackStack() },
+                )
+            }
             composable(AppDestination.PROFILE.route) {
                 ProfileScreen(
                     savedPlaces = savedPlaces,
                     viewedPlaces = viewedPlaces,
-                    activity = activity,
                     myReviewCount = myReviewCount,
                     onPlaceClick = openPlace,
                     onHelpClick = { navController.navigate(AppDestination.HELP.route) },
