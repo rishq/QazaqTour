@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.qazaqtour.app.feature.catalog.CatalogFilterTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-26T23:08:35" hostname="CLASSIFIED" time="0.002">
-  <properties/>
-  <testcase name="filter by region should isolate regional trails" classname="com.qazaqtour.app.feature.catalog.CatalogFilterTest" time="0.0"/>
-  <testcase name="filter by difficulty should isolate hiking level" classname="com.qazaqtour.app.feature.catalog.CatalogFilterTest" time="0.0"/>
-  <testcase name="filter by query should match by title or description" classname="com.qazaqtour.app.feature.catalog.CatalogFilterTest" time="0.001"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

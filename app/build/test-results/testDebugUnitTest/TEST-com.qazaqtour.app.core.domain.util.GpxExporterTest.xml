@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.qazaqtour.app.core.domain.util.GpxExporterTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-26T23:08:34" hostname="CLASSIFIED" time="0.088">
-  <properties/>
-  <testcase name="generateGpx should properly escape XML special characters in title" classname="com.qazaqtour.app.core.domain.util.GpxExporterTest" time="0.052"/>
-  <testcase name="generateGpx should produce valid GPX 1_1 XML with metadata and track points" classname="com.qazaqtour.app.core.domain.util.GpxExporterTest" time="0.036"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

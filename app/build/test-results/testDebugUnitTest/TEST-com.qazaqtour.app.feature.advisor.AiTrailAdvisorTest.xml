@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.qazaqtour.app.feature.advisor.AiTrailAdvisorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-26T23:08:34" hostname="CLASSIFIED" time="0.083">
-  <properties/>
-  <testcase name="recommend should trigger offline fallback when API key is blank" classname="com.qazaqtour.app.feature.advisor.AiTrailAdvisorTest" time="0.081"/>
-  <testcase name="recommend offline fallback should match Burabay when queried" classname="com.qazaqtour.app.feature.advisor.AiTrailAdvisorTest" time="0.001"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
