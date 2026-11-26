@@ -5,3 +5,4 @@ client/build/
 .gradle/
 *.idsig
 *.log
+ui2.xml
