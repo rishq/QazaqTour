@@ -7,6 +7,8 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.vectorResource
@@ -16,6 +18,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.qazaqtour.app.R
+import com.qazaqtour.app.data.PlaceRepository
 import com.qazaqtour.app.ui.map.MapScreen
 import com.qazaqtour.app.ui.place.PlaceCardScreen
 import com.qazaqtour.app.ui.places.PlacesListScreen
@@ -32,6 +35,8 @@ enum class AppDestination(val route: String, val label: String) {
 fun AppNavigation() {
     val navController: NavHostController = rememberNavController()
     val currentRoute = navController.currentBackStackEntryAsState().value?.destination?.route
+    val savedIds = remember { mutableStateListOf<String>() }
+    val savedPlaces = PlaceRepository().all().filter { it.id in savedIds }
 
     Scaffold(
         bottomBar = {
@@ -73,14 +78,23 @@ fun AppNavigation() {
                 })
             }
             composable(AppDestination.PROFILE.route) {
-                ProfileScreen()
+                ProfileScreen(
+                    savedPlaces = savedPlaces,
+                    onPlaceClick = { id -> navController.navigate("card/$id") },
+                )
             }
             composable(AppDestination.CARD.route) { entry ->
                 val placeId = entry.arguments?.getString("placeId").orEmpty()
                 PlaceCardScreen(
                     placeId = placeId,
                     onBack = { navController.popBackStack() },
-                    onSavedChange = {},
+                    onSavedChange = { saved ->
+                        if (saved) {
+                            if (placeId !in savedIds) savedIds.add(placeId)
+                        } else {
+                            savedIds.remove(placeId)
+                        }
+                    },
                 )
             }
         }

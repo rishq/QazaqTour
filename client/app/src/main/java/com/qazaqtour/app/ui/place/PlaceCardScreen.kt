@@ -29,16 +29,19 @@ import com.qazaqtour.app.data.Place
 import com.qazaqtour.app.data.PlaceRepository
 import com.qazaqtour.app.ui.theme.NatureGreenLight
 
-fun cardSections(place: Place): Map<String, String> = linkedMapOf(
-    "Как добраться" to place.howToGet,
-    "Без машины" to place.withoutCar,
-    "Вход" to place.entranceFee,
-    "Парковка" to place.parking,
-    "Туалеты" to place.toilets,
-    "Развлечения" to place.activities,
-    "Погода" to place.weather,
-    "Источник" to place.source,
-)
+fun cardSections(place: Place): Map<String, String> {
+    val missing = "нет данных"
+    return linkedMapOf(
+        "Как добраться" to place.howToGet.ifBlank { missing },
+        "Без машины" to place.withoutCar.ifBlank { missing },
+        "Вход" to place.entranceFee.ifBlank { missing },
+        "Парковка" to place.parking.ifBlank { missing },
+        "Туалеты" to place.toilets.ifBlank { missing },
+        "Развлечения" to place.activities.ifBlank { missing },
+        "Погода" to place.weather.ifBlank { missing },
+        "Источник" to place.source.ifBlank { missing },
+    )
+}
 
 @Composable
 fun PlaceCardScreen(
