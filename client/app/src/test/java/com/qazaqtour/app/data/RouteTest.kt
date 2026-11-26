@@ -14,7 +14,6 @@ class RouteTest {
         description = "Тест",
         activity = "Hiking",
         difficulty = "Лёгкий",
-        distanceM = 222.0,
         durationMin = 30,
         ascentM = 10,
         descentM = 5,
@@ -64,6 +63,28 @@ class RouteTest {
         val finished = tracker.snapshot(81_000)
         assertEquals(166.5, finished.distanceM, 6.0)
         assertTrue(finished.arrived)
+    }
+
+    @Test
+    fun distanceComesFromRouteGeometry() {
+        assertEquals(route.totalM, route.distanceM, 0.001)
+        assertEquals(222.4, route.distanceM, 1.0)
+    }
+
+    @Test
+    fun pausedElevationDoesNotLeakIntoAscent() {
+        val tracker = RouteTracker(route)
+        tracker.start(0)
+        tracker.addLocation(0.0, 0.0, 100.0, 1.2f, 5f, 1_000)
+        tracker.pause(2_000)
+        tracker.addLocation(0.0, 0.001, 150.0, 0f, 5f, 3_000)
+        tracker.addLocation(0.0, 0.0015, 160.0, 0f, 5f, 4_000)
+        tracker.resume(5_000)
+        tracker.addLocation(0.0, 0.002, 165.0, 1.2f, 5f, 6_000)
+
+        val snapshot = tracker.snapshot(6_000)
+        assertEquals(5.0, snapshot.ascentM, 1.0)
+        assertEquals(55.6, snapshot.distanceM, 2.0)
     }
 
     @Test

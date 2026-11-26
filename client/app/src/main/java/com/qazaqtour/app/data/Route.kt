@@ -27,7 +27,6 @@ data class HikingRoute(
     val description: String,
     val activity: String,
     val difficulty: String,
-    val distanceM: Double,
     val durationMin: Int,
     val ascentM: Int,
     val descentM: Int,
@@ -41,6 +40,7 @@ data class HikingRoute(
         }
     }
     val totalM: Double get() = cumulativeM.lastOrNull() ?: 0.0
+    val distanceM: Double get() = totalM
     val start: RoutePoint get() = points.first()
     val finish: RoutePoint get() = points.last()
 
@@ -224,6 +224,9 @@ class RouteTracker(private val route: HikingRoute) {
             val moved = haversineMeters(previous, point)
             if (moved < 1.2) {
                 lastPoint = point
+                if (paused) {
+                    lastElevationM = elevationM ?: route.elevationAt(hit.progressM).toDouble()
+                }
                 return
             }
             if (moved > 250.0) {
@@ -244,6 +247,9 @@ class RouteTracker(private val route: HikingRoute) {
                 }
                 lastElevationM = elevation
                 lastMovementAtMs = nowMs
+            } else {
+                // Rebase altitude during the pause so its gain is not counted on resume.
+                lastElevationM = elevationM ?: route.elevationAt(hit.progressM).toDouble()
             }
         } else {
             lastElevationM = elevationM
@@ -324,7 +330,6 @@ class RouteRepository(context: Context) {
                 description = item.getString("description"),
                 activity = item.getString("activity"),
                 difficulty = item.getString("difficulty"),
-                distanceM = item.getDouble("distanceM"),
                 durationMin = item.getInt("durationMin"),
                 ascentM = item.getInt("ascentM"),
                 descentM = item.getInt("descentM"),

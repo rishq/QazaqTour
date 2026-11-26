@@ -77,6 +77,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -122,6 +123,7 @@ private val PanelSoft = Color(0xFF29322C)
 private val PanelMuted = Color(0xFFA6B1A9)
 private val StartGreen = Color(0xFF2F9E63)
 private val Danger = Color(0xFFE06054)
+private const val FIX_MAX_AGE_NS = 60_000_000_000L
 
 @Composable
 fun RouteDetailScreen(routeId: String, onBack: () -> Unit) {
@@ -151,7 +153,7 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
     val place = remember(route.placeId) { PlaceRepository().byId(route.placeId) }
 
     var phase by rememberSaveable { mutableStateOf(RoutePhase.PREVIEW) }
-    var activity by rememberSaveable { mutableStateOf("Хайкинг") }
+    var activity by rememberSaveable(route.id) { mutableStateOf(activityLabel(route.activity)) }
     var liveShare by rememberSaveable { mutableStateOf(false) }
     var turnByTurn by rememberSaveable { mutableStateOf(true) }
     var wrongTurn by rememberSaveable { mutableStateOf(true) }
@@ -170,6 +172,7 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
 
     var tracker by remember(route.id) { mutableStateOf(RouteTracker(route)) }
     var snapshot by remember { mutableStateOf(tracker.snapshot(SystemClock.elapsedRealtime())) }
+    var spokenStep by remember { mutableIntStateOf(-1) }
 
     var permissionGranted by remember {
         mutableStateOf(
@@ -178,13 +181,16 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
         )
     }
 
-    val location = rememberLocationUpdates(enabled = permissionGranted)
+    var location by remember { mutableStateOf<Location?>(null) }
+    rememberLocationUpdates(enabled = permissionGranted) { location = it }
 
     fun beginSession() {
         val fresh = RouteTracker(route)
         fresh.start(SystemClock.elapsedRealtime())
         tracker = fresh
         snapshot = fresh.snapshot(SystemClock.elapsedRealtime())
+        location = null
+        spokenStep = -1
         follow = true
         phase = RoutePhase.ACTIVE
     }
@@ -205,9 +211,15 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
     }
 
     fun shareLocation() {
-        val lat = location?.latitude ?: route.start.latitude
-        val lng = location?.longitude ?: route.start.longitude
-        val text = "Я на маршруте «${route.name}»: https://maps.google.com/?q=$lat,$lng"
+        val current = location?.takeIf {
+            SystemClock.elapsedRealtimeNanos() - it.elapsedRealtimeNanos <= FIX_MAX_AGE_NS
+        }
+        if (current == null) {
+            liveShare = false
+            Toast.makeText(context, "Ждём сигнал GPS…", Toast.LENGTH_SHORT).show()
+            return
+        }
+        val text = "Я на маршруте «${route.name}»: https://maps.google.com/?q=${current.latitude},${current.longitude}"
         val send = Intent(Intent.ACTION_SEND).apply {
             type = "text/plain"
             putExtra(Intent.EXTRA_TEXT, text)
@@ -219,10 +231,12 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
         val now = SystemClock.elapsedRealtime()
         tracker.tick(now, autoPause)
         finishedSnapshot = tracker.snapshot(now)
-        tracker.pause(now)
         phase = RoutePhase.PREVIEW
         follow = false
         showSummary = true
+        val fresh = RouteTracker(route)
+        tracker = fresh
+        snapshot = fresh.snapshot(now)
     }
 
     fun onBackAction() {
@@ -241,8 +255,19 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
         }
     }
 
+    val restoredActive = remember { phase == RoutePhase.ACTIVE }
+    LaunchedEffect(restoredActive) {
+        if (restoredActive) {
+            phase = RoutePhase.PREVIEW
+            Toast.makeText(context, "Сессия прервана — начните заново", Toast.LENGTH_SHORT).show()
+        }
+    }
+
     LaunchedEffect(location, phase) {
         val current = location ?: return@LaunchedEffect
+        if (SystemClock.elapsedRealtimeNanos() - current.elapsedRealtimeNanos > FIX_MAX_AGE_NS) {
+            return@LaunchedEffect
+        }
         if (phase == RoutePhase.ACTIVE) {
             tracker.addLocation(
                 latitude = current.latitude,
@@ -292,7 +317,6 @@ private fun RouteDetailContent(route: HikingRoute, onBack: () -> Unit) {
         }
     }
 
-    var spokenStep by remember { mutableIntStateOf(-1) }
     LaunchedEffect(
         snapshot.nextStepIndex,
         snapshot.distanceToStepM,
@@ -1215,14 +1239,14 @@ private fun SummaryRow(label: String, value: String) {
 }
 
 @Composable
-private fun rememberLocationUpdates(enabled: Boolean): Location? {
+private fun rememberLocationUpdates(enabled: Boolean, onLocation: (Location) -> Unit) {
     val context = LocalContext.current
-    var location by remember { mutableStateOf<Location?>(null) }
+    val currentOnLocation by rememberUpdatedState(onLocation)
     DisposableEffect(enabled) {
         val manager = context.getSystemService(Context.LOCATION_SERVICE) as? LocationManager
         val listener = object : LocationListener {
             override fun onLocationChanged(newLocation: Location) {
-                location = newLocation
+                currentOnLocation(newLocation)
             }
 
             @Deprecated("Deprecated in Java")
@@ -1265,5 +1289,4 @@ private fun rememberLocationUpdates(enabled: Boolean): Location? {
             }
         }
     }
-    return location
 }

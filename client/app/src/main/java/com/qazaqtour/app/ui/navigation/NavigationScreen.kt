@@ -42,6 +42,7 @@ import com.qazaqtour.app.data.HikingRoute
 import com.qazaqtour.app.data.Place
 import com.qazaqtour.app.data.PlaceRepository
 import com.qazaqtour.app.data.RouteRepository
+import com.qazaqtour.app.data.activityLabel
 import com.qazaqtour.app.data.formatDistance
 import com.qazaqtour.app.data.formatDuration
 import com.qazaqtour.app.ui.theme.Forest
@@ -187,7 +188,7 @@ private fun RouteListCard(route: HikingRoute, place: Place?, onClick: () -> Unit
             Spacer(Modifier.width(16.dp))
             Metric("⛰", "+${route.ascentM} м")
             Spacer(Modifier.width(16.dp))
-            Metric("⏱", formatDuration(route.durationFor("Хайкинг")))
+            Metric("⏱", formatDuration(route.durationFor(activityLabel(route.activity))))
             Spacer(Modifier.weight(1f))
             Icon(
                 imageVector = Icons.Default.KeyboardArrowRight,
