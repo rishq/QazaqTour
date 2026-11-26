@@ -52,7 +52,7 @@ import com.qazaqtour.app.ui.theme.TextSecondary
 @Composable
 fun NavigationScreen(onRouteClick: (String) -> Unit) {
     val context = LocalContext.current
-    val routes = remember { RouteRepository(context).routes }
+    val routes = remember { RouteRepository.get(context).routes }
     val places = remember { PlaceRepository().all().associateBy { it.id } }
     val totalKm = routes.sumOf { it.distanceM } / 1000.0
 

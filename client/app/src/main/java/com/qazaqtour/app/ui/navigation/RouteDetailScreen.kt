@@ -128,7 +128,7 @@ private const val FIX_MAX_AGE_NS = 60_000_000_000L
 @Composable
 fun RouteDetailScreen(routeId: String, onBack: () -> Unit) {
     val context = LocalContext.current
-    val route = remember(routeId) { RouteRepository(context).byId(routeId) }
+    val route = remember(routeId) { RouteRepository.get(context).byId(routeId) }
     if (route == null) {
         Column(
             modifier = Modifier

@@ -291,8 +291,18 @@ class RouteTracker(private val route: HikingRoute) {
 
 }
 
-class RouteRepository(context: Context) {
+class RouteRepository private constructor(context: Context) {
     private val assets = context.applicationContext.assets
+
+    companion object {
+        @Volatile
+        private var instance: RouteRepository? = null
+
+        fun get(context: Context): RouteRepository =
+            instance ?: synchronized(this) {
+                instance ?: RouteRepository(context.applicationContext).also { instance = it }
+            }
+    }
 
     val routes: List<HikingRoute> by lazy { load() }
 
