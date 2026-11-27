@@ -6,6 +6,9 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import java.io.File
+import java.nio.file.AtomicMoveNotSupportedException
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
 
 @Serializable
 private data class TrackingSessionDto(val points: List<GeoPoint>, val paused: Boolean)
@@ -18,9 +21,21 @@ internal object TrackingSessionStore {
     private fun file(context: Context) = File(context.filesDir, FILE_NAME)
 
     fun save(context: Context, points: List<GeoPoint>, paused: Boolean) {
+        val target = file(context)
+        val temp = File(context.filesDir, "$FILE_NAME.tmp")
         runCatching {
-            file(context).writeText(json.encodeToString(TrackingSessionDto(points, paused)), Charsets.UTF_8)
-        }
+            temp.writeText(json.encodeToString(TrackingSessionDto(points, paused)), Charsets.UTF_8)
+            try {
+                Files.move(
+                    temp.toPath(),
+                    target.toPath(),
+                    StandardCopyOption.ATOMIC_MOVE,
+                    StandardCopyOption.REPLACE_EXISTING
+                )
+            } catch (_: AtomicMoveNotSupportedException) {
+                Files.move(temp.toPath(), target.toPath(), StandardCopyOption.REPLACE_EXISTING)
+            }
+        }.onFailure { runCatching { temp.delete() } }
     }
 
     fun load(context: Context): Pair<List<GeoPoint>, Boolean>? = runCatching {

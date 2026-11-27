@@ -64,6 +64,7 @@ class MapViewModel(
     }
 
     private var viewportJob: Job? = null
+    private var activeViewportKey: String? = null
     private var searchJob: Job? = null
     private var routeJob: Job? = null
     private var pendingTrailId: String? = null
@@ -91,6 +92,10 @@ class MapViewModel(
     }
 
     fun onViewportChanged(viewport: Viewport) {
+        // A stale in-flight query must never publish POIs for a viewport the
+        // camera has already left, including when the new viewport is cached.
+        viewportJob?.cancel()
+        activeViewportKey = null
         _uiState.update { it.copy(zoom = viewport.zoom) }
         if (viewport.zoom < 7.0) return
         if (viewport.north - viewport.south > 6.0 || viewport.east - viewport.west > 8.0) return
@@ -103,13 +108,13 @@ class MapViewModel(
             viewport.north,
             viewport.east
         )
+        activeViewportKey = key
         poiCache[key]?.let { cached ->
             osmPlaces = cached
             refreshPlaces()
             return
         }
 
-        viewportJob?.cancel()
         viewportJob = viewModelScope.launch {
             delay(650)
             _uiState.update { it.copy(isLoadingPois = true) }
@@ -128,6 +133,7 @@ class MapViewModel(
                 }
             }
             result.onSuccess { elements ->
+                if (activeViewportKey != key) return@onSuccess
                 val places = elements.mapNotNull { it.toMapPlace() }
                     .filter { place ->
                         localPlaces.none { it.name.equals(place.name, ignoreCase = true) }

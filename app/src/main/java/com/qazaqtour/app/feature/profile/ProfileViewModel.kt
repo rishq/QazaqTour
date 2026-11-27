@@ -129,6 +129,10 @@ class ProfileViewModel(
 
     fun deleteActivity(id: Long) {
         viewModelScope.launch {
+            // An ACTIVITY-sourced completion is linked to this id. Removing the
+            // track without removing its completion keeps the trail counted as
+            // completed in stats and achievements (BH-2).
+            completionsRepository.unmarkByActivityId(id)
             activityRepository.softDelete(id)
         }
     }

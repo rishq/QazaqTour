@@ -78,3 +78,21 @@ Triage нашёл 103 исходных файла, выбрал стратеги
 
 Все канонические файлы лежат в `.bug-hunter/`: `triage.json`, `recon.json`, `hunter-findings.json`, `skeptic.json`, `referee.json`, `coverage.json`, `scan-report.json`, `report.md`.
 Все артефакты прошли валидацию схем. Рекомендуется добавить `.bug-hunter/` в `.gitignore`.
+
+## Статус исправлений (после базового коммита)
+
+Все 9 подтверждённых багов исправлены в отдельном коммите:
+
+| ID | Статус | Что сделано |
+|---|---|---|
+| BH-1 | fixed | `allTrails = trails` добавлен в `ActivityDetailViewModel.loadActivity()` |
+| BH-2 | fixed | `ProfileViewModel.deleteActivity()` вызывает `unmarkByActivityId(id)` до soft-delete |
+| BH-3 | fixed | `viewportJob` отменяется до cache-hit, ключ вьюпорта перепроверяется перед публикацией POI |
+| BH-4 | fixed | `notesDirty` сбрасывается только если текст во время записи не изменился |
+| BH-5 | fixed | после resume первый фикс переякоривает базу и не учитывает дистанцию |
+| BH-6 | fixed | `TrackingSessionStore.save()` пишет во временный файл и атомарно заменяет целевой |
+| BH-7 | fixed | `REPO` вычисляется от `__file__`, добавлена обработка ошибки чтения seed |
+| BH-9 | fixed | обработка вызовов фото через `runCatching` + snackbar в ActivityDetailViewModel |
+| BH-10 | fixed | старый аватар удаляется только после успешного `upsertProfile` |
+
+Дополнительно: BH-8 (проверка Origin) переведён на точный allowlist через `urlsplit`. BH-11 остаётся на ручной проверке — для подтверждения нужен реальный маршрут OSRM. Опровергнутые BH-12/BH-13 исправлений не требуют.

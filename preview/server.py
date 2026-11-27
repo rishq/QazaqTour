@@ -3,11 +3,13 @@ import json
 import os
 import urllib.error
 import urllib.request
+from urllib.parse import urlsplit
 
-REPO = r'C:\Users\timur\.gemini\antigravity\scratch\qazaqtour'
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PREVIEW_DIR = os.path.join(REPO, 'preview')
 SEED_PATH = os.path.join(REPO, 'app', 'src', 'main', 'assets', 'data', 'trails_seed.json')
 LOCAL_PROPS = os.path.join(REPO, 'local.properties')
+ALLOWED_ORIGINS = {'http://localhost:8080', 'http://127.0.0.1:8080'}
 
 
 def read_gemini_key():
@@ -27,8 +29,12 @@ class QazaqTourHandler(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self):
         if self.path == '/api/trails':
-            with open(SEED_PATH, 'r', encoding='utf-8') as f:
-                data = f.read().encode('utf-8')
+            try:
+                with open(SEED_PATH, 'r', encoding='utf-8') as f:
+                    data = f.read().encode('utf-8')
+            except OSError as exc:
+                self._send_json(500, {'error': f'Cannot read trails seed: {exc}'})
+                return
             self.send_response(200)
             self.send_header('Content-Type', 'application/json; charset=utf-8')
             self.send_header('Cache-Control', 'no-store')
@@ -45,9 +51,11 @@ class QazaqTourHandler(http.server.SimpleHTTPRequestHandler):
             if sec_fetch_site and sec_fetch_site not in ('same-origin', 'none'):
                 self._send_json(403, {'error': 'Cross-site requests forbidden'})
                 return
-            if origin and not (origin.startswith('http://localhost:8080') or origin.startswith('http://127.0.0.1:8080')):
-                self._send_json(403, {'error': 'Forbidden origin'})
-                return
+            if origin:
+                parts = urlsplit(origin)
+                if f'{parts.scheme}://{parts.netloc}' not in ALLOWED_ORIGINS:
+                    self._send_json(403, {'error': 'Forbidden origin'})
+                    return
 
             length = int(self.headers.get('Content-Length', 0))
             body = json.loads(self.rfile.read(length).decode('utf-8'))

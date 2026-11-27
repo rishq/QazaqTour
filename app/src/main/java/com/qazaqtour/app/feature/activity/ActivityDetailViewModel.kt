@@ -3,6 +3,7 @@ package com.qazaqtour.app.feature.activity
 import android.content.Context
 import android.net.Uri
 import androidx.lifecycle.ViewModel
+import com.qazaqtour.app.R
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.ActivityDetail
@@ -98,6 +99,7 @@ class ActivityDetailViewModel(
                         elevationPoints = elevPts,
                         linkedTrail = linked,
                         suggestedTrail = suggested,
+                        allTrails = trails,
                         notes = if (it.activity == null || !notesDirty) detail.notes else it.notes,
                         titleInput = detail.title,
                         isLoading = false
@@ -206,7 +208,12 @@ class ActivityDetailViewModel(
                 rating = detail.rating,
                 trailId = detail.trailId
             )
-            notesDirty = false
+            // Only retire the dirty flag when no newer keystroke arrived while
+            // the write was in flight. Otherwise the newer debounce must stay
+            // responsible for persisting the latest text (BH-4).
+            if (_uiState.value.notes == currentNotes) {
+                notesDirty = false
+            }
         }
     }
 
@@ -289,13 +296,17 @@ class ActivityDetailViewModel(
 
     fun addPhotoUri(context: Context, uri: Uri) {
         viewModelScope.launch {
-            photosRepository.addFromUri(uri = uri, activityId = activityId)
+            // An undecodable file makes ImageProcessor return null, which the
+            // repository turns into an exception. Never let that kill the app.
+            runCatching { photosRepository.addFromUri(uri = uri, activityId = activityId) }
+                .onFailure { _uiState.update { it.copy(snackbarMessageRes = R.string.photo_failed_snackbar) } }
         }
     }
 
     fun addPhotoFile(photoFile: File) {
         viewModelScope.launch {
-            photosRepository.addFromCamera(photoFile = photoFile, activityId = activityId)
+            runCatching { photosRepository.addFromCamera(photoFile = photoFile, activityId = activityId) }
+                .onFailure { _uiState.update { it.copy(snackbarMessageRes = R.string.photo_failed_snackbar) } }
         }
     }
 

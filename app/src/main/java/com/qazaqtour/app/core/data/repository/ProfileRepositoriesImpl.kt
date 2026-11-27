@@ -118,11 +118,8 @@ class ProfileRepositoryImpl(
         file.copyTo(targetFile, overwrite = true)
 
         val current = userProfileDao.getProfile()
+        val previousAvatar = current?.avatarFile
         val now = System.currentTimeMillis()
-        current?.avatarFile?.let { old ->
-            val oldFile = File(avatarsDir, old)
-            if (oldFile.exists() && oldFile != targetFile) oldFile.delete()
-        }
         val updated = current?.copy(avatarFile = targetFile.name, updatedAtMillis = now)
             ?: UserProfileEntity(
                 displayName = "",
@@ -131,6 +128,12 @@ class ProfileRepositoryImpl(
                 updatedAtMillis = now
             )
         userProfileDao.upsertProfile(updated)
+        // Only remove the old file after the new reference is durable; a kill
+        // or DB failure must not leave the profile pointing at a deleted file.
+        previousAvatar?.let { old ->
+            val oldFile = File(avatarsDir, old)
+            if (oldFile.exists() && oldFile != targetFile) oldFile.delete()
+        }
         if (file.parentFile?.canonicalFile == File(context.cacheDir, "processed_images").canonicalFile && file != targetFile) {
             file.delete()
         }

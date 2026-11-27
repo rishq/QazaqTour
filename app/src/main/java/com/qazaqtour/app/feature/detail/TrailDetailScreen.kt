@@ -210,10 +210,10 @@ class TrailDetailViewModel(
         viewModelScope.launch {
             val reviewId = reviewsRepository.upsertMyReview(trailId, rating, text, visitedAt)
             pendingUris.forEach { uri ->
-                photosRepository.addFromUri(uri = uri, trailId = trailId, reviewId = reviewId)
+                runCatching { photosRepository.addFromUri(uri = uri, trailId = trailId, reviewId = reviewId) }
             }
             pendingFiles.forEach { file ->
-                photosRepository.addFromCamera(photoFile = file, trailId = trailId, reviewId = reviewId)
+                runCatching { photosRepository.addFromCamera(photoFile = file, trailId = trailId, reviewId = reviewId) }
             }
         }
     }

@@ -78,6 +78,8 @@ class NavigationViewModel(
     private var lastFixLon: Double? = null
     private var lastFixAtMillis: Long = 0L
     private var lastAltitude: Double? = null
+    /** Discard the first fix after a pause so paused-time movement is not counted. */
+    private var resetNextFix = false
     private var startedAtMillis = SystemClock.elapsedRealtime()
     private var pausedAtMillis: Long? = null
     private var totalPausedMillis = 0L
@@ -118,7 +120,14 @@ class NavigationViewModel(
             return
         }
 
-        if (accuracyMeters <= 60f) {
+        if (resetNextFix) {
+            // The user may have kept moving (or GPS may have drifted) while
+            // paused. Re-anchor here and skip this fix's distance delta.
+            lastFixLat = lat
+            lastFixLon = lon
+            lastFixAtMillis = now
+            resetNextFix = false
+        } else if (accuracyMeters <= 60f) {
             val previousLat = lastFixLat
             val previousLon = lastFixLon
             if (previousLat != null && previousLon != null) {
@@ -187,6 +196,7 @@ class NavigationViewModel(
         if (paused) {
             pausedAtMillis?.let { totalPausedMillis += now - it }
             pausedAtMillis = null
+            resetNextFix = true
         } else {
             pausedAtMillis = now
         }
