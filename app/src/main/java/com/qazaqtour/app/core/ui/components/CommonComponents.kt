@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -15,10 +16,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CellWifi
-import androidx.compose.material.icons.filled.CheckCircle
-import androidx.compose.material.icons.filled.DownloadDone
 import androidx.compose.material.icons.filled.Landscape
-import androidx.compose.material.icons.filled.Money
 import androidx.compose.material.icons.filled.SignalCellularOff
 import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material.icons.filled.Wc
@@ -32,17 +30,25 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.compose.ui.res.stringResource
+import coil.compose.AsyncImage
 import com.qazaqtour.app.R
 import com.qazaqtour.app.core.domain.model.Difficulty
 import com.qazaqtour.app.core.domain.model.ParkInfrastructure
 import com.qazaqtour.app.core.domain.model.Trail
+import com.qazaqtour.app.core.ui.model.TrailPresentation
 import com.qazaqtour.app.core.ui.model.labelRes
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
@@ -107,63 +113,169 @@ fun InfrastructureRow(infra: ParkInfrastructure, modifier: Modifier = Modifier) 
 fun TrailCard(
     trail: Trail,
     onClick: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    avgRating: Double = 0.0,
+    reviewCount: Int = 0
 ) {
+    val context = LocalContext.current
+    val p = remember(trail, avgRating, reviewCount) {
+        TrailPresentation.toPresentation(context, trail, avgRating, reviewCount)
+    }
+
     Card(
         modifier = modifier
             .fillMaxWidth()
             .clickable(onClick = onClick),
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(26.dp),
         elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
     ) {
-        Column(modifier = Modifier.padding(16.dp)) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
+        Column {
+            // Hero Photo Box with Category Pill and Title/Region
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(230.dp)
+                    .clip(RoundedCornerShape(topStart = 26.dp, topEnd = 26.dp))
+                    .background(Color(0xFFE0E0E0))
             ) {
-                Text(
-                    text = stringResource(trail.region.labelRes),
-                    fontSize = 12.sp,
-                    color = MountainGreenPrimary,
-                    fontWeight = FontWeight.SemiBold
+                if (!p.heroImageUrl.isNullOrBlank()) {
+                    AsyncImage(
+                        model = p.heroImageUrl,
+                        contentDescription = p.name,
+                        modifier = Modifier.fillMaxSize(),
+                        contentScale = ContentScale.Crop
+                    )
+                }
+
+                // Dark gradient overlay at bottom
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(110.dp)
+                        .align(Alignment.BottomCenter)
+                        .background(
+                            Brush.verticalGradient(
+                                colors = listOf(Color.Transparent, Color.Black.copy(alpha = 0.82f))
+                            )
+                        )
                 )
-                DifficultyBadge(difficulty = trail.difficulty)
+
+                // Category pill top-left
+                Surface(
+                    modifier = Modifier
+                        .align(Alignment.TopStart)
+                        .padding(14.dp),
+                    shape = RoundedCornerShape(16.dp),
+                    color = Color.White.copy(alpha = 0.95f),
+                    shadowElevation = 2.dp
+                ) {
+                    Text(
+                        text = p.categoryText,
+                        color = Color(0xFF1B5E20),
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp)
+                    )
+                }
+
+                // Title and Area subtitle at bottom-left
+                Column(
+                    modifier = Modifier
+                        .align(Alignment.BottomStart)
+                        .padding(horizontal = 16.dp, vertical = 14.dp)
+                ) {
+                    Text(
+                        text = p.name,
+                        color = Color.White,
+                        fontSize = 26.sp,
+                        fontWeight = FontWeight.Bold,
+                        lineHeight = 30.sp
+                    )
+                    Spacer(modifier = Modifier.height(2.dp))
+                    Text(
+                        text = p.areaSubtitle,
+                        color = Color.White.copy(alpha = 0.9f),
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.Normal
+                    )
+                }
             }
 
-            Spacer(modifier = Modifier.height(6.dp))
+            // Body content below hero
+            Column(modifier = Modifier.padding(16.dp)) {
+                // Description (2 lines with ellipsis)
+                Text(
+                    text = p.description,
+                    fontSize = 14.sp,
+                    color = TextMuted,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    lineHeight = 20.sp
+                )
 
-            Text(
-                text = trail.name,
-                fontSize = 18.sp,
-                fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.onSurface
-            )
+                Spacer(modifier = Modifier.height(10.dp))
 
-            Spacer(modifier = Modifier.height(10.dp))
+                // Chips Row: Rating Chip + Tag Chips
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    if (p.ratingText != null) {
+                        Surface(
+                            shape = RoundedCornerShape(10.dp),
+                            color = Color(0xFFFFF3D6)
+                        ) {
+                            Text(
+                                text = p.ratingText,
+                                color = Color(0xFF5D4037),
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                            )
+                        }
+                    }
 
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(16.dp)
-            ) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(Icons.Default.Landscape, contentDescription = null, modifier = Modifier.size(16.dp), tint = TextMuted)
-                    Spacer(modifier = Modifier.width(4.dp))
-                    Text(text = formatDistanceKm(trail.distanceKm), fontSize = 13.sp, color = TextMuted)
+                    for (tag in p.tags) {
+                        Surface(
+                            shape = RoundedCornerShape(10.dp),
+                            color = Color(0xFFDDEBDD)
+                        ) {
+                            Text(
+                                text = tag,
+                                color = Color(0xFF1B5E20),
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                            )
+                        }
+                    }
                 }
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(text = formatElevationGain(trail.elevationGainMeters), fontSize = 13.sp, color = TextMuted)
-                }
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(Icons.Default.Timer, contentDescription = null, modifier = Modifier.size(16.dp), tint = TextMuted)
-                    Spacer(modifier = Modifier.width(4.dp))
-                    Text(text = stringResource(R.string.unit_format_duration_h_min, trail.durationMinutes / 60, trail.durationMinutes % 60), fontSize = 13.sp, color = TextMuted)
+
+                Spacer(modifier = Modifier.height(14.dp))
+
+                // Bottom Row: Drive Time from City + Details Button
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        text = p.driveTimeText,
+                        fontSize = 13.sp,
+                        color = TextMuted,
+                        fontWeight = FontWeight.Medium
+                    )
+
+                    Text(
+                        text = stringResource(R.string.trail_details_btn),
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = Color(0xFF1B5E20)
+                    )
                 }
             }
-
-            Spacer(modifier = Modifier.height(12.dp))
-            InfrastructureRow(infra = trail.infrastructure)
         }
     }
 }

@@ -108,8 +108,8 @@ fun EditProfileScreen(
     val cameraLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.TakePicture()
     ) { success ->
-        if (success && cameraPhotoUri != null) {
-            viewModel.onAvatarPicked(cameraPhotoUri!!)
+        if (success) {
+            cameraPhotoUri?.let { viewModel.onAvatarPicked(it) }
         }
         showAvatarSheet = false
     }

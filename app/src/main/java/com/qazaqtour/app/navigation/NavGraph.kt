@@ -22,7 +22,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.Bookmark
-import androidx.compose.material.icons.filled.Landscape
+import androidx.compose.material.icons.filled.List
 import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.Timeline
 import androidx.compose.material3.Icon
@@ -92,7 +92,7 @@ import com.qazaqtour.app.R
 sealed class Screen(val route: String, @StringRes val titleRes: Int, val icon: ImageVector? = null) {
     data object Onboarding : Screen("onboarding", R.string.nav_onboarding)
     data object Auth : Screen("auth", R.string.nav_auth)
-    data object Catalog : Screen("catalog", R.string.nav_catalog, Icons.Default.Landscape)
+    data object Catalog : Screen("catalog", R.string.nav_catalog, Icons.Default.List)
     data object Favorites : Screen("favorites", R.string.nav_favorites, Icons.Default.Bookmark)
     data object Map : Screen("map?trailId={trailId}", R.string.nav_map, Icons.Default.Map) {
         fun createRoute(trailId: String? = null): String =
@@ -125,17 +125,18 @@ val BottomNavItems = listOf(
 
 @Composable
 fun QazaqTourAppNavigation(
-    navController: NavHostController = rememberNavController()
+    navController: NavHostController = rememberNavController(),
+    startDestination: String = Screen.Catalog.route
 ) {
     val prefs: UserPreferencesDataStore = koinInject()
     val achievementsRepository: com.qazaqtour.app.core.domain.repository.AchievementsRepository = koinInject()
-    val onboardingSeen by prefs.onboardingSeenFlow.collectAsStateWithLifecycle(initialValue = true)
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
     val snackbarHostState = remember { SnackbarHostState() }
     var showAiAdvisor by remember { mutableStateOf(false) }
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = navBackStackEntry?.destination?.route
+    val currentRouteBase = currentRoute?.substringBefore("?")
 
     LaunchedEffect(Unit) {
         achievementsRepository.events.collect { unlocked ->
@@ -154,15 +155,7 @@ fun QazaqTourAppNavigation(
         }
     }
 
-    LaunchedEffect(onboardingSeen) {
-        if (!onboardingSeen && currentRoute == Screen.Catalog.route) {
-            navController.navigate(Screen.Onboarding.route) {
-                popUpTo(Screen.Catalog.route) { inclusive = true }
-            }
-        }
-    }
-
-    val showBottomBar = currentRoute in BottomNavItems.map { it.route }
+    val showBottomBar = BottomNavItems.any { it.route.substringBefore("?") == currentRouteBase }
 
     Scaffold(
         snackbarHost = { SnackbarHost(snackbarHostState) },
@@ -170,9 +163,9 @@ fun QazaqTourAppNavigation(
             if (showBottomBar) {
                 FloatingIslandBottomBar(
                     items = BottomNavItems,
-                    currentRoute = currentRoute,
+                    currentRouteBase = currentRouteBase,
                     onItemClick = { item ->
-                        val targetRoute = if (item is Screen.Map) Screen.Map.createRoute() else item.route
+                        val targetRoute = if (item is Screen.Map) Screen.Map.createRoute() else item.route.substringBefore("?")
                         navController.navigate(targetRoute) {
                             popUpTo(navController.graph.findStartDestination().id) {
                                 saveState = true
@@ -187,7 +180,7 @@ fun QazaqTourAppNavigation(
     ) { innerPadding ->
         NavHost(
             navController = navController,
-            startDestination = Screen.Catalog.route,
+            startDestination = startDestination,
             modifier = Modifier.padding(innerPadding)
         ) {
             composable(Screen.Onboarding.route) {
@@ -384,90 +377,82 @@ fun QazaqTourAppNavigation(
 @Composable
 private fun FloatingIslandBottomBar(
     items: List<Screen>,
-    currentRoute: String?,
+    currentRouteBase: String?,
     onItemClick: (Screen) -> Unit
 ) {
-    Box(
-        modifier = Modifier
-            .fillMaxWidth()
-            .navigationBarsPadding()
-            .padding(horizontal = 14.dp, vertical = 10.dp),
-        contentAlignment = Alignment.Center
+    Surface(
+        modifier = Modifier.fillMaxWidth(),
+        color = MaterialTheme.colorScheme.surface,
+        shadowElevation = 6.dp,
+        border = BorderStroke(0.5.dp, MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f))
     ) {
-        Surface(
-            modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(28.dp),
-            color = MaterialTheme.colorScheme.surface.copy(alpha = 0.97f),
-            shadowElevation = 10.dp,
-            border = BorderStroke(0.5.dp, Color.Black.copy(alpha = 0.08f))
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .navigationBarsPadding()
+                .padding(horizontal = 4.dp, vertical = 6.dp),
+            horizontalArrangement = Arrangement.SpaceEvenly,
+            verticalAlignment = Alignment.CenterVertically
         ) {
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 6.dp, vertical = 6.dp),
-                horizontalArrangement = Arrangement.SpaceEvenly,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                items.forEach { item ->
-                    val selected = currentRoute == item.route
-                    val title = stringResource(item.titleRes)
-                    val pillColor by animateColorAsState(
-                        targetValue = if (selected) MountainGreenPrimary.copy(alpha = 0.14f) else Color.Transparent,
-                        animationSpec = spring(stiffness = Spring.StiffnessMediumLow),
-                        label = "pillColor"
-                    )
-                    val contentColor by animateColorAsState(
-                        targetValue = if (selected) MountainGreenPrimary else Color(0xFF6B7280),
-                        label = "contentColor"
-                    )
-                    val scale by animateFloatAsState(
-                        targetValue = if (selected) 1.06f else 1f,
-                        animationSpec = spring(
-                            dampingRatio = Spring.DampingRatioMediumBouncy,
-                            stiffness = Spring.StiffnessMedium
-                        ),
-                        label = "scale"
-                    )
+            items.forEach { item ->
+                val selected = item.route.substringBefore("?") == currentRouteBase
+                val title = stringResource(item.titleRes)
+                val pillColor by animateColorAsState(
+                    targetValue = if (selected) Color(0xFFDDEBDD) else Color.Transparent,
+                    animationSpec = spring(stiffness = Spring.StiffnessMediumLow),
+                    label = "pillColor"
+                )
+                val contentColor by animateColorAsState(
+                    targetValue = if (selected) Color(0xFF1B5E20) else Color(0xFF757575),
+                    label = "contentColor"
+                )
+                val scale by animateFloatAsState(
+                    targetValue = if (selected) 1.05f else 1f,
+                    animationSpec = spring(
+                        dampingRatio = Spring.DampingRatioMediumBouncy,
+                        stiffness = Spring.StiffnessMedium
+                    ),
+                    label = "scale"
+                )
 
-                    Column(
+                Column(
+                    modifier = Modifier
+                        .weight(1f)
+                        .clickable(
+                            interactionSource = remember { MutableInteractionSource() },
+                            indication = null
+                        ) { onItemClick(item) }
+                        .padding(vertical = 3.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center
+                ) {
+                    Box(
                         modifier = Modifier
-                            .weight(1f)
-                            .clickable(
-                                interactionSource = remember { MutableInteractionSource() },
-                                indication = null
-                            ) { onItemClick(item) }
-                            .padding(vertical = 4.dp),
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.Center
+                            .clip(RoundedCornerShape(16.dp))
+                            .background(pillColor)
+                            .padding(horizontal = 16.dp, vertical = 4.dp),
+                        contentAlignment = Alignment.Center
                     ) {
-                        Box(
-                            modifier = Modifier
-                                .clip(RoundedCornerShape(14.dp))
-                                .background(pillColor)
-                                .padding(horizontal = 14.dp, vertical = 4.dp),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            item.icon?.let { icon ->
-                                Icon(
-                                    imageVector = icon,
-                                    contentDescription = title,
-                                    tint = contentColor,
-                                    modifier = Modifier
-                                        .size(20.dp)
-                                        .scale(scale)
-                                )
-                            }
+                        item.icon?.let { icon ->
+                            Icon(
+                                imageVector = icon,
+                                contentDescription = title,
+                                tint = contentColor,
+                                modifier = Modifier
+                                    .size(22.dp)
+                                    .scale(scale)
+                            )
                         }
-                        Spacer(modifier = Modifier.height(2.dp))
-                        Text(
-                            text = title,
-                            fontSize = 10.sp,
-                            fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
-                            color = contentColor,
-                            maxLines = 1,
-                            softWrap = false
-                        )
                     }
+                    Spacer(modifier = Modifier.height(2.dp))
+                    Text(
+                        text = title,
+                        fontSize = 11.sp,
+                        fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
+                        color = contentColor,
+                        maxLines = 1,
+                        softWrap = false
+                    )
                 }
             }
         }

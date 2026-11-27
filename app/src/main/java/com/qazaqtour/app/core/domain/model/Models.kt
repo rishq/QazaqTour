@@ -11,7 +11,8 @@ enum class Region {
     KOLSAY,
     BURABAY,
     MANGYSTAU,
-    EAST_KZ
+    EAST_KZ,
+    SOUTH_KZ
 }
 
 /**

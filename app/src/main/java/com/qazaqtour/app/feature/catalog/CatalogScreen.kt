@@ -84,7 +84,8 @@ data class CatalogUiState(
     val selectedDifficulty: Difficulty? = null,
     val trailsState: UiState<List<Trail>> = UiState.Loading,
     val isDiscoveringOsm: Boolean = false,
-    val discoveryEvent: DiscoveryEvent? = null
+    val discoveryEvent: DiscoveryEvent? = null,
+    val ratingStats: Map<String, com.qazaqtour.app.core.data.local.TrailRatingStats> = emptyMap()
 )
 
 class CatalogViewModel(
@@ -96,6 +97,7 @@ class CatalogViewModel(
     private val _selectedDifficulty = MutableStateFlow<Difficulty?>(null)
     private val _isDiscoveringOsm = MutableStateFlow(false)
     private val _discoveryEvent = MutableStateFlow<DiscoveryEvent?>(null)
+    private val _retryTrigger = MutableStateFlow(0)
     private val _uiState = MutableStateFlow(CatalogUiState())
     val uiState: StateFlow<CatalogUiState> = _uiState.asStateFlow()
 
@@ -107,15 +109,32 @@ class CatalogViewModel(
         viewModelScope.launch {
             combine(
                 trailRepository.allTrails,
+                trailRepository.allTrailRatingStats,
                 _searchQuery,
                 _selectedRegion,
-                _selectedDifficulty
-            ) { trails, query, region, diff ->
+                _selectedDifficulty,
+                _isDiscoveringOsm,
+                _discoveryEvent,
+                _retryTrigger
+            ) { args: Array<Any?> ->
+                @Suppress("UNCHECKED_CAST")
+                val trails = args[0] as List<Trail>
+                @Suppress("UNCHECKED_CAST")
+                val ratings = args[1] as Map<String, com.qazaqtour.app.core.data.local.TrailRatingStats>
+                val query = args[2] as String
+                val region = args[3] as Region?
+                val diff = args[4] as Difficulty?
+                val isDiscovering = args[5] as Boolean
+                val event = args[6] as DiscoveryEvent?
+
                 var filtered = trails
-                if (query.isNotBlank()) {
-                    filtered = filtered.filter {
-                        it.name.contains(query, ignoreCase = true) ||
-                            it.description.contains(query, ignoreCase = true)
+                val normalizedQuery = query.trim().lowercase().replace('ё', 'е')
+                if (normalizedQuery.isNotBlank()) {
+                    filtered = filtered.filter { trail ->
+                        val nameMatch = trail.name.lowercase().replace('ё', 'е').contains(normalizedQuery)
+                        val descMatch = trail.description.lowercase().replace('ё', 'е').contains(normalizedQuery)
+                        val regionMatch = trail.region.name.lowercase().contains(normalizedQuery)
+                        nameMatch || descMatch || regionMatch
                     }
                 }
                 if (region != null) {
@@ -125,13 +144,23 @@ class CatalogViewModel(
                     filtered = filtered.filter { it.difficulty == diff }
                 }
 
+                fun priority(id: String): Int = when {
+                    id.startsWith("osm-") -> 1
+                    id.startsWith("user-") -> 2
+                    else -> 0
+                }
+                filtered = filtered.sortedWith(
+                    compareBy<Trail> { priority(it.id) }.thenBy { it.name }
+                )
+
                 CatalogUiState(
                     searchQuery = query,
                     selectedRegion = region,
                     selectedDifficulty = diff,
                     trailsState = if (filtered.isEmpty()) UiState.Empty else UiState.Success(filtered),
-                    isDiscoveringOsm = _isDiscoveringOsm.value,
-                    discoveryEvent = _discoveryEvent.value
+                    isDiscoveringOsm = isDiscovering,
+                    discoveryEvent = event,
+                    ratingStats = ratings
                 )
             }.catch { e ->
                 _uiState.update { it.copy(trailsState = UiState.Error(e.message ?: "Unknown error")) }
@@ -154,6 +183,7 @@ class CatalogViewModel(
     }
 
     fun retry() {
+        _retryTrigger.update { it + 1 }
         viewModelScope.launch {
             trailRepository.seedDatabaseIfEmpty()
         }
@@ -373,12 +403,25 @@ fun CatalogScreen(
                     LazyColumn(
                         modifier = Modifier.fillMaxSize(),
                         contentPadding = PaddingValues(bottom = 80.dp),
-                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                        verticalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
+                        item(key = "header_found_count") {
+                            Text(
+                                text = stringResource(R.string.catalog_found_count, result.data.size),
+                                fontSize = 20.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = MaterialTheme.colorScheme.onBackground,
+                                modifier = Modifier.padding(vertical = 4.dp)
+                            )
+                        }
+
                         items(result.data, key = { it.id }) { trail ->
+                            val stats = state.ratingStats[trail.id]
                             TrailCard(
                                 trail = trail,
-                                onClick = { onTrailClick(trail.id) }
+                                onClick = { onTrailClick(trail.id) },
+                                avgRating = stats?.avgRating ?: 0.0,
+                                reviewCount = stats?.reviewCount ?: 0
                             )
                         }
                         item {

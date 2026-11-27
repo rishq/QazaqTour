@@ -9,20 +9,27 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.domain.repository.SettingsRepository
 import com.qazaqtour.app.core.domain.util.UnitSystem
 import com.qazaqtour.app.core.ui.components.LocalUnitSystem
 import com.qazaqtour.app.core.ui.theme.QazaqTourTheme
 import com.qazaqtour.app.navigation.QazaqTourAppNavigation
+import com.qazaqtour.app.navigation.Screen
 import org.koin.compose.koinInject
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
-        installSplashScreen()
+        val splashScreen = installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
             val settingsRepository: SettingsRepository = koinInject()
+            val prefs: UserPreferencesDataStore = koinInject()
+            val onboardingSeen by prefs.onboardingSeenFlow.collectAsStateWithLifecycle(initialValue = null)
+
+            splashScreen.setKeepOnScreenCondition { onboardingSeen == null }
+
             val themeMode by settingsRepository.themeMode.collectAsStateWithLifecycle(initialValue = "system")
             val unitSystem by settingsRepository.unitSystem.collectAsStateWithLifecycle(initialValue = UnitSystem.METRIC)
             val isDark = when (themeMode) {
@@ -32,7 +39,10 @@ class MainActivity : AppCompatActivity() {
             }
             QazaqTourTheme(darkTheme = isDark) {
                 CompositionLocalProvider(LocalUnitSystem provides unitSystem) {
-                    QazaqTourAppNavigation()
+                    onboardingSeen?.let { seen ->
+                        val startDestination = if (seen) Screen.Catalog.route else Screen.Onboarding.route
+                        QazaqTourAppNavigation(startDestination = startDestination)
+                    }
                 }
             }
         }

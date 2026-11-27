@@ -139,10 +139,10 @@ fun WeatherWidget(
                 }
             }
 
-            if (weather.warningRes != null) {
+            weather.warningRes?.let { warningRes ->
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(
-                    text = stringResource(weather.warningRes!!),
+                    text = stringResource(warningRes),
                     fontSize = 12.sp,
                     fontWeight = FontWeight.SemiBold,
                     color = MountainGreenPrimary

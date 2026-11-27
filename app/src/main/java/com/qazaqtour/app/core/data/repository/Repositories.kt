@@ -43,10 +43,17 @@ class TrailRepository(
     private val context: Context,
     private val trailDao: TrailDao,
     private val overpassApi: OverpassApi,
-    private val userPreferencesDataStore: UserPreferencesDataStore
+    private val userPreferencesDataStore: UserPreferencesDataStore,
+    private val trailReviewDao: com.qazaqtour.app.core.data.local.TrailReviewDao? = null
 ) {
     private val json = Json { ignoreUnknownKeys = true }
     private val seedMutex = Mutex()
+    private var lastOsmQueryTime = 0L
+
+    val allTrailRatingStats: Flow<Map<String, com.qazaqtour.app.core.data.local.TrailRatingStats>> =
+        trailReviewDao?.getAllTrailRatingStats()?.map { list ->
+            list.associateBy { it.trailId }
+        } ?: kotlinx.coroutines.flow.flowOf(emptyMap())
 
     private val i18nMap: Map<String, Map<String, TrailI18nEntry>> by lazy {
         runCatching {
@@ -119,12 +126,19 @@ class TrailRepository(
      */
     suspend fun discoverTrailsFromOsm(region: Region): Result<Int> = withContext(Dispatchers.IO) {
         try {
+            val now = System.currentTimeMillis()
+            if (now - lastOsmQueryTime < 1500L) {
+                kotlinx.coroutines.delay(1500L - (now - lastOsmQueryTime))
+            }
+            lastOsmQueryTime = System.currentTimeMillis()
+
             val searchQuery = when (region) {
                 Region.ALMATY -> context.getString(R.string.osm_query_almaty)
                 Region.KOLSAY -> context.getString(R.string.osm_query_kolsay)
                 Region.BURABAY -> context.getString(R.string.osm_query_burabay)
                 Region.MANGYSTAU -> context.getString(R.string.osm_query_mangystau)
                 Region.EAST_KZ -> context.getString(R.string.osm_query_east_kz)
+                Region.SOUTH_KZ -> context.getString(R.string.osm_query_south_kz)
             }
             val places = overpassApi.searchPlaces(query = searchQuery, limit = 6)
             val existingNames = trailDao.getAllTrails().first().map { it.name.lowercase() }.toSet()
@@ -134,19 +148,15 @@ class TrailRepository(
                 if (rawName.isBlank() || existingNames.contains(rawName.lowercase())) return@mapNotNull null
                 val lat = place.lat.toDoubleOrNull() ?: return@mapNotNull null
                 val lon = place.lon.toDoubleOrNull() ?: return@mapNotNull null
-                val pts = listOf(
-                    RoutePoint(lat, lon, 1650.0),
-                    RoutePoint(lat + 0.008, lon + 0.009, 1890.0),
-                    RoutePoint(lat + 0.015, lon + 0.017, 2120.0)
-                )
+                val pts = listOf(RoutePoint(lat, lon, 0.0))
                 Trail(
                     id = "osm-${place.placeId}",
                     name = rawName,
                     region = region,
-                    difficulty = Difficulty.MODERATE,
-                    distanceKm = 8.4,
-                    elevationGainMeters = 470,
-                    durationMinutes = 190,
+                    difficulty = Difficulty.EASY,
+                    distanceKm = 0.0,
+                    elevationGainMeters = 0,
+                    durationMinutes = 0,
                     description = context.getString(R.string.trail_default_osm_desc, place.displayName.substringBeforeLast(",")),
                     imageResName = "osm_trail",
                     gpxAssetPath = "",

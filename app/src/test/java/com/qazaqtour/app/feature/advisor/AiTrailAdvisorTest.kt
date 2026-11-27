@@ -59,8 +59,9 @@ class AiTrailAdvisorTest {
         val result = advisor.recommend("Покажи Алматы", testCatalog)
 
         assertTrue(result.isSuccess)
-        val text = result.getOrNull().orEmpty()
-        assertTrue("Should contain offline notice", text.contains("Офлайн-режим"))
+        val response = result.getOrNull()
+        assertTrue("Should be offline", response?.isOffline == true)
+        val text = response?.text.orEmpty()
         assertTrue("Should recommend matching trail", text.contains("Большое Алматинское Озеро"))
     }
 
@@ -70,7 +71,9 @@ class AiTrailAdvisorTest {
         val result = advisor.recommend("Бурабай", testCatalog)
 
         assertTrue(result.isSuccess)
-        val text = result.getOrNull().orEmpty()
+        val response = result.getOrNull()
+        assertTrue("Should be offline", response?.isOffline == true)
+        val text = response?.text.orEmpty()
         assertTrue("Should recommend Burabay trail", text.contains("Скала Окжетпес"))
     }
 }

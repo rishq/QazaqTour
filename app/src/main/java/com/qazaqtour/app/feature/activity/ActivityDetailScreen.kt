@@ -248,7 +248,7 @@ fun ActivityDetailScreen(
             return@Scaffold
         }
 
-        val activity = state.activity!!
+        val activity = state.activity ?: return@Scaffold
         val unitFormatter = remember(state.unitSystem) { UnitFormatter(state.unitSystem) }
 
         Column(

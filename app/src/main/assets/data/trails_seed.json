@@ -232,8 +232,6 @@
     "startLon": 77.081,
     "imageUrls": [
       "https://upload.wikimedia.org/wikipedia/commons/b/b1/At_Alma-Arasan_valley%2C_Trans-Ili_Alatau._Panoramic_view_-_panoramio.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/e/e5/Big_Almaty_Lake%2C_Trans-Ili_Alatau%2C_Tian_Shan.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/b/b1/At_Alma-Arasan_valley%2C_Trans-Ili_Alatau._Panoramic_view_-_panoramio.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/e/e5/Big_Almaty_Lake%2C_Trans-Ili_Alatau%2C_Tian_Shan.jpg"
     ],
     "routePoints": [
@@ -842,7 +840,7 @@
   {
     "id": "trail_aksu_zhabagly",
     "name": "Аксу-Жабаглы — Каньон Аксу",
-    "region": "EAST_KZ",
+    "region": "SOUTH_KZ",
     "difficulty": "HARD",
     "distanceKm": 18.0,
     "elevationGainMeters": 1200,

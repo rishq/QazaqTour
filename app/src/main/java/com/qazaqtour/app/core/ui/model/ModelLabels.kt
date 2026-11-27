@@ -12,6 +12,7 @@ val Region.labelRes: Int
         Region.BURABAY -> R.string.region_burabay
         Region.MANGYSTAU -> R.string.region_mangystau
         Region.EAST_KZ -> R.string.region_east_kz
+        Region.SOUTH_KZ -> R.string.region_south_kz
     }
 
 val Difficulty.labelRes: Int

@@ -28,6 +28,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -66,6 +67,11 @@ import com.qazaqtour.app.R
 import com.qazaqtour.app.core.domain.util.AppLanguage
 import com.qazaqtour.app.core.ui.model.labelRes
 
+data class AdvisorResponse(
+    val text: String,
+    val isOffline: Boolean
+)
+
 class AiTrailAdvisor(
     private val api: GeminiApi,
     private val apiKey: String,
@@ -73,19 +79,24 @@ class AiTrailAdvisor(
 ) {
     private fun str(resId: Int, vararg args: Any): String {
         return context?.getString(resId, *args) ?: when (resId) {
-            R.string.advisor_offline_recommendation -> "\uD83C\uDFD4\uFE0F \u041B\u043E\u043A\u0430\u043B\u044C\u043D\u0430\u044F \u0440\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0430\u0446\u0438\u044F (\u041E\u0444\u043B\u0430\u0439\u043D-\u0440\u0435\u0436\u0438\u043C):\n\u0420\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0443\u0435\u043C: \u00AB${args.getOrNull(0)}\u00BB (${args.getOrNull(1)}).\n\u2022 \u0421\u043B\u043E\u0436\u043D\u043E\u0441\u0442\u044C: ${args.getOrNull(2)}\n\u2022 \u0414\u0438\u0441\u0442\u0430\u043D\u0446\u0438\u044F: ${args.getOrNull(3)}\n\u2022 \u041C\u043E\u0431\u0438\u043B\u044C\u043D\u0430\u044F \u0441\u0432\u044F\u0437\u044C: ${args.getOrNull(4)}"
+            R.string.advisor_offline_recommendation -> "[Offline Recommendation]:\nTrail: ${args.getOrNull(0)} (${args.getOrNull(1)}).\nDifficulty: ${args.getOrNull(2)}\nDistance: ${args.getOrNull(3)}\nCell: ${args.getOrNull(4)}"
             R.string.advisor_no_match -> "No matching trails found."
             R.string.trail_cell_yes -> "Yes"
             R.string.trail_cell_no -> "No"
             R.string.unit_format_distance_km -> "${args.getOrNull(0)} km"
             R.string.advisor_error_network -> "Failed to get recommendation. Check your network."
+            R.string.advisor_kw_almaty -> "almat,\u0430\u043B\u043C\u0430\u0442"
+            R.string.advisor_kw_burabay -> "bura,borov,\u0431\u0443\u0440\u0430,\u0431\u043E\u0440\u043E\u0432"
+            R.string.advisor_kw_kolsay -> "kols,chary,\u043A\u043E\u043B\u044C\u0441,\u0448\u0430\u0440\u044B\u043D"
+            R.string.advisor_kw_easy -> "eas,kid,fam,\u043B\u0435\u0433\u043A,\u0441\u0435\u043C"
+            R.string.advisor_kw_hard -> "hard,tough,\u0441\u043B\u043E\u0436\u043D,\u043F\u0438\u043A"
             else -> ""
         }
     }
 
-    suspend fun recommend(userQuery: String, catalog: List<Trail>): Result<String> = try {
+    suspend fun recommend(userQuery: String, catalog: List<Trail>): Result<AdvisorResponse> = try {
         if (apiKey.isBlank()) {
-            Result.success(fallbackOfflineRecommendation(userQuery, catalog))
+            Result.success(AdvisorResponse(fallbackOfflineRecommendation(userQuery, catalog), isOffline = true))
         } else {
             val langCode = AppLanguage.current().code
             val contextTrails = catalog.joinToString("\n") {
@@ -101,33 +112,46 @@ class AiTrailAdvisor(
                 apiKey = apiKey,
                 body = GeminiRequest(listOf(GeminiContent(listOf(GeminiPart(prompt)))))
             )
-            Result.success(response.candidates.firstOrNull()?.content?.parts?.firstOrNull()?.text
-                ?: fallbackOfflineRecommendation(userQuery, catalog)
-            )
+            val apiText = response.candidates.firstOrNull()?.content?.parts?.firstOrNull()?.text
+            if (apiText != null) {
+                Result.success(AdvisorResponse(apiText, isOffline = false))
+            } else {
+                Result.success(AdvisorResponse(fallbackOfflineRecommendation(userQuery, catalog), isOffline = true))
+            }
         }
     } catch (exception: CancellationException) {
         throw exception
     } catch (_: Throwable) {
-        Result.success(fallbackOfflineRecommendation(userQuery, catalog))
+        Result.success(AdvisorResponse(fallbackOfflineRecommendation(userQuery, catalog), isOffline = true))
     }
 
     private fun fallbackOfflineRecommendation(query: String, catalog: List<Trail>): String {
         val q = query.lowercase()
-        val match = catalog.maxByOrNull { t ->
+        val easyKw = str(R.string.advisor_kw_easy).split(",").map { it.trim().lowercase() }.filter { it.isNotEmpty() }
+        val hardKw = str(R.string.advisor_kw_hard).split(",").map { it.trim().lowercase() }.filter { it.isNotEmpty() }
+        val buraKw = str(R.string.advisor_kw_burabay).split(",").map { it.trim().lowercase() }.filter { it.isNotEmpty() }
+        val kolsKw = str(R.string.advisor_kw_kolsay).split(",").map { it.trim().lowercase() }.filter { it.isNotEmpty() }
+        val almaKw = str(R.string.advisor_kw_almaty).split(",").map { it.trim().lowercase() }.filter { it.isNotEmpty() }
+
+        var bestScore = 0
+        var bestTrail: Trail? = null
+        for (t in catalog) {
             var score = 0
             val regLabel = str(t.region.labelRes).lowercase()
             if (t.name.lowercase().contains(q) || regLabel.contains(q)) score += 10
-            if (q.contains("eas") || q.contains("fam") || q.contains("kid") || q.contains("\u043B\u0435\u0433\u043A") || q.contains("\u0441\u0435\u043C") || q.contains("\u0431\u0430\u043B\u0430")) {
-                if (t.difficulty.name == "EASY") score += 5
+            if (easyKw.any { q.contains(it) } && t.difficulty.name == "EASY") score += 5
+            if (hardKw.any { q.contains(it) } && t.difficulty.name == "HARD") score += 5
+            if (buraKw.any { q.contains(it) } && t.region.name == "BURABAY") score += 8
+            if (kolsKw.any { q.contains(it) } && t.region.name == "KOLSAY") score += 8
+            if (almaKw.any { q.contains(it) } && t.region.name == "ALMATY") score += 6
+
+            if (score > bestScore) {
+                bestScore = score
+                bestTrail = t
             }
-            if (q.contains("hard") || q.contains("tough") || q.contains("\u0441\u043B\u043E\u0436\u043D") || q.contains("\u049B\u0438\u044B\u043D") || q.contains("\u043F\u0438\u043A")) {
-                if (t.difficulty.name == "HARD") score += 5
-            }
-            if ((q.contains("bura") || q.contains("\u0431\u0443\u0440\u0430")) && t.region.name == "BURABAY") score += 8
-            if ((q.contains("kols") || q.contains("chary") || q.contains("\u043A\u043E\u043B\u044C\u0441") || q.contains("\u0448\u0430\u0440\u044B\u043D")) && t.region.name == "KOLSAY") score += 8
-            if ((q.contains("almat") || q.contains("\u0430\u043B\u043C\u0430\u0442")) && t.region.name == "ALMATY") score += 6
-            score
-        } ?: return str(R.string.advisor_no_match)
+        }
+        val match = if (bestScore > 0) bestTrail else null
+        if (match == null) return str(R.string.advisor_no_match)
 
         val cellStatus = if (match.infrastructure.hasCellSignal) {
             str(R.string.trail_cell_yes)
@@ -154,7 +178,8 @@ class AiTrailAdvisor(
 data class AiAdvisorUiState(
     val query: String = "",
     val isLoading: Boolean = false,
-    val recommendation: String? = null
+    val recommendation: String? = null,
+    val isOffline: Boolean = false
 )
 
 class AiAdvisorViewModel(
@@ -176,13 +201,14 @@ class AiAdvisorViewModel(
 
         askJob?.cancel()
         askJob = viewModelScope.launch {
-            _uiState.update { it.copy(query = queryText, isLoading = true, recommendation = null) }
+            _uiState.update { it.copy(query = queryText, isLoading = true, recommendation = null, isOffline = false) }
             val trails = trailRepository.allTrails.first()
             val result = advisor.recommend(queryText, trails)
             _uiState.update {
                 it.copy(
                     isLoading = false,
-                    recommendation = result.getOrElse { advisor.getNetworkErrorMessage() }
+                    recommendation = result.getOrNull()?.text ?: advisor.getNetworkErrorMessage(),
+                    isOffline = result.getOrNull()?.isOffline ?: false
                 )
             }
         }
@@ -295,13 +321,30 @@ fun AiAdvisorSheet(
                     shape = RoundedCornerShape(14.dp),
                     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer)
                 ) {
-                    Text(
-                        text = formatAdvisorText(state.recommendation.orEmpty()),
-                        fontSize = 13.sp,
-                        lineHeight = 20.sp,
-                        color = MaterialTheme.colorScheme.onSecondaryContainer,
-                        modifier = Modifier.padding(16.dp)
-                    )
+                    Column {
+                        if (state.isOffline) {
+                            Surface(
+                                color = MaterialTheme.colorScheme.surfaceVariant,
+                                shape = RoundedCornerShape(8.dp),
+                                modifier = Modifier.padding(start = 16.dp, top = 12.dp)
+                            ) {
+                                Text(
+                                    text = stringResource(R.string.advisor_offline_mode_badge),
+                                    fontSize = 11.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                                )
+                            }
+                        }
+                        Text(
+                            text = formatAdvisorText(state.recommendation.orEmpty()),
+                            fontSize = 13.sp,
+                            lineHeight = 20.sp,
+                            color = MaterialTheme.colorScheme.onSecondaryContainer,
+                            modifier = Modifier.padding(16.dp)
+                        )
+                    }
                 }
             }
 

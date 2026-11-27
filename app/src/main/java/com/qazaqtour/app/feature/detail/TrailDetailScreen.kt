@@ -368,26 +368,42 @@ fun TrailDetailScreen(
 
                             Spacer(modifier = Modifier.height(16.dp))
 
-                            // Key Stats Row
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.SpaceAround
-                            ) {
-                                Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                    Text(stringResource(R.string.activity_metrics_distance), fontSize = 11.sp, color = TextMuted)
-                                    Text("${trail.distanceKm} ${stringResource(R.string.unit_km)}", fontSize = 16.sp, fontWeight = FontWeight.Bold)
-                                }
-                                Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                    Text(stringResource(R.string.trail_elevation_gain_label), fontSize = 11.sp, color = TextMuted)
-                                    Text("+${trail.elevationGainMeters} ${stringResource(R.string.unit_m)}", fontSize = 16.sp, fontWeight = FontWeight.Bold)
-                                }
-                                Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                    Text(stringResource(R.string.trail_time_label), fontSize = 11.sp, color = TextMuted)
+                            // Key Stats Row or POI indicator
+                            if (trail.distanceKm <= 0.0) {
+                                Surface(
+                                    color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f),
+                                    shape = RoundedCornerShape(10.dp),
+                                    modifier = Modifier.fillMaxWidth()
+                                ) {
                                     Text(
-                                        "${trail.durationMinutes / 60} ${stringResource(R.string.unit_h)} ${trail.durationMinutes % 60} ${stringResource(R.string.unit_min)}",
-                                        fontSize = 16.sp,
-                                        fontWeight = FontWeight.Bold
+                                        text = stringResource(R.string.trail_point_of_interest),
+                                        fontSize = 14.sp,
+                                        fontWeight = FontWeight.SemiBold,
+                                        color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                        modifier = Modifier.padding(12.dp)
                                     )
+                                }
+                            } else {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.SpaceAround
+                                ) {
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        Text(stringResource(R.string.activity_metrics_distance), fontSize = 11.sp, color = TextMuted)
+                                        Text("${trail.distanceKm} ${stringResource(R.string.unit_km)}", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                    }
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        Text(stringResource(R.string.trail_elevation_gain_label), fontSize = 11.sp, color = TextMuted)
+                                        Text("+${trail.elevationGainMeters} ${stringResource(R.string.unit_m)}", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                    }
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        Text(stringResource(R.string.trail_time_label), fontSize = 11.sp, color = TextMuted)
+                                        Text(
+                                            "${trail.durationMinutes / 60} ${stringResource(R.string.unit_h)} ${trail.durationMinutes % 60} ${stringResource(R.string.unit_min)}",
+                                            fontSize = 16.sp,
+                                            fontWeight = FontWeight.Bold
+                                        )
+                                    }
                                 }
                             }
                         }
@@ -625,7 +641,7 @@ fun TrailDetailScreen(
                         Text(stringResource(R.string.common_share))
                     }
 
-                    if (state.exportSuccessMessageRes != null) {
+                    state.exportSuccessMessageRes?.let { msgRes ->
                         Spacer(modifier = Modifier.height(12.dp))
                         Surface(
                             color = Color(0xFFE8F5E9),
@@ -633,7 +649,7 @@ fun TrailDetailScreen(
                             modifier = Modifier.fillMaxWidth()
                         ) {
                             Text(
-                                text = stringResource(state.exportSuccessMessageRes!!),
+                                text = stringResource(msgRes),
                                 fontSize = 13.sp,
                                 color = MountainGreenPrimary,
                                 modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)

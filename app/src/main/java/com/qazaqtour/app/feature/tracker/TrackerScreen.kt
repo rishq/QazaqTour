@@ -444,16 +444,18 @@ fun TrackerScreen(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
-                    Text(
-                        text = stringResource(state.saveMessageRes!!),
-                        fontSize = 13.sp,
-                        color = MountainGreenPrimary,
-                        modifier = Modifier.weight(1f)
-                    )
-                    if (state.savedActivityId != null) {
+                    state.saveMessageRes?.let { msgRes ->
+                        Text(
+                            text = stringResource(msgRes),
+                            fontSize = 13.sp,
+                            color = MountainGreenPrimary,
+                            modifier = Modifier.weight(1f)
+                        )
+                    }
+                    state.savedActivityId?.let { activityId ->
                         Spacer(modifier = Modifier.width(8.dp))
                         Button(
-                            onClick = { onNavigateToActivityDetail(state.savedActivityId!!) },
+                            onClick = { onNavigateToActivityDetail(activityId) },
                             shape = RoundedCornerShape(8.dp),
                             contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
                             colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)

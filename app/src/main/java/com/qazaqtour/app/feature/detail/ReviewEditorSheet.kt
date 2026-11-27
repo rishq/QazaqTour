@@ -189,11 +189,8 @@ fun ReviewEditorSheet(
             ) {
                 Icon(Icons.Default.CalendarToday, contentDescription = null, modifier = Modifier.size(16.dp))
                 Spacer(modifier = Modifier.width(8.dp))
-                val dateText = if (visitedAt != null) {
-                    dateFormat.format(Date(visitedAt!!))
-                } else {
-                    stringResource(R.string.review_select_date)
-                }
+                val dateText = visitedAt?.let { dateFormat.format(Date(it)) }
+                    ?: stringResource(R.string.review_select_date)
                 Text(dateText)
             }
 

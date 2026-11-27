@@ -62,7 +62,7 @@ val appModule = module {
     single { UserPreferencesDataStore(androidContext()) }
 
     // Repositories
-    single { TrailRepository(androidContext(), get(), get(), get()) }
+    single { TrailRepository(androidContext(), get(), get(), get(), get()) }
     single { TrackingRepository(get(), get(), get()) }
     factory { TrackMetricsCalculator() }
     factory { com.qazaqtour.app.core.domain.util.GpxExporter() }

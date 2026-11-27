@@ -192,6 +192,12 @@ interface TrailCompletionDao {
     suspend fun deleteAllUserCompletions(userId: String = "local")
 }
 
+data class TrailRatingStats(
+    val trailId: String,
+    val avgRating: Double,
+    val reviewCount: Int
+)
+
 @Dao
 interface TrailReviewDao {
     @Query("SELECT * FROM trail_reviews WHERE trailId = :trailId AND deletedAtMillis IS NULL ORDER BY createdAtMillis DESC")
@@ -208,6 +214,9 @@ interface TrailReviewDao {
 
     @Query("SELECT COALESCE(AVG(rating), 0.0) FROM trail_reviews WHERE trailId = :trailId AND deletedAtMillis IS NULL")
     fun getAverageRating(trailId: String): Flow<Double>
+
+    @Query("SELECT trailId, COALESCE(AVG(rating), 0.0) as avgRating, COUNT(*) as reviewCount FROM trail_reviews WHERE deletedAtMillis IS NULL GROUP BY trailId")
+    fun getAllTrailRatingStats(): Flow<List<TrailRatingStats>>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertReview(review: TrailReviewEntity)

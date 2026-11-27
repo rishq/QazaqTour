@@ -8,7 +8,7 @@
 
 * **Офлайн-каталог маршрутов:** База популярных троп (БАО, Кок-Жайляу, Кольсайские озёра, Чарынский каньон, Скала Окжетпес) с фильтрацией по регионам и сложности, работающая полностью без интернета.
 * **Инфраструктура нацпарков:** Прозрачная информация о наличии сотовой связи, родников, санитарных зон и экосборов.
-* **Картография Mapbox & GPX:** Интерактивная векторная карта с полилиниями треков, высотными профилями и экспортом в стандартный `.gpx`.
+* **Картография MapLibre & GPX:** Интерактивная векторная карта с полилиниями треков, высотными профилями и экспортом в стандартный `.gpx`.
 * **Фоновый GPS-трекер:** Запись пройденного пути, расчет реальной дистанции (фильтр Гаверсинуса < 25м) и сглаженного набора высоты даже при заблокированном экране.
 * **Эко-сигнал:** Быстрая фиксация геометок скоплений мусора и повреждений инфраструктуры для передачи службам нацпарков.
 * **AI Trail Advisor:** Встроенный умный помощник на базе Google Gemini API (RAG-lite поверх локальной базы троп) с автоматическим переключением в офлайн-режим.
@@ -22,20 +22,19 @@
 * **DI:** Koin (быстрая сборка, отсутствие сложной генерации).
 * **Локальные данные:** Room Database, Preferences DataStore.
 * **Сеть:** Retrofit 2, OkHttp 3, Kotlinx Serialization.
-* **Карты & Геолокация:** Mapbox Maps SDK v11 (`maps-compose`), Google Play Services Location (`FusedLocationProviderClient`).
+* **Карты & Геолокация:** MapLibre Maps SDK (`org.maplibre.gl:android-sdk`), Google Play Services Location (`FusedLocationProviderClient`).
 * **ИИ:** Google Gemini 2.5 Flash API.
 
 ---
 
 ## 🚀 Быстрый старт
 
-1. Склонируйте репозиторий и переключитесь на ветку `dev-clean`:
+1. Склонируйте репозиторий:
    ```bash
-   git checkout dev-clean
+   git clone https://github.com/rishq/QazaqTour.git
    ```
 2. Откройте проект в **Android Studio Ladybug** (или новее).
-3. Добавьте ваш Mapbox Public Token в `app/src/main/res/values/mapbox_access_token.xml` (скопируйте из `mapbox_access_token.xml.example`).
-4. (Опционально) Укажите ключ Gemini API в `local.properties`:
+3. (Опционально) Укажите ключ Gemini API в `local.properties`:
    ```properties
    GEMINI_API_KEY=your_gemini_api_key
    ```
