@@ -184,6 +184,7 @@ val appModule = module {
         )
     }
     viewModel { com.qazaqtour.app.feature.profile.EditProfileViewModel(get()) }
+    viewModel { com.qazaqtour.app.feature.achievements.AchievementsViewModel(get()) }
     viewModel { AiAdvisorViewModel(get(), get()) }
     viewModel { FavoritesViewModel(get(), get()) }
 }

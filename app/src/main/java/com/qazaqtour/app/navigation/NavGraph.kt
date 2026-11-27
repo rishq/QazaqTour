@@ -28,6 +28,10 @@ import androidx.compose.material.icons.filled.Timeline
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SnackbarDuration
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -44,6 +48,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -123,11 +128,31 @@ fun QazaqTourAppNavigation(
     navController: NavHostController = rememberNavController()
 ) {
     val prefs: UserPreferencesDataStore = koinInject()
+    val achievementsRepository: com.qazaqtour.app.core.domain.repository.AchievementsRepository = koinInject()
     val onboardingSeen by prefs.onboardingSeenFlow.collectAsState(initial = true)
     val scope = rememberCoroutineScope()
+    val context = LocalContext.current
+    val snackbarHostState = remember { SnackbarHostState() }
     var showAiAdvisor by remember { mutableStateOf(false) }
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = navBackStackEntry?.destination?.route
+
+    LaunchedEffect(Unit) {
+        achievementsRepository.events.collect { unlocked ->
+            val titleRes = com.qazaqtour.app.core.domain.util.AchievementEngine.titleResFor(unlocked.achievementId)
+            val title = context.getString(titleRes)
+            val message = context.getString(R.string.achievements_unlocked_snackbar, title)
+            val actionLabel = context.getString(R.string.achievements_view_btn)
+            val result = snackbarHostState.showSnackbar(
+                message = message,
+                actionLabel = actionLabel,
+                duration = SnackbarDuration.Short
+            )
+            if (result == SnackbarResult.ActionPerformed) {
+                navController.navigate(Screen.Achievements.route)
+            }
+        }
+    }
 
     LaunchedEffect(onboardingSeen) {
         if (!onboardingSeen && currentRoute == Screen.Catalog.route) {
@@ -140,6 +165,7 @@ fun QazaqTourAppNavigation(
     val showBottomBar = currentRoute in BottomNavItems.map { it.route }
 
     Scaffold(
+        snackbarHost = { SnackbarHost(snackbarHostState) },
         bottomBar = {
             if (showBottomBar) {
                 FloatingIslandBottomBar(
@@ -265,6 +291,14 @@ fun QazaqTourAppNavigation(
 
             composable(Screen.Help.route) {
                 HelpScreen(onBackClick = { navController.popBackStack() })
+            }
+
+            composable(Screen.Achievements.route) {
+                val achievementsViewModel: com.qazaqtour.app.feature.achievements.AchievementsViewModel = koinViewModel()
+                com.qazaqtour.app.feature.achievements.AchievementsScreen(
+                    viewModel = achievementsViewModel,
+                    onBackClick = { navController.popBackStack() }
+                )
             }
 
             composable(

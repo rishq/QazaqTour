@@ -44,7 +44,7 @@
 | Фаза 6 | Экран активности и трекер | ВЫПОЛНЕНО | feat(profile): phase 6 activity detail & tracker integration | ActivityDetailScreen, TrackMapView, Douglas-Peucker simplifier, 2x3 metrics, elevation chart, inline edit, link/unlink trail, photos, GPX export, TrackerScreen activity types & open snackbar |
 | Фаза 7 | Списки и пройденные | ВЫПОЛНЕНО | feat(profile): phase 7 lists and completions | TrailListDetailScreen, TrailListDetailViewModel, FavoritesScreen with TrailListsContent and offline drilldown, TrailDetailScreen favorite toggle, list membership bottom sheet, mark completed with DatePicker and completions menu |
 | Фаза 8 | Отзывы и фото | ВЫПОЛНЕНО | feat(profile): phase 8 reviews and photos | ReviewEditorSheet with stars/text/date/photos, TrailDetailScreen reviews section with real average/count, my review card with edit & delete, photos integration |
-| Фаза 9 | Достижения | ОЖИДАЕТ | | |
+| Фаза 9 | Достижения | ВЫПОЛНЕНО | feat(profile): phase 9 achievements screen | AchievementsScreen with 2-column grid, progress bars, unlock dates, level colors, unlockedAt tracking, and NavGraph event listener with unlock snackbar |
 | Фаза 10 | Настройки (язык, единицы, экспорт, удаление) | ОЖИДАЕТ | | |
 | Фаза 11 | Локализация контента (маршруты, AI, TTS, уведомление) | ОЖИДАЕТ | | |
 | Фаза 12 | Финал и DoD | ОЖИДАЕТ | | |

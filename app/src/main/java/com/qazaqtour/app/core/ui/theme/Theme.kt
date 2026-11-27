@@ -21,6 +21,9 @@ val SurfaceCard = Color(0xFFFFFFFF)
 val TextDark = Color(0xFF1C1B1F)
 val TextMuted = Color(0xFF616161)
 val EcoRed = Color(0xFFD32F2F)
+val LevelBronze = Color(0xFFCD7F32)
+val LevelSilver = Color(0xFFC0C0C0)
+val LevelGold = Color(0xFFFFD700)
 
 private val LightColorScheme = lightColorScheme(
     primary = MountainGreenPrimary,

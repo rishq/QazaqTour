@@ -21,7 +21,8 @@ data class AchievementProgress(
     val id: String,
     val current: Double,
     val target: Double,
-    val isUnlocked: Boolean
+    val isUnlocked: Boolean,
+    val unlockedAtMillis: Long? = null
 )
 
 object AchievementEngine {

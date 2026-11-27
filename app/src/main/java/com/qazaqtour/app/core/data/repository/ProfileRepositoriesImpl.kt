@@ -581,11 +581,12 @@ class AchievementsRepositoryImpl(
 
     override fun progress(): Flow<List<AchievementProgress>> {
         return achievementDao.getUnlockedAchievements().map { unlockedEntities ->
-            val unlockedSet = unlockedEntities.map { it.achievementId }.toSet()
+            val unlockedMap = unlockedEntities.associate { it.achievementId to it.unlockedAtMillis }
             val snapshot = buildSnapshot()
             AchievementEngine.evaluate(snapshot).map { prog ->
-                if (unlockedSet.contains(prog.id)) {
-                    prog.copy(isUnlocked = true)
+                val date = unlockedMap[prog.id]
+                if (date != null) {
+                    prog.copy(isUnlocked = true, unlockedAtMillis = date)
                 } else {
                     prog
                 }
