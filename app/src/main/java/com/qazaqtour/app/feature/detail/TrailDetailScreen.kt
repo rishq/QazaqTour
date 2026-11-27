@@ -1,6 +1,8 @@
 package com.qazaqtour.app.feature.detail
 
+import android.content.Context
 import android.content.Intent
+import android.net.Uri
 import androidx.annotation.StringRes
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -14,19 +16,22 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Add
-import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.BookmarkBorder
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.CheckCircleOutline
 import androidx.compose.material.icons.filled.CloudDownload
+import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.DeleteOutline
 import androidx.compose.material.icons.filled.DownloadDone
+import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.Map
@@ -60,13 +65,14 @@ import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -74,15 +80,19 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import coil.compose.AsyncImage
 import com.qazaqtour.app.R
 import com.qazaqtour.app.core.data.local.ListWithCount
 import com.qazaqtour.app.core.data.local.TrailCompletionEntity
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.Review
 import com.qazaqtour.app.core.domain.model.Trail
+import com.qazaqtour.app.core.domain.model.UserPhoto
 import com.qazaqtour.app.core.domain.repository.CompletionsRepository
 import com.qazaqtour.app.core.domain.repository.ListsRepository
+import com.qazaqtour.app.core.domain.repository.PhotosRepository
 import com.qazaqtour.app.core.domain.repository.ReviewsRepository
+import com.qazaqtour.app.core.domain.util.ImageProcessor
 import com.qazaqtour.app.core.domain.util.ListNameValidationResult
 import com.qazaqtour.app.core.domain.util.ListNameValidator
 import com.qazaqtour.app.core.ui.components.DifficultyBadge
@@ -98,15 +108,18 @@ import com.qazaqtour.app.core.ui.model.labelRes
 import com.qazaqtour.app.core.ui.state.UiState
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -122,7 +135,8 @@ class TrailDetailViewModel(
     private val trailRepository: TrailRepository,
     private val reviewsRepository: ReviewsRepository,
     private val listsRepository: ListsRepository,
-    private val completionsRepository: CompletionsRepository
+    private val completionsRepository: CompletionsRepository,
+    private val photosRepository: PhotosRepository
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(TrailDetailUiState())
@@ -146,6 +160,15 @@ class TrailDetailViewModel(
 
     val completions: StateFlow<List<TrailCompletionEntity>> = completionsRepository.completionsForTrail(trailId)
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
+    val myReview: StateFlow<Review?> = reviewsRepository.myReviewForTrail(trailId)
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), null)
+
+    @OptIn(ExperimentalCoroutinesApi::class)
+    val myReviewPhotos: StateFlow<List<UserPhoto>> = myReview.flatMapLatest { rev ->
+        if (rev != null) photosRepository.forReview(rev.id)
+        else flowOf(emptyList())
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     init {
         loadTrail()
@@ -176,9 +199,40 @@ class TrailDetailViewModel(
         }
     }
 
-    fun submitReview(rating: Int, text: String) {
+    fun submitReview(
+        context: Context,
+        rating: Int,
+        text: String,
+        visitedAt: Long?,
+        pendingUris: List<Uri>,
+        pendingFiles: List<File>
+    ) {
         viewModelScope.launch {
-            reviewsRepository.upsertMyReview(trailId, rating, text, System.currentTimeMillis())
+            val reviewId = reviewsRepository.upsertMyReview(trailId, rating, text, visitedAt)
+            pendingUris.forEach { uri ->
+                val processed = ImageProcessor.processPhoto(context, uri)
+                if (processed != null) {
+                    photosRepository.addFromCamera(photoFile = processed, trailId = trailId, reviewId = reviewId)
+                } else {
+                    photosRepository.addFromUri(uri = uri, trailId = trailId, reviewId = reviewId)
+                }
+            }
+            pendingFiles.forEach { file ->
+                photosRepository.addFromCamera(photoFile = file, trailId = trailId, reviewId = reviewId)
+            }
+        }
+    }
+
+    fun deleteMyReview() {
+        val rev = myReview.value ?: return
+        viewModelScope.launch {
+            reviewsRepository.softDelete(rev.id)
+        }
+    }
+
+    fun deletePhoto(photoId: String) {
+        viewModelScope.launch {
+            photosRepository.softDelete(photoId)
         }
     }
 
@@ -232,6 +286,8 @@ fun TrailDetailScreen(
     val allLists by viewModel.allLists.collectAsState()
     val isCompleted by viewModel.isCompleted.collectAsState()
     val completions by viewModel.completions.collectAsState()
+    val myReview by viewModel.myReview.collectAsState()
+    val myReviewPhotos by viewModel.myReviewPhotos.collectAsState()
     val context = LocalContext.current
 
     var showListSheet by remember { mutableStateOf(false) }
@@ -240,6 +296,8 @@ fun TrailDetailScreen(
     var showCreateListDialog by remember { mutableStateOf(false) }
     var newListNameInput by remember { mutableStateOf("") }
     var newListNameValidation by remember { mutableStateOf<ListNameValidationResult>(ListNameValidationResult.Valid) }
+    var showReviewEditor by remember { mutableStateOf(false) }
+    var showDeleteReviewDialog by remember { mutableStateOf(false) }
 
     Scaffold(
         modifier = modifier.fillMaxSize(),
@@ -274,8 +332,6 @@ fun TrailDetailScreen(
             is UiState.Success -> {
                 val trail = result.data
                 val reviews by viewModel.reviews.collectAsState()
-                var newRating by remember { mutableIntStateOf(5) }
-                var newReviewText by remember { mutableStateOf("") }
 
                 Column(
                     modifier = Modifier
@@ -590,13 +646,13 @@ fun TrailDetailScreen(
 
                     Spacer(modifier = Modifier.height(20.dp))
 
-                    // Reviews & Ratings Section
+                    // Reviews & Ratings Section (Phase 8 full implementation)
                     Card(
                         modifier = Modifier.fillMaxWidth(),
                         shape = RoundedCornerShape(16.dp),
                         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
                     ) {
-                        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                             val avg = if (reviews.isEmpty()) 0.0 else reviews.sumOf { it.rating }.toDouble() / reviews.size
                             Row(
                                 modifier = Modifier.fillMaxWidth(),
@@ -605,54 +661,122 @@ fun TrailDetailScreen(
                             ) {
                                 Text("${stringResource(R.string.trail_reviews_title)} (${reviews.size})", fontSize = 16.sp, fontWeight = FontWeight.Bold)
                                 if (reviews.isNotEmpty()) {
-                                    Text("★ ${String.format(java.util.Locale.US, "%.1f", avg)}", fontWeight = FontWeight.Bold, color = Color(0xFFF57F17))
+                                    Text("★ ${String.format(Locale.US, "%.1f", avg)}", fontWeight = FontWeight.Bold, color = Color(0xFFF57F17))
                                 }
                             }
 
-                            reviews.forEach { rev ->
-                                Column(modifier = Modifier.fillMaxWidth()) {
-                                    Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
-                                        Text("${rev.authorName} · ${"★".repeat(rev.rating)}", fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
-                                        val dateStr = java.text.SimpleDateFormat("dd.MM.yyyy", java.util.Locale.getDefault()).format(rev.createdAtMillis)
-                                        Text(dateStr, fontSize = 11.sp, color = TextMuted)
+                            // 1. User's Own Review Card (if exists)
+                            val userReview = myReview
+                            if (userReview != null) {
+                                Card(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    shape = RoundedCornerShape(12.dp),
+                                    colors = CardDefaults.cardColors(containerColor = MountainGreenPrimary.copy(alpha = 0.06f))
+                                ) {
+                                    Column(modifier = Modifier.padding(12.dp)) {
+                                        Row(
+                                            modifier = Modifier.fillMaxWidth(),
+                                            horizontalArrangement = Arrangement.SpaceBetween,
+                                            verticalAlignment = Alignment.CenterVertically
+                                        ) {
+                                            Text(
+                                                text = stringResource(R.string.trail_your_review),
+                                                style = MaterialTheme.typography.labelMedium,
+                                                color = MountainGreenPrimary,
+                                                fontWeight = FontWeight.Bold
+                                            )
+                                            Row {
+                                                IconButton(
+                                                    onClick = { showReviewEditor = true },
+                                                    modifier = Modifier.size(30.dp)
+                                                ) {
+                                                    Icon(Icons.Default.Edit, contentDescription = null, tint = MountainGreenPrimary, modifier = Modifier.size(16.dp))
+                                                }
+                                                IconButton(
+                                                    onClick = { showDeleteReviewDialog = true },
+                                                    modifier = Modifier.size(30.dp)
+                                                ) {
+                                                    Icon(Icons.Default.Delete, contentDescription = null, tint = MaterialTheme.colorScheme.error, modifier = Modifier.size(16.dp))
+                                                }
+                                            }
+                                        }
+
+                                        Spacer(modifier = Modifier.height(4.dp))
+                                        Row(verticalAlignment = Alignment.CenterVertically) {
+                                            Text("★".repeat(userReview.rating), color = Color(0xFFFFB300), fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                                            Spacer(modifier = Modifier.width(8.dp))
+                                            val dateStr = SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()).format(Date(userReview.createdAtMillis))
+                                            Text(dateStr, fontSize = 11.sp, color = TextMuted)
+                                        }
+
+                                        if (userReview.text.isNotBlank()) {
+                                            Spacer(modifier = Modifier.height(4.dp))
+                                            Text(userReview.text, fontSize = 13.sp)
+                                        }
+
+                                        // Attached Photos for this review
+                                        if (myReviewPhotos.isNotEmpty()) {
+                                            Spacer(modifier = Modifier.height(8.dp))
+                                            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                                items(myReviewPhotos, key = { it.id }) { photo ->
+                                                    val photoFile = remember(photo.fileName) {
+                                                        File(context.filesDir, "photos/${photo.fileName}")
+                                                    }
+                                                    AsyncImage(
+                                                        model = photoFile,
+                                                        contentDescription = null,
+                                                        contentScale = ContentScale.Crop,
+                                                        modifier = Modifier
+                                                            .size(60.dp)
+                                                            .clip(RoundedCornerShape(8.dp))
+                                                    )
+                                                }
+                                            }
+                                        }
                                     }
-                                    Text(rev.text, fontSize = 13.sp, color = TextMuted)
+                                }
+                            } else {
+                                // Write Review Button
+                                OutlinedButton(
+                                    onClick = { showReviewEditor = true },
+                                    modifier = Modifier.fillMaxWidth(),
+                                    shape = RoundedCornerShape(12.dp)
+                                ) {
+                                    Icon(Icons.Default.Star, contentDescription = null, modifier = Modifier.size(18.dp), tint = Color(0xFFFFB300))
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text(stringResource(R.string.trail_write_review))
                                 }
                             }
 
-                            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                                Text(stringResource(R.string.review_rating_label), fontSize = 12.sp, color = TextMuted)
-                                (1..5).forEach { star ->
-                                    IconButton(onClick = { newRating = star }, modifier = Modifier.size(28.dp)) {
-                                        Icon(
-                                            Icons.Default.Star,
-                                            contentDescription = "$star",
-                                            tint = if (star <= newRating) Color(0xFFFFB300) else Color.LightGray,
-                                            modifier = Modifier.size(20.dp)
-                                        )
+                            Spacer(modifier = Modifier.height(8.dp))
+
+                            // 2. Other reviews list
+                            val otherReviews = reviews.filter { it.id != userReview?.id }
+                            if (otherReviews.isEmpty() && userReview == null) {
+                                Text(
+                                    text = stringResource(R.string.trail_no_reviews),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = TextMuted
+                                )
+                            } else {
+                                otherReviews.forEach { rev ->
+                                    Column(modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
+                                        Row(
+                                            horizontalArrangement = Arrangement.SpaceBetween,
+                                            modifier = Modifier.fillMaxWidth(),
+                                            verticalAlignment = Alignment.CenterVertically
+                                        ) {
+                                            Text(rev.authorName, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                                            val dateStr = SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()).format(Date(rev.createdAtMillis))
+                                            Text(dateStr, fontSize = 11.sp, color = TextMuted)
+                                        }
+                                        Text("★".repeat(rev.rating), color = Color(0xFFFFB300), fontSize = 12.sp)
+                                        if (rev.text.isNotBlank()) {
+                                            Spacer(modifier = Modifier.height(2.dp))
+                                            Text(rev.text, fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.85f))
+                                        }
                                     }
                                 }
-                            }
-
-                            OutlinedTextField(
-                                value = newReviewText,
-                                onValueChange = { newReviewText = it },
-                                placeholder = { Text(stringResource(R.string.review_text_hint), fontSize = 13.sp) },
-                                modifier = Modifier.fillMaxWidth(),
-                                shape = RoundedCornerShape(12.dp)
-                            )
-
-                            OutlinedButton(
-                                onClick = {
-                                    if (newReviewText.isNotBlank()) {
-                                        viewModel.submitReview(newRating, newReviewText.trim())
-                                        newReviewText = ""
-                                    }
-                                },
-                                modifier = Modifier.fillMaxWidth(),
-                                shape = RoundedCornerShape(12.dp)
-                            ) {
-                                Text(stringResource(R.string.trail_write_review))
                             }
                         }
                     }
@@ -808,5 +932,49 @@ fun TrailDetailScreen(
         ) {
             DatePicker(state = datePickerState)
         }
+    }
+
+    // Review Editor Sheet
+    if (showReviewEditor) {
+        val existingRev = myReview
+        ReviewEditorSheet(
+            isEditing = existingRev != null,
+            initialRating = existingRev?.rating ?: 5,
+            initialText = existingRev?.text.orEmpty(),
+            initialVisitedAt = existingRev?.visitedAtMillis,
+            initialPhotos = myReviewPhotos,
+            onDismiss = { showReviewEditor = false },
+            onSubmit = { rating, text, visitedAt, pendingUris, pendingFiles ->
+                viewModel.submitReview(context, rating, text, visitedAt, pendingUris, pendingFiles)
+                showReviewEditor = false
+            },
+            onDeleteExistingPhoto = { photoId ->
+                viewModel.deletePhoto(photoId)
+            }
+        )
+    }
+
+    // Delete Review Confirmation Dialog
+    if (showDeleteReviewDialog) {
+        AlertDialog(
+            onDismissRequest = { showDeleteReviewDialog = false },
+            title = { Text(stringResource(R.string.review_delete)) },
+            text = { Text(stringResource(R.string.review_delete_confirm)) },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        viewModel.deleteMyReview()
+                        showDeleteReviewDialog = false
+                    }
+                ) {
+                    Text(stringResource(R.string.common_delete))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showDeleteReviewDialog = false }) {
+                    Text(stringResource(R.string.common_cancel))
+                }
+            }
+        )
     }
 }

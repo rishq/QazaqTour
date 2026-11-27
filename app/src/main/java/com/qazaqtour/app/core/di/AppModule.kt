@@ -149,7 +149,7 @@ val appModule = module {
     // ViewModels
     viewModel { AuthViewModel(get()) }
     viewModel { CatalogViewModel(get()) }
-    viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get(), get(), get()) }
+    viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get(), get(), get(), get()) }
     viewModel { MapViewModel(get(), get()) }
     viewModel { TrackerViewModel(get(), get(), get()) }
     viewModel { (activityId: Long) ->

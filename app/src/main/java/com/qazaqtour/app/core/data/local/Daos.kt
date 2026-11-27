@@ -203,6 +203,9 @@ interface TrailReviewDao {
     fun getMyReviews(userId: String = "local"): Flow<List<TrailReviewEntity>>
 
     @Query("SELECT * FROM trail_reviews WHERE trailId = :trailId AND userId = :userId AND deletedAtMillis IS NULL LIMIT 1")
+    fun observeMyReviewForTrail(trailId: String, userId: String = "local"): Flow<TrailReviewEntity?>
+
+    @Query("SELECT * FROM trail_reviews WHERE trailId = :trailId AND userId = :userId AND deletedAtMillis IS NULL LIMIT 1")
     suspend fun getMyReviewForTrail(trailId: String, userId: String = "local"): TrailReviewEntity?
 
     @Query("SELECT COALESCE(AVG(rating), 0.0) FROM trail_reviews WHERE trailId = :trailId AND deletedAtMillis IS NULL")

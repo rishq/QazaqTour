@@ -411,16 +411,21 @@ class ReviewsRepositoryImpl(
         }
     }
 
+    override fun myReviewForTrail(trailId: String): Flow<Review?> {
+        return trailReviewDao.observeMyReviewForTrail(trailId).map { it?.toDomain() }
+    }
+
     override suspend fun upsertMyReview(
         trailId: String,
         rating: Int,
         text: String,
         visitedAtMillis: Long?
-    ) = withContext(Dispatchers.IO) {
+    ): String = withContext(Dispatchers.IO) {
         val existing = trailReviewDao.getMyReviewForTrail(trailId)
         val profile = userProfileDao.getProfile()
         val author = profile?.displayName?.ifBlank { "Hiker" } ?: "Hiker"
         val now = System.currentTimeMillis()
+        val reviewId = existing?.id ?: UUID.randomUUID().toString()
 
         if (existing != null) {
             trailReviewDao.insertReview(
@@ -435,7 +440,7 @@ class ReviewsRepositoryImpl(
         } else {
             trailReviewDao.insertReview(
                 TrailReviewEntity(
-                    id = UUID.randomUUID().toString(),
+                    id = reviewId,
                     userId = "local",
                     trailId = trailId,
                     authorName = author,
@@ -449,6 +454,7 @@ class ReviewsRepositoryImpl(
             )
         }
         achievementsRepository.recompute()
+        reviewId
     }
 
     override suspend fun softDelete(reviewId: String) = withContext(Dispatchers.IO) {

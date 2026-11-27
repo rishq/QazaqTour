@@ -74,7 +74,8 @@ interface CompletionsRepository {
 interface ReviewsRepository {
     fun reviewsFor(trailId: String): Flow<List<Review>>
     fun myReviews(): Flow<List<ReviewWithTrail>>
-    suspend fun upsertMyReview(trailId: String, rating: Int, text: String, visitedAtMillis: Long?)
+    fun myReviewForTrail(trailId: String): Flow<Review?>
+    suspend fun upsertMyReview(trailId: String, rating: Int, text: String, visitedAtMillis: Long?): String
     suspend fun softDelete(reviewId: String)
     suspend fun restore(reviewId: String)
     fun averageRating(trailId: String): Flow<Double>
