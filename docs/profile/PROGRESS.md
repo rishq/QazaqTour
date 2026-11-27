@@ -38,8 +38,8 @@
 | Фаза 0 | Подготовка | ВЫПОЛНЕНО | feat(profile): phase 0 preparation & inventory | Базовые тесты пройдены |
 | Фаза 1 | Локализация: инфраструктура и строки | ВЫПОЛНЕНО | feat(profile): phase 1 localization & string migration | Все строки вынесены в ru/kk/en, 0 кириллицы в коде, тесты пройдены |
 | Фаза 2 | База данных v4 и миграция | ВЫПОЛНЕНО | feat(profile): phase 2 database v4 & migration | Сущности Room v4, MIGRATION_3_4, DataStore v4, MigrationTest скомпилирован |
-| Фаза 3 | Чистая доменная логика + тесты | В ПРОЦЕССЕ | | |
-| Фаза 4 | Репозитории, инициализатор, замена CommunityStore | ОЖИДАЕТ | | |
+| Фаза 3 | Чистая доменная логика + тесты | ВЫПОЛНЕНО | feat(profile): phase 3 pure domain logic & tests | ActivityMetricsCalculator, ProfileStats, UnitFormatter, AchievementEngine, TrailMatcher, Validators + 6 test suites |
+| Фаза 4 | Репозитории, инициализатор, замена CommunityStore | В ПРОЦЕССЕ | | |
 | Фаза 5 | Профиль: шапка, статистика, вкладки, ред. | ОЖИДАЕТ | | |
 | Фаза 6 | Экран активности и трекер | ОЖИДАЕТ | | |
 | Фаза 7 | Списки и пройденные | ОЖИДАЕТ | | |
