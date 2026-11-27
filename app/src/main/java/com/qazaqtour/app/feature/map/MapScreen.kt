@@ -105,6 +105,8 @@ import com.google.android.gms.location.Priority
 import com.qazaqtour.app.R
 import com.qazaqtour.app.core.domain.model.RoutePlan
 import com.qazaqtour.app.core.domain.model.TravelMode
+import com.qazaqtour.app.core.ui.theme.LocalMapDarkTheme
+import com.qazaqtour.app.core.ui.theme.MapStyles
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
 import kotlinx.coroutines.launch
@@ -131,8 +133,6 @@ import org.maplibre.android.style.sources.RasterDemSource
 import java.util.Locale
 import kotlin.math.roundToInt
 
-private const val OFFLINE_STYLE = "asset://map/demo-style.json"
-private const val ONLINE_STYLE = "https://tiles.openfreemap.org/styles/liberty"
 private val MapBlack = Color(0xFF111311)
 private val MapGreen = Color(0xFF7BE05A)
 
@@ -297,7 +297,8 @@ fun MapScreen(
     val userGeoJson = remember(state.userLat, state.userLon) {
         buildUserGeoJson(state.userLat, state.userLon)
     }
-    val styleUri = if (state.isOnlineStyle) ONLINE_STYLE else OFFLINE_STYLE
+    val darkMap = LocalMapDarkTheme.current
+    val styleUri = MapStyles.uri(dark = darkMap, online = state.isOnlineStyle)
     val styleKey = "$styleUri|${state.isTerrainEnabled}"
 
     LaunchedEffect(mapLibreMap) {
@@ -345,7 +346,7 @@ fun MapScreen(
         val map = mapLibreMap ?: return@LaunchedEffect
         styleReady = false
         map.setStyle(Style.Builder().fromUri(styleUri)) { style ->
-            setupMapStyle(style, state.isTerrainEnabled, online = state.isOnlineStyle)
+            setupMapStyle(style, state.isTerrainEnabled, online = state.isOnlineStyle, dark = darkMap)
             styleReady = true
         }
     }
@@ -1264,7 +1265,12 @@ private fun haversineMeters(lat1: Double, lon1: Double, lat2: Double, lon2: Doub
     return earthRadius * 2 * kotlin.math.atan2(kotlin.math.sqrt(a), kotlin.math.sqrt(1 - a))
 }
 
-private fun setupMapStyle(style: Style, terrainEnabled: Boolean, online: Boolean) {
+private fun setupMapStyle(
+    style: Style,
+    terrainEnabled: Boolean,
+    online: Boolean,
+    dark: Boolean = false
+) {
     if (terrainEnabled && style.getSource("terrain-dem") == null) {
         runCatching {
             style.addSource(
@@ -1298,7 +1304,9 @@ private fun setupMapStyle(style: Style, terrainEnabled: Boolean, online: Boolean
     )
     style.addLayer(
         LineLayer("route-line", "route-source").withProperties(
-            PropertyFactory.lineColor(AndroidColor.parseColor("#1B5E20")),
+            PropertyFactory.lineColor(
+                AndroidColor.parseColor(if (dark) "#7BE05A" else "#1B5E20")
+            ),
             PropertyFactory.lineWidth(5.5f),
             PropertyFactory.lineCap(Property.LINE_CAP_ROUND),
             PropertyFactory.lineJoin(Property.LINE_JOIN_ROUND)

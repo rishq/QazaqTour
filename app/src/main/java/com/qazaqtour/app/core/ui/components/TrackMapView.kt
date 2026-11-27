@@ -37,6 +37,8 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.qazaqtour.app.R
 import com.qazaqtour.app.core.domain.model.GeoPoint
 import com.qazaqtour.app.core.domain.util.TrackSimplifier
+import com.qazaqtour.app.core.ui.theme.LocalMapDarkTheme
+import com.qazaqtour.app.core.ui.theme.MapStyles
 import org.maplibre.android.MapLibre
 import org.maplibre.android.camera.CameraPosition
 import org.maplibre.android.camera.CameraUpdateFactory
@@ -164,10 +166,13 @@ fun TrackMapView(
         """.trimIndent()
     }
 
-    LaunchedEffect(mapLibreMap) {
+    val darkMap = LocalMapDarkTheme.current
+    val trackStyleUri = MapStyles.uri(dark = darkMap, online = false)
+
+    LaunchedEffect(mapLibreMap, trackStyleUri) {
         val map = mapLibreMap ?: return@LaunchedEffect
-        val styleUrl = "asset://map/demo-style.json"
-        map.setStyle(Style.Builder().fromUri(styleUrl)) { style ->
+        styleReady = false
+        map.setStyle(Style.Builder().fromUri(trackStyleUri)) { style ->
             styleReady = true
         }
     }

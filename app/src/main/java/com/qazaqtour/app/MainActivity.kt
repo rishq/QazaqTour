@@ -13,6 +13,7 @@ import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.domain.repository.SettingsRepository
 import com.qazaqtour.app.core.domain.util.UnitSystem
 import com.qazaqtour.app.core.ui.components.LocalUnitSystem
+import com.qazaqtour.app.core.ui.theme.LocalMapDarkTheme
 import com.qazaqtour.app.core.ui.theme.QazaqTourTheme
 import com.qazaqtour.app.navigation.QazaqTourAppNavigation
 import com.qazaqtour.app.navigation.Screen
@@ -38,7 +39,10 @@ class MainActivity : AppCompatActivity() {
                 else -> isSystemInDarkTheme()
             }
             QazaqTourTheme(darkTheme = isDark) {
-                CompositionLocalProvider(LocalUnitSystem provides unitSystem) {
+                CompositionLocalProvider(
+                    LocalUnitSystem provides unitSystem,
+                    LocalMapDarkTheme provides isDark
+                ) {
                     onboardingSeen?.let { seen ->
                         val startDestination = if (seen) Screen.Catalog.route else Screen.Onboarding.route
                         QazaqTourAppNavigation(startDestination = startDestination)

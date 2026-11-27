@@ -89,6 +89,8 @@ import com.google.android.gms.location.Priority
 import com.qazaqtour.app.R
 import com.qazaqtour.app.core.domain.model.RoutePlan
 import com.qazaqtour.app.core.domain.model.TravelMode
+import com.qazaqtour.app.core.ui.theme.LocalMapDarkTheme
+import com.qazaqtour.app.core.ui.theme.MapStyles
 import org.json.JSONArray
 import org.json.JSONObject
 import org.maplibre.android.MapLibre
@@ -106,7 +108,6 @@ import org.maplibre.android.style.sources.GeoJsonSource
 import java.util.Locale
 import kotlin.math.roundToInt
 
-private const val NAV_STYLE = "asset://map/demo-style.json"
 private val NavBlack = Color(0xFF111311)
 private val NavGreen = Color(0xFF7BE05A)
 
@@ -246,13 +247,17 @@ fun NavigationScreen(
         )
     }
 
-    LaunchedEffect(mapLibreMap) {
+    val darkMap = LocalMapDarkTheme.current
+    val navStyleUri = MapStyles.uri(dark = darkMap, online = false)
+
+    LaunchedEffect(mapLibreMap, navStyleUri) {
         val map = mapLibreMap ?: return@LaunchedEffect
         map.uiSettings.isCompassEnabled = false
         map.uiSettings.isRotateGesturesEnabled = false
         map.uiSettings.isTiltGesturesEnabled = false
-        map.setStyle(Style.Builder().fromUri(NAV_STYLE)) { style ->
-            setupNavigationStyle(style)
+        styleReady = false
+        map.setStyle(Style.Builder().fromUri(navStyleUri)) { style ->
+            setupNavigationStyle(style, dark = darkMap)
             styleReady = true
         }
     }
@@ -823,11 +828,13 @@ private fun ElevationChart(
     }
 }
 
-private fun setupNavigationStyle(style: Style) {
+private fun setupNavigationStyle(style: Style, dark: Boolean = false) {
     style.addSource(GeoJsonSource("nav-route-source", emptyCollection()))
     style.addLayer(
         LineLayer("nav-route-casing", "nav-route-source").withProperties(
-            PropertyFactory.lineColor(AndroidColor.parseColor("#111311")),
+            PropertyFactory.lineColor(
+                AndroidColor.parseColor(if (dark) "#E6E4DC" else "#111311")
+            ),
             PropertyFactory.lineOpacity(0.28f),
             PropertyFactory.lineWidth(12f),
             PropertyFactory.lineCap(Property.LINE_CAP_ROUND),
