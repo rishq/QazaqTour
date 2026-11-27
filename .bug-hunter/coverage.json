@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "iteration": 1,
+  "status": "IN_PROGRESS",
+  "files": [
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/feature/auth/AuthScreen.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingSessionStore.kt",
+      "status": "done"
+    },
+    {
+      "path": "preview/server.py",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/data/local/Database.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/data/local/UserPreferencesDataStore.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/data/remote/GeminiApi.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/data/remote/OverpassApi.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/data/remote/RoutingApi.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/data/remote/WeatherApi.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/data/repository/ExportDtos.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/data/repository/Repositories.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/data/repository/RoutingRepository.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/domain/model/Models.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/domain/model/ProfileModels.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/domain/model/ProfileStats.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/domain/model/RoutePlan.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/domain/repository/ProfileRepositoryInterfaces.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/domain/util/RouteGeometry.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/ui/model/ModelLabels.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/ui/model/TrailPresentation.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/core/ui/state/UiState.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/feature/achievements/AchievementsViewModel.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/feature/lists/TrailListDetailViewModel.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/feature/map/MapModels.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/feature/map/MapViewModel.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/feature/profile/EditProfileViewModel.kt",
+      "status": "done"
+    },
+    {
+      "path": "app/src/main/java/com/qazaqtour/app/feature/profile/ProfileViewModel.kt",
+      "status": "done"
+    }
+  ],
+  "bugs": [
+    {
+      "bugId": "BH-1",
+      "severity": "High",
+      "file": "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt",
+      "claim": "ActivityDetailUiState.allTrails is declared and consumed by the manual link-trail dialog but never written. loadActivity() receives the trails list from combine() and uses it for linked/suggested trails only, so state.allTrails stays empty forever and manual trail linking is impossible."
+    },
+    {
+      "bugId": "BH-2",
+      "severity": "High",
+      "file": "app/src/main/java/com/qazaqtour/app/feature/profile/ProfileViewModel.kt",
+      "claim": "deleteActivity() soft-deletes the track without calling completionsRepository.unmarkByActivityId(id), unlike ActivityDetailViewModel's equivalent delete path. The ACTIVITY-sourced completion row remains active, so deleted activities still count as completed trails in stats and achievements."
+    },
+    {
+      "bugId": "BH-3",
+      "severity": "Medium",
+      "file": "app/src/main/java/com/qazaqtour/app/feature/map/MapViewModel.kt",
+      "claim": "onViewportChanged() returns early on a POI cache hit before cancelling viewportJob. An in-flight debounced Overpass request for a previous viewport can still complete and overwrite osmPlaces with POIs from the wrong area."
+    },
+    {
+      "bugId": "BH-4",
+      "severity": "Medium",
+      "file": "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt",
+      "claim": "Notes autosave has a lost-update race. The debounce runs on viewModelScope but the write runs on applicationScope and clears notesDirty only after completion; a keystroke made during that write can have its dirty flag cleared and its text overwritten by the Room observe emission, after which flushNotes() sees no difference and drops the newer text."
+    },
+    {
+      "bugId": "BH-5",
+      "severity": "Medium",
+      "file": "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt",
+      "claim": "While navigation is paused, onLocation() updates displayed coordinates but does not advance lastFixLat/lastFixLon/lastFixAtMillis. On resume the first fix is compared against the pre-pause baseline, so movement or GPS drift during the paused interval is added to distanceTraveledMeters and currentSpeedKmh even though paused time is excluded from elapsedSeconds."
+    },
+    {
+      "bugId": "BH-6",
+      "severity": "Medium",
+      "file": "app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingSessionStore.kt",
+      "claim": "save() rewrites the whole session JSON in place with non-atomic writeText(). A process kill during that write leaves a truncated file that load() rejects via getOrNull(), silently losing all recorded GPS fixes - the exact process-death case the store exists to protect against."
+    },
+    {
+      "bugId": "BH-7",
+      "severity": "Medium",
+      "file": "preview/server.py",
+      "claim": "The preview server resolves all data from a hardcoded author-specific absolute directory that does not exist in this checkout. Both custom endpoints fail on valid requests: /api/trails raises FileNotFoundError and /api/gemini always returns 400 because no API key is found."
+    },
+    {
+      "bugId": "BH-8",
+      "severity": "Medium",
+      "file": "preview/server.py",
+      "claim": "Origin validation uses an unanchored startswith() prefix check, so an Origin such as http://localhost:8080.attacker.example is treated as trusted. Combined with no authentication or rate limit, a malicious page can drive the local proxy that spends the developer's GEMINI_API_KEY."
+    },
+    {
+      "bugId": "BH-9",
+      "severity": "Medium",
+      "file": "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt",
+      "claim": "addFromUri() converts an image-decode failure into a thrown IllegalStateException. Its callers launch it in unguarded viewModelScope coroutines, so selecting a file that cannot be decoded crashes the app process."
+    },
+    {
+      "bugId": "BH-10",
+      "severity": "Low",
+      "file": "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt",
+      "claim": "setAvatar() deletes the previous avatar file before persisting the new filename in Room. The two operations are not atomic; a failure or process death between them leaves the DB row pointing at a deleted file and the new file orphaned."
+    },
+    {
+      "bugId": "BH-11",
+      "severity": "Medium",
+      "file": "app/src/main/java/com/qazaqtour/app/core/data/repository/RoutingRepository.kt",
+      "claim": "Elevation samples are selected by point index (RouteGeometry.sampleForElevation) but the navigation chart maps a distance-based progress fraction onto that index. With non-uniformly spaced route geometry the elevation marker shows the altitude of a different part of the route."
+    },
+    {
+      "bugId": "BH-12",
+      "severity": "Low",
+      "file": "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt",
+      "claim": "deleteAllUserData() commits a Room transaction and then clears DataStore, stops tracking and deletes photo/avatar directories as separate steps with no cross-store atomicity. A kill or failure after the commit leaves private files while the UI reports success."
+    },
+    {
+      "bugId": "BH-13",
+      "severity": "Medium",
+      "file": "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt",
+      "claim": "Elevation gain never accumulates when consecutive altitude fixes differ by less than 1.0 m, so a steady gradual ascent with sub-metre per-fix deltas is reported as 0 m gain."
+    }
+  ],
+  "fixes": []
+}

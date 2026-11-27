@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "runId": "bh-20261127-001",
+  "generatedAt": "2026-11-27T18:16:01Z",
+  "mode": "scan-only single-pass",
+  "target": "C:/Users/Admin/Downloads/hack1/QazaqTour",
+  "filesScanned": 30,
+  "threatModelLoaded": false,
+  "dependencies": {
+    "status": "not-applicable",
+    "reason": "Kotlin/Android target; bundled JS dependency scanner does not support Gradle lockfiles"
+  },
+  "counts": {
+    "findings": 13,
+    "confirmed": 9,
+    "dismissed": 2,
+    "manualReview": 2,
+    "unreviewed": 0
+  },
+  "confirmed": [
+    {
+      "id": "BH-1",
+      "finding": {
+        "bugId": "BH-1",
+        "severity": "High",
+        "category": "logic",
+        "file": "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt",
+        "lines": "94-105",
+        "claim": "ActivityDetailUiState.allTrails is declared and consumed by the manual link-trail dialog but never written. loadActivity() receives the trails list from combine() and uses it for linked/suggested trails only, so state.allTrails stays empty forever and manual trail linking is impossible.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt:78 combine(activityRepository.observe(activityId), trailRepository.allTrails) { detail, trails -> detail to trails }; :94-105 _uiState.update { it.copy(activity = detail, points = pts, elevationPoints = elevPts, linkedTrail = linked, suggestedTrail = suggested, notes = ..., titleInput = detail.title, isLoading = false) } - no allTrails assignment; :38 val allTrails: List<Trail> = emptyList()",
+        "runtimeTrigger": "Open any recorded activity, tap 'Link trail' and type a search term. ActivityDetailScreen.kt:670-672 filters state.allTrails, which is always empty, so no trail is ever listed and linkToTrail() cannot be invoked manually.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailScreen.kt:670-672",
+          "app/src/main/java/com/qazaqtour/app/core/data/repository/Repositories.kt:81-92"
+        ],
+        "confidenceScore": 96,
+        "confidenceLabel": "high",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-1",
+        "verdict": "REAL_BUG",
+        "trueSeverity": "High",
+        "confidenceScore": 96,
+        "confidenceLabel": "high",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "High: wrong result on the default path of a core feature. Independently read ActivityDetailViewModel.kt:38,78,94-105 and ActivityDetailScreen.kt:670-673; the combine result's trails value is never copied into state.allTrails, so the manual link-trail picker is permanently empty. Grep confirms no other assignment exists.",
+        "suggestedFix": "Add allTrails = trails to the _uiState.update { it.copy(...) } block in loadActivity()."
+      }
+    },
+    {
+      "id": "BH-2",
+      "finding": {
+        "bugId": "BH-2",
+        "severity": "High",
+        "category": "logic",
+        "file": "app/src/main/java/com/qazaqtour/app/feature/profile/ProfileViewModel.kt",
+        "lines": "130-134",
+        "claim": "deleteActivity() soft-deletes the track without calling completionsRepository.unmarkByActivityId(id), unlike ActivityDetailViewModel's equivalent delete path. The ACTIVITY-sourced completion row remains active, so deleted activities still count as completed trails in stats and achievements.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/feature/profile/ProfileViewModel.kt:130-134 fun deleteActivity(id: Long) { viewModelScope.launch { activityRepository.softDelete(id) } }; compare app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt:273-274 activityRepository.softDelete(detail.id); completionsRepository.unmarkByActivityId(detail.id)",
+        "runtimeTrigger": "Record an activity linked to a trail (creates a completion with activityId via markCompleted), then delete it from Profile > Activities. The activity disappears but the trail stays marked completed; undo/restore cannot repair the orphaned completion.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt:269-277",
+          "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt:372-398",
+          "app/src/main/java/com/qazaqtour/app/core/data/local/Daos.kt:170"
+        ],
+        "confidenceScore": 92,
+        "confidenceLabel": "high",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-2",
+        "verdict": "REAL_BUG",
+        "trueSeverity": "High",
+        "confidenceScore": 92,
+        "confidenceLabel": "high",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "High: silent data-integrity corruption on a common user action. Independently compared ProfileViewModel.kt:130-134 with ActivityDetailViewModel.kt:273-274 and ProfileRepositoriesImpl.kt:372-398; the ACTIVITY completion is keyed by activityId and survives the profile-screen soft delete, inflating completed-trail stats and achievements.",
+        "suggestedFix": "Make ProfileViewModel.deleteActivity() call completionsRepository.unmarkByActivityId(id) before softDelete, matching the detail-screen path, and re-mark on restore."
+      }
+    },
+    {
+      "id": "BH-3",
+      "finding": {
+        "bugId": "BH-3",
+        "severity": "Medium",
+        "category": "concurrency",
+        "file": "app/src/main/java/com/qazaqtour/app/feature/map/MapViewModel.kt",
+        "lines": "106-113",
+        "claim": "onViewportChanged() returns early on a POI cache hit before cancelling viewportJob. An in-flight debounced Overpass request for a previous viewport can still complete and overwrite osmPlaces with POIs from the wrong area.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/feature/map/MapViewModel.kt:106-110 poiCache[key]?.let { cached -> osmPlaces = cached; refreshPlaces(); return }; :112-113 viewportJob?.cancel(); viewportJob = viewModelScope.launch { delay(650) ... }; :130-138 result.onSuccess { ... osmPlaces = places; poiCache[key] = places; refreshPlaces() }",
+        "runtimeTrigger": "Pan to uncached viewport A (starting the 650 ms debounced query), then within 650 ms pan to previously cached viewport B. The cache-hit branch returns without cancelling job A; when A completes it replaces osmPlaces and refreshes the map while the camera is at B.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/feature/map/MapViewModel.kt:93-96",
+          "app/src/main/java/com/qazaqtour/app/feature/map/MapViewModel.kt:295-299"
+        ],
+        "confidenceScore": 84,
+        "confidenceLabel": "high",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-3",
+        "verdict": "REAL_BUG",
+        "trueSeverity": "Medium",
+        "confidenceScore": 84,
+        "confidenceLabel": "high",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Medium: wrong result for a subset of valid inputs. Independently checked MapViewModel.kt:106-113 and :130-139; the cache-hit early return bypasses cancellation, and the older request's onSuccess overwrites osmPlaces with no key recheck, so POIs from the previous viewport are displayed.",
+        "suggestedFix": "Cancel viewportJob at the start of onViewportChanged(), before the cache lookup, and re-check the viewport key inside onSuccess before publishing results."
+      }
+    },
+    {
+      "id": "BH-4",
+      "finding": {
+        "bugId": "BH-4",
+        "severity": "Medium",
+        "category": "concurrency",
+        "file": "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt",
+        "lines": "186-210",
+        "claim": "Notes autosave has a lost-update race. The debounce runs on viewModelScope but the write runs on applicationScope and clears notesDirty only after completion; a keystroke made during that write can have its dirty flag cleared and its text overwritten by the Room observe emission, after which flushNotes() sees no difference and drops the newer text.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt:186-193 onNotesChanged sets notesDirty=true, cancels notesSaveJob and relaunches delay(600); :196-210 flushNotes() returns if detail.notes == currentNotes, then applicationScope.launch { activityRepository.update(... notes = currentNotes ...); notesDirty = false }; :101 notes = if (it.activity == null || !notesDirty) detail.notes else it.notes",
+        "runtimeTrigger": "Type 'A', wait ~600 ms until the applicationScope write starts, type 'AB' before it finishes. The first write clears notesDirty, the observe emission resets state.notes to 'A', and the second debounce returns without persisting 'AB'.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt:225-234",
+          "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailScreen.kt:394-402"
+        ],
+        "confidenceScore": 72,
+        "confidenceLabel": "medium",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-4",
+        "verdict": "REAL_BUG",
+        "trueSeverity": "Medium",
+        "confidenceScore": 74,
+        "confidenceLabel": "medium",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Medium: silent loss of user text in a reachable timing window. Independently traced ActivityDetailViewModel.kt:94-105,186-210: notesDirty is cleared by the in-flight applicationScope write while a newer keystroke is pending, the observe emission then overwrites state.notes, and flushNotes sees no delta.",
+        "suggestedFix": "Track the persisted text version rather than a boolean dirty flag; only clear dirty when the completed write's text still equals the current editor text, and re-schedule if it differs."
+      }
+    },
+    {
+      "id": "BH-5",
+      "finding": {
+        "bugId": "BH-5",
+        "severity": "Medium",
+        "category": "logic",
+        "file": "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt",
+        "lines": "115-143",
+        "claim": "While navigation is paused, onLocation() updates displayed coordinates but does not advance lastFixLat/lastFixLon/lastFixAtMillis. On resume the first fix is compared against the pre-pause baseline, so movement or GPS drift during the paused interval is added to distanceTraveledMeters and currentSpeedKmh even though paused time is excluded from elapsedSeconds.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt:116-119 if (state.isPaused) { _uiState.update { it.copy(userLat = lat, userLon = lon) }; return }; :121-143 non-paused branch computes delta from previousLat/previousLon, adds it to distanceTraveledMeters and only then updates lastFix*; :184-194 togglePause only adjusts pausedAtMillis/totalPausedMillis.",
+        "runtimeTrigger": "Pause navigation, keep moving or let GPS drift for ~30 s, then resume. The first post-resume fix produces a 1.5-150 m delta from the stale baseline and is counted as travelled distance/speed, inflating the live distance and average pace.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt:268-280",
+          "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationScreen.kt:514"
+        ],
+        "confidenceScore": 74,
+        "confidenceLabel": "medium",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-5",
+        "verdict": "REAL_BUG",
+        "trueSeverity": "Medium",
+        "confidenceScore": 74,
+        "confidenceLabel": "medium",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Medium: wrong result for a subset of valid inputs. Independently traced NavigationViewModel.kt:115-143 and :184-194; the paused branch leaves the GPS baseline stale, so the first resumed fix adds distance earned during excluded time, while averagePace divides by the reduced elapsed time.",
+        "suggestedFix": "On resume, reset lastFixLat/lastFixLon/lastFixAtMillis to the current fix and discard the first post-resume delta."
+      }
+    },
+    {
+      "id": "BH-6",
+      "finding": {
+        "bugId": "BH-6",
+        "severity": "Medium",
+        "category": "data-integrity",
+        "file": "app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingSessionStore.kt",
+        "lines": "20-31",
+        "claim": "save() rewrites the whole session JSON in place with non-atomic writeText(). A process kill during that write leaves a truncated file that load() rejects via getOrNull(), silently losing all recorded GPS fixes - the exact process-death case the store exists to protect against.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingSessionStore.kt:20-24 runCatching { file(context).writeText(json.encodeToString(TrackingSessionDto(points, paused)), Charsets.UTF_8) }; :26-31 fun load(...) = runCatching { ... json.decodeFromString<TrackingSessionDto>(f.readText(Charsets.UTF_8)) ... }.getOrNull()",
+        "runtimeTrigger": "During recording, addFix() saves every 5th fix (TrackingForegroundService.kt:126-130) and PAUSE/STOP also save (:55, :63). If Android kills the process mid-write, the next service onCreate() load (TrackingForegroundService.kt:41-44) returns null and the tracker restarts with zero points.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingForegroundService.kt:37-44",
+          "app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingForegroundService.kt:126-130"
+        ],
+        "confidenceScore": 85,
+        "confidenceLabel": "high",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-6",
+        "verdict": "REAL_BUG",
+        "trueSeverity": "Medium",
+        "confidenceScore": 85,
+        "confidenceLabel": "high",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Medium: silent failure in a reachable edge case. Independently checked TrackingSessionStore.kt:20-31 and the five-fix save cadence in TrackingForegroundService.kt:126-130; in-place writeText can leave a truncated JSON that load() swallows into null, defeating the durability guarantee. Downgraded from High because process death during a small write is an edge case, not a common valid input.",
+        "suggestedFix": "Write to a temporary file, flush and fsync, then atomically rename over tracking_session.json; optionally keep the previous snapshot until the rename succeeds."
+      }
+    },
+    {
+      "id": "BH-7",
+      "finding": {
+        "bugId": "BH-7",
+        "severity": "Medium",
+        "category": "logic",
+        "file": "preview/server.py",
+        "lines": "7-10",
+        "claim": "The preview server resolves all data from a hardcoded author-specific absolute directory that does not exist in this checkout. Both custom endpoints fail on valid requests: /api/trails raises FileNotFoundError and /api/gemini always returns 400 because no API key is found.",
+        "evidence": "preview/server.py:7 REPO = r'C:\\Users\\timur\\.gemini\\antigravity\\scratch\\qazaqtour'; :9 SEED_PATH = os.path.join(REPO, 'app', 'src', 'main', 'assets', 'data', 'trails_seed.json'); :10 LOCAL_PROPS = os.path.join(REPO, 'local.properties'); :30 with open(SEED_PATH, 'r', encoding='utf-8') as f:; :57 self._send_json(400, {'error': 'GEMINI_API_KEY not found in local.properties'})",
+        "runtimeTrigger": "Run python preview/server.py in this repository and open http://localhost:8080. preview/index.html bootstraps via fetch('/api/trails'), which raises on the nonexistent hardcoded path; submitting an advisor query POSTs /api/gemini and gets 400 even when local.properties in this checkout has a key.",
+        "crossReferences": [
+          "preview/index.html:1063-1091",
+          "app/src/main/assets/data/trails_seed.json",
+          "local.properties"
+        ],
+        "confidenceScore": 95,
+        "confidenceLabel": "high",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-7",
+        "verdict": "REAL_BUG",
+        "trueSeverity": "Medium",
+        "confidenceScore": 93,
+        "confidenceLabel": "high",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Medium: both preview endpoints fail on their default path in this checkout. Independently verified that C:\\Users\\timur\\... does not exist, that trails_seed.json and local.properties exist at the repository root, and that preview/server.py:30 and :14-21 use only the hardcoded path. The preview UI's bootstrap fetch therefore fails.",
+        "suggestedFix": "Derive REPO from os.path.dirname(os.path.dirname(os.path.abspath(__file__))) instead of a hardcoded absolute path, and handle missing files with an explicit JSON error."
+      }
+    },
+    {
+      "id": "BH-9",
+      "finding": {
+        "bugId": "BH-9",
+        "severity": "Medium",
+        "category": "error-handling",
+        "file": "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt",
+        "lines": "520-527",
+        "claim": "addFromUri() converts an image-decode failure into a thrown IllegalStateException. Its callers launch it in unguarded viewModelScope coroutines, so selecting a file that cannot be decoded crashes the app process.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt:527 val processed = ImageProcessor.processPhoto(context, uri) ?: error(\"Unable to process selected photo\"); :554 ?: error(\"Unable to process camera photo\"); app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt:290-293 addPhotoUri launches without try/catch",
+        "runtimeTrigger": "User picks a corrupt JPEG, a renamed non-image, or a file whose URI permission was revoked. ImageProcessor.processPhoto returns null (ImageProcessor.kt:64-76), error() throws inside viewModelScope.launch with no handler, terminating the app.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/core/domain/util/ImageProcessor.kt:64-76",
+          "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt:290-299",
+          "app/src/main/java/com/qazaqtour/app/feature/detail/TrailDetailScreen.kt:210-217"
+        ],
+        "confidenceScore": 76,
+        "confidenceLabel": "medium",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-9",
+        "verdict": "REAL_BUG",
+        "trueSeverity": "Medium",
+        "confidenceScore": 76,
+        "confidenceLabel": "medium",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Medium: crash on a reachable subset of user-selected files. Independently verified ImageProcessor.kt:64-76 returns null on decode failure, ProfileRepositoriesImpl.kt:527 uses error() to throw, and the callers at ActivityDetailViewModel.kt:290-299 launch in viewModelScope without a handler.",
+        "suggestedFix": "Return a nullable/Result from photosRepository.addFromUri/addFromCamera and show a snackbar; or catch the failure inside the ViewModel coroutine."
+      }
+    },
+    {
+      "id": "BH-10",
+      "finding": {
+        "bugId": "BH-10",
+        "severity": "Low",
+        "category": "data-integrity",
+        "file": "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt",
+        "lines": "115-133",
+        "claim": "setAvatar() deletes the previous avatar file before persisting the new filename in Room. The two operations are not atomic; a failure or process death between them leaves the DB row pointing at a deleted file and the new file orphaned.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt:122-125 current?.avatarFile?.let { old -> val oldFile = File(avatarsDir, old); if (oldFile.exists() && oldFile != targetFile) oldFile.delete() }; :126-133 val updated = current?.copy(avatarFile = targetFile.name, ...); userProfileDao.upsertProfile(updated)",
+        "runtimeTrigger": "In Edit Profile select a new avatar and save. If the process is killed or Room upsert throws between line 124 and line 133, the profile still references the removed avatar filename and the newly copied avatar is unreferenced.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/feature/profile/EditProfileViewModel.kt:98-124"
+        ],
+        "confidenceScore": 68,
+        "confidenceLabel": "medium",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-10",
+        "verdict": "REAL_BUG",
+        "trueSeverity": "Low",
+        "confidenceScore": 68,
+        "confidenceLabel": "medium",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Low: limited impact in a narrow failure window. Independently confirmed ProfileRepositoriesImpl.kt:122-133 deletes the old avatar before the Room upsert with no compensating action, so a kill or DB error leaves a dangling filename.",
+        "suggestedFix": "Upsert the new filename first, then delete the old file after a successful commit; use a temp-and-rename pattern for the copy."
+      }
+    }
+  ],
+  "dismissed": [
+    {
+      "id": "BH-12",
+      "finding": {
+        "bugId": "BH-12",
+        "severity": "Low",
+        "category": "data-integrity",
+        "file": "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt",
+        "lines": "854-883",
+        "claim": "deleteAllUserData() commits a Room transaction and then clears DataStore, stops tracking and deletes photo/avatar directories as separate steps with no cross-store atomicity. A kill or failure after the commit leaves private files while the UI reports success.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt:856-869 database.withTransaction { ... }; :870 userPreferencesDataStore.clearUserProfile(); :873 TrackingForegroundService.stopService(context); :881-882 File(context.filesDir, 'photos').deleteRecursively(); File(context.filesDir, 'avatars').deleteRecursively()",
+        "runtimeTrigger": "User taps Delete all data. If the process dies after the Room commit but before line 881-882, the DB is empty but photo and avatar files remain on disk while the deletion-success UI is shown.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/navigation/NavGraph.kt:375-381",
+          "app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingForegroundService.kt:200-207"
+        ],
+        "confidenceScore": 58,
+        "confidenceLabel": "low",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-12",
+        "verdict": "NOT_A_BUG",
+        "trueSeverity": "Low",
+        "confidenceScore": 88,
+        "confidenceLabel": "high",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Dismissed as stated: TrackingForegroundService.kt:200-204 calls clearPoints(context), which at :195-198 invokes TrackingSessionStore.clear(context), so tracking_session.json is removed before the service stops. The remaining cross-store atomicity concern is architectural, not a demonstrated defect.",
+        "suggestedFix": "No fix required for the cited data loss; optional hardening would order file deletions before the DB commit."
+      }
+    },
+    {
+      "id": "BH-13",
+      "finding": {
+        "bugId": "BH-13",
+        "severity": "Medium",
+        "category": "logic",
+        "file": "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt",
+        "lines": "146-159",
+        "claim": "Elevation gain never accumulates when consecutive altitude fixes differ by less than 1.0 m, so a steady gradual ascent with sub-metre per-fix deltas is reported as 0 m gain.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt:149-155 difference = altitudeMeters - previousAltitude; if (difference > 3.0) gain += difference; if (abs(difference) > 1.0) lastAltitude = altitudeMeters",
+        "runtimeTrigger": "Navigate uphill with altitude rising ~0.5-0.9 m between 1 s fixes; lastAltitude stays at the first fix and elevationGainMeters remains 0.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationScreen.kt:521"
+        ],
+        "confidenceScore": 55,
+        "confidenceLabel": "medium",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-13",
+        "verdict": "NOT_A_BUG",
+        "trueSeverity": "Low",
+        "confidenceScore": 90,
+        "confidenceLabel": "high",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Dismissed: NavigationViewModel.kt:147-155 computes difference against the retained lastAltitude, not the immediately preceding fix. Sub-metre deltas accumulate until the 3.0 m threshold, then the whole climb is added and the baseline advances; the claimed permanent 0 m reading does not occur.",
+        "suggestedFix": "No fix required; if smoother gain reporting is desired, use a smaller threshold with hysteresis rather than the current baseline rule."
+      }
+    }
+  ],
+  "manualReview": [
+    {
+      "id": "BH-8",
+      "finding": {
+        "bugId": "BH-8",
+        "severity": "Medium",
+        "category": "security",
+        "file": "preview/server.py",
+        "lines": "43-50",
+        "claim": "Origin validation uses an unanchored startswith() prefix check, so an Origin such as http://localhost:8080.attacker.example is treated as trusted. Combined with no authentication or rate limit, a malicious page can drive the local proxy that spends the developer's GEMINI_API_KEY.",
+        "evidence": "preview/server.py:43-50 origin = self.headers.get('Origin', ''); sec_fetch_site = self.headers.get('Sec-Fetch-Site', ''); if sec_fetch_site and sec_fetch_site not in ('same-origin','none'): 403; if origin and not (origin.startswith('http://localhost:8080') or origin.startswith('http://127.0.0.1:8080')): 403; :75-82 upstream request with 'x-goog-api-key': key",
+        "runtimeTrigger": "A page at an origin beginning with the trusted literal prefix POSTs to http://127.0.0.1:8080/api/gemini with no Sec-Fetch-Site header (older browser or non-browser client). The check passes and the server forwards arbitrary prompts using the victim's key.",
+        "crossReferences": [
+          "preview/server.py:52-58",
+          "preview/server.py:75-88"
+        ],
+        "confidenceScore": 70,
+        "confidenceLabel": "medium",
+        "stride": "Spoofing",
+        "cwe": "CWE-346"
+      },
+      "verdict": {
+        "bugId": "BH-8",
+        "verdict": "MANUAL_REVIEW",
+        "trueSeverity": "Medium",
+        "confidenceScore": 60,
+        "confidenceLabel": "low",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Unresolved: the unanchored startswith check at preview/server.py:48 is real, but modern browsers attach Sec-Fetch-Site: cross-site (rejected at :45) and the attacker-looking origin may fail URL parsing. Need an actual browser/client reproduction before calling this a confirmed CSRF/quota-abuse bug.",
+        "suggestedFix": "Regardless of exploitability, replace startswith with an exact origin allowlist parsed via urllib.parse.urlsplit, and add a per-client rate limit."
+      }
+    },
+    {
+      "id": "BH-11",
+      "finding": {
+        "bugId": "BH-11",
+        "severity": "Medium",
+        "category": "logic",
+        "file": "app/src/main/java/com/qazaqtour/app/core/data/repository/RoutingRepository.kt",
+        "lines": "68-79",
+        "claim": "Elevation samples are selected by point index (RouteGeometry.sampleForElevation) but the navigation chart maps a distance-based progress fraction onto that index. With non-uniformly spaced route geometry the elevation marker shows the altitude of a different part of the route.",
+        "evidence": "app/src/main/java/com/qazaqtour/app/core/data/repository/RoutingRepository.kt:69-74 val sampled = RouteGeometry.sampleForElevation(points); routingApi.elevation(latitudes, longitudes).elevation; app/src/main/java/com/qazaqtour/app/core/domain/util/RouteGeometry.kt:92 val sampled = points.filterIndexed { index, _ -> index % step == 0 }; app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationScreen.kt:818 val index = (progress * (elevations.size - 1)).roundToInt()",
+        "runtimeTrigger": "Start active navigation on an OSRM overview=full route whose geometry nodes are not uniformly spaced by distance. NavigationViewModel computes progress as projectProgressMeters/routeLengthMeters; the chart indexes elevations by that fraction, so at 50% distance the marker can show the elevation of an early point-dense section.",
+        "crossReferences": [
+          "app/src/main/java/com/qazaqtour/app/core/domain/util/RouteGeometry.kt:89-94",
+          "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt:161-168",
+          "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationScreen.kt:818-820"
+        ],
+        "confidenceScore": 65,
+        "confidenceLabel": "medium",
+        "stride": "N/A",
+        "cwe": "N/A"
+      },
+      "verdict": {
+        "bugId": "BH-11",
+        "verdict": "MANUAL_REVIEW",
+        "trueSeverity": "Medium",
+        "confidenceScore": 65,
+        "confidenceLabel": "medium",
+        "verificationMode": "INDEPENDENTLY_VERIFIED",
+        "analysisSummary": "Unresolved: index-based sampling at RouteGeometry.kt:92 and distance-fraction indexing at NavigationScreen.kt:818 are verified, but whether real OSRM geometry spacing produces a materially wrong elevation marker needs a captured route. Not confirmed as a real bug without that evidence.",
+        "suggestedFix": "Sample elevations at cumulative-distance fractions, or return elevation points paired with their cumulative distance and interpolate by progressMeters."
+      }
+    }
+  ],
+  "unreviewed": []
+}

@@ -57,6 +57,7 @@ interface OverpassApi {
         @Query("q") query: String,
         @Query("format") format: String = "json",
         @Query("limit") limit: Int = 6,
+        @Query("countrycodes") countryCodes: String = "kz",
         @Query("accept-language") lang: String = "ru",
         @Header("User-Agent") userAgent: String = "QazaqTour/1.0"
     ): List<NominatimPlace>

@@ -1,0 +1,69 @@
+[
+  {
+    "bugId": "BH-1",
+    "response": "ACCEPT",
+    "analysisSummary": "Checked ActivityDetailViewModel.kt:78,94-105 and ActivityDetailScreen.kt:670-672. The combine lambda binds trails but the copy() call omits allTrails, and no other write to state.allTrails exists in the repository. The dialog filters an always-empty list; causal chain is complete."
+  },
+  {
+    "bugId": "BH-2",
+    "response": "ACCEPT",
+    "analysisSummary": "Checked ProfileViewModel.kt:130-134 against ActivityDetailViewModel.kt:269-277 and ProfileRepositoriesImpl.kt:372-398. markCompleted stores source=ACTIVITY with activityId, unmarkByActivityId deletes that row, and only the detail-screen delete path calls it. Profile delete leaves the completion active."
+  },
+  {
+    "bugId": "BH-3",
+    "response": "ACCEPT",
+    "analysisSummary": "Checked MapViewModel.kt:106-139. The cache-hit branch returns before viewportJob?.cancel() on line 112, so the previously launched request is still active. Its onSuccess writes osmPlaces unconditionally with no viewport-key recheck, overwriting the cached state."
+  },
+  {
+    "bugId": "BH-4",
+    "response": "ACCEPT",
+    "analysisSummary": "Checked ActivityDetailViewModel.kt:94-105,186-210. notesDirty is a plain Boolean cleared from applicationScope after the write; the observe flow then replaces state.notes because !notesDirty. A keystroke during the write is therefore lost at the next flush. Timing-dependent but reachable with ordinary typing."
+  },
+  {
+    "bugId": "BH-5",
+    "response": "ACCEPT",
+    "analysisSummary": "Checked NavigationViewModel.kt:115-143 and togglePause at 184-194. The paused branch returns before lastFix* updates, and resume does not reset the baseline. distanceTraveledMeters uses the stale previousLat/previousLon while elapsedSeconds excludes paused time; the claimed inflation follows."
+  },
+  {
+    "bugId": "BH-6",
+    "response": "ACCEPT",
+    "analysisSummary": "Checked TrackingSessionStore.kt:20-31 and TrackingForegroundService.kt:37-44,126-130. File.writeText truncates before writing the whole payload and load() swallows decode errors. Kill timing is narrow but the save runs every fifth fix during a long recording, making it reachable. Severity should be Medium, not High: it is an edge-case silent failure, not a crash on a common valid input."
+  },
+  {
+    "bugId": "BH-7",
+    "response": "ACCEPT",
+    "analysisSummary": "Verified on disk: the hardcoded C:\\Users\\timur\\... directory does not exist in this checkout, while app/src/main/assets/data/trails_seed.json and local.properties do. The unguarded open(SEED_PATH) at preview/server.py:30 raises and read_gemini_key() returns an empty string, so both endpoints fail on the default path."
+  },
+  {
+    "bugId": "BH-8",
+    "response": "MANUAL_REVIEW",
+    "analysisSummary": "The prefix check at preview/server.py:48 is objectively unanchored, but the decisive question is whether a browser can produce an Origin value matching the prefix while still being cross-site. Modern browsers send Sec-Fetch-Site: cross-site, which line 45 rejects, and URL parsing of 'http://localhost:8080.attacker.example' may be rejected as an invalid port. Need a browser-version-specific proof before confirming."
+  },
+  {
+    "bugId": "BH-9",
+    "response": "ACCEPT",
+    "analysisSummary": "Checked ImageProcessor.kt:64-76, ProfileRepositoriesImpl.kt:527,554 and callers ActivityDetailViewModel.kt:290-299, TrailDetailScreen.kt:210-217. decodeSampledBitmap returns null for undecodable input; error() throws in a coroutine launched without a handler. The crash follows from a user-selectable file."
+  },
+  {
+    "bugId": "BH-10",
+    "response": "ACCEPT",
+    "analysisSummary": "Checked ProfileRepositoriesImpl.kt:115-133. The old file is deleted at line 124 before upsertProfile at line 133; no transaction or rename-based swap protects the interval. Impact is a broken avatar, limited to a kill/DB-failure window, so Low is appropriate."
+  },
+  {
+    "bugId": "BH-11",
+    "response": "MANUAL_REVIEW",
+    "analysisSummary": "Confirmed RouteGeometry.kt:92 samples by index and NavigationScreen.kt:818 indexes by distance fraction. Unresolved fact: whether OSRM overview=full geometry on the app's routes is non-uniform enough to move the marker to a materially different elevation. Needs a captured route/elevation pair."
+  },
+  {
+    "bugId": "BH-12",
+    "response": "DISPROVE",
+    "analysisSummary": "The specific claim that tracking_session.json survives deletion is false: TrackingForegroundService.stopService() calls clearPoints(context), which invokes TrackingSessionStore.clear(context) before stopping the service. The broader multi-store atomicity concern remains but is a general architecture observation without a demonstrated failure path.",
+    "counterEvidence": "app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingForegroundService.kt:200-204 stopService(context) calls clearPoints(context) before context.stopService(stopIntent); :195-198 clearPoints(context) calls TrackingSessionStore.clear(context)."
+  },
+  {
+    "bugId": "BH-13",
+    "response": "DISPROVE",
+    "analysisSummary": "The claim assumes lastAltitude never advances, but difference is measured against the retained baseline, not the previous fix. A steady climb accumulates until it exceeds 3.0 m, then the full accumulated difference is added and lastAltitude advances. The reported 0 m outcome does not follow from the cited code.",
+    "counterEvidence": "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt:149-155 difference = altitudeMeters - previousAltitude where previousAltitude is lastAltitude (line 147), so after four 0.9 m fixes difference = 3.6 > 3.0 and gain increases."
+  }
+]

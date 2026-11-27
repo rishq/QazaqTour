@@ -68,6 +68,7 @@ fun FavoritesScreen(
     onTrailClick: (String) -> Unit,
     onNavigateToList: (String) -> Unit = {},
     startOfflineOnly: Boolean = false,
+    onBackClick: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val lists by viewModel.lists.collectAsStateWithLifecycle()
@@ -84,7 +85,9 @@ fun FavoritesScreen(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier.fillMaxWidth()
             ) {
-                IconButton(onClick = { viewingOfflineOnly = false }) {
+                IconButton(onClick = {
+                    if (startOfflineOnly) onBackClick() else viewingOfflineOnly = false
+                }) {
                     Icon(
                         imageVector = Icons.AutoMirrored.Filled.ArrowBack,
                         contentDescription = stringResource(R.string.common_back)
@@ -141,6 +144,24 @@ fun FavoritesScreen(
                 .fillMaxSize()
                 .padding(16.dp)
         ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                IconButton(onClick = onBackClick) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                        contentDescription = stringResource(R.string.common_back)
+                    )
+                }
+                Text(
+                    text = stringResource(R.string.nav_favorites),
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.onBackground
+                )
+            }
+            Spacer(modifier = Modifier.height(8.dp))
             TrailListsContent(
                 lists = lists,
                 offlineCount = savedTrails.size,

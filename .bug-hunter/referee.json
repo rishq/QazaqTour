@@ -1,0 +1,132 @@
+[
+  {
+    "bugId": "BH-1",
+    "verdict": "REAL_BUG",
+    "trueSeverity": "High",
+    "confidenceScore": 96,
+    "confidenceLabel": "high",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "High: wrong result on the default path of a core feature. Independently read ActivityDetailViewModel.kt:38,78,94-105 and ActivityDetailScreen.kt:670-673; the combine result's trails value is never copied into state.allTrails, so the manual link-trail picker is permanently empty. Grep confirms no other assignment exists.",
+    "suggestedFix": "Add allTrails = trails to the _uiState.update { it.copy(...) } block in loadActivity()."
+  },
+  {
+    "bugId": "BH-2",
+    "verdict": "REAL_BUG",
+    "trueSeverity": "High",
+    "confidenceScore": 92,
+    "confidenceLabel": "high",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "High: silent data-integrity corruption on a common user action. Independently compared ProfileViewModel.kt:130-134 with ActivityDetailViewModel.kt:273-274 and ProfileRepositoriesImpl.kt:372-398; the ACTIVITY completion is keyed by activityId and survives the profile-screen soft delete, inflating completed-trail stats and achievements.",
+    "suggestedFix": "Make ProfileViewModel.deleteActivity() call completionsRepository.unmarkByActivityId(id) before softDelete, matching the detail-screen path, and re-mark on restore."
+  },
+  {
+    "bugId": "BH-3",
+    "verdict": "REAL_BUG",
+    "trueSeverity": "Medium",
+    "confidenceScore": 84,
+    "confidenceLabel": "high",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Medium: wrong result for a subset of valid inputs. Independently checked MapViewModel.kt:106-113 and :130-139; the cache-hit early return bypasses cancellation, and the older request's onSuccess overwrites osmPlaces with no key recheck, so POIs from the previous viewport are displayed.",
+    "suggestedFix": "Cancel viewportJob at the start of onViewportChanged(), before the cache lookup, and re-check the viewport key inside onSuccess before publishing results."
+  },
+  {
+    "bugId": "BH-4",
+    "verdict": "REAL_BUG",
+    "trueSeverity": "Medium",
+    "confidenceScore": 74,
+    "confidenceLabel": "medium",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Medium: silent loss of user text in a reachable timing window. Independently traced ActivityDetailViewModel.kt:94-105,186-210: notesDirty is cleared by the in-flight applicationScope write while a newer keystroke is pending, the observe emission then overwrites state.notes, and flushNotes sees no delta.",
+    "suggestedFix": "Track the persisted text version rather than a boolean dirty flag; only clear dirty when the completed write's text still equals the current editor text, and re-schedule if it differs."
+  },
+  {
+    "bugId": "BH-5",
+    "verdict": "REAL_BUG",
+    "trueSeverity": "Medium",
+    "confidenceScore": 74,
+    "confidenceLabel": "medium",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Medium: wrong result for a subset of valid inputs. Independently traced NavigationViewModel.kt:115-143 and :184-194; the paused branch leaves the GPS baseline stale, so the first resumed fix adds distance earned during excluded time, while averagePace divides by the reduced elapsed time.",
+    "suggestedFix": "On resume, reset lastFixLat/lastFixLon/lastFixAtMillis to the current fix and discard the first post-resume delta."
+  },
+  {
+    "bugId": "BH-6",
+    "verdict": "REAL_BUG",
+    "trueSeverity": "Medium",
+    "confidenceScore": 85,
+    "confidenceLabel": "high",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Medium: silent failure in a reachable edge case. Independently checked TrackingSessionStore.kt:20-31 and the five-fix save cadence in TrackingForegroundService.kt:126-130; in-place writeText can leave a truncated JSON that load() swallows into null, defeating the durability guarantee. Downgraded from High because process death during a small write is an edge case, not a common valid input.",
+    "suggestedFix": "Write to a temporary file, flush and fsync, then atomically rename over tracking_session.json; optionally keep the previous snapshot until the rename succeeds."
+  },
+  {
+    "bugId": "BH-7",
+    "verdict": "REAL_BUG",
+    "trueSeverity": "Medium",
+    "confidenceScore": 93,
+    "confidenceLabel": "high",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Medium: both preview endpoints fail on their default path in this checkout. Independently verified that C:\\Users\\timur\\... does not exist, that trails_seed.json and local.properties exist at the repository root, and that preview/server.py:30 and :14-21 use only the hardcoded path. The preview UI's bootstrap fetch therefore fails.",
+    "suggestedFix": "Derive REPO from os.path.dirname(os.path.dirname(os.path.abspath(__file__))) instead of a hardcoded absolute path, and handle missing files with an explicit JSON error."
+  },
+  {
+    "bugId": "BH-8",
+    "verdict": "MANUAL_REVIEW",
+    "trueSeverity": "Medium",
+    "confidenceScore": 60,
+    "confidenceLabel": "low",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Unresolved: the unanchored startswith check at preview/server.py:48 is real, but modern browsers attach Sec-Fetch-Site: cross-site (rejected at :45) and the attacker-looking origin may fail URL parsing. Need an actual browser/client reproduction before calling this a confirmed CSRF/quota-abuse bug.",
+    "suggestedFix": "Regardless of exploitability, replace startswith with an exact origin allowlist parsed via urllib.parse.urlsplit, and add a per-client rate limit."
+  },
+  {
+    "bugId": "BH-9",
+    "verdict": "REAL_BUG",
+    "trueSeverity": "Medium",
+    "confidenceScore": 76,
+    "confidenceLabel": "medium",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Medium: crash on a reachable subset of user-selected files. Independently verified ImageProcessor.kt:64-76 returns null on decode failure, ProfileRepositoriesImpl.kt:527 uses error() to throw, and the callers at ActivityDetailViewModel.kt:290-299 launch in viewModelScope without a handler.",
+    "suggestedFix": "Return a nullable/Result from photosRepository.addFromUri/addFromCamera and show a snackbar; or catch the failure inside the ViewModel coroutine."
+  },
+  {
+    "bugId": "BH-10",
+    "verdict": "REAL_BUG",
+    "trueSeverity": "Low",
+    "confidenceScore": 68,
+    "confidenceLabel": "medium",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Low: limited impact in a narrow failure window. Independently confirmed ProfileRepositoriesImpl.kt:122-133 deletes the old avatar before the Room upsert with no compensating action, so a kill or DB error leaves a dangling filename.",
+    "suggestedFix": "Upsert the new filename first, then delete the old file after a successful commit; use a temp-and-rename pattern for the copy."
+  },
+  {
+    "bugId": "BH-11",
+    "verdict": "MANUAL_REVIEW",
+    "trueSeverity": "Medium",
+    "confidenceScore": 65,
+    "confidenceLabel": "medium",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Unresolved: index-based sampling at RouteGeometry.kt:92 and distance-fraction indexing at NavigationScreen.kt:818 are verified, but whether real OSRM geometry spacing produces a materially wrong elevation marker needs a captured route. Not confirmed as a real bug without that evidence.",
+    "suggestedFix": "Sample elevations at cumulative-distance fractions, or return elevation points paired with their cumulative distance and interpolate by progressMeters."
+  },
+  {
+    "bugId": "BH-12",
+    "verdict": "NOT_A_BUG",
+    "trueSeverity": "Low",
+    "confidenceScore": 88,
+    "confidenceLabel": "high",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Dismissed as stated: TrackingForegroundService.kt:200-204 calls clearPoints(context), which at :195-198 invokes TrackingSessionStore.clear(context), so tracking_session.json is removed before the service stops. The remaining cross-store atomicity concern is architectural, not a demonstrated defect.",
+    "suggestedFix": "No fix required for the cited data loss; optional hardening would order file deletions before the DB commit."
+  },
+  {
+    "bugId": "BH-13",
+    "verdict": "NOT_A_BUG",
+    "trueSeverity": "Low",
+    "confidenceScore": 90,
+    "confidenceLabel": "high",
+    "verificationMode": "INDEPENDENTLY_VERIFIED",
+    "analysisSummary": "Dismissed: NavigationViewModel.kt:147-155 computes difference against the retained lastAltitude, not the immediately preceding fix. Sub-metre deltas accumulate until the 3.0 m threshold, then the whole climb is added and the baseline advances; the claimed permanent 0 m reading does not occur.",
+    "suggestedFix": "No fix required; if smoother gain reporting is desired, use a smaller threshold with hysteresis rather than the current baseline rule."
+  }
+]

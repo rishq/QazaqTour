@@ -27,6 +27,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.DirectionsBike
 import androidx.compose.material.icons.filled.DirectionsRun
@@ -115,6 +116,7 @@ fun ProfileScreen(
     onNavigateToTrailDetail: (String) -> Unit,
     onNavigateToListDetail: (String) -> Unit,
     onNavigateToTracker: () -> Unit,
+    onNavigateToSaved: () -> Unit,
     onNavigateToOfflineTrails: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -181,6 +183,13 @@ fun ProfileScreen(
                             )
                             Spacer(modifier = Modifier.width(4.dp))
                             Text(text = stringResource(R.string.profile_sos_btn), fontWeight = FontWeight.Bold)
+                        }
+
+                        IconButton(onClick = onNavigateToSaved) {
+                            Icon(
+                                imageVector = Icons.Default.Bookmark,
+                                contentDescription = stringResource(R.string.nav_favorites)
+                            )
                         }
 
                         IconButton(onClick = onNavigateToSettings) {

@@ -8,7 +8,9 @@ import com.qazaqtour.app.core.data.local.QazaqTourDatabase
 import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.data.remote.GeminiApi
 import com.qazaqtour.app.core.data.remote.OverpassApi
+import com.qazaqtour.app.core.data.remote.RoutingApi
 import com.qazaqtour.app.core.data.remote.WeatherApi
+import com.qazaqtour.app.core.data.repository.RoutingRepository
 import com.qazaqtour.app.core.data.repository.TrackingRepository
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.util.TrackMetricsCalculator
@@ -146,6 +148,17 @@ val appModule = module {
             .create(OverpassApi::class.java)
     }
 
+    single {
+        val json = Json { ignoreUnknownKeys = true }
+        Retrofit.Builder()
+            .baseUrl("https://router.project-osrm.org/")
+            .client(get())
+            .addConverterFactory(json.asConverterFactory("application/json".toMediaType()))
+            .build()
+            .create(RoutingApi::class.java)
+    }
+    single { RoutingRepository(get()) }
+
     single<AiTrailAdvisor> {
         AiTrailAdvisor(
             api = get<GeminiApi>(),
@@ -158,7 +171,19 @@ val appModule = module {
     viewModel { AuthViewModel(get(), get()) }
     viewModel { CatalogViewModel(get()) }
     viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get(), get(), get(), get()) }
-    viewModel { MapViewModel(get(), get()) }
+    viewModel { MapViewModel(get(), get(), get()) }
+    viewModel { (args: com.qazaqtour.app.feature.navigation.NavigationArgs) ->
+        com.qazaqtour.app.feature.navigation.NavigationViewModel(
+            startLat = args.startLat,
+            startLon = args.startLon,
+            destinationLat = args.destinationLat,
+            destinationLon = args.destinationLon,
+            mode = args.mode,
+            destinationName = args.destinationName,
+            routingRepository = get(),
+            trackingRepository = get()
+        )
+    }
     viewModel { TrackerViewModel(get(), get(), get()) }
     viewModel { (activityId: Long) ->
         com.qazaqtour.app.feature.activity.ActivityDetailViewModel(

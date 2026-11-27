@@ -1,0 +1,61 @@
+{
+  "critical": [
+    "app/src/main/java/com/qazaqtour/app/feature/auth/AuthScreen.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingSessionStore.kt",
+    "preview/server.py"
+  ],
+  "high": [
+    "app/src/main/java/com/qazaqtour/app/core/data/local/Database.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/local/UserPreferencesDataStore.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/remote/GeminiApi.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/remote/OverpassApi.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/remote/RoutingApi.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/remote/WeatherApi.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/repository/ExportDtos.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/repository/ProfileRepositoriesImpl.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/repository/Repositories.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/repository/RoutingRepository.kt",
+    "app/src/main/java/com/qazaqtour/app/core/domain/model/Models.kt",
+    "app/src/main/java/com/qazaqtour/app/core/domain/model/ProfileModels.kt",
+    "app/src/main/java/com/qazaqtour/app/core/domain/model/ProfileStats.kt",
+    "app/src/main/java/com/qazaqtour/app/core/domain/model/RoutePlan.kt",
+    "app/src/main/java/com/qazaqtour/app/core/domain/repository/ProfileRepositoryInterfaces.kt",
+    "app/src/main/java/com/qazaqtour/app/core/domain/util/RouteGeometry.kt",
+    "app/src/main/java/com/qazaqtour/app/core/ui/model/ModelLabels.kt",
+    "app/src/main/java/com/qazaqtour/app/core/ui/model/TrailPresentation.kt",
+    "app/src/main/java/com/qazaqtour/app/core/ui/state/UiState.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/achievements/AchievementsViewModel.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/lists/TrailListDetailViewModel.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/map/MapModels.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/map/MapViewModel.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/profile/EditProfileViewModel.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/profile/ProfileViewModel.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/settings/SettingsViewModel.kt"
+  ],
+  "medium": [
+    "app/src/main/java/com/qazaqtour/app/MainActivity.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/local/Daos.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/local/Entities.kt",
+    "app/src/main/java/com/qazaqtour/app/core/data/local/Migrations.kt",
+    "app/src/main/java/com/qazaqtour/app/core/di/AppModule.kt",
+    "app/src/main/java/com/qazaqtour/app/core/domain/util/GeoMath.kt",
+    "app/src/main/java/com/qazaqtour/app/core/domain/util/ImageProcessor.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/navigation/NavigationScreen.kt",
+    "app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingForegroundService.kt"
+  ],
+  "contextOnly": [
+    "app/src/test/java/com/qazaqtour/app/core/domain/util/SecurityAndAuditTest.kt",
+    "app/src/test/java/com/qazaqtour/app/RouteGeometryTest.kt",
+    "app/src/test/java/com/qazaqtour/app/core/domain/util/ValidatorsTest.kt",
+    "app/src/test/java/com/qazaqtour/app/feature/advisor/AiTrailAdvisorTest.kt"
+  ],
+  "notes": [
+    "Triage classified 103 source files as large-codebase with fileBudget 30 and needsLoop=true; this run is single-pass, so queued coverage is partial.",
+    "Android app: Kotlin/Compose, Koin DI, Room + Preferences DataStore, Retrofit/OkHttp to OSRM, Overpass, Open-Meteo and Gemini, MapLibre, foreground GPS service.",
+    "Trust boundaries: local files (tracking_session.json, photos, avatars) <-> Room DB <-> UI state; device GPS/network input <-> ViewModels; browser preview server <-> local GEMINI_API_KEY and Gemini upsteam.",
+    "Dev preview server (preview/server.py) is a separate Python HTTP server bound to 127.0.0.1:8080 and is not part of the shipped APK.",
+    "Files outside assigned scope were read only as evidence: TrackingForegroundService.kt, ImageProcessor.kt, NavigationScreen.kt, ActivityDetailScreen.kt, tests, local.properties."
+  ]
+}

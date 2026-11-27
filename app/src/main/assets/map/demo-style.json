@@ -1,6 +1,7 @@
 {
   "version": 8,
   "name": "QazaqTour offline",
+  "glyphs": "asset://map/fonts/{fontstack}/{range}.pbf",
   "sources": {
     "ofm": {
       "type": "vector",
@@ -17,7 +18,7 @@
       "id": "background",
       "type": "background",
       "paint": {
-        "background-color": "#F4F0E6"
+        "background-color": "#F3F5F0"
       }
     },
     {
@@ -33,22 +34,22 @@
             "class"
           ],
           "wood",
-          "#DCE8D2",
+          "#D8E6CE",
           "grass",
-          "#E3ECDA",
+          "#E4EDDC",
           "farmland",
-          "#EFEAD9",
+          "#F0EBDD",
           "sand",
-          "#F0E4C8",
+          "#F1E6CD",
           "rock",
-          "#EDE9E0",
+          "#ECE9E2",
           "ice",
-          "#F2F6F7",
+          "#F4F7F8",
           "wetland",
-          "#DDE9E0",
+          "#DCE8DF",
           "#E9E4D8"
         ],
-        "fill-opacity": 0.75
+        "fill-opacity": 0.8
       }
     },
     {
@@ -64,16 +65,16 @@
             "class"
           ],
           "residential",
-          "#ECE6DA",
+          "#EDE9E0",
           "commercial",
-          "#ECE6DA",
+          "#EDE9E0",
           "industrial",
-          "#E6DFD1",
+          "#E7E1D4",
           "cemetery",
           "#DDE7D6",
           "#EAE4D8"
         ],
-        "fill-opacity": 0.6
+        "fill-opacity": 0.65
       }
     },
     {
@@ -82,8 +83,8 @@
       "source": "ofm",
       "source-layer": "park",
       "paint": {
-        "fill-color": "#D9E9CF",
-        "fill-opacity": 0.55
+        "fill-color": "#D5E6CB",
+        "fill-opacity": 0.7
       }
     },
     {
@@ -92,7 +93,7 @@
       "source": "ofm",
       "source-layer": "water",
       "paint": {
-        "fill-color": "#A9CFE4"
+        "fill-color": "#A8CFE6"
       }
     },
     {
@@ -101,7 +102,7 @@
       "source": "ofm",
       "source-layer": "waterway",
       "paint": {
-        "line-color": "#9CC7DF",
+        "line-color": "#9AC6E0",
         "line-width": [
           "interpolate",
           [
@@ -142,7 +143,7 @@
         ]
       ],
       "paint": {
-        "line-color": "#A99C82",
+        "line-color": "#B9AF9A",
         "line-width": [
           "interpolate",
           [
@@ -177,7 +178,7 @@
         4
       ],
       "paint": {
-        "line-color": "#C9BFAC",
+        "line-color": "#CFC6B4",
         "line-width": 0.6,
         "line-dasharray": [
           2,
@@ -206,7 +207,7 @@
         ]
       ],
       "paint": {
-        "line-color": "#DCD2BF",
+        "line-color": "#E0D8C8",
         "line-width": [
           "interpolate",
           [
@@ -249,7 +250,7 @@
         ]
       ],
       "paint": {
-        "line-color": "#E3DACA",
+        "line-color": "#E7DFD0",
         "line-width": [
           "interpolate",
           [
@@ -387,12 +388,248 @@
         "rail"
       ],
       "paint": {
-        "line-color": "#BDB5A6",
+        "line-color": "#C3BBAC",
         "line-width": 1,
         "line-dasharray": [
           2,
           2
         ]
+      }
+    },
+    {
+      "id": "water-label",
+      "type": "symbol",
+      "source": "ofm",
+      "source-layer": "water_name",
+      "minzoom": 6,
+      "filter": [
+        "has",
+        "name"
+      ],
+      "layout": {
+        "text-field": [
+          "coalesce",
+          [
+            "get",
+            "name"
+          ],
+          [
+            "get",
+            "name:latin"
+          ]
+        ],
+        "text-font": [
+          "NotoSans"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          6,
+          10,
+          12,
+          14
+        ],
+        "text-letter-spacing": 0.05,
+        "text-max-width": 8
+      },
+      "paint": {
+        "text-color": "#3E7291",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    },
+    {
+      "id": "park-label",
+      "type": "symbol",
+      "source": "ofm",
+      "source-layer": "park",
+      "minzoom": 8,
+      "filter": [
+        "has",
+        "name"
+      ],
+      "layout": {
+        "text-field": [
+          "coalesce",
+          [
+            "get",
+            "name"
+          ],
+          [
+            "get",
+            "name:latin"
+          ]
+        ],
+        "text-font": [
+          "NotoSans"
+        ],
+        "text-size": 11,
+        "text-letter-spacing": 0.08,
+        "text-max-width": 7
+      },
+      "paint": {
+        "text-color": "#5C7A50",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.1
+      }
+    },
+    {
+      "id": "peak-label",
+      "type": "symbol",
+      "source": "ofm",
+      "source-layer": "mountain_peak",
+      "minzoom": 7,
+      "filter": [
+        "has",
+        "name"
+      ],
+      "layout": {
+        "text-field": [
+          "coalesce",
+          [
+            "get",
+            "name"
+          ],
+          [
+            "get",
+            "name:latin"
+          ]
+        ],
+        "text-font": [
+          "NotoSans"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          7,
+          9,
+          12,
+          13
+        ],
+        "text-max-width": 8,
+        "text-offset": [
+          0,
+          0.4
+        ]
+      },
+      "paint": {
+        "text-color": "#7A6A52",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    },
+    {
+      "id": "road-label",
+      "type": "symbol",
+      "source": "ofm",
+      "source-layer": "transportation_name",
+      "minzoom": 9,
+      "filter": [
+        "has",
+        "name"
+      ],
+      "layout": {
+        "symbol-placement": "line",
+        "text-field": [
+          "coalesce",
+          [
+            "get",
+            "name"
+          ],
+          [
+            "get",
+            "name:latin"
+          ]
+        ],
+        "text-font": [
+          "NotoSans"
+        ],
+        "text-size": 10,
+        "text-rotation-alignment": "map",
+        "text-pitch-alignment": "viewport",
+        "symbol-spacing": 400
+      },
+      "paint": {
+        "text-color": "#8A8170",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.2
+      }
+    },
+    {
+      "id": "place-label",
+      "type": "symbol",
+      "source": "ofm",
+      "source-layer": "place",
+      "minzoom": 5,
+      "filter": [
+        "all",
+        [
+          "has",
+          "name"
+        ],
+        [
+          "in",
+          [
+            "get",
+            "class"
+          ],
+          [
+            "literal",
+            [
+              "city",
+              "town",
+              "village"
+            ]
+          ]
+        ]
+      ],
+      "layout": {
+        "text-field": [
+          "coalesce",
+          [
+            "get",
+            "name"
+          ],
+          [
+            "get",
+            "name:latin"
+          ]
+        ],
+        "text-font": [
+          "NotoSansBold"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          5,
+          11,
+          8,
+          13,
+          12,
+          16
+        ],
+        "text-max-width": 8,
+        "text-allow-overlap": false
+      },
+      "paint": {
+        "text-color": "#2C2C2A",
+        "text-halo-color": "#FFFFFF",
+        "text-halo-width": 1.6
       }
     }
   ]

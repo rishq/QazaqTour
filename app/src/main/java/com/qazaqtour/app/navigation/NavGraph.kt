@@ -75,6 +75,9 @@ import com.qazaqtour.app.feature.favorites.FavoritesViewModel
 import com.qazaqtour.app.feature.help.HelpScreen
 import com.qazaqtour.app.feature.map.MapScreen
 import com.qazaqtour.app.feature.map.MapViewModel
+import com.qazaqtour.app.feature.navigation.NavigationArgs
+import com.qazaqtour.app.feature.navigation.NavigationScreen
+import com.qazaqtour.app.feature.navigation.NavigationViewModel
 import com.qazaqtour.app.feature.onboarding.OnboardingScreen
 import com.qazaqtour.app.feature.profile.ProfileScreen
 import com.qazaqtour.app.feature.profile.ProfileViewModel
@@ -88,6 +91,7 @@ import org.koin.core.parameter.parametersOf
 import androidx.annotation.StringRes
 import androidx.compose.ui.res.stringResource
 import com.qazaqtour.app.R
+import com.qazaqtour.app.core.domain.model.TravelMode
 
 sealed class Screen(val route: String, @StringRes val titleRes: Int, val icon: ImageVector? = null) {
     data object Onboarding : Screen("onboarding", R.string.nav_onboarding)
@@ -113,11 +117,23 @@ sealed class Screen(val route: String, @StringRes val titleRes: Int, val icon: I
     data object TrailListDetail : Screen("list/{listId}", R.string.lists_title) {
         fun createRoute(listId: String) = "list/$listId"
     }
+    data object Navigation : Screen(
+        "navigation/{startLat}/{startLon}/{lat}/{lon}/{mode}?name={name}",
+        R.string.navigation_title
+    ) {
+        fun createRoute(
+            startLat: Double,
+            startLon: Double,
+            lat: Double,
+            lon: Double,
+            mode: TravelMode,
+            name: String
+        ): String = "navigation/$startLat/$startLon/$lat/$lon/${mode.name}?name=${android.net.Uri.encode(name)}"
+    }
 }
 
 val BottomNavItems = listOf(
     Screen.Catalog,
-    Screen.Favorites,
     Screen.Map,
     Screen.Tracker,
     Screen.Profile
@@ -228,6 +244,7 @@ fun QazaqTourAppNavigation(
                 FavoritesScreen(
                     viewModel = favoritesViewModel,
                     startOfflineOnly = entry.arguments?.getBoolean("offline") ?: false,
+                    onBackClick = { navController.popBackStack() },
                     onTrailClick = { trailId ->
                         navController.navigate(Screen.Detail.createRoute(trailId))
                     },
@@ -249,10 +266,56 @@ fun QazaqTourAppNavigation(
                 val trailId = backStackEntry.arguments?.getString("trailId")
                 LaunchedEffect(trailId) {
                     if (trailId != null) {
-                        mapViewModel.selectTrail(trailId)
+                        mapViewModel.focusTrail(trailId)
                     }
                 }
-                MapScreen(viewModel = mapViewModel)
+                MapScreen(
+                    viewModel = mapViewModel,
+                    onOpenTrail = { trailIdToOpen ->
+                        navController.navigate(Screen.Detail.createRoute(trailIdToOpen))
+                    },
+                    onStartNavigation = { startLat, startLon, lat, lon, mode, name ->
+                        navController.navigate(
+                            Screen.Navigation.createRoute(startLat, startLon, lat, lon, mode, name)
+                        )
+                    }
+                )
+            }
+
+            composable(
+                route = Screen.Navigation.route,
+                arguments = listOf(
+                    navArgument("startLat") { type = NavType.FloatType },
+                    navArgument("startLon") { type = NavType.FloatType },
+                    navArgument("lat") { type = NavType.FloatType },
+                    navArgument("lon") { type = NavType.FloatType },
+                    navArgument("mode") { type = NavType.StringType },
+                    navArgument("name") {
+                        type = NavType.StringType
+                        defaultValue = ""
+                    }
+                )
+            ) { entry ->
+                val args = entry.arguments
+                val mode = runCatching {
+                    TravelMode.valueOf(args?.getString("mode").orEmpty())
+                }.getOrDefault(TravelMode.WALK)
+                val navigationViewModel: NavigationViewModel = koinViewModel {
+                    parametersOf(
+                        NavigationArgs(
+                            startLat = args?.getFloat("startLat")?.toDouble() ?: 0.0,
+                            startLon = args?.getFloat("startLon")?.toDouble() ?: 0.0,
+                            destinationLat = args?.getFloat("lat")?.toDouble() ?: 0.0,
+                            destinationLon = args?.getFloat("lon")?.toDouble() ?: 0.0,
+                            mode = mode,
+                            destinationName = args?.getString("name").orEmpty()
+                        )
+                    )
+                }
+                NavigationScreen(
+                    viewModel = navigationViewModel,
+                    onExit = { navController.popBackStack() }
+                )
             }
 
             composable(Screen.Tracker.route) {
@@ -277,6 +340,7 @@ fun QazaqTourAppNavigation(
                     onNavigateToTrailDetail = { trailId -> navController.navigate(Screen.Detail.createRoute(trailId)) },
                     onNavigateToListDetail = { listId -> navController.navigate(Screen.TrailListDetail.createRoute(listId)) },
                     onNavigateToTracker = { navController.navigate(Screen.Tracker.route) },
+                    onNavigateToSaved = { navController.navigate(Screen.Favorites.route) },
                     onNavigateToOfflineTrails = { navController.navigate("${Screen.Favorites.route}?offline=true") }
                 )
             }
