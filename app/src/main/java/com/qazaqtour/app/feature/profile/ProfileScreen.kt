@@ -98,6 +98,7 @@ import com.qazaqtour.app.core.ui.theme.TextMuted
 import kotlinx.coroutines.launch
 import java.io.File
 import java.text.SimpleDateFormat
+import java.util.Calendar
 import java.util.Date
 import java.util.Locale
 
@@ -260,8 +261,26 @@ fun ProfileScreen(
                     Spacer(modifier = Modifier.height(4.dp))
 
                     // City and Member since
-                    val memberSinceFormat = remember { SimpleDateFormat("LLLL yyyy", Locale.getDefault()) }
-                    val memberSinceText = stringResource(R.string.profile_member_since, memberSinceFormat.format(Date(profile.createdAtMillis)))
+                    val calendar = remember(profile.createdAtMillis) {
+                        Calendar.getInstance().apply { timeInMillis = profile.createdAtMillis }
+                    }
+                    val monthRes = when (calendar.get(Calendar.MONTH)) {
+                        Calendar.JANUARY -> R.string.month_genitive_1
+                        Calendar.FEBRUARY -> R.string.month_genitive_2
+                        Calendar.MARCH -> R.string.month_genitive_3
+                        Calendar.APRIL -> R.string.month_genitive_4
+                        Calendar.MAY -> R.string.month_genitive_5
+                        Calendar.JUNE -> R.string.month_genitive_6
+                        Calendar.JULY -> R.string.month_genitive_7
+                        Calendar.AUGUST -> R.string.month_genitive_8
+                        Calendar.SEPTEMBER -> R.string.month_genitive_9
+                        Calendar.OCTOBER -> R.string.month_genitive_10
+                        Calendar.NOVEMBER -> R.string.month_genitive_11
+                        else -> R.string.month_genitive_12
+                    }
+                    val monthName = stringResource(monthRes)
+                    val year = calendar.get(Calendar.YEAR)
+                    val memberSinceText = stringResource(R.string.profile_member_since, "$monthName $year")
                     val locationAndJoinedText = if (profile.city.isNotBlank()) {
                         "📍 ${profile.city} · $memberSinceText"
                     } else {
