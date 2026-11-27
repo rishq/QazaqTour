@@ -76,6 +76,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -309,9 +310,16 @@ fun ProfileScreen(
                     // Edit profile button
                     OutlinedButton(
                         onClick = onNavigateToEditProfile,
-                        modifier = Modifier.fillMaxWidth(0.7f)
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 24.dp),
+                        shape = RoundedCornerShape(12.dp)
                     ) {
-                        Text(text = stringResource(R.string.profile_edit_btn))
+                        Text(
+                            text = stringResource(R.string.profile_edit_btn),
+                            maxLines = 1,
+                            textAlign = TextAlign.Center
+                        )
                     }
                 }
             }
