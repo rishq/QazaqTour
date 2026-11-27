@@ -196,5 +196,15 @@ class TrackingForegroundService : Service() {
             _recordedPoints.value = emptyList()
             if (context != null) TrackingSessionStore.clear(context)
         }
+
+        fun stopService(context: Context) {
+            clearPoints(context)
+            runCatching {
+                val stopIntent = Intent(context, TrackingForegroundService::class.java).apply {
+                    action = ACTION_STOP
+                }
+                context.stopService(stopIntent)
+            }
+        }
     }
 }

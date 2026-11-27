@@ -316,6 +316,7 @@ fun QazaqTourAppNavigation(
                     onBackClick = { navController.popBackStack() },
                     onNavigateToHelp = { navController.navigate(Screen.Help.route) },
                     onDataDeleted = {
+                        com.qazaqtour.app.feature.tracker.TrackingForegroundService.stopService(context)
                         scope.launch {
                             snackbarHostState.showSnackbar(deleteSuccessMessage)
                         }

@@ -869,6 +869,14 @@ class SettingsRepositoryImpl(
         }
         userPreferencesDataStore.clearUserProfile()
 
+        // Stop active tracking service and reset recorded GPS points and durable snapshot
+        com.qazaqtour.app.feature.tracker.TrackingForegroundService.stopService(context)
+
+        // Clean cache and temporary directories
+        File(context.cacheDir, "camera").deleteRecursively()
+        File(context.cacheDir, "processed_images").deleteRecursively()
+        File(context.cacheDir, "exports").deleteRecursively()
+
         // Delete photo and avatar files from storage
         File(context.filesDir, "photos").deleteRecursively()
         File(context.filesDir, "avatars").deleteRecursively()

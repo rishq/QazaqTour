@@ -6,6 +6,9 @@ on:
   pull_request:
     branches: [ "dev-clean", "main" ]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -24,21 +27,16 @@ jobs:
         run: chmod +x gradlew
 
       - name: Run Unit Tests
-        env:
-          ORG_GRADLE_PROJECT_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: ./gradlew testDebugUnitTest --no-daemon
 
       - name: Run lint
-        env:
-          ORG_GRADLE_PROJECT_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: ./gradlew lintDebug --no-daemon
 
       - name: Build Debug APK
-        env:
-          ORG_GRADLE_PROJECT_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: ./gradlew assembleDebug --no-daemon
 
       - name: Upload Debug APK
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: actions/upload-artifact@v4
         with:
           name: qazaqtour-debug-apk

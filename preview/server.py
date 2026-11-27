@@ -39,6 +39,16 @@ class QazaqTourHandler(http.server.SimpleHTTPRequestHandler):
 
     def do_POST(self):
         if self.path == '/api/gemini':
+            # Peer and origin verification: reject cross-site requests to loopback
+            origin = self.headers.get('Origin', '')
+            sec_fetch_site = self.headers.get('Sec-Fetch-Site', '')
+            if sec_fetch_site and sec_fetch_site not in ('same-origin', 'none'):
+                self._send_json(403, {'error': 'Cross-site requests forbidden'})
+                return
+            if origin and not (origin.startswith('http://localhost:8080') or origin.startswith('http://127.0.0.1:8080')):
+                self._send_json(403, {'error': 'Forbidden origin'})
+                return
+
             length = int(self.headers.get('Content-Length', 0))
             body = json.loads(self.rfile.read(length).decode('utf-8'))
             query = body.get('query', '')
@@ -62,8 +72,15 @@ class QazaqTourHandler(http.server.SimpleHTTPRequestHandler):
                 f"Каталог:\n{ctx}\n\nЗапрос туриста: {query}"
             )
             payload = json.dumps({'contents': [{'parts': [{'text': prompt}]}]}).encode('utf-8')
-            url = f'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key={key}'
-            req = urllib.request.Request(url, data=payload, headers={'Content-Type': 'application/json'})
+            url = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'
+            req = urllib.request.Request(
+                url,
+                data=payload,
+                headers={
+                    'Content-Type': 'application/json',
+                    'x-goog-api-key': key
+                }
+            )
             try:
                 with urllib.request.urlopen(req, timeout=25) as r:
                     resp = json.loads(r.read().decode('utf-8'))

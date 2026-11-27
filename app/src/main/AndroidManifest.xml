@@ -22,7 +22,7 @@
 
     <application
         android:name=".QazaqTourApp"
-        android:allowBackup="true"
+        android:allowBackup="false"
         android:icon="@android:drawable/ic_dialog_map"
         android:label="@string/app_name"
         android:roundIcon="@android:drawable/ic_dialog_map"
