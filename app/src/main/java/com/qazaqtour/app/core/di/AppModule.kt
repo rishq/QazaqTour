@@ -24,6 +24,7 @@ import com.qazaqtour.app.feature.map.MapViewModel
 import com.qazaqtour.app.feature.profile.ProfileViewModel
 import com.qazaqtour.app.feature.tracker.TrackerViewModel
 import kotlinx.serialization.json.Json
+import okhttp3.Cache
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
@@ -32,6 +33,7 @@ import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
 import retrofit2.Retrofit
 import retrofit2.converter.kotlinx.serialization.asConverterFactory
+import java.io.File
 import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -106,12 +108,15 @@ val appModule = module {
     }
 
     // Networking & Gemini API
+    single { Json { ignoreUnknownKeys = true } }
+    single { Cache(File(androidContext().cacheDir, "http_cache"), 10L * 1024L * 1024L) }
     single {
         val logging = HttpLoggingInterceptor().apply {
             redactHeader("x-goog-api-key")
             level = if (BuildConfig.DEBUG) HttpLoggingInterceptor.Level.BASIC else HttpLoggingInterceptor.Level.NONE
         }
         OkHttpClient.Builder()
+            .cache(get<Cache>())
             .addInterceptor(logging)
             .connectTimeout(15, TimeUnit.SECONDS)
             .readTimeout(20, TimeUnit.SECONDS)
@@ -119,7 +124,7 @@ val appModule = module {
     }
 
     single {
-        val json = Json { ignoreUnknownKeys = true }
+        val json: Json = get()
         Retrofit.Builder()
             .baseUrl("https://generativelanguage.googleapis.com/")
             .client(get())
@@ -129,7 +134,7 @@ val appModule = module {
     }
 
     single {
-        val json = Json { ignoreUnknownKeys = true }
+        val json: Json = get()
         Retrofit.Builder()
             .baseUrl("https://api.open-meteo.com/")
             .client(get())
@@ -139,7 +144,7 @@ val appModule = module {
     }
 
     single {
-        val json = Json { ignoreUnknownKeys = true }
+        val json: Json = get()
         Retrofit.Builder()
             .baseUrl("https://overpass-api.de/")
             .client(get())
@@ -149,7 +154,7 @@ val appModule = module {
     }
 
     single {
-        val json = Json { ignoreUnknownKeys = true }
+        val json: Json = get()
         Retrofit.Builder()
             .baseUrl("https://router.project-osrm.org/")
             .client(get())

@@ -16,7 +16,9 @@ object ImageProcessor {
     suspend fun processAvatar(context: Context, sourceUri: Uri): File? = withContext(Dispatchers.IO) {
         runCatching {
             val processedDir = File(context.cacheDir, "processed_images").apply { mkdirs() }
-            val bitmap = decodeSampledBitmap(context, sourceUri, 512, 512) ?: return@withContext null
+            val bitmap = decodeSampledBitmap(
+                context, sourceUri, 512, 512, preferRgb565 = true
+            ) ?: return@withContext null
             val rotated = applyExifRotation(context, sourceUri, bitmap)
             val square = cropToSquare(rotated)
             val scaled = Bitmap.createScaledBitmap(square, 512, 512, true)
@@ -61,9 +63,16 @@ object ImageProcessor {
         }.getOrNull()
     }
 
-    private fun decodeSampledBitmap(context: Context, uri: Uri, reqWidth: Int, reqHeight: Int): Bitmap? {
+    private fun decodeSampledBitmap(
+        context: Context,
+        uri: Uri,
+        reqWidth: Int,
+        reqHeight: Int,
+        preferRgb565: Boolean = false
+    ): Bitmap? {
         val options = BitmapFactory.Options().apply {
             inJustDecodeBounds = true
+            if (preferRgb565) inPreferredConfig = Bitmap.Config.RGB_565
         }
         context.contentResolver.openInputStream(uri)?.use {
             BitmapFactory.decodeStream(it, null, options)

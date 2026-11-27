@@ -5,6 +5,7 @@ import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import androidx.datastore.preferences.core.emptyPreferences
@@ -28,6 +29,7 @@ class UserPreferencesDataStore(private val context: Context) {
     private val KEY_LANGUAGE = stringPreferencesKey("app_language")
     private val KEY_UNIT_SYSTEM = stringPreferencesKey("unit_system")
     private val KEY_THEME_MODE = stringPreferencesKey("theme_mode")
+    private val KEY_INIT_VERSION = intPreferencesKey("initialization_version")
 
     val languageFlow: Flow<String> = preferences.map { prefs ->
         prefs[KEY_LANGUAGE] ?: "system"
@@ -39,6 +41,10 @@ class UserPreferencesDataStore(private val context: Context) {
 
     val themeModeFlow: Flow<String> = preferences.map { prefs ->
         prefs[KEY_THEME_MODE] ?: "system"
+    }
+
+    val initializationVersionFlow: Flow<Int> = preferences.map { prefs ->
+        prefs[KEY_INIT_VERSION] ?: 0
     }
 
     val isGuestFlow: Flow<Boolean> = preferences.map { prefs ->
@@ -86,6 +92,12 @@ class UserPreferencesDataStore(private val context: Context) {
     suspend fun setThemeMode(mode: String) {
         context.dataStore.edit { prefs ->
             prefs[KEY_THEME_MODE] = mode
+        }
+    }
+
+    suspend fun setInitializationVersion(version: Int) {
+        context.dataStore.edit { prefs ->
+            prefs[KEY_INIT_VERSION] = version
         }
     }
 

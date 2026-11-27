@@ -29,9 +29,9 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.DirectionsBike
+import androidx.compose.material.icons.automirrored.filled.DirectionsBike
 import androidx.compose.material.icons.filled.DirectionsCar
-import androidx.compose.material.icons.filled.DirectionsWalk
+import androidx.compose.material.icons.automirrored.filled.DirectionsWalk
 import androidx.compose.material.icons.filled.ExpandLess
 import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.filled.Flag
@@ -922,8 +922,8 @@ private fun emptyCollection(): String =
 
 private fun travelModeIcon(mode: TravelMode): ImageVector = when (mode) {
     TravelMode.CAR -> Icons.Default.DirectionsCar
-    TravelMode.WALK -> Icons.Default.DirectionsWalk
-    TravelMode.BIKE -> Icons.Default.DirectionsBike
+    TravelMode.WALK -> Icons.AutoMirrored.Filled.DirectionsWalk
+    TravelMode.BIKE -> Icons.AutoMirrored.Filled.DirectionsBike
 }
 
 private fun formatClock(totalSeconds: Long): String {

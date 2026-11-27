@@ -37,9 +37,9 @@ import androidx.compose.material.icons.filled.AccountBalance
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Attractions
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.DirectionsBike
+import androidx.compose.material.icons.automirrored.filled.DirectionsBike
 import androidx.compose.material.icons.filled.DirectionsCar
-import androidx.compose.material.icons.filled.DirectionsWalk
+import androidx.compose.material.icons.automirrored.filled.DirectionsWalk
 import androidx.compose.material.icons.filled.Explore
 import androidx.compose.material.icons.filled.Hiking
 import androidx.compose.material.icons.filled.Landscape
@@ -1229,8 +1229,8 @@ private fun categoryIcon(category: PlaceCategory): ImageVector = when (category)
 
 private fun travelModeIcon(mode: TravelMode): ImageVector = when (mode) {
     TravelMode.CAR -> Icons.Default.DirectionsCar
-    TravelMode.WALK -> Icons.Default.DirectionsWalk
-    TravelMode.BIKE -> Icons.Default.DirectionsBike
+    TravelMode.WALK -> Icons.AutoMirrored.Filled.DirectionsWalk
+    TravelMode.BIKE -> Icons.AutoMirrored.Filled.DirectionsBike
 }
 
 @Composable

@@ -29,9 +29,9 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.DirectionsBike
-import androidx.compose.material.icons.filled.DirectionsRun
-import androidx.compose.material.icons.filled.DirectionsWalk
+import androidx.compose.material.icons.automirrored.filled.DirectionsBike
+import androidx.compose.material.icons.automirrored.filled.DirectionsRun
+import androidx.compose.material.icons.automirrored.filled.DirectionsWalk
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Hiking
 import androidx.compose.material.icons.filled.Photo
@@ -172,7 +172,7 @@ fun ProfileScreen(
                             colors = ButtonDefaults.outlinedButtonColors(
                                 contentColor = MaterialTheme.colorScheme.error
                             ),
-                            border = ButtonDefaults.outlinedButtonBorder.copy(
+                            border = ButtonDefaults.outlinedButtonBorder(enabled = true).copy(
                                 brush = androidx.compose.ui.graphics.SolidColor(MaterialTheme.colorScheme.error.copy(alpha = 0.5f))
                             )
                         ) {
@@ -1001,9 +1001,9 @@ private fun ActivitySummaryCard(
     modifier: Modifier = Modifier
 ) {
     val typeIcon: ImageVector = when (summary.activityType) {
-        "WALK" -> Icons.Default.DirectionsWalk
-        "RUN" -> Icons.Default.DirectionsRun
-        "BIKE" -> Icons.Default.DirectionsBike
+        "WALK" -> Icons.AutoMirrored.Filled.DirectionsWalk
+        "RUN" -> Icons.AutoMirrored.Filled.DirectionsRun
+        "BIKE" -> Icons.AutoMirrored.Filled.DirectionsBike
         else -> Icons.Default.Hiking
     }
 

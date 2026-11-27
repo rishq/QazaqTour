@@ -15,7 +15,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AutoAwesome
-import androidx.compose.material.icons.filled.Send
+import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
@@ -297,7 +297,7 @@ fun AiAdvisorSheet(
                     colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary),
                     shape = RoundedCornerShape(12.dp)
                 ) {
-                    Icon(Icons.Default.Send, contentDescription = stringResource(R.string.advisor_send))
+                    Icon(Icons.AutoMirrored.Filled.Send, contentDescription = stringResource(R.string.advisor_send))
                 }
             }
 

@@ -23,7 +23,15 @@ class AppInitializer(
     private val achievementsRepository: AchievementsRepository
 ) {
 
+    companion object {
+        // Bump when new one-time initialization work is added.
+        private const val INIT_VERSION = 1
+    }
+
     suspend fun initialize() = withContext(Dispatchers.IO) {
+        if (userPreferencesDataStore.initializationVersionFlow.first() >= INIT_VERSION) {
+            return@withContext
+        }
         val now = System.currentTimeMillis()
 
         // 1. Profile initialization
@@ -97,5 +105,7 @@ class AppInitializer(
 
         // 5. Recompute achievements
         achievementsRepository.recompute()
+
+        userPreferencesDataStore.setInitializationVersion(INIT_VERSION)
     }
 }

@@ -22,7 +22,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountCircle
 import androidx.compose.material.icons.filled.Bookmark
-import androidx.compose.material.icons.filled.List
+import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.Timeline
 import androidx.compose.material3.Icon
@@ -96,7 +96,7 @@ import com.qazaqtour.app.core.domain.model.TravelMode
 sealed class Screen(val route: String, @StringRes val titleRes: Int, val icon: ImageVector? = null) {
     data object Onboarding : Screen("onboarding", R.string.nav_onboarding)
     data object Auth : Screen("auth", R.string.nav_auth)
-    data object Catalog : Screen("catalog", R.string.nav_catalog, Icons.Default.List)
+    data object Catalog : Screen("catalog", R.string.nav_catalog, Icons.AutoMirrored.Filled.List)
     data object Favorites : Screen("favorites", R.string.nav_favorites, Icons.Default.Bookmark)
     data object Map : Screen("map?trailId={trailId}", R.string.nav_map, Icons.Default.Map) {
         fun createRoute(trailId: String? = null): String =
