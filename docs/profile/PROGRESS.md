@@ -46,5 +46,5 @@
 | Фаза 8 | Отзывы и фото | ВЫПОЛНЕНО | feat(profile): phase 8 reviews and photos | ReviewEditorSheet with stars/text/date/photos, TrailDetailScreen reviews section with real average/count, my review card with edit & delete, photos integration |
 | Фаза 9 | Достижения | ВЫПОЛНЕНО | feat(profile): phase 9 achievements screen | AchievementsScreen with 2-column grid, progress bars, unlock dates, level colors, unlockedAt tracking, and NavGraph event listener with unlock snackbar |
 | Фаза 10 | Настройки (язык, единицы, экспорт, удаление) | ОЖИДАЕТ | | |
-| Фаза 11 | Локализация контента (маршруты, AI, TTS, уведомление) | ОЖИДАЕТ | | |
+| Фаза 11 | Локализация контента (маршруты, AI, TTS, уведомление) | ВЫПОЛНЕНО | feat(profile): phase 11 content localization | trails_i18n.json (12 seed trails in kk and en), TrailRepository reactive language combine, AiTrailAdvisor multi-language prompt & fallback, VoiceGuide TTS with locale fallback, TrackingForegroundService localized notification extras, TrailI18nTest |
 | Фаза 12 | Финал и DoD | ОЖИДАЕТ | | |

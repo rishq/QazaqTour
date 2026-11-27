@@ -1,0 +1,122 @@
+{
+  "bao-lake-trail": {
+    "kk": {
+      "name": "Үлкен Алматы Көлі (ҮАК)",
+      "description": "Үлкен Алматы өзені шатқалы арқылы 2511 м биіктіктегі әсем көгілдір көлге апаратын классикалық биік таулы маршрут. Жол құбырға дейін асфальтталған, әрі қарай экологиялық соқпақпен өтеді."
+    },
+    "en": {
+      "name": "Big Almaty Lake (BAO)",
+      "description": "A classic alpine trail along the Big Almaty river gorge leading to a picturesque turquoise lake at an altitude of 2,511 m. The road is paved up to the pipeline, followed by an eco-trail."
+    }
+  },
+  "kok-zhailau-pass": {
+    "kk": {
+      "name": "Көк-Жайлау шатқалы",
+      "description": "Просвещенец аялдамасынан Күмбел шыңы мен Алматы қаласына панорамалық көрініс ашылатын биік таулы үстіртке дейінгі ең танымал жаяу маршрут. Таңғы серуенге өте қолайлы."
+    },
+    "en": {
+      "name": "Kok-Zhailau Plateau",
+      "description": "The most popular hiking trail from the Prosveshchenets bus stop to a high-mountain plateau offering panoramic views of Kumbel Peak and Almaty city. Perfect for a morning hike."
+    }
+  },
+  "furmanov-peak": {
+    "kk": {
+      "name": "Фурманов шыңы және Панорама",
+      "description": "2600 м биіктіктегі бұлттар үстіндегі әйгілі әткеншек және Фурманов шыңының жотасына (3053 м) одан әрі көтерілу. Тік көтеріліс треккинг таяқтары мен жақсы төзімділікті талап етеді."
+    },
+    "en": {
+      "name": "Furmanov Peak and Panorama",
+      "description": "The famous swings above the clouds at 2,600 m followed by an ascent to the ridge of Furmanov Peak (3,053 m). Steep climb requiring trekking poles and good endurance."
+    }
+  },
+  "kolsay-lake-1-to-2": {
+    "kk": {
+      "name": "Бірінші және Екінші Көлсай көлдері арасындағы соқпақ",
+      "description": "Тянь-Шань шыршалары арасындағы Көлсай өзені бойындағы тайга соқпағы. Жоғарғы Көлсайдан бастап маршруттың бойында ұялы байланыс жоқ. Кордонда тіркелу міндетті."
+    },
+    "en": {
+      "name": "Trail from First to Second Kolsay Lake",
+      "description": "A scenic trail along the Kolsay River among Tien Shan spruce trees. Mobile reception is absent beyond Upper Kolsay. Registration at the checkpoint is required."
+    }
+  },
+  "charyn-valley-of-castles": {
+    "kk": {
+      "name": "Шарын каньоны: Қамалдар аңғары",
+      "description": "Шарын өзені мен реликті шаған тоғайына дейінгі қызыл құмтастан тұратын ежелгі каньон түбімен серуендеу. Жазда температура жоғары, ауыз су қорын міндетті түрде алу қажет."
+    },
+    "en": {
+      "name": "Charyn Canyon: Valley of Castles",
+      "description": "A walk along the bottom of an ancient red sandstone canyon to the Charyn River and a relict ash grove. High summer temperatures; carrying sufficient drinking water is essential."
+    }
+  },
+  "burabay-okzhetpes": {
+    "kk": {
+      "name": "Бурабай көлі айналасы және Оқжетпес жартасы",
+      "description": "Қарағайлы орман мен гранитті жартастар арасындағы көрікті айналма соқпақ. Жұмбақтас жартасына көрініс, таза ауа және тамаша туристік инфрақұрылым."
+    },
+    "en": {
+      "name": "Around Lake Borovoe and Okzhetpes Rock",
+      "description": "A picturesque loop trail through pine forests and granite cliffs. Scenic views of Zhumbaktas Rock, crisp air, and well-developed tourism infrastructure."
+    }
+  },
+  "bozzhyra-tract": {
+    "kk": {
+      "name": "Бозжыра шатқалы: Үстірт платосының азулары",
+      "description": "Маңғыстау түбегіндегі борлы шыңдардың таңғажайып марстық ландшафты. Маршрут әйгілі әктас азу-шыңдарға қарайтын құлама жар жиегімен өтеді. Толық дербестік."
+    },
+    "en": {
+      "name": "Bozzhyra Tract: Fangs of the Ustyurt Plateau",
+      "description": "A surreal Martian-like landscape of chalk cliffs on the Mangystau Peninsula. The trail runs along the canyon rim overlooking iconic limestone pinnacles. Fully autonomous trek."
+    }
+  },
+  "katon-karagay-belukha": {
+    "kk": {
+      "name": "Мұзтау (Белуха) етегіне апаратын соқпақ",
+      "description": "Қатонқарағай ұлттық саябағы арқылы өтетін көпкүндік биік таулы маршрут. Балқарағай ормандары, Көккөл сарқырамасы және Алтайдың ең биік нүктесінің ғажайып мұздықтары."
+    },
+    "en": {
+      "name": "Trail to the Foot of Mount Belukha",
+      "description": "A multi-day alpine expedition through Katon-Karagay National Park. Cedar forests, Kokkol Waterfall, and stunning glaciers of the highest summit of the Altai Mountains."
+    }
+  },
+  "trail_aksu_zhabagly": {
+    "kk": {
+      "name": "Ақсу-Жабағылы — Ақсу каньоны",
+      "description": "Орталық Азияның ең көне қорығы (1926 ж.) арқылы өтетін маршрут. 500 метрге дейінгі тік құзды Ақсу каньоны — Тянь-Шаньның ең әсерлі шатқалдарының бірі."
+    },
+    "en": {
+      "name": "Aksu-Zhabagly — Aksu Canyon",
+      "description": "A route through the oldest nature reserve in Central Asia (est. 1926). Aksu Canyon with sheer walls up to 500 meters is one of the most breathtaking gorges of the Tien Shan."
+    }
+  },
+  "trail_altyn_emel": {
+    "kk": {
+      "name": "Алтын-Емел — Әнші құм",
+      "description": "Бірегей табиғи құбылыс — қатты жел соққанда гуілдейтін ұзындығы 1.5 км құм төбе. Алтын-Емел ұлттық саябағы: Ақтау ай таулары және жабайы құландар."
+    },
+    "en": {
+      "name": "Altyn-Emel — Singing Dune",
+      "description": "A unique natural phenomenon: a 1.5 km long sand dune producing an organ-like hum in strong winds. Altyn-Emel National Park features lunar Aktau mountains and wild kulans."
+    }
+  },
+  "trail_turgen": {
+    "kk": {
+      "name": "Түрген шатқалы — Аюлы сарқырамасы",
+      "description": "Алматыдан 70 км қашықтықтағы сарқырамалар каскады бар көрікті шатқал. Аюлы сарқырамасы (30 м) — басты мақсат. Жол бойында — реликті алма ормандары мен қайнар бұлақтар."
+    },
+    "en": {
+      "name": "Turgen Gorge — Bear Waterfall",
+      "description": "A scenic gorge 70 km from Almaty with a cascade of waterfalls. Bear Waterfall (30 m) is the main destination, passing through relict apple forests and cold springs."
+    }
+  },
+  "trail_kaindy": {
+    "kk": {
+      "name": "Қайыңды көлі — Су астындағы орман",
+      "description": "Көгілдір судан Тянь-Шань шыршаларының діңдері шығып тұрған тау көлі — 1911 жылғы жер сілкінісінің нәтижесі. Көлсай көлдеріне жақын орналасқан."
+    },
+    "en": {
+      "name": "Lake Kaindy — Sunken Forest",
+      "description": "A mountain lake with submerged trunks of Tien Shan spruces rising from turquoise water, created by the 1911 earthquake. Located near the Kolsay Lakes."
+    }
+  }
+}

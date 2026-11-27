@@ -13,12 +13,16 @@ import com.qazaqtour.app.core.domain.model.ParkInfrastructure
 import com.qazaqtour.app.core.domain.model.RecordedTrack
 import com.qazaqtour.app.core.domain.model.Region
 import com.qazaqtour.app.core.domain.model.RoutePoint
+import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
+import com.qazaqtour.app.core.domain.util.AppLanguage
 import com.qazaqtour.app.core.domain.model.Trail
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
+import kotlinx.serialization.Serializable
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import kotlin.math.asin
@@ -29,15 +33,48 @@ import kotlin.math.sqrt
 
 import com.qazaqtour.app.R
 
+@Serializable
+private data class TrailI18nEntry(
+    val name: String,
+    val description: String
+)
+
 class TrailRepository(
     private val context: Context,
     private val trailDao: TrailDao,
-    private val overpassApi: OverpassApi
+    private val overpassApi: OverpassApi,
+    private val userPreferencesDataStore: UserPreferencesDataStore
 ) {
     private val json = Json { ignoreUnknownKeys = true }
 
-    val allTrails: Flow<List<Trail>> = trailDao.getAllTrails().map { list ->
-        list.map { it.toDomain() }.sortedBy { trail ->
+    private val i18nMap: Map<String, Map<String, TrailI18nEntry>> by lazy {
+        runCatching {
+            val str = context.assets.open("data/trails_i18n.json").bufferedReader().use { it.readText() }
+            json.decodeFromString<Map<String, Map<String, TrailI18nEntry>>>(str)
+        }.getOrDefault(emptyMap())
+    }
+
+    private fun Trail.localize(langCode: String): Trail {
+        val effectiveLang = when (langCode.lowercase()) {
+            "kk" -> "kk"
+            "en" -> "en"
+            "ru" -> "ru"
+            else -> AppLanguage.current().code
+        }
+        if (effectiveLang == "ru") return this
+        val translations = i18nMap[id] ?: return this
+        val translation = translations[effectiveLang] ?: return this
+        return copy(
+            name = translation.name,
+            description = translation.description
+        )
+    }
+
+    val allTrails: Flow<List<Trail>> = combine(
+        trailDao.getAllTrails(),
+        userPreferencesDataStore.languageFlow
+    ) { list, lang ->
+        list.map { it.toDomain().localize(lang) }.sortedBy { trail ->
             when {
                 trail.id.startsWith("osm-") -> 1
                 trail.id.startsWith("user-") -> 2
@@ -46,12 +83,16 @@ class TrailRepository(
         }
     }
 
-    val savedTrails: Flow<List<Trail>> = trailDao.getSavedTrails().map { list ->
-        list.map { it.toDomain() }
+    val savedTrails: Flow<List<Trail>> = combine(
+        trailDao.getSavedTrails(),
+        userPreferencesDataStore.languageFlow
+    ) { list, lang ->
+        list.map { it.toDomain().localize(lang) }
     }
 
     suspend fun getTrailById(id: String): Trail? = withContext(Dispatchers.IO) {
-        trailDao.getTrailById(id)?.toDomain()
+        val lang = userPreferencesDataStore.languageFlow.first()
+        trailDao.getTrailById(id)?.toDomain()?.localize(lang)
     }
 
     suspend fun toggleSavedOffline(id: String, saved: Boolean) = withContext(Dispatchers.IO) {

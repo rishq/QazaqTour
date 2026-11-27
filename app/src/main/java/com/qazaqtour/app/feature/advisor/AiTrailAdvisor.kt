@@ -93,7 +93,7 @@ class AiTrailAdvisor(
             "- ${it.name} ($regName): $diffName, ${it.distanceKm} km, " +
                 "${it.durationMinutes} min, cell=${it.infrastructure.hasCellSignal}, restrooms=${it.infrastructure.hasRestrooms}, water=${it.infrastructure.hasWaterSource}"
         }
-        val systemInstruction = str(R.string.advisor_system_instruction, langCode)
+        val systemInstruction = "${str(R.string.advisor_system_instruction)}\nRespond in language: $langCode."
         val prompt = "$systemInstruction\n\nCatalog:\n$contextTrails\n\nQuery: $userQuery"
 
         val response = api.generateContent(
