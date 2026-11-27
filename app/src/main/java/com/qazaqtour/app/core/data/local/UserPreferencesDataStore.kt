@@ -19,9 +19,19 @@ class UserPreferencesDataStore(private val context: Context) {
     private val KEY_FITNESS_LEVEL = stringPreferencesKey("fitness_level")
     private val KEY_ONBOARDING_SEEN = booleanPreferencesKey("onboarding_seen")
     private val KEY_LANGUAGE = stringPreferencesKey("app_language")
+    private val KEY_UNIT_SYSTEM = stringPreferencesKey("unit_system")
+    private val KEY_THEME_MODE = stringPreferencesKey("theme_mode")
 
     val languageFlow: Flow<String> = context.dataStore.data.map { prefs ->
-        prefs[KEY_LANGUAGE] ?: "ru"
+        prefs[KEY_LANGUAGE] ?: "system"
+    }
+
+    val unitSystemFlow: Flow<String> = context.dataStore.data.map { prefs ->
+        prefs[KEY_UNIT_SYSTEM] ?: "metric"
+    }
+
+    val themeModeFlow: Flow<String> = context.dataStore.data.map { prefs ->
+        prefs[KEY_THEME_MODE] ?: "system"
     }
 
     val isGuestFlow: Flow<Boolean> = context.dataStore.data.map { prefs ->
@@ -57,6 +67,18 @@ class UserPreferencesDataStore(private val context: Context) {
     suspend fun setLanguage(langCode: String) {
         context.dataStore.edit { prefs ->
             prefs[KEY_LANGUAGE] = langCode
+        }
+    }
+
+    suspend fun setUnitSystem(unit: String) {
+        context.dataStore.edit { prefs ->
+            prefs[KEY_UNIT_SYSTEM] = unit
+        }
+    }
+
+    suspend fun setThemeMode(mode: String) {
+        context.dataStore.edit { prefs ->
+            prefs[KEY_THEME_MODE] = mode
         }
     }
 }

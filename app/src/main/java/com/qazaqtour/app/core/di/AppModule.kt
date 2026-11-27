@@ -2,6 +2,7 @@ package com.qazaqtour.app.core.di
 
 import androidx.room.Room
 import com.qazaqtour.app.BuildConfig
+import com.qazaqtour.app.core.data.local.MIGRATION_3_4
 import com.qazaqtour.app.core.data.local.QazaqTourDatabase
 import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.data.remote.GeminiApi
@@ -38,10 +39,19 @@ val appModule = module {
             androidContext(),
             QazaqTourDatabase::class.java,
             "qazaqtour_offline.db"
-        ).fallbackToDestructiveMigration().build()
+        )
+            .addMigrations(MIGRATION_3_4)
+            .build()
     }
     single { get<QazaqTourDatabase>().trailDao() }
     single { get<QazaqTourDatabase>().trackDao() }
+    single { get<QazaqTourDatabase>().ecoReportDao() }
+    single { get<QazaqTourDatabase>().userProfileDao() }
+    single { get<QazaqTourDatabase>().trailListDao() }
+    single { get<QazaqTourDatabase>().trailCompletionDao() }
+    single { get<QazaqTourDatabase>().trailReviewDao() }
+    single { get<QazaqTourDatabase>().userPhotoDao() }
+    single { get<QazaqTourDatabase>().achievementDao() }
     single { UserPreferencesDataStore(androidContext()) }
 
     // Repositories
