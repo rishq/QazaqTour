@@ -235,12 +235,23 @@ fun QazaqTourAppNavigation(
                 val profileViewModel: ProfileViewModel = koinViewModel()
                 ProfileScreen(
                     viewModel = profileViewModel,
-                    onTrailClick = { trailId ->
-                        navController.navigate(Screen.Detail.createRoute(trailId))
-                    },
-                    onHelpClick = {
-                        navController.navigate(Screen.Help.route)
-                    }
+                    onNavigateToEditProfile = { navController.navigate(Screen.EditProfile.route) },
+                    onNavigateToSettings = { navController.navigate(Screen.Settings.route) },
+                    onNavigateToHelp = { navController.navigate(Screen.Help.route) },
+                    onNavigateToAchievements = { navController.navigate(Screen.Achievements.route) },
+                    onNavigateToActivityDetail = { activityId -> navController.navigate(Screen.ActivityDetail.createRoute(activityId)) },
+                    onNavigateToTrailDetail = { trailId -> navController.navigate(Screen.Detail.createRoute(trailId)) },
+                    onNavigateToListDetail = { listId -> navController.navigate(Screen.TrailListDetail.createRoute(listId)) },
+                    onNavigateToTracker = { navController.navigate(Screen.Tracker.route) },
+                    onNavigateToOfflineTrails = { navController.navigate(Screen.Favorites.route) }
+                )
+            }
+
+            composable(Screen.EditProfile.route) {
+                val editProfileViewModel: com.qazaqtour.app.feature.profile.EditProfileViewModel = koinViewModel()
+                com.qazaqtour.app.feature.profile.EditProfileScreen(
+                    viewModel = editProfileViewModel,
+                    onBackClick = { navController.popBackStack() }
                 )
             }
 

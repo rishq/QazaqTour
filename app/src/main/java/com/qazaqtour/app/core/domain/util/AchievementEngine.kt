@@ -145,4 +145,44 @@ object AchievementEngine {
             )
         )
     }
+
+    fun titleResFor(id: String): Int = when (id) {
+        "first_steps" -> com.qazaqtour.app.R.string.achievements_first_steps_title
+        "distance_50" -> com.qazaqtour.app.R.string.achievements_distance_50_title
+        "distance_200" -> com.qazaqtour.app.R.string.achievements_distance_200_title
+        "distance_1000" -> com.qazaqtour.app.R.string.achievements_distance_1000_title
+        "elevation_1000" -> com.qazaqtour.app.R.string.achievements_elevation_1000_title
+        "elevation_8848" -> com.qazaqtour.app.R.string.achievements_elevation_8848_title
+        "trails_5" -> com.qazaqtour.app.R.string.achievements_trails_5_title
+        "regions_3" -> com.qazaqtour.app.R.string.achievements_regions_3_title
+        "regions_all" -> com.qazaqtour.app.R.string.achievements_regions_all_title
+        "hard_trail" -> com.qazaqtour.app.R.string.achievements_hard_trail_title
+        "early_bird" -> com.qazaqtour.app.R.string.achievements_early_bird_title
+        "long_day" -> com.qazaqtour.app.R.string.achievements_long_day_title
+        "high_altitude" -> com.qazaqtour.app.R.string.achievements_high_altitude_title
+        "eco_guardian" -> com.qazaqtour.app.R.string.achievements_eco_guardian_title
+        "reviewer" -> com.qazaqtour.app.R.string.achievements_reviewer_title
+        "photographer" -> com.qazaqtour.app.R.string.achievements_photographer_title
+        else -> com.qazaqtour.app.R.string.achievements_title
+    }
+
+    fun descResFor(id: String): Int = when (id) {
+        "first_steps" -> com.qazaqtour.app.R.string.achievements_first_steps_desc
+        "distance_50" -> com.qazaqtour.app.R.string.achievements_distance_50_desc
+        "distance_200" -> com.qazaqtour.app.R.string.achievements_distance_200_desc
+        "distance_1000" -> com.qazaqtour.app.R.string.achievements_distance_1000_desc
+        "elevation_1000" -> com.qazaqtour.app.R.string.achievements_elevation_1000_desc
+        "elevation_8848" -> com.qazaqtour.app.R.string.achievements_elevation_8848_desc
+        "trails_5" -> com.qazaqtour.app.R.string.achievements_trails_5_desc
+        "regions_3" -> com.qazaqtour.app.R.string.achievements_regions_3_desc
+        "regions_all" -> com.qazaqtour.app.R.string.achievements_regions_all_desc
+        "hard_trail" -> com.qazaqtour.app.R.string.achievements_hard_trail_desc
+        "early_bird" -> com.qazaqtour.app.R.string.achievements_early_bird_desc
+        "long_day" -> com.qazaqtour.app.R.string.achievements_long_day_desc
+        "high_altitude" -> com.qazaqtour.app.R.string.achievements_high_altitude_desc
+        "eco_guardian" -> com.qazaqtour.app.R.string.achievements_eco_guardian_desc
+        "reviewer" -> com.qazaqtour.app.R.string.achievements_reviewer_desc
+        "photographer" -> com.qazaqtour.app.R.string.achievements_photographer_desc
+        else -> com.qazaqtour.app.R.string.achievements_title
+    }
 }

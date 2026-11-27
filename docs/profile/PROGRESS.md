@@ -40,7 +40,7 @@
 | Фаза 2 | База данных v4 и миграция | ВЫПОЛНЕНО | feat(profile): phase 2 database v4 & migration | Сущности Room v4, MIGRATION_3_4, DataStore v4, MigrationTest скомпилирован |
 | Фаза 3 | Чистая доменная логика + тесты | ВЫПОЛНЕНО | feat(profile): phase 3 pure domain logic & tests | ActivityMetricsCalculator, ProfileStats, UnitFormatter, AchievementEngine, TrailMatcher, Validators + 6 test suites |
 | Фаза 4 | Репозитории, инициализатор, замена CommunityStore | ВЫПОЛНЕНО | feat(profile): phase 4 repositories & app initializer | 9 репозиториев поверх Room, AppInitializer (seed, backfill, recompute), CommunityStore удален |
-| Фаза 5 | Профиль: шапка, статистика, вкладки, ред. | ОЖИДАЕТ | | |
+| Фаза 5 | Профиль: шапка, статистика, вкладки, ред. | ВЫПОЛНЕНО | feat(profile): phase 5 profile screen redesign | Шапка, 2x3 статы с фильтрами по времени, горизонтальная лента достижений, 5 вкладок (активности, списки, пройденные, отзывы, фото), диалог создания списка, редактирование профиля |
 | Фаза 6 | Экран активности и трекер | ОЖИДАЕТ | | |
 | Фаза 7 | Списки и пройденные | ОЖИДАЕТ | | |
 | Фаза 8 | Отзывы и фото | ОЖИДАЕТ | | |
