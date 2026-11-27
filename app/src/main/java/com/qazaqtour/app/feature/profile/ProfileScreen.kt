@@ -38,7 +38,6 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.R
-import com.qazaqtour.app.core.data.local.CommunityStore
 import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.data.repository.TrackingRepository
 import com.qazaqtour.app.core.data.repository.TrailRepository
@@ -185,11 +184,6 @@ fun ProfileScreen(
                 onClick = { viewModel.selectTab(1) },
                 text = { Text("${stringResource(R.string.profile_tab_tracks)} (${recordedTracks.size})", fontSize = 12.sp, maxLines = 1) }
             )
-            Tab(
-                selected = state.selectedTab == 2,
-                onClick = { viewModel.selectTab(2) },
-                text = { Text("${stringResource(R.string.profile_tab_feed)} (${CommunityStore.activity.size})", fontSize = 12.sp, maxLines = 1) }
-            )
         }
 
         Spacer(modifier = Modifier.height(12.dp))
@@ -204,7 +198,7 @@ fun ProfileScreen(
                     TrailCard(trail = trail, onClick = { onTrailClick(trail.id) })
                 }
             }
-            1 -> LazyColumn(
+            else -> LazyColumn(
                 modifier = Modifier.fillMaxSize(),
                 verticalArrangement = Arrangement.spacedBy(10.dp),
                 contentPadding = PaddingValues(bottom = 20.dp)
@@ -223,35 +217,6 @@ fun ProfileScreen(
                                 fontSize = 12.sp,
                                 color = TextMuted
                             )
-                        }
-                    }
-                }
-            }
-            else -> LazyColumn(
-                modifier = Modifier.fillMaxSize(),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
-                contentPadding = PaddingValues(bottom = 20.dp)
-            ) {
-                if (CommunityStore.activity.isEmpty()) {
-                    item {
-                        Text(
-                            stringResource(R.string.profile_feed_empty),
-                            fontSize = 13.sp,
-                            color = TextMuted
-                        )
-                    }
-                } else {
-                    items(CommunityStore.activity) { act ->
-                        Card(
-                            modifier = Modifier.fillMaxWidth(),
-                            shape = RoundedCornerShape(12.dp),
-                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
-                        ) {
-                            Row(modifier = Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
-                                Text(act.emoji, fontSize = 18.sp)
-                                Spacer(modifier = Modifier.size(10.dp))
-                                Text(act.text, fontSize = 13.sp)
-                            }
                         }
                     }
                 }

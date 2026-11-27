@@ -58,6 +58,43 @@ val appModule = module {
     single { TrailRepository(androidContext(), get(), get()) }
     single { TrackingRepository(get()) }
     factory { TrackMetricsCalculator() }
+    factory { com.qazaqtour.app.core.domain.util.GpxExporter() }
+    factory { com.qazaqtour.app.core.domain.util.ActivityMetricsCalculator() }
+
+    // Domain Repositories (Profile & Offline features)
+    single<com.qazaqtour.app.core.domain.repository.ProfileRepository> {
+        com.qazaqtour.app.core.data.repository.ProfileRepositoryImpl(androidContext(), get())
+    }
+    single<com.qazaqtour.app.core.domain.repository.ActivityRepository> {
+        com.qazaqtour.app.core.data.repository.ActivityRepositoryImpl(androidContext(), get(), get(), get(), get())
+    }
+    single<com.qazaqtour.app.core.domain.repository.ListsRepository> {
+        com.qazaqtour.app.core.data.repository.ListsRepositoryImpl(get())
+    }
+    single<com.qazaqtour.app.core.domain.repository.CompletionsRepository> {
+        com.qazaqtour.app.core.data.repository.CompletionsRepositoryImpl(get(), get(), get())
+    }
+    single<com.qazaqtour.app.core.domain.repository.ReviewsRepository> {
+        com.qazaqtour.app.core.data.repository.ReviewsRepositoryImpl(get(), get(), get(), get())
+    }
+    single<com.qazaqtour.app.core.domain.repository.PhotosRepository> {
+        com.qazaqtour.app.core.data.repository.PhotosRepositoryImpl(androidContext(), get(), get())
+    }
+    single<com.qazaqtour.app.core.domain.repository.AchievementsRepository> {
+        com.qazaqtour.app.core.data.repository.AchievementsRepositoryImpl(get(), get(), get(), get(), get(), get(), get())
+    }
+    single<com.qazaqtour.app.core.domain.repository.StatsRepository> {
+        com.qazaqtour.app.core.data.repository.StatsRepositoryImpl(get(), get())
+    }
+    single<com.qazaqtour.app.core.domain.repository.SettingsRepository> {
+        com.qazaqtour.app.core.data.repository.SettingsRepositoryImpl(
+            androidContext(), get(), get(), get(), get(), get(), get(), get(), get(), get(), get()
+        )
+    }
+
+    single {
+        com.qazaqtour.app.core.domain.util.AppInitializer(get(), get(), get(), get(), get(), get())
+    }
 
     // Networking & Gemini API
     single {
@@ -112,7 +149,7 @@ val appModule = module {
     // ViewModels
     viewModel { AuthViewModel(get()) }
     viewModel { CatalogViewModel(get()) }
-    viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get()) }
+    viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get()) }
     viewModel { MapViewModel(get(), get()) }
     viewModel { TrackerViewModel(get(), get()) }
     viewModel { ProfileViewModel(get(), get(), get()) }

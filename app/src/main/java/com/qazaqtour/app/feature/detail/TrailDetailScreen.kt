@@ -55,9 +55,10 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.R
-import com.qazaqtour.app.core.data.local.CommunityStore
 import com.qazaqtour.app.core.data.repository.TrailRepository
+import com.qazaqtour.app.core.domain.model.Review
 import com.qazaqtour.app.core.domain.model.Trail
+import com.qazaqtour.app.core.domain.repository.ReviewsRepository
 import com.qazaqtour.app.core.ui.components.DifficultyBadge
 import com.qazaqtour.app.core.ui.components.ElevationPoint
 import com.qazaqtour.app.core.ui.components.ElevationProfileChart
@@ -72,8 +73,10 @@ import com.qazaqtour.app.core.ui.state.UiState
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
@@ -85,11 +88,15 @@ data class TrailDetailUiState(
 
 class TrailDetailViewModel(
     private val trailId: String,
-    private val trailRepository: TrailRepository
+    private val trailRepository: TrailRepository,
+    private val reviewsRepository: ReviewsRepository
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(TrailDetailUiState())
     val uiState: StateFlow<TrailDetailUiState> = _uiState.asStateFlow()
+
+    val reviews: StateFlow<List<Review>> = reviewsRepository.reviewsFor(trailId)
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     init {
         loadTrail()
@@ -111,13 +118,18 @@ class TrailDetailViewModel(
         viewModelScope.launch {
             val newStatus = !trail.isSavedOffline
             trailRepository.toggleSavedOffline(trail.id, newStatus)
-            CommunityStore.logSave(trail.name, newStatus)
             _uiState.update {
                 it.copy(
                     trailState = UiState.Success(trail.copy(isSavedOffline = newStatus)),
                     exportSuccessMessageRes = if (newStatus) R.string.trail_saved_offline else R.string.trail_removed_from_offline
                 )
             }
+        }
+    }
+
+    fun submitReview(rating: Int, text: String) {
+        viewModelScope.launch {
+            reviewsRepository.upsertMyReview(trailId, rating, text, System.currentTimeMillis())
         }
     }
 }
@@ -156,10 +168,7 @@ fun TrailDetailScreen(
             is UiState.Empty -> Unit
             is UiState.Success -> {
                 val trail = result.data
-                LaunchedEffect(trail.id) {
-                    CommunityStore.logView(trail.name)
-                }
-                val reviews = CommunityStore.reviewsFor(trail.id)
+                val reviews by viewModel.reviews.collectAsState()
                 var newRating by remember { mutableIntStateOf(5) }
                 var newReviewText by remember { mutableStateOf("") }
                 Column(
@@ -424,8 +433,9 @@ fun TrailDetailScreen(
                             reviews.forEach { rev ->
                                 Column(modifier = Modifier.fillMaxWidth()) {
                                     Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
-                                        Text("${rev.author} · ${"★".repeat(rev.rating)}", fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
-                                        Text(rev.date, fontSize = 11.sp, color = TextMuted)
+                                        Text("${rev.authorName} · ${"★".repeat(rev.rating)}", fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                                        val dateStr = java.text.SimpleDateFormat("dd.MM.yyyy", java.util.Locale.getDefault()).format(rev.createdAtMillis)
+                                        Text(dateStr, fontSize = 11.sp, color = TextMuted)
                                     }
                                     Text(rev.text, fontSize = 13.sp, color = TextMuted)
                                 }
@@ -456,7 +466,7 @@ fun TrailDetailScreen(
                             OutlinedButton(
                                 onClick = {
                                     if (newReviewText.isNotBlank()) {
-                                        CommunityStore.addReview(trail.id, trail.name, "", newRating, newReviewText.trim())
+                                        viewModel.submitReview(newRating, newReviewText.trim())
                                         newReviewText = ""
                                     }
                                 },

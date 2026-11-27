@@ -2,6 +2,7 @@ package com.qazaqtour.app.core.domain.util
 
 import com.qazaqtour.app.core.domain.model.GeoPoint
 import com.qazaqtour.app.core.domain.model.RecordedTrack
+import com.qazaqtour.app.core.domain.model.RoutePoint
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -11,9 +12,21 @@ import java.util.TimeZone
  * Exports recorded hikes into standard GPX 1.1 format for compatibility with
  * Garmin, Strava, and offline outdoor GPS devices.
  */
-object GpxExporter {
+class GpxExporter {
 
     fun generateGpx(track: RecordedTrack): String {
+        return buildGpx(track.title, track.startedAtMillis, track.geoPoints.map { Triple(it.latitude, it.longitude, it.altitudeMeters) })
+    }
+
+    fun buildGpxXml(title: String, points: List<RoutePoint>, startedAtMillis: Long = System.currentTimeMillis()): String {
+        return buildGpx(title, startedAtMillis, points.map { Triple(it.lat, it.lon, it.ele) })
+    }
+
+    fun buildGpxFromGeoPoints(title: String, points: List<GeoPoint>, startedAtMillis: Long = System.currentTimeMillis()): String {
+        return buildGpx(title, startedAtMillis, points.map { Triple(it.latitude, it.longitude, it.altitudeMeters) })
+    }
+
+    private fun buildGpx(title: String, startedAtMillis: Long, points: List<Triple<Double, Double, Double>>): String {
         val isoFormat = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US).apply {
             timeZone = TimeZone.getTimeZone("UTC")
         }
@@ -22,18 +35,18 @@ object GpxExporter {
         builder.appendLine("""<?xml version="1.0" encoding="UTF-8"?>""")
         builder.appendLine("""<gpx version="1.1" creator="QazaqTour Android App" xmlns="http://www.topografix.com/GPX/1/1">""")
         builder.appendLine("""  <metadata>""")
-        builder.appendLine("""    <name>${escapeXml(track.title)}</name>""")
-        builder.appendLine("""    <time>${isoFormat.format(Date(track.startedAtMillis))}</time>""")
+        builder.appendLine("""    <name>${escapeXml(title)}</name>""")
+        builder.appendLine("""    <time>${isoFormat.format(Date(startedAtMillis))}</time>""")
         builder.appendLine("""  </metadata>""")
         builder.appendLine("""  <trk>""")
-        builder.appendLine("""    <name>${escapeXml(track.title)}</name>""")
+        builder.appendLine("""    <name>${escapeXml(title)}</name>""")
         builder.appendLine("""    <trkseg>""")
 
-        for (pt in track.geoPoints) {
+        for (pt in points) {
             builder.appendLine(
-                """      <trkpt lat="${pt.latitude}" lon="${pt.longitude}">""" +
-                    """<ele>${pt.altitudeMeters}</ele>""" +
-                    """<time>${isoFormat.format(Date(pt.timestampMillis))}</time>""" +
+                """      <trkpt lat="${pt.first}" lon="${pt.second}">""" +
+                    """<ele>${pt.third}</ele>""" +
+                    """<time>${isoFormat.format(Date(startedAtMillis))}</time>""" +
                     """</trkpt>"""
             )
         }
@@ -51,5 +64,10 @@ object GpxExporter {
             .replace(">", "&gt;")
             .replace("\"", "&quot;")
             .replace("'", "&apos;")
+    }
+
+    companion object {
+        private val defaultInstance = GpxExporter()
+        fun generateGpx(track: RecordedTrack): String = defaultInstance.generateGpx(track)
     }
 }

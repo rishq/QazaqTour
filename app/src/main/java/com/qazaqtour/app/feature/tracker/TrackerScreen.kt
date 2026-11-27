@@ -53,7 +53,6 @@ import androidx.core.content.ContextCompat
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.R
-import com.qazaqtour.app.core.data.local.CommunityStore
 import com.qazaqtour.app.core.data.repository.TrackingRepository
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.Difficulty
@@ -237,7 +236,6 @@ class TrackerViewModel(
                 category = "LITTER",
                 note = ""
             )
-            CommunityStore.logEcoReport()
             _uiState.update { it.copy(saveMessageRes = R.string.tracker_eco_report_success) }
         }
     }
