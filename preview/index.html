@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QazaqTour MVP — Интерактивный предпросмотр (Synced with dev-clean)</title>
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <style>
+    :root {
+      --primary: #1B5E20;
+      --primary-light: #2E7D32;
+      --secondary: #0288D1;
+      --accent: #FFB300;
+      --bg: #F9F7F1;
+      --surface: #FFFFFF;
+      --text: #1C1B1F;
+      --text-muted: #616161;
+      --eco-red: #D32F2F;
+      --border: #E0E0E0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+
+    body {
+      background: #0f172a;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+    }
+
+    .phone-container {
+      width: 412px;
+      height: 870px;
+      background: var(--bg);
+      border-radius: 40px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.45), 0 0 0 10px #1e293b;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .status-bar {
+      height: 30px;
+      background: var(--primary);
+      color: white;
+      font-size: 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+      font-weight: 600;
+      z-index: 20;
+      flex-shrink: 0;
+    }
+
+    .screen-content {
+      flex: 1;
+      overflow-y: auto;
+      padding-bottom: 78px;
+      position: relative;
+    }
+
+    .tab-screen { display: none; min-height: 100%; }
+    .tab-screen.active { display: block; }
+
+    .top-bar {
+      background: var(--primary);
+      color: white;
+      padding: 12px 18px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .top-bar h1 { font-size: 19px; font-weight: 700; }
+    .badge-pill { background: rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 12px; font-size: 11px; }
+
+    .search-box {
+      margin: 12px 16px 6px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .search-box input { border: none; outline: none; width: 100%; font-size: 14px; background: transparent; }
+
+    .chips-row {
+      display: flex;
+      overflow-x: auto;
+      gap: 8px;
+      padding: 6px 16px;
+      scrollbar-width: none;
+    }
+    .chips-row::-webkit-scrollbar { display: none; }
+
+    .chip {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 16px;
+      font-size: 12px;
+      white-space: nowrap;
+      cursor: pointer;
+      font-weight: 500;
+      transition: all 0.15s;
+    }
+    .chip.active { background: var(--primary); color: white; border-color: var(--primary); }
+
+    .trails-list { padding: 8px 16px 20px; display: flex; flex-direction: column; gap: 12px; }
+    .trail-card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      cursor: pointer;
+      transition: transform 0.12s;
+    }
+    .trail-card:active { transform: scale(0.985); }
+
+    .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .region-tag { font-size: 11px; color: var(--primary); font-weight: 700; }
+    .difficulty-badge { font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 10px; }
+    .diff-EASY { background: #E8F5E9; color: #2E7D32; }
+    .diff-MODERATE { background: #FFF8E1; color: #F57F17; }
+    .diff-HARD { background: #FFEBEE; color: #C62828; }
+
+    .trail-title { font-size: 16px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+    .stats-row { display: flex; gap: 14px; font-size: 12px; color: var(--text-muted); margin-bottom: 10px; }
+    .infra-row { display: flex; align-items: center; gap: 12px; font-size: 11px; color: var(--text-muted); flex-wrap: wrap; }
+
+    /* Bottom Navigation (5 tabs matching NavGraph.kt) */
+    .bottom-nav {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 68px;
+      background: white;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      z-index: 15;
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 10px;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 6px 4px;
+      flex: 1;
+      text-align: center;
+    }
+    .nav-item.active { color: var(--primary); font-weight: 700; }
+    .nav-icon { font-size: 18px; }
+
+    /* FAB AI */
+    .fab-ai {
+      position: absolute;
+      bottom: 82px;
+      right: 16px;
+      background: var(--primary);
+      color: white;
+      padding: 12px 16px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(27,94,32,0.35);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      z-index: 14;
+      border: none;
+    }
+
+    /* Detail Overlay */
+    .overlay-screen {
+      position: absolute;
+      inset: 30px 0 0 0;
+      background: var(--bg);
+      z-index: 25;
+      display: none;
+      flex-direction: column;
+    }
+    .overlay-screen.active { display: flex; }
+    .detail-body { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+    .card { background: white; border-radius: 16px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.04); }
+    .card-title { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
+
+    .btn-primary {
+      background: var(--primary); color: white; border: none; border-radius: 12px;
+      padding: 13px 16px; font-weight: 700; font-size: 14px; cursor: pointer;
+      display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%;
+    }
+    .btn-outline {
+      background: white; color: var(--primary); border: 1.5px solid var(--primary); border-radius: 12px;
+      padding: 12px 16px; font-weight: 600; font-size: 13px; cursor: pointer;
+      display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%;
+    }
+
+    /* MapLibre container */
+    #maplibre-container { width: 100%; height: 100%; }
+    .map-wrapper { position: relative; height: calc(870px - 30px - 68px); width: 100%; }
+    .map-top-card {
+      position: absolute; top: 14px; left: 14px; right: 14px;
+      background: white; border-radius: 14px; padding: 12px 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12); z-index: 5; display: none;
+    }
+    .map-fabs {
+      position: absolute; bottom: 20px; right: 14px; display: flex; flex-direction: column; gap: 10px; z-index: 5;
+    }
+    .map-fab {
+      width: 46px; height: 46px; border-radius: 14px; border: none; cursor: pointer;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2); font-size: 18px;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    /* Tracker */
+    .tracker-box { padding: 20px; display: flex; flex-direction: column; gap: 16px; }
+    .timer-display { font-family: monospace; font-size: 42px; font-weight: 700; text-align: center; }
+
+    /* Onboarding */
+    .onboarding-screen {
+      position: absolute; inset: 30px 0 0 0; background: var(--bg); z-index: 40;
+      display: none; flex-direction: column; padding: 24px; justify-content: space-between;
+    }
+    .onboarding-screen.active { display: flex; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #ccc; }
+    .dot.active { width: 10px; height: 10px; background: var(--primary); }
+
+    /* AI Bottom Sheet */
+    .sheet-backdrop {
+      position: absolute; inset: 0; background: rgba(0,0,0,0.45); z-index: 30;
+      display: none; align-items: flex-end;
+    }
+    .sheet-backdrop.active { display: flex; }
+    .sheet-body {
+      background: white; width: 100%; border-radius: 22px 22px 0 0; padding: 20px;
+      max-height: 78%; overflow-y: auto;
+    }
+
+    /* Toast */
+    .toast {
+      position: absolute; bottom: 84px; left: 20px; right: 20px;
+      background: #1B5E20; color: white; padding: 10px 14px; border-radius: 12px;
+      font-size: 12px; font-weight: 600; text-align: center; z-index: 50;
+      display: none; box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+    }
+
+    .gallery-row { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; }
+    .gallery-row::-webkit-scrollbar { display: none; }
+    .gallery-item {
+      min-width: 132px; height: 92px; border-radius: 12px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-size: 11px; color: var(--text-muted); gap: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="phone-container">
+    <div class="status-bar">
+      <span id="clock">05:30</span>
+      <span>QazaqTour • MapLibre + Open-Meteo</span>
+      <span>📶 🔋 94%</span>
+    </div>
+
+    <div class="screen-content">
+      <!-- 1. CATALOG -->
+      <div id="tab-catalog" class="tab-screen active">
+        <div class="top-bar">
+          <h1 id="catalog-title">Маршруты Казахстана 🏔️</h1>
+          <div style="display:flex; gap:6px; align-items:center;">
+            <span class="badge-pill" id="lang-pill" onclick="toggleLang()" style="cursor:pointer; font-weight:700;">RU | ҚАЗ</span>
+            <span class="badge-pill" id="catalog-count-pill">12 троп</span>
+          </div>
+        </div>
+        <div class="search-box">
+          <span>🔍</span>
+          <input id="search-input" type="text" placeholder="Поиск тропы, озера, каньона..." oninput="renderCatalog()" />
+        </div>
+        <div class="chips-row" id="region-chips"></div>
+        <div class="chips-row" id="diff-chips"></div>
+        <div class="trails-list" id="catalog-list"></div>
+        <div style="padding: 0 16px 24px;">
+          <button class="btn-outline" id="btn-osm-discover" onclick="discoverMoreFromOsm()">🌐 Найти еще тропы (OpenStreetMap)</button>
+        </div>
+      </div>
+
+      <!-- 2. FAVORITES -->
+      <div id="tab-favorites" class="tab-screen">
+        <div class="top-bar">
+          <h1>Сохраненные ⭐</h1>
+          <span class="badge-pill" id="fav-count-pill">0</span>
+        </div>
+        <div style="padding: 12px 16px 4px; font-size: 12px; color: var(--text-muted);">
+          Доступны офлайн в горах без мобильной связи
+        </div>
+        <div class="trails-list" id="favorites-list"></div>
+      </div>
+
+      <!-- 3. MAP (MapLibre GL JS) -->
+      <div id="tab-map" class="tab-screen">
+        <div class="map-wrapper">
+          <div id="maplibre-container"></div>
+          <div id="map-top-card" class="map-top-card">
+            <div id="map-trail-name" style="font-weight:700; font-size:14px;"></div>
+            <div id="map-trail-meta" style="font-size:12px; color:var(--text-muted); margin-top:2px;"></div>
+          </div>
+          <div class="map-fabs">
+            <button class="map-fab" style="background:white; color:var(--primary);" onclick="toggleMapStyle()" title="Сменить слой">🗺️</button>
+            <button class="map-fab" style="background:var(--primary); color:white;" onclick="recenterMap()" title="Центрировать">🎯</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. TRACKER -->
+      <div id="tab-tracker" class="tab-screen">
+        <div class="top-bar">
+          <h1>GPS Трекер 📡</h1>
+          <span class="badge-pill" id="gps-badge">GPS готов</span>
+        </div>
+        <div class="tracker-box">
+          <div class="card" style="text-align:center;">
+            <div class="timer-display" id="tracker-time">00:00:00</div>
+            <div style="font-size:11px; color:var(--text-muted); letter-spacing:1px; margin-top:4px;">ВРЕМЯ В ПУТИ</div>
+            <div style="display:flex; justify-content:space-around; margin-top:20px;">
+              <div>
+                <div style="font-size:28px; font-weight:700; color:var(--primary);" id="tracker-dist">0.00</div>
+                <div style="font-size:10px; color:var(--text-muted);">КИЛОМЕТРЫ</div>
+              </div>
+              <div>
+                <div style="font-size:28px; font-weight:700; color:var(--primary);" id="tracker-elev">+0</div>
+                <div style="font-size:10px; color:var(--text-muted);">НАБОР ВЫСОТЫ (М)</div>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn-outline" style="border-color:var(--eco-red); color:var(--eco-red);" onclick="reportEcoIncident()">
+            ⚠️ Эко-сигнал: сообщить о мусоре / поломке
+          </button>
+
+          <div id="tracker-controls-idle">
+            <button class="btn-primary" onclick="startTracking()">▶ Начать запись похода</button>
+          </div>
+          <div id="tracker-controls-active" style="display:none; gap:10px;">
+            <button class="btn-primary" style="background:#FFB300; flex:1;" id="btn-pause" onclick="togglePause()">⏸ Пауза</button>
+            <button class="btn-primary" style="background:var(--eco-red); flex:1;" onclick="stopTracking()">⏹ Завершить</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. PROFILE -->
+      <div id="tab-profile" class="tab-screen">
+        <div class="top-bar">
+          <h1>Паспорт туриста 🥾</h1>
+          <span class="badge-pill" onclick="openOnboarding()" style="cursor:pointer;">Онбординг</span>
+        </div>
+        <div style="padding:16px; display:flex; flex-direction:column; gap:14px;">
+          <div class="card" style="display:flex; justify-content:space-around; text-align:center;">
+            <div><div style="font-size:11px;color:var(--text-muted);">Пройдено</div><div style="font-size:17px;font-weight:700;" id="prof-km">0.0 км</div></div>
+            <div><div style="font-size:11px;color:var(--text-muted);">Набор</div><div style="font-size:17px;font-weight:700;" id="prof-elev">+0 м</div></div>
+            <div><div style="font-size:11px;color:var(--text-muted);">Походов</div><div style="font-size:17px;font-weight:700;" id="prof-hikes">0</div></div>
+            <div><div style="font-size:11px;color:var(--text-muted);">Эко-сигналы</div><div style="font-size:17px;font-weight:700;" id="prof-eco">0</div></div>
+          </div>
+          <div style="font-weight:700; font-size:15px;">История записанных треков</div>
+          <div id="history-list" style="display:flex; flex-direction:column; gap:10px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <button class="fab-ai" id="fab-ai" onclick="openAiSheet()">✨ AI Гид</button>
+
+    <!-- Bottom Nav -->
+    <div class="bottom-nav">
+      <div class="nav-item active" onclick="switchTab('catalog', this)"><span class="nav-icon">🏔️</span><span data-i18n="nav_catalog">Каталог</span></div>
+      <div class="nav-item" onclick="switchTab('favorites', this)"><span class="nav-icon">⭐</span><span data-i18n="nav_fav">Сохраненные</span></div>
+      <div class="nav-item" onclick="switchTab('map', this)"><span class="nav-icon">🗺️</span><span data-i18n="nav_map">Карта</span></div>
+      <div class="nav-item" onclick="switchTab('tracker', this)"><span class="nav-icon">📡</span><span data-i18n="nav_tracker">Трекер</span></div>
+      <div class="nav-item" onclick="switchTab('profile', this)"><span class="nav-icon">👤</span><span data-i18n="nav_profile">Профиль</span></div>
+    </div>
+
+    <!-- Trail Detail Overlay -->
+    <div id="detail-overlay" class="overlay-screen">
+      <div class="top-bar">
+        <span style="cursor:pointer; font-size:18px;" onclick="closeDetail()">← Назад</span>
+        <span style="font-weight:700; font-size:15px;">Детали маршрута</span>
+        <span style="width:40px;"></span>
+      </div>
+      <div class="detail-body" id="detail-body"></div>
+    </div>
+
+    <!-- Onboarding Overlay -->
+    <div id="onboarding-overlay" class="onboarding-screen">
+      <div style="display:flex; justify-content:flex-end;">
+        <button style="background:none; border:none; color:var(--text-muted); cursor:pointer; font-weight:600;" onclick="finishOnboarding()">Пропустить</button>
+      </div>
+      <div id="onboarding-content" style="text-align:center; padding: 0 12px;"></div>
+      <div>
+        <div style="display:flex; justify-content:center; gap:8px; margin-bottom:20px;" id="onboarding-dots"></div>
+        <button class="btn-primary" id="onboarding-next-btn" onclick="nextOnboarding()">Далее</button>
+      </div>
+    </div>
+
+    <!-- AI Advisor Sheet -->
+    <div id="ai-sheet" class="sheet-backdrop" onclick="if(event.target===this) closeAiSheet()">
+      <div class="sheet-body">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+          <div style="font-size:17px; font-weight:700;">✨ AI Trail Advisor (Gemini)</div>
+          <span style="cursor:pointer; font-size:18px;" onclick="closeAiSheet()">✕</span>
+        </div>
+        <div style="font-size:12px; color:var(--text-muted); margin-bottom:12px;">
+          Подбор маршрутов по сложности, времени и инфраструктуре нацпарков.
+        </div>
+        <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px;">
+          <span class="chip" onclick="askAi('Легкий маршрут на 3 часа возле Алматы для семьи')">Семейный на 3ч</span>
+          <span class="chip" onclick="askAi('Красивый маршрут в Бурабае без подъема')">Бурабай</span>
+          <span class="chip" onclick="askAi('Высокогорный сложный маршрут > 1000м')">Высокогорный</span>
+        </div>
+        <div style="display:flex; gap:8px; margin-bottom:12px;">
+          <input id="ai-input" type="text" placeholder="Спросите о маршруте..." style="flex:1; padding:10px 12px; border:1px solid var(--border); border-radius:12px; outline:none;" />
+          <button class="btn-primary" style="width:auto; padding:10px 16px;" onclick="askAi()">➤</button>
+        </div>
+        <div id="ai-response" style="display:none; background:#F1F8E9; color:#1B5E20; padding:14px; border-radius:14px; font-size:13px; line-height:1.5; white-space:pre-line;"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+  </div>
+
+  <script>
+    const I18N = {
+      ru: {
+        catalog_title: 'Маршруты Казахстана 🏔️',
+        search_ph: 'Поиск тропы, озера, каньона...',
+        nav_catalog: 'Каталог', nav_fav: 'Сохраненные', nav_map: 'Карта', nav_tracker: 'Трекер', nav_profile: 'Профиль',
+        ai_btn: '✨ AI Гид',
+        osm_btn: '🌐 Найти еще тропы (OpenStreetMap)',
+        trails_word: 'троп',
+        diff: { ALL: 'Любая', EASY: 'Легкий', MODERATE: 'Средний', HARD: 'Сложный' },
+        regions: { ALL: 'Все регионы', ALMATY: 'Алматы и Алатау', KOLSAY: 'Кольсай и Чарын', BURABAY: 'Бурабай', MANGYSTAU: 'Мангистау', EAST_KZ: 'Восточный КЗ' },
+        signal_yes: '📶 Связь есть', signal_no: '📵 Нет связи', water: '💧 Вода', wc: '🚻 Туалет', offline: '✔ Офлайн'
+      },
+      kk: {
+        catalog_title: 'Қазақстан маршруттары 🏔️',
+        search_ph: 'Соқпақ, көл, шатқал іздеу...',
+        nav_catalog: 'Каталог', nav_fav: 'Сақталған', nav_map: 'Карта', nav_tracker: 'Трекер', nav_profile: 'Профиль',
+        ai_btn: '✨ AI Гид',
+        osm_btn: '🌐 OpenStreetMap-тен табу',
+        trails_word: 'соқпақ',
+        diff: { ALL: 'Барлығы', EASY: 'Жеңіл', MODERATE: 'Орташа', HARD: 'Қиын' },
+        regions: { ALL: 'Барлық өңірлер', ALMATY: 'Алматы және Алатау', KOLSAY: 'Көлсай және Шарын', BURABAY: 'Бурабай', MANGYSTAU: 'Маңғыстау', EAST_KZ: 'Шығыс ҚЗ' },
+        signal_yes: '📶 Байланыс бар', signal_no: '📵 Байланыс жоқ', water: '💧 Су', wc: '🚻 Дәретхана', offline: '✔ Офлайн'
+      }
+    };
+    let currentLang = localStorage.getItem('qt_lang') || 'ru';
+
+    function toggleLang() {
+      currentLang = currentLang === 'ru' ? 'kk' : 'ru';
+      localStorage.setItem('qt_lang', currentLang);
+      applyLang();
+      renderChips();
+      renderCatalog();
+    }
+
+    function applyLang() {
+      const L = I18N[currentLang];
+      const titleEl = document.getElementById('catalog-title');
+      if (titleEl) titleEl.textContent = L.catalog_title;
+      const searchEl = document.getElementById('search-input');
+      if (searchEl) searchEl.placeholder = L.search_ph;
+      const fabEl = document.getElementById('fab-ai');
+      if (fabEl) fabEl.textContent = L.ai_btn;
+      const osmBtn = document.getElementById('btn-osm-discover');
+      if (osmBtn) osmBtn.textContent = L.osm_btn;
+      const langPill = document.getElementById('lang-pill');
+      if (langPill) langPill.textContent = currentLang === 'ru' ? 'RU 🇷🇺' : 'ҚАЗ 🇰🇿';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (L[key]) el.textContent = L[key];
+      });
+    }
+
+    const REGIONS = {
+      ALL: 'Все регионы',
+      ALMATY: 'Алматы и Алатау',
+      KOLSAY: 'Кольсай и Чарын',
+      BURABAY: 'Бурабай',
+      MANGYSTAU: 'Мангистау',
+      EAST_KZ: 'Восточный КЗ'
+    };
+    const DIFFS = { ALL: 'Любая', EASY: 'Легкий', MODERATE: 'Средний', HARD: 'Сложный' };
+
+    let TRAILS = [];
+    let POIS = [];
+
+    let selectedRegion = 'ALL';
+    let selectedDiff = 'ALL';
+    let savedIds = new Set(JSON.parse(localStorage.getItem('qt_saved') || '["bao-lake-trail","kok-zhailau-pass","kolsay-lake-1-to-2","burabay-okzhetpes"]'));
+    let tracks = JSON.parse(localStorage.getItem('qt_tracks') || '[]');
+    let ecoCount = parseInt(localStorage.getItem('qt_eco') || '0', 10);
+
+    // Toast
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      setTimeout(() => { t.style.display = 'none'; }, 2800);
+    }
+
+    // Navigation
+    function switchTab(name, el) {
+      document.querySelectorAll('.tab-screen').forEach(s => s.classList.remove('active'));
+      document.getElementById('tab-' + name).classList.add('active');
+      document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+      if (el) el.classList.add('active');
+      document.getElementById('fab-ai').style.display = (name === 'catalog') ? 'flex' : 'none';
+      if (name === 'map') setTimeout(initMap, 50);
+      if (name === 'favorites') renderFavorites();
+      if (name === 'profile') renderProfile();
+    }
+
+    // Chips & Catalog
+    function renderChips() {
+      const L = I18N[currentLang];
+      document.getElementById('region-chips').innerHTML = Object.entries(L.regions).map(([k, v]) =>
+        `<div class="chip ${selectedRegion===k?'active':''}" onclick="selectedRegion='${k}';renderChips();renderCatalog();">${v}</div>`
+      ).join('');
+      document.getElementById('diff-chips').innerHTML = Object.entries(L.diff).map(([k, v]) =>
+        `<div class="chip ${selectedDiff===k?'active':''}" onclick="selectedDiff='${k}';renderChips();renderCatalog();">${v}</div>`
+      ).join('');
+    }
+
+    function trailCardHtml(t) {
+      const L = I18N[currentLang];
+      const hrs = Math.floor(t.durationMinutes / 60), mins = t.durationMinutes % 60;
+      const saved = savedIds.has(t.id);
+      return `
+        <div class="trail-card" onclick="openDetail('${t.id}')">
+          <div class="card-header">
+            <span class="region-tag">${L.regions[t.region] || REGIONS[t.region]}</span>
+            <span class="difficulty-badge diff-${t.difficulty}">${L.diff[t.difficulty] || DIFFS[t.difficulty]}</span>
+          </div>
+          <div class="trail-title">${t.name}</div>
+          <div class="stats-row">
+            <span>📏 ${t.distanceKm} км</span>
+            <span>↗ +${t.elevationGainMeters} м</span>
+            <span>⏱ ${hrs}ч ${mins}м</span>
+          </div>
+          <div class="infra-row">
+            <span>${t.infrastructure.hasCellSignal ? L.signal_yes : L.signal_no}</span>
+            ${t.infrastructure.hasWaterSource ? `<span>${L.water}</span>` : ''}
+            ${t.infrastructure.hasRestrooms ? `<span>${L.wc}</span>` : ''}
+            ${t.infrastructure.ecoFeeKzt > 0 ? `<span>💳 ${t.infrastructure.ecoFeeKzt} ₸</span>` : ''}
+            ${saved ? `<span style="color:var(--primary);font-weight:700;">${L.offline}</span>` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCatalog() {
+      const q = document.getElementById('search-input').value.toLowerCase();
+      const filtered = TRAILS.filter(t =>
+        (selectedRegion === 'ALL' || t.region === selectedRegion) &&
+        (selectedDiff === 'ALL' || t.difficulty === selectedDiff) &&
+        (t.name.toLowerCase().includes(q) || t.description.toLowerCase().includes(q))
+      );
+      const pill = document.getElementById('catalog-count-pill');
+      if (pill) pill.textContent = `${TRAILS.length} троп`;
+      document.getElementById('catalog-list').innerHTML = filtered.length
+        ? filtered.map(trailCardHtml).join('')
+        : '<div style="text-align:center;color:var(--text-muted);padding:32px;">Маршруты не найдены</div>';
+    }
+
+    async function discoverMoreFromOsm() {
+      const btn = document.getElementById('btn-osm-discover');
+      const region = selectedRegion === 'ALL' ? 'ALMATY' : selectedRegion;
+      const bboxes = {
+        ALMATY: '43.00,76.70,43.30,77.30',
+        KOLSAY: '42.90,78.20,43.45,79.20',
+        BURABAY: '52.95,70.10,53.20,70.45',
+        MANGYSTAU: '43.30,53.90,43.60,54.30',
+        EAST_KZ: '49.50,86.20,49.90,86.90'
+      };
+      btn.disabled = true;
+      btn.textContent = '⏳ Загружаем тропы из OpenStreetMap...';
+      const mirrors = [
+        'https://overpass.kumi.systems/api/interpreter',
+        'https://maps.mail.ru/osm/tools/overpass/api/interpreter',
+        'https://overpass-api.de/api/interpreter'
+      ];
+      const q = `[out:json][timeout:10];way["highway"="path"]["name"](${bboxes[region]});out geom 8;`;
+      let data = null;
+      for (const mirror of mirrors) {
+        try {
+          const res = await fetch(mirror, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: 'data=' + encodeURIComponent(q)
+          });
+          if (res.ok) { data = await res.json(); break; }
+        } catch { /* try next mirror */ }
+      }
+      try {
+        if (!data) throw new Error('All mirrors busy');
+        let added = 0;
+        (data.elements || []).forEach(el => {
+          const name = el.tags?.name;
+          if (!name || !el.geometry || el.geometry.length < 2) return;
+          const id = 'osm-' + el.id;
+          if (TRAILS.some(t => t.id === id)) return;
+          const pts = el.geometry.slice(0, 35).map(g => ({ lat: g.lat, lon: g.lon, ele: 1850 }));
+          TRAILS.push({
+            id,
+            name,
+            region,
+            difficulty: 'MODERATE',
+            distanceKm: 6.5,
+            elevationGainMeters: 350,
+            durationMinutes: 150,
+            startLat: pts[0].lat,
+            startLon: pts[0].lon,
+            imageUrls: [],
+            routePoints: pts,
+            description: `Маршрут загружен из OpenStreetMap (${REGIONS[region]}).`,
+            infrastructure: { hasCellSignal: false, hasRestrooms: false, hasWaterSource: false, ecoFeeKzt: 0 }
+          });
+          added++;
+        });
+        localStorage.setItem('qt_custom_trails', JSON.stringify(TRAILS.filter(t => t.id.startsWith('osm-') || t.id.startsWith('user-'))));
+        renderCatalog();
+        showToast(added > 0 ? `Добавлено ${added} троп из OpenStreetMap!` : 'Новых троп не найдено, попробуйте другой регион');
+      } catch {
+        showToast('OpenStreetMap временно перегружен, попробуйте ещё раз');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '🌐 Найти еще тропы (OpenStreetMap)';
+      }
+    }
+
+    function renderFavorites() {
+      const favs = TRAILS.filter(t => savedIds.has(t.id));
+      document.getElementById('fav-count-pill').textContent = favs.length;
+      document.getElementById('favorites-list').innerHTML = favs.length
+        ? favs.map(trailCardHtml).join('')
+        : '<div style="text-align:center;color:var(--text-muted);padding:48px 16px;">Вы пока не сохранили ни одного маршрута.<br/>Откройте тропу и нажмите «Скачать GPX».</div>';
+    }
+
+    // Detail + Elevation Chart + Live Open-Meteo Weather
+    function openDetail(id) {
+      const t = TRAILS.find(x => x.id === id);
+      if (!t) return;
+      const saved = savedIds.has(t.id);
+      const hrs = Math.floor(t.durationMinutes / 60), mins = t.durationMinutes % 60;
+
+      document.getElementById('detail-body').innerHTML = `
+        <div class="card">
+          <div class="card-header">
+            <span class="region-tag">${REGIONS[t.region]}</span>
+            <span class="difficulty-badge diff-${t.difficulty}">${DIFFS[t.difficulty]}</span>
+          </div>
+          <div style="font-size:20px;font-weight:700;margin:6px 0 14px;">${t.name}</div>
+          <div style="display:flex;justify-content:space-around;text-align:center;">
+            <div><div style="font-size:11px;color:var(--text-muted);">Дистанция</div><div style="font-weight:700;">${t.distanceKm} км</div></div>
+            <div><div style="font-size:11px;color:var(--text-muted);">Набор</div><div style="font-weight:700;">+${t.elevationGainMeters} м</div></div>
+            <div><div style="font-size:11px;color:var(--text-muted);">Время</div><div style="font-weight:700;">${hrs}ч ${mins}м</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Инфраструктура нацпарка</div>
+          <div class="infra-row">
+            <span>${t.infrastructure.hasCellSignal ? '📶 Связь есть' : '📵 Связи нет'}</span>
+            <span>${t.infrastructure.hasWaterSource ? '💧 Вода есть' : '🚱 Нет воды'}</span>
+            <span>${t.infrastructure.hasRestrooms ? '🚻 Туалеты' : '— Нет туалетов'}</span>
+            <span>💳 Экосбор: ${t.infrastructure.ecoFeeKzt} ₸</span>
+          </div>
+          ${!t.infrastructure.hasCellSignal ? '<div style="margin-top:8px;font-size:12px;color:var(--eco-red);font-weight:600;">⚠️ На маршруте нет связи. Скачайте GPX заранее.</div>' : ''}
+        </div>
+
+        <div class="card">
+          <div class="card-title">Профиль высоты (Open-Meteo DEM)</div>
+          <canvas id="elev-canvas" width="340" height="110" style="width:100%;height:110px;"></canvas>
+          <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--text-muted);margin-top:4px;" id="elev-labels">
+            <span>0 км</span>
+            <span>${t.distanceKm} км</span>
+          </div>
+        </div>
+
+        <div class="card" id="weather-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="card-title" style="margin:0;">Погода на маршруте</span>
+            <span style="font-size:11px;color:var(--text-muted);" id="weather-source">Загрузка Open-Meteo...</span>
+          </div>
+          <div id="weather-content" style="display:flex;justify-content:space-around;align-items:center;">⏳</div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <span class="card-title" style="margin:0;">Фотогалерея (Wikimedia)</span>
+            <span style="font-size:11px;color:var(--text-muted);">${(t.imageUrls||[]).length} фото</span>
+          </div>
+          <div class="gallery-row">
+            ${(t.imageUrls && t.imageUrls.length)
+              ? t.imageUrls.map(u => `<img src="${u}" alt="${t.name}" style="width:160px;height:105px;object-fit:cover;border-radius:12px;flex-shrink:0;background:#E8F5E9;" />`).join('')
+              : `<div class="gallery-item" style="background:#E8F5E9;width:100%;"><span>${t.name}</span></div>`
+            }
+          </div>
+        </div>
+
+        <div style="font-size:14px;line-height:1.5;color:#333;">${t.description}</div>
+
+        <div style="display:flex;gap:10px;">
+          <button class="btn-primary" style="flex:1;" onclick="openTrailOnMap('${t.id}')">🗺️ На карту</button>
+          <button class="btn-outline" style="flex:1;" onclick="toggleSaveAndGpx('${t.id}')">${saved ? '✔ Сохранено' : '⬇ Скачать GPX'}</button>
+        </div>
+        <button class="btn-outline" onclick="shareTrail('${t.id}')">📤 Поделиться маршрутом</button>
+      `;
+
+      document.getElementById('detail-overlay').classList.add('active');
+      drawElevationChart(t);
+      loadLiveWeather(t.startLat, t.startLon, t.elevationGainMeters + 1800);
+    }
+
+    function closeDetail() { document.getElementById('detail-overlay').classList.remove('active'); }
+
+    function drawElevationChart(t) {
+      const c = document.getElementById('elev-canvas');
+      if (!c) return;
+      const ctx = c.getContext('2d');
+      const w = c.width, h = c.height;
+      ctx.clearRect(0, 0, w, h);
+
+      const rp = t.routePoints || [];
+      let pts = [];
+      let minEle = 1800, maxEle = 1800 + t.elevationGainMeters;
+      if (rp.length >= 2) {
+        const eles = rp.map(p => p.ele);
+        minEle = Math.min(...eles);
+        maxEle = Math.max(...eles);
+        const range = Math.max(maxEle - minEle, 10);
+        pts = rp.map((p, i) => ({
+          x: (i / (rp.length - 1)) * w,
+          y: h - 12 - ((p.ele - minEle) / range) * (h - 24)
+        }));
+      } else {
+        for (let i = 0; i < 20; i++) {
+          const p = i / 19;
+          const val = p <= 0.65 ? (p / 0.65) : (1 - 0.4 * ((p - 0.65) / 0.35));
+          pts.push({ x: p * w, y: h - 12 - val * (h - 24) });
+        }
+      }
+      const lbl = document.getElementById('elev-labels');
+      if (lbl) lbl.innerHTML = `<span>0 км (мин ${Math.round(minEle)} м)</span><span>${t.distanceKm} км (макс ${Math.round(maxEle)} м)</span>`;
+
+      ctx.beginPath();
+      ctx.moveTo(0, h);
+      pts.forEach(pt => ctx.lineTo(pt.x, pt.y));
+      ctx.lineTo(w, h);
+      ctx.closePath();
+      const grad = ctx.createLinearGradient(0, 0, 0, h);
+      grad.addColorStop(0, 'rgba(27,94,32,0.35)');
+      grad.addColorStop(1, 'rgba(27,94,32,0.03)');
+      ctx.fillStyle = grad;
+      ctx.fill();
+
+      ctx.beginPath();
+      pts.forEach((pt, idx) => idx === 0 ? ctx.moveTo(pt.x, pt.y) : ctx.lineTo(pt.x, pt.y));
+      ctx.strokeStyle = '#1B5E20';
+      ctx.lineWidth = 3;
+      ctx.stroke();
+    }
+
+    async function loadLiveWeather(lat, lon, elev) {
+      const srcEl = document.getElementById('weather-source');
+      const contentEl = document.getElementById('weather-content');
+      try {
+        const res = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,apparent_temperature,wind_speed_10m,weather_code`);
+        const data = await res.json();
+        const cur = data.current;
+        const mapCode = c => c === 0 ? ['☀️', 'Ясно'] : c <= 3 ? ['⛅', 'Облачно'] : c >= 71 ? ['❄️', 'Снег'] : ['🌦️', 'Осадки'];
+        const [emoji, cond] = mapCode(cur.weather_code);
+        srcEl.textContent = 'Open-Meteo Live';
+        srcEl.style.color = '#1B5E20';
+        contentEl.innerHTML = `
+          <div style="text-align:center;"><div style="font-size:30px;">${emoji}</div><div style="font-size:11px;color:var(--text-muted);">${cond}</div></div>
+          <div style="text-align:center;"><div style="font-size:22px;font-weight:700;">${Math.round(cur.temperature_2m)}°C</div><div style="font-size:11px;color:var(--text-muted);">Ощущ. ${Math.round(cur.apparent_temperature)}°C</div></div>
+          <div style="text-align:center;"><div style="font-size:13px;">💨 ${Math.round(cur.wind_speed_10m)} км/ч</div><div style="font-size:11px;color:var(--text-muted);">${elev} м</div></div>
+        `;
+      } catch {
+        srcEl.textContent = 'Офлайн-оценка';
+        contentEl.innerHTML = `<div>🌤️ +8°C • Ветер 12 км/ч (офлайн)</div>`;
+      }
+    }
+
+    function toggleSaveAndGpx(id) {
+      const t = TRAILS.find(x => x.id === id);
+      if (!t) return;
+      if (savedIds.has(id)) {
+        savedIds.delete(id);
+        showToast('Удалено из сохраненных');
+      } else {
+        savedIds.add(id);
+        const gpx = `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="QazaqTour">\n  <metadata><name>${t.name}</name></metadata>\n  <trk><name>${t.name}</name><trkseg>\n    <trkpt lat="${t.startLat}" lon="${t.startLon}"><ele>1800</ele></trkpt>\n    <trkpt lat="${t.startLat+0.012}" lon="${t.startLon+0.015}"><ele>${1800+t.elevationGainMeters}</ele></trkpt>\n  </trkseg></trk>\n</gpx>`;
+        const blob = new Blob([gpx], { type: 'application/gpx+xml' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `${t.id}.gpx`;
+        a.click();
+        showToast('Сохранено офлайн + скачан GPX!');
+      }
+      localStorage.setItem('qt_saved', JSON.stringify([...savedIds]));
+      renderCatalog();
+      openDetail(id);
+    }
+
+    function shareTrail(id) {
+      const t = TRAILS.find(x => x.id === id);
+      const text = `🏔️ Маршрут QazaqTour: ${t.name} (${t.distanceKm} км, +${t.elevationGainMeters} м)`;
+      if (navigator.share) { navigator.share({ title: t.name, text }).catch(() => {}); }
+      else { navigator.clipboard?.writeText(text); showToast('Ссылка и описание скопированы!'); }
+    }
+
+    // MapLibre GL JS
+    let mapInstance = null;
+    let mapStyleTopo = false;
+    let currentMapTrail = null;
+
+    function getMapStyle() {
+      if (mapStyleTopo) return 'https://tiles.openfreemap.org/styles/liberty';
+      return {
+        version: 8,
+        sources: { osm: { type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256 } },
+        layers: [{ id: 'osm', type: 'raster', source: 'osm' }]
+      };
+    }
+
+    function initMap() {
+      if (mapInstance) { mapInstance.resize(); return; }
+      mapInstance = new maplibregl.Map({
+        container: 'maplibre-container',
+        style: getMapStyle(),
+        center: [76.9455, 43.1333],
+        zoom: 11.2
+      });
+      mapInstance.on('load', drawMapLayers);
+    }
+
+    function drawMapLayers() {
+      if (!mapInstance) return;
+      const lat = currentMapTrail ? currentMapTrail.startLat : 43.1333;
+      const lon = currentMapTrail ? currentMapTrail.startLon : 76.9455;
+      const rp = currentMapTrail?.routePoints || [];
+      const coords = rp.length >= 2
+        ? rp.map(p => [p.lon, p.lat])
+        : [[lon, lat], [lon + 0.008, lat + 0.010], [lon + 0.020, lat + 0.018]];
+      const lineGeo = {
+        type: 'Feature',
+        geometry: { type: 'LineString', coordinates: coords }
+      };
+      if (mapInstance.getSource('trail')) {
+        mapInstance.getSource('trail').setData(lineGeo);
+      } else {
+        mapInstance.addSource('trail', { type: 'geojson', data: lineGeo });
+        mapInstance.addLayer({ id: 'trail-line', type: 'line', source: 'trail', paint: { 'line-color': '#2E7D32', 'line-width': 5 } });
+      }
+      loadLiveOverpassPois(lat, lon);
+    }
+
+    let poiMarkers = [];
+    async function loadLiveOverpassPois(lat, lon) {
+      try {
+        const d = 0.08;
+        const q = `[out:json][timeout:10];(node["natural"="spring"](${lat-d},${lon-d},${lat+d},${lon+d});node["tourism"="viewpoint"](${lat-d},${lon-d},${lat+d},${lon+d});node["amenity"="toilets"](${lat-d},${lon-d},${lat+d},${lon+d}););out body 20;`;
+        const res = await fetch('https://overpass-api.de/api/interpreter', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: 'data=' + encodeURIComponent(q)
+        });
+        const data = await res.json();
+        poiMarkers.forEach(m => m.remove());
+        poiMarkers = [];
+        (data.elements || []).forEach(el => {
+          if (!el.lat || !el.lon) return;
+          const label = el.tags?.name || (el.tags?.natural === 'spring' ? '💧 Родник' : el.tags?.amenity === 'toilets' ? '🚻 Туалет' : '🌅 Смотровая');
+          const m = new maplibregl.Marker({ color: '#0288D1' })
+            .setLngLat([el.lon, el.lat])
+            .setPopup(new maplibregl.Popup().setText(label))
+            .addTo(mapInstance);
+          poiMarkers.push(m);
+        });
+      } catch {
+        // Offline or Overpass busy
+      }
+    }
+
+    function openTrailOnMap(id) {
+      currentMapTrail = TRAILS.find(x => x.id === id);
+      closeDetail();
+      switchTab('map', document.querySelectorAll('.nav-item')[2]);
+      document.getElementById('map-top-card').style.display = 'block';
+      document.getElementById('map-trail-name').textContent = currentMapTrail.name;
+      document.getElementById('map-trail-meta').textContent = `${currentMapTrail.distanceKm} км • +${currentMapTrail.elevationGainMeters} м`;
+      setTimeout(() => {
+        initMap();
+        mapInstance.flyTo({ center: [currentMapTrail.startLon, currentMapTrail.startLat], zoom: 12.5 });
+        if (mapInstance.loaded()) drawMapLayers();
+      }, 150);
+    }
+
+    function toggleMapStyle() {
+      mapStyleTopo = !mapStyleTopo;
+      if (mapInstance) {
+        mapInstance.setStyle(getMapStyle());
+        mapInstance.once('style.load', drawMapLayers);
+      }
+      showToast(mapStyleTopo ? 'Стиль: OpenFreeMap Vector' : 'Стиль: OpenStreetMap');
+    }
+
+    function recenterMap() {
+      if (!mapInstance) return;
+      const lat = currentMapTrail ? currentMapTrail.startLat : 43.1333;
+      const lon = currentMapTrail ? currentMapTrail.startLon : 76.9455;
+      mapInstance.flyTo({ center: [lon, lat], zoom: 12.2 });
+    }
+
+    // Tracker (Real Geolocation API + PC fallback)
+    let timerInt = null, watchId = null, elapsed = 0, distM = 0, elevM = 0, isPaused = false, lastPos = null;
+
+    function startTracking() {
+      elapsed = 0; distM = 0; elevM = 0; isPaused = false; lastPos = null;
+      document.getElementById('tracker-controls-idle').style.display = 'none';
+      document.getElementById('tracker-controls-active').style.display = 'flex';
+      document.getElementById('gps-badge').textContent = 'GPS активен';
+      document.getElementById('gps-badge').style.background = '#E8F5E9';
+      document.getElementById('gps-badge').style.color = '#1B5E20';
+
+      if (navigator.geolocation) {
+        watchId = navigator.geolocation.watchPosition(pos => {
+          if (isPaused) return;
+          document.getElementById('gps-badge').textContent = `GPS: ±${Math.round(pos.coords.accuracy)}м`;
+          if (lastPos) {
+            const R = 6371000;
+            const dLat = (pos.coords.latitude - lastPos.latitude) * Math.PI / 180;
+            const dLon = (pos.coords.longitude - lastPos.longitude) * Math.PI / 180;
+            const a = Math.sin(dLat/2)**2 + Math.cos(lastPos.latitude*Math.PI/180)*Math.cos(pos.coords.latitude*Math.PI/180)*Math.sin(dLon/2)**2;
+            const d = 2 * R * Math.asin(Math.sqrt(a));
+            if (d > 2) { distM += d; lastPos = pos.coords; }
+          } else { lastPos = pos.coords; }
+        }, () => {
+          document.getElementById('gps-badge').textContent = 'ПК-режим (нет GPS)';
+        }, { enableHighAccuracy: true });
+      }
+
+      timerInt = setInterval(() => {
+        if (isPaused) return;
+        elapsed++;
+        if (!lastPos) { distM += 1.4; if (elapsed % 4 === 0) elevM += 1; }
+        const h = String(Math.floor(elapsed/3600)).padStart(2,'0');
+        const m = String(Math.floor((elapsed%3600)/60)).padStart(2,'0');
+        const s = String(elapsed%60).padStart(2,'0');
+        document.getElementById('tracker-time').textContent = `${h}:${m}:${s}`;
+        document.getElementById('tracker-dist').textContent = (distM/1000).toFixed(2);
+        document.getElementById('tracker-elev').textContent = `+${Math.round(elevM)}`;
+      }, 1000);
+    }
+
+    function togglePause() {
+      isPaused = !isPaused;
+      document.getElementById('btn-pause').textContent = isPaused ? '▶ Продолжить' : '⏸ Пауза';
+    }
+
+    function stopTracking() {
+      clearInterval(timerInt);
+      if (watchId !== null) navigator.geolocation?.clearWatch(watchId);
+      const km = +(distM/1000).toFixed(2);
+      const elev = Math.round(elevM);
+      const title = `Поход ${new Date().toLocaleTimeString('ru',{hour:'2-digit',minute:'2-digit'})}`;
+      tracks.unshift({ title, km, elev, sec: elapsed });
+      localStorage.setItem('qt_tracks', JSON.stringify(tracks));
+
+      // Also publish recorded hike as a user trail in Catalog (BYOT)
+      const userTrail = {
+        id: 'user-' + Date.now(),
+        name: title,
+        region: 'ALMATY',
+        difficulty: km > 10 ? 'HARD' : 'MODERATE',
+        distanceKm: Math.max(km, 0.2),
+        elevationGainMeters: elev,
+        durationMinutes: Math.max(Math.floor(elapsed / 60), 10),
+        startLat: lastPos ? lastPos.latitude : 43.1333,
+        startLon: lastPos ? lastPos.longitude : 76.9455,
+        imageUrls: [],
+        routePoints: [],
+        description: 'Пользовательский маршрут, записанный в GPS-трекере QazaqTour.',
+        infrastructure: { hasCellSignal: false, hasRestrooms: false, hasWaterSource: false, ecoFeeKzt: 0 }
+      };
+      TRAILS.unshift(userTrail);
+      localStorage.setItem('qt_custom_trails', JSON.stringify(TRAILS.filter(t => t.id.startsWith('osm-') || t.id.startsWith('user-'))));
+      renderCatalog();
+
+      document.getElementById('tracker-controls-idle').style.display = 'block';
+      document.getElementById('tracker-controls-active').style.display = 'none';
+      document.getElementById('gps-badge').textContent = 'GPS готов';
+      showToast('Трек сохранен в Профиль и добавлен в Каталог!');
+    }
+
+    function reportEcoIncident() {
+      ecoCount++;
+      localStorage.setItem('qt_eco', ecoCount);
+      showToast('Эко-сигнал зафиксирован! Спасибо за заботу о природе.');
+    }
+
+    function renderProfile() {
+      const km = tracks.reduce((a, b) => a + b.km, 0);
+      const el = tracks.reduce((a, b) => a + b.elev, 0);
+      document.getElementById('prof-km').textContent = km.toFixed(1) + ' км';
+      document.getElementById('prof-elev').textContent = '+' + el + ' м';
+      document.getElementById('prof-hikes').textContent = tracks.length;
+      document.getElementById('prof-eco').textContent = ecoCount;
+      document.getElementById('history-list').innerHTML = tracks.length
+        ? tracks.map(t => `<div class="card"><b>${t.title}</b><div style="font-size:12px;color:var(--text-muted);margin-top:4px;">${t.km} км • +${t.elev} м • ${Math.floor(t.sec/60)} мин</div></div>`).join('')
+        : '<div style="color:var(--text-muted);font-size:13px;">Завершите трек во вкладке «Трекер», чтобы увидеть историю.</div>';
+    }
+
+    // Onboarding
+    const ONBOARDING = [
+      { emoji: '🏔️', title: 'Маршруты Казахстана', desc: 'Кольсай, Чарын, Бурабай, Бозжыра — 12 лучших троп с реальными координатами и профилем высоты.' },
+      { emoji: '📡', title: 'Работает без связи', desc: 'Скачайте GPX заранее. Карта MapLibre, GPS-трекер и погода доступны в горах.' },
+      { emoji: '🤖', title: 'AI-гид Gemini', desc: 'Подберет маршрут под вашу форму, время и инфраструктуру нацпарка.' }
+    ];
+    let obPage = 0;
+
+    function openOnboarding() { obPage = 0; renderOnboarding(); document.getElementById('onboarding-overlay').classList.add('active'); }
+    function renderOnboarding() {
+      const item = ONBOARDING[obPage];
+      document.getElementById('onboarding-content').innerHTML = `<div style="font-size:64px;margin-bottom:16px;">${item.emoji}</div><div style="font-size:24px;font-weight:700;margin-bottom:10px;">${item.title}</div><div style="font-size:14px;color:var(--text-muted);line-height:1.5;">${item.desc}</div>`;
+      document.getElementById('onboarding-dots').innerHTML = ONBOARDING.map((_, i) => `<div class="dot ${i===obPage?'active':''}"></div>`).join('');
+      document.getElementById('onboarding-next-btn').textContent = obPage < 2 ? 'Далее' : 'Начать исследовать! 🚀';
+    }
+    function nextOnboarding() { if (obPage < 2) { obPage++; renderOnboarding(); } else finishOnboarding(); }
+    function finishOnboarding() { localStorage.setItem('qt_ob', '1'); document.getElementById('onboarding-overlay').classList.remove('active'); }
+
+    // AI Advisor (Real Gemini API via local proxy /api/gemini with offline fallback)
+    function openAiSheet() { document.getElementById('ai-sheet').classList.add('active'); }
+    function closeAiSheet() { document.getElementById('ai-sheet').classList.remove('active'); }
+    async function askAi(preset) {
+      const q = preset || document.getElementById('ai-input').value;
+      if (!q.trim()) return;
+      if (preset) document.getElementById('ai-input').value = preset;
+      const box = document.getElementById('ai-response');
+      box.style.display = 'block';
+      box.textContent = '⏳ Gemini анализирует маршруты Казахстана...';
+
+      try {
+        const res = await fetch('/api/gemini', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ query: q })
+        });
+        const data = await res.json();
+        if (res.ok && data.text) {
+          box.textContent = `✨ Gemini Live:\n\n${data.text}`;
+          return;
+        }
+      } catch { /* fallback below */ }
+
+      const match = TRAILS.find(t =>
+        (q.toLowerCase().includes('бураба') && t.region === 'BURABAY') ||
+        (q.toLowerCase().includes('сем') && t.difficulty === 'EASY') ||
+        (q.toLowerCase().includes('высок') && t.difficulty === 'HARD')
+      ) || TRAILS[1];
+      box.textContent = `🏔️ Офлайн-рекомендация QazaqTour:\n• Маршрут: "${match.name}" (${REGIONS[match.region]})\n• Сложность: ${DIFFS[match.difficulty]}, ${match.distanceKm} км (+${match.elevationGainMeters} м)\n• Связь: ${match.infrastructure.hasCellSignal ? 'Есть' : 'Нет — скачайте GPX!'}\n\n💡 Совет: проверьте прогноз Open-Meteo в карточке маршрута.`;
+    }
+
+    // Init: load real trails JSON from /api/trails + merge custom/OSM trails
+    async function bootstrap() {
+      try {
+        const res = await fetch('/api/trails');
+        TRAILS = await res.json();
+        localStorage.setItem('qt_trails_cache', JSON.stringify(TRAILS));
+      } catch {
+        TRAILS = JSON.parse(localStorage.getItem('qt_trails_cache') || '[]');
+      }
+      const custom = JSON.parse(localStorage.getItem('qt_custom_trails') || '[]');
+      custom.forEach(c => { if (!TRAILS.some(t => t.id === c.id)) TRAILS.push(c); });
+      applyLang();
+      renderChips();
+      renderCatalog();
+      if (!localStorage.getItem('qt_ob')) openOnboarding();
+    }
+    bootstrap();
+  </script>
+</body>
+</html>

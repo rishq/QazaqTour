@@ -7,9 +7,11 @@ import android.content.pm.PackageManager
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.annotation.StringRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -33,19 +35,24 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.qazaqtour.app.R
 import com.qazaqtour.app.core.data.local.CommunityStore
 import com.qazaqtour.app.core.data.repository.TrackingRepository
 import com.qazaqtour.app.core.data.repository.TrailRepository
@@ -64,6 +71,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import java.text.SimpleDateFormat
 import java.util.Locale
 
 data class TrackerUiState(
@@ -74,7 +82,7 @@ data class TrackerUiState(
     val accuracyMeters: Float? = null,
     val lastPoint: GeoPoint? = null,
     val ecoReportsCount: Int = 0,
-    val saveMessage: String? = null
+    @StringRes val saveMessageRes: Int? = null
 )
 
 class TrackerViewModel(
@@ -131,13 +139,17 @@ class TrackerViewModel(
     }
 
     fun startTracking(context: Context) {
-        startedAtMillis = System.currentTimeMillis()
         calculator.reset()
         processedPointCount = 0
-        TrackingForegroundService.clearPoints()
+        startedAtMillis = System.currentTimeMillis()
 
+        TrackingForegroundService.clearPoints()
+        val startTitle = context.getString(R.string.tracker_service_title)
+        val activeText = context.getString(R.string.tracker_service_active)
         val intent = Intent(context, TrackingForegroundService::class.java).apply {
             action = TrackingForegroundService.ACTION_START
+            putExtra(TrackingForegroundService.EXTRA_TITLE, startTitle)
+            putExtra(TrackingForegroundService.EXTRA_TEXT, activeText)
         }
         ContextCompat.startForegroundService(context, intent)
 
@@ -147,15 +159,21 @@ class TrackerViewModel(
                 isPaused = false,
                 elapsedSeconds = 0,
                 metrics = TrackMetrics(),
-                saveMessage = null
+                saveMessageRes = null
             )
         }
     }
 
     fun pauseTracking(context: Context) {
         val nextPaused = !_uiState.value.isPaused
+        val pauseTitle = context.getString(R.string.tracker_service_title)
+        val pausedText = context.getString(R.string.tracker_service_paused)
+        val activeText = context.getString(R.string.tracker_service_active)
         val intent = Intent(context, TrackingForegroundService::class.java).apply {
             action = if (nextPaused) TrackingForegroundService.ACTION_PAUSE else TrackingForegroundService.ACTION_START
+            putExtra(TrackingForegroundService.EXTRA_TITLE, pauseTitle)
+            putExtra(TrackingForegroundService.EXTRA_PAUSED_TEXT, pausedText)
+            putExtra(TrackingForegroundService.EXTRA_TEXT, activeText)
         }
         ContextCompat.startForegroundService(context, intent)
         _uiState.update { it.copy(isPaused = nextPaused) }
@@ -171,7 +189,9 @@ class TrackerViewModel(
             val points = TrackingForegroundService.recordedPoints.value
             val distKm = _uiState.value.metrics.distanceMeters / 1000.0
             val elevM = _uiState.value.metrics.elevationGainMeters.toInt()
-            val title = "Поход ${java.text.SimpleDateFormat("dd.MM HH:mm", Locale.getDefault()).format(startedAtMillis)}"
+            val hikePrefix = context.getString(R.string.tracker_default_hike_prefix)
+            val dateStr = SimpleDateFormat("dd.MM HH:mm", Locale.getDefault()).format(startedAtMillis)
+            val title = "$hikePrefix $dateStr"
             trackingRepository.saveRecordedTrack(
                 title = title,
                 distanceKm = distKm,
@@ -196,7 +216,7 @@ class TrackerViewModel(
                 it.copy(
                     isRecording = false,
                     isPaused = false,
-                    saveMessage = if (publishToCatalog) "Трек сохранен и опубликован в Каталог!" else "Трек успешно сохранен в профиль!"
+                    saveMessageRes = if (publishToCatalog) R.string.tracker_saved_published else R.string.tracker_saved_success
                 )
             }
         }
@@ -206,7 +226,7 @@ class TrackerViewModel(
         val pt = _uiState.value.lastPoint
         if (pt == null) {
             _uiState.update {
-                it.copy(saveMessage = "Нет GPS-координат: запустите трекер или дождитесь сигнала спутников")
+                it.copy(saveMessageRes = R.string.tracker_eco_report_no_gps)
             }
             return
         }
@@ -215,10 +235,10 @@ class TrackerViewModel(
                 latitude = pt.latitude,
                 longitude = pt.longitude,
                 category = "LITTER",
-                note = "Эко-сигнал с маршрута"
+                note = ""
             )
             CommunityStore.logEcoReport()
-            _uiState.update { it.copy(saveMessage = "Эко-сигнал зафиксирован по вашим GPS-координатам!") }
+            _uiState.update { it.copy(saveMessageRes = R.string.tracker_eco_report_success) }
         }
     }
 }
@@ -230,8 +250,8 @@ fun TrackerScreen(
 ) {
     val state by viewModel.uiState.collectAsState()
     val context = LocalContext.current
-    val voiceGuide = androidx.compose.runtime.remember { VoiceGuide(context) }
-    androidx.compose.runtime.DisposableEffect(Unit) {
+    val voiceGuide = remember { VoiceGuide(context) }
+    DisposableEffect(Unit) {
         onDispose { voiceGuide.shutdown() }
     }
 
@@ -252,7 +272,7 @@ fun TrackerScreen(
         ) == PackageManager.PERMISSION_GRANTED
 
         if (hasLocation) {
-            voiceGuide.speak("Запись маршрута начата. Удачного похода!")
+            voiceGuide.speak(context.getString(R.string.tracker_voice_start))
             viewModel.startTracking(context)
         } else {
             val perms = buildList {
@@ -280,14 +300,14 @@ fun TrackerScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
-                text = "GPS Трекер 📡",
+                text = stringResource(R.string.tracker_title),
                 fontSize = 20.sp,
                 fontWeight = FontWeight.Bold
             )
             val statusText = when {
-                !state.isRecording -> "GPS готов"
-                state.accuracyMeters != null -> "GPS: ±${state.accuracyMeters?.toInt()}м"
-                else -> "Поиск спутников..."
+                !state.isRecording -> stringResource(R.string.tracker_status_ready)
+                state.accuracyMeters != null -> stringResource(R.string.tracker_status_accuracy, state.accuracyMeters?.toInt() ?: 0)
+                else -> stringResource(R.string.tracker_status_searching)
             }
             Surface(
                 color = if (state.isRecording) Color(0xFFE8F5E9) else Color(0xFFEEEEEE),
@@ -325,7 +345,7 @@ fun TrackerScreen(
                     color = MaterialTheme.colorScheme.onSurface
                 )
 
-                Text("ВРЕМЯ В ПУТИ", fontSize = 11.sp, color = TextMuted, letterSpacing = 1.sp)
+                Text(stringResource(R.string.tracker_time_elapsed), fontSize = 11.sp, color = TextMuted, letterSpacing = 1.sp)
 
                 Spacer(modifier = Modifier.height(24.dp))
 
@@ -340,7 +360,7 @@ fun TrackerScreen(
                             fontWeight = FontWeight.Bold,
                             color = MountainGreenPrimary
                         )
-                        Text("КИЛОМЕТРЫ", fontSize = 11.sp, color = TextMuted)
+                        Text(stringResource(R.string.tracker_distance_label), fontSize = 11.sp, color = TextMuted)
                     }
 
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -350,19 +370,19 @@ fun TrackerScreen(
                             fontWeight = FontWeight.Bold,
                             color = MountainGreenPrimary
                         )
-                        Text("НАБОР ВЫСОТЫ (М)", fontSize = 11.sp, color = TextMuted)
+                        Text(stringResource(R.string.tracker_elevation_label), fontSize = 11.sp, color = TextMuted)
                     }
                 }
             }
         }
 
-        if (state.saveMessage != null) {
+        if (state.saveMessageRes != null) {
             Surface(
                 color = Color(0xFFE8F5E9),
                 shape = RoundedCornerShape(10.dp)
             ) {
                 Text(
-                    text = state.saveMessage.orEmpty(),
+                    text = stringResource(state.saveMessageRes!!),
                     fontSize = 13.sp,
                     color = MountainGreenPrimary,
                     modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)
@@ -378,16 +398,17 @@ fun TrackerScreen(
                 onClick = viewModel::reportEcoIncident,
                 modifier = Modifier.fillMaxWidth().height(48.dp),
                 shape = RoundedCornerShape(12.dp),
-                contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 12.dp),
+                contentPadding = PaddingValues(horizontal = 8.dp),
                 colors = ButtonDefaults.outlinedButtonColors(contentColor = EcoRed)
             ) {
-                Icon(Icons.Default.ReportProblem, contentDescription = null, modifier = Modifier.size(18.dp))
+                Icon(Icons.Default.ReportProblem, contentDescription = null, modifier = Modifier.size(16.dp))
                 Spacer(modifier = Modifier.size(6.dp))
                 Text(
-                    "Сообщить о мусоре / поломке",
-                    fontSize = 13.sp,
+                    text = stringResource(R.string.tracker_eco_report_btn),
+                    fontSize = 12.sp,
                     fontWeight = FontWeight.SemiBold,
-                    maxLines = 1
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
                 )
             }
 
@@ -400,7 +421,7 @@ fun TrackerScreen(
                 ) {
                     Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(24.dp))
                     Spacer(modifier = Modifier.size(8.dp))
-                    Text("Начать запись похода", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                    Text(stringResource(R.string.tracker_start), fontSize = 16.sp, fontWeight = FontWeight.Bold)
                 }
             } else {
                 Row(
@@ -417,12 +438,12 @@ fun TrackerScreen(
                     ) {
                         Icon(if (state.isPaused) Icons.Default.PlayArrow else Icons.Default.Pause, contentDescription = null)
                         Spacer(modifier = Modifier.size(6.dp))
-                        Text(if (state.isPaused) "Продолжить" else "Пауза")
+                        Text(stringResource(if (state.isPaused) R.string.tracker_resume else R.string.tracker_pause))
                     }
 
                     Button(
                         onClick = {
-                            voiceGuide.speak("Запись маршрута завершена и сохранена.")
+                            voiceGuide.speak(context.getString(R.string.tracker_voice_finish))
                             viewModel.stopAndSaveTracking(context, publishToCatalog = true)
                         },
                         modifier = Modifier.weight(1f).height(56.dp),
@@ -431,7 +452,7 @@ fun TrackerScreen(
                     ) {
                         Icon(Icons.Default.Stop, contentDescription = null)
                         Spacer(modifier = Modifier.size(6.dp))
-                        Text("Завершить")
+                        Text(stringResource(R.string.tracker_finish))
                     }
                 }
             }

@@ -91,10 +91,11 @@ val appModule = module {
             .create(OverpassApi::class.java)
     }
 
-    single {
+    single<AiTrailAdvisor> {
         AiTrailAdvisor(
-            api = get(),
-            apiKey = BuildConfig.GEMINI_API_KEY
+            api = get<GeminiApi>(),
+            apiKey = BuildConfig.GEMINI_API_KEY,
+            context = androidContext()
         )
     }
 

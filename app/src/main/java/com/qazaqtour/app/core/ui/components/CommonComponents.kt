@@ -38,9 +38,12 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
 import com.qazaqtour.app.core.domain.model.Difficulty
 import com.qazaqtour.app.core.domain.model.ParkInfrastructure
 import com.qazaqtour.app.core.domain.model.Trail
+import com.qazaqtour.app.core.ui.model.labelRes
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
 
@@ -58,7 +61,7 @@ fun DifficultyBadge(difficulty: Difficulty, modifier: Modifier = Modifier) {
         shape = RoundedCornerShape(12.dp)
     ) {
         Text(
-            text = difficulty.displayName,
+            text = stringResource(difficulty.labelRes),
             color = textColor,
             fontSize = 11.sp,
             fontWeight = FontWeight.Bold,
@@ -75,22 +78,22 @@ fun InfrastructureRow(infra: ParkInfrastructure, modifier: Modifier = Modifier) 
         verticalAlignment = Alignment.CenterVertically
     ) {
         if (infra.hasCellSignal) {
-            Icon(Icons.Default.CellWifi, contentDescription = "Связь есть", tint = Color(0xFF2E7D32), modifier = Modifier.size(18.dp))
+            Icon(Icons.Default.CellWifi, contentDescription = stringResource(R.string.trail_cell_yes), tint = Color(0xFF2E7D32), modifier = Modifier.size(18.dp))
         } else {
-            Icon(Icons.Default.SignalCellularOff, contentDescription = "Нет связи", tint = Color(0xFFC62828), modifier = Modifier.size(18.dp))
+            Icon(Icons.Default.SignalCellularOff, contentDescription = stringResource(R.string.trail_cell_no), tint = Color(0xFFC62828), modifier = Modifier.size(18.dp))
         }
 
         if (infra.hasWaterSource) {
-            Icon(Icons.Default.WaterDrop, contentDescription = "Есть вода", tint = Color(0xFF0288D1), modifier = Modifier.size(18.dp))
+            Icon(Icons.Default.WaterDrop, contentDescription = stringResource(R.string.trail_water_yes), tint = Color(0xFF0288D1), modifier = Modifier.size(18.dp))
         }
 
         if (infra.hasRestrooms) {
-            Icon(Icons.Default.Wc, contentDescription = "Есть туалеты", tint = Color(0xFF795548), modifier = Modifier.size(18.dp))
+            Icon(Icons.Default.Wc, contentDescription = stringResource(R.string.trail_restrooms_yes), tint = Color(0xFF795548), modifier = Modifier.size(18.dp))
         }
 
         if (infra.ecoFeeKzt > 0) {
             Text(
-                text = "${infra.ecoFeeKzt} ₸",
+                text = stringResource(R.string.trail_ecofee_format, infra.ecoFeeKzt),
                 fontSize = 12.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = TextMuted
@@ -120,7 +123,7 @@ fun TrailCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = trail.region.displayName,
+                    text = stringResource(trail.region.labelRes),
                     fontSize = 12.sp,
                     color = MountainGreenPrimary,
                     fontWeight = FontWeight.SemiBold
@@ -146,15 +149,15 @@ fun TrailCard(
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Default.Landscape, contentDescription = null, modifier = Modifier.size(16.dp), tint = TextMuted)
                     Spacer(modifier = Modifier.width(4.dp))
-                    Text(text = "${trail.distanceKm} км", fontSize = 13.sp, color = TextMuted)
+                    Text(text = stringResource(R.string.unit_format_distance_km, trail.distanceKm), fontSize = 13.sp, color = TextMuted)
                 }
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(text = "↗ ${trail.elevationGainMeters} м", fontSize = 13.sp, color = TextMuted)
+                    Text(text = stringResource(R.string.unit_format_elevation_gain_m, trail.elevationGainMeters), fontSize = 13.sp, color = TextMuted)
                 }
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Default.Timer, contentDescription = null, modifier = Modifier.size(16.dp), tint = TextMuted)
                     Spacer(modifier = Modifier.width(4.dp))
-                    Text(text = "${trail.durationMinutes / 60}ч ${trail.durationMinutes % 60}м", fontSize = 13.sp, color = TextMuted)
+                    Text(text = stringResource(R.string.unit_format_duration_h_min, trail.durationMinutes / 60, trail.durationMinutes % 60), fontSize = 13.sp, color = TextMuted)
                 }
             }
 
@@ -181,7 +184,7 @@ fun ErrorView(message: String, onRetry: () -> Unit, modifier: Modifier = Modifie
         Text(text = message, color = Color(0xFFC62828), fontSize = 14.sp)
         Spacer(modifier = Modifier.height(8.dp))
         OutlinedButton(onClick = onRetry) {
-            Text(text = "Повторить")
+            Text(text = stringResource(R.string.common_retry))
         }
     }
 }

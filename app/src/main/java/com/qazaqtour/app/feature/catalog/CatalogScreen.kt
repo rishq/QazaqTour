@@ -68,13 +68,23 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
+import com.qazaqtour.app.core.ui.model.labelRes
+
+sealed interface DiscoveryEvent {
+    data class Added(val count: Int, val region: Region) : DiscoveryEvent
+    data class NotFound(val region: Region) : DiscoveryEvent
+    data object Error : DiscoveryEvent
+}
+
 data class CatalogUiState(
     val searchQuery: String = "",
     val selectedRegion: Region? = null,
     val selectedDifficulty: Difficulty? = null,
     val trailsState: UiState<List<Trail>> = UiState.Loading,
     val isDiscoveringOsm: Boolean = false,
-    val discoveryMessage: String? = null
+    val discoveryEvent: DiscoveryEvent? = null
 )
 
 class CatalogViewModel(
@@ -85,7 +95,7 @@ class CatalogViewModel(
     private val _selectedRegion = MutableStateFlow<Region?>(null)
     private val _selectedDifficulty = MutableStateFlow<Difficulty?>(null)
     private val _isDiscoveringOsm = MutableStateFlow(false)
-    private val _discoveryMessage = MutableStateFlow<String?>(null)
+    private val _discoveryEvent = MutableStateFlow<DiscoveryEvent?>(null)
     private val _uiState = MutableStateFlow(CatalogUiState())
     val uiState: StateFlow<CatalogUiState> = _uiState.asStateFlow()
 
@@ -121,10 +131,10 @@ class CatalogViewModel(
                     selectedDifficulty = diff,
                     trailsState = if (filtered.isEmpty()) UiState.Empty else UiState.Success(filtered),
                     isDiscoveringOsm = _isDiscoveringOsm.value,
-                    discoveryMessage = _discoveryMessage.value
+                    discoveryEvent = _discoveryEvent.value
                 )
             }.catch { e ->
-                _uiState.update { it.copy(trailsState = UiState.Error(e.message ?: "Ошибка загрузки")) }
+                _uiState.update { it.copy(trailsState = UiState.Error(e.message ?: "Unknown error")) }
             }.collect { state ->
                 _uiState.value = state
             }
@@ -153,19 +163,19 @@ class CatalogViewModel(
         val targetRegion = _selectedRegion.value ?: Region.ALMATY
         viewModelScope.launch {
             _isDiscoveringOsm.value = true
-            _discoveryMessage.value = null
-            _uiState.update { it.copy(isDiscoveringOsm = true, discoveryMessage = null) }
+            _discoveryEvent.value = null
+            _uiState.update { it.copy(isDiscoveringOsm = true, discoveryEvent = null) }
             val result = trailRepository.discoverTrailsFromOsm(targetRegion)
-            val msg = result.fold(
+            val event = result.fold(
                 onSuccess = { count ->
-                    if (count > 0) "Добавлено $count маршрутов (${targetRegion.displayName})"
-                    else "Новых троп в регионе ${targetRegion.displayName} не найдено"
+                    if (count > 0) DiscoveryEvent.Added(count, targetRegion)
+                    else DiscoveryEvent.NotFound(targetRegion)
                 },
-                onFailure = { "Не удалось загрузить маршруты. Попробуйте позже." }
+                onFailure = { DiscoveryEvent.Error }
             )
             _isDiscoveringOsm.value = false
-            _discoveryMessage.value = msg
-            _uiState.update { it.copy(isDiscoveringOsm = false, discoveryMessage = msg) }
+            _discoveryEvent.value = event
+            _uiState.update { it.copy(isDiscoveringOsm = false, discoveryEvent = event) }
         }
     }
 }
@@ -201,7 +211,7 @@ fun CatalogScreen(
                         modifier = Modifier.size(16.dp)
                     )
                     Spacer(modifier = Modifier.width(6.dp))
-                    Text("AI Гид", fontSize = 13.sp, fontWeight = FontWeight.Bold, color = Color.White)
+                    Text(stringResource(R.string.catalog_ai_guide), fontSize = 13.sp, fontWeight = FontWeight.Bold, color = Color.White)
                 }
             }
         }
@@ -215,7 +225,7 @@ fun CatalogScreen(
             Spacer(modifier = Modifier.height(10.dp))
 
             Text(
-                text = "Маршруты",
+                text = stringResource(R.string.catalog_title),
                 fontSize = 22.sp,
                 fontWeight = FontWeight.Bold,
                 color = MaterialTheme.colorScheme.onBackground
@@ -256,7 +266,7 @@ fun CatalogScreen(
                         ) {
                             if (state.searchQuery.isEmpty()) {
                                 Text(
-                                    text = "Поиск троп и локаций...",
+                                    text = stringResource(R.string.catalog_search_hint),
                                     fontSize = 14.sp,
                                     color = Color.Gray,
                                     maxLines = 1
@@ -281,7 +291,7 @@ fun CatalogScreen(
                             ) {
                                 Icon(
                                     Icons.Default.Close,
-                                    contentDescription = "Очистить",
+                                    contentDescription = stringResource(R.string.catalog_clear_search),
                                     tint = Color.Gray,
                                     modifier = Modifier.size(16.dp)
                                 )
@@ -300,7 +310,7 @@ fun CatalogScreen(
                     Box(contentAlignment = Alignment.Center) {
                         Icon(
                             Icons.Default.Tune,
-                            contentDescription = "Фильтры",
+                            contentDescription = stringResource(R.string.catalog_filter_toggle),
                             tint = if (filtersExpanded || hasActiveFilters) Color.White else MaterialTheme.colorScheme.onSurface,
                             modifier = Modifier.size(20.dp)
                         )
@@ -320,7 +330,7 @@ fun CatalogScreen(
                             FilterChip(
                                 selected = state.selectedRegion == reg,
                                 onClick = { viewModel.onRegionSelected(reg) },
-                                label = { Text(reg.displayName, fontSize = 12.sp) }
+                                label = { Text(stringResource(reg.labelRes), fontSize = 12.sp) }
                             )
                         }
                     }
@@ -337,7 +347,7 @@ fun CatalogScreen(
                             FilterChip(
                                 selected = state.selectedDifficulty == diff,
                                 onClick = { viewModel.onDifficultySelected(diff) },
-                                label = { Text(diff.displayName, fontSize = 12.sp) }
+                                label = { Text(stringResource(diff.labelRes), fontSize = 12.sp) }
                             )
                         }
                     }
@@ -350,7 +360,7 @@ fun CatalogScreen(
                 is UiState.Loading -> LoadingView()
                 is UiState.Empty -> {
                     Text(
-                        text = "Маршруты по заданным фильтрам не найдены.",
+                        text = stringResource(R.string.catalog_empty_desc),
                         fontSize = 14.sp,
                         color = Color.Gray,
                         modifier = Modifier.padding(top = 32.dp)
@@ -376,9 +386,15 @@ fun CatalogScreen(
                                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
                                 verticalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
-                                if (state.discoveryMessage != null) {
+                                val discoveryText = when (val ev = state.discoveryEvent) {
+                                    is DiscoveryEvent.Added -> stringResource(R.string.catalog_osm_added, ev.count, stringResource(ev.region.labelRes))
+                                    is DiscoveryEvent.NotFound -> stringResource(R.string.catalog_osm_not_found, stringResource(ev.region.labelRes))
+                                    is DiscoveryEvent.Error -> stringResource(R.string.catalog_osm_error)
+                                    null -> null
+                                }
+                                if (discoveryText != null) {
                                     Text(
-                                        text = state.discoveryMessage.orEmpty(),
+                                        text = discoveryText,
                                         fontSize = 12.sp,
                                         color = MountainGreenPrimary
                                     )
@@ -397,7 +413,7 @@ fun CatalogScreen(
                                             color = MountainGreenPrimary
                                         )
                                     } else {
-                                        Text("Найти еще тропы", fontSize = 13.sp, maxLines = 1)
+                                        Text(stringResource(R.string.catalog_discover_more), fontSize = 13.sp, maxLines = 1)
                                     }
                                 }
                             }

@@ -38,6 +38,10 @@ class TrackingForegroundService : Service() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        val title = intent?.getStringExtra(EXTRA_TITLE) ?: "QazaqTour Tracker"
+        val activeText = intent?.getStringExtra(EXTRA_TEXT) ?: "Track recording active..."
+        val pausedText = intent?.getStringExtra(EXTRA_PAUSED_TEXT) ?: "Track recording paused"
+
         when (intent?.action) {
             ACTION_STOP -> {
                 stopLocationUpdates()
@@ -47,11 +51,11 @@ class TrackingForegroundService : Service() {
             }
             ACTION_PAUSE -> {
                 stopLocationUpdates()
-                updateNotification("Запись трека на паузе")
+                updateNotification(pausedText, title)
                 return START_STICKY
             }
             else -> {
-                val notification = buildNotification("Запись горного трека активна...")
+                val notification = buildNotification(activeText, title)
                 startForeground(NOTIFICATION_ID, notification)
                 startLocationUpdates()
                 return START_STICKY
@@ -113,21 +117,21 @@ class TrackingForegroundService : Service() {
                 "QazaqTour GPS Tracking",
                 NotificationManager.IMPORTANCE_LOW
             ).apply {
-                description = "Уведомления о непрерывной фоновой записи горного маршрута"
+                description = "Background GPS route recording notifications"
             }
             val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
             manager.createNotificationChannel(channel)
         }
     }
 
-    private fun updateNotification(text: String) {
+    private fun updateNotification(text: String, title: String = "QazaqTour Tracker") {
         val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-        manager.notify(NOTIFICATION_ID, buildNotification(text))
+        manager.notify(NOTIFICATION_ID, buildNotification(text, title))
     }
 
-    private fun buildNotification(text: String): Notification {
+    private fun buildNotification(text: String, title: String = "QazaqTour Tracker"): Notification {
         return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("QazaqTour Трекер")
+            .setContentTitle(title)
             .setContentText(text)
             .setSmallIcon(android.R.drawable.ic_menu_mylocation)
             .setOngoing(true)
@@ -140,6 +144,10 @@ class TrackingForegroundService : Service() {
         const val ACTION_START = "com.qazaqtour.app.ACTION_START_TRACKING"
         const val ACTION_PAUSE = "com.qazaqtour.app.ACTION_PAUSE_TRACKING"
         const val ACTION_STOP = "com.qazaqtour.app.ACTION_STOP_TRACKING"
+
+        const val EXTRA_TITLE = "extra_title"
+        const val EXTRA_TEXT = "extra_text"
+        const val EXTRA_PAUSED_TEXT = "extra_paused_text"
 
         private val _recordedPoints = MutableStateFlow<List<GeoPoint>>(emptyList())
         val recordedPoints: StateFlow<List<GeoPoint>> = _recordedPoints.asStateFlow()

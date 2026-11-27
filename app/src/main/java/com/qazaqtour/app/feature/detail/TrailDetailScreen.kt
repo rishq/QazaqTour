@@ -1,7 +1,7 @@
 package com.qazaqtour.app.feature.detail
 
 import android.content.Intent
-import androidx.compose.foundation.background
+import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -48,11 +48,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.qazaqtour.app.R
 import com.qazaqtour.app.core.data.local.CommunityStore
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.Trail
@@ -65,9 +67,9 @@ import com.qazaqtour.app.core.ui.components.LoadingView
 import com.qazaqtour.app.core.ui.components.TrailPhotoGallery
 import com.qazaqtour.app.core.ui.components.WeatherWidget
 import com.qazaqtour.app.core.ui.components.generateElevationProfile
+import com.qazaqtour.app.core.ui.model.labelRes
 import com.qazaqtour.app.core.ui.state.UiState
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
-import com.qazaqtour.app.core.ui.theme.SkyBlueAccent
 import com.qazaqtour.app.core.ui.theme.TextMuted
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -78,7 +80,7 @@ import kotlinx.coroutines.launch
 data class TrailDetailUiState(
     val trailState: UiState<Trail> = UiState.Loading,
     val isExportingGpx: Boolean = false,
-    val exportSuccessMessage: String? = null
+    @StringRes val exportSuccessMessageRes: Int? = null
 )
 
 class TrailDetailViewModel(
@@ -100,7 +102,7 @@ class TrailDetailViewModel(
             if (trail != null) {
                 _uiState.update { it.copy(trailState = UiState.Success(trail)) }
             } else {
-                _uiState.update { it.copy(trailState = UiState.Error("Маршрут не найден")) }
+                _uiState.update { it.copy(trailState = UiState.Error("NOT_FOUND")) }
             }
         }
     }
@@ -113,7 +115,7 @@ class TrailDetailViewModel(
             _uiState.update {
                 it.copy(
                     trailState = UiState.Success(trail.copy(isSavedOffline = newStatus)),
-                    exportSuccessMessage = if (newStatus) "Маршрут сохранен офлайн" else "Удален из офлайн-базы"
+                    exportSuccessMessageRes = if (newStatus) R.string.trail_saved_offline else R.string.trail_removed_from_offline
                 )
             }
         }
@@ -135,10 +137,10 @@ fun TrailDetailScreen(
         modifier = modifier.fillMaxSize(),
         topBar = {
             TopAppBar(
-                title = { Text("Детали маршрута", fontSize = 18.sp, fontWeight = FontWeight.Bold) },
+                title = { Text(stringResource(R.string.trail_details), fontSize = 18.sp, fontWeight = FontWeight.Bold) },
                 navigationIcon = {
                     IconButton(onClick = onBackClick) {
-                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Назад")
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.common_back))
                     }
                 }
             )
@@ -148,7 +150,7 @@ fun TrailDetailScreen(
             is UiState.Loading -> LoadingView(modifier = Modifier.padding(padding))
             is UiState.Error -> {
                 Box(modifier = Modifier.fillMaxSize().padding(padding), contentAlignment = Alignment.Center) {
-                    Text(result.message, color = Color.Red)
+                    Text(stringResource(R.string.trail_not_found), color = Color.Red)
                 }
             }
             is UiState.Empty -> Unit
@@ -180,7 +182,7 @@ fun TrailDetailScreen(
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Text(
-                                    text = trail.region.displayName,
+                                    text = stringResource(trail.region.labelRes),
                                     fontSize = 13.sp,
                                     fontWeight = FontWeight.SemiBold,
                                     color = MountainGreenPrimary
@@ -204,16 +206,20 @@ fun TrailDetailScreen(
                                 horizontalArrangement = Arrangement.SpaceAround
                             ) {
                                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                    Text("Дистанция", fontSize = 11.sp, color = TextMuted)
-                                    Text("${trail.distanceKm} км", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                    Text(stringResource(R.string.activity_metrics_distance), fontSize = 11.sp, color = TextMuted)
+                                    Text("${trail.distanceKm} ${stringResource(R.string.unit_km)}", fontSize = 16.sp, fontWeight = FontWeight.Bold)
                                 }
                                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                    Text("Набор высоты", fontSize = 11.sp, color = TextMuted)
-                                    Text("+${trail.elevationGainMeters} м", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                    Text(stringResource(R.string.trail_elevation_gain_label), fontSize = 11.sp, color = TextMuted)
+                                    Text("+${trail.elevationGainMeters} ${stringResource(R.string.unit_m)}", fontSize = 16.sp, fontWeight = FontWeight.Bold)
                                 }
                                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                    Text("Время пути", fontSize = 11.sp, color = TextMuted)
-                                    Text("${trail.durationMinutes / 60}ч ${trail.durationMinutes % 60}м", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                    Text(stringResource(R.string.trail_time_label), fontSize = 11.sp, color = TextMuted)
+                                    Text(
+                                        "${trail.durationMinutes / 60} ${stringResource(R.string.unit_h)} ${trail.durationMinutes % 60} ${stringResource(R.string.unit_min)}",
+                                        fontSize = 16.sp,
+                                        fontWeight = FontWeight.Bold
+                                    )
                                 }
                             }
                         }
@@ -229,7 +235,7 @@ fun TrailDetailScreen(
                     ) {
                         Column(modifier = Modifier.padding(16.dp)) {
                             Text(
-                                text = "Инфраструктура нацпарка",
+                                text = stringResource(R.string.trail_infrastructure),
                                 fontSize = 16.sp,
                                 fontWeight = FontWeight.Bold
                             )
@@ -238,7 +244,7 @@ fun TrailDetailScreen(
                             Spacer(modifier = Modifier.height(8.dp))
                             if (!trail.infrastructure.hasCellSignal) {
                                 Text(
-                                    text = "⚠️ Внимание: на маршруте отсутствует мобильная связь. Рекомендуется сохранить карту офлайн.",
+                                    text = stringResource(R.string.trail_no_cell_warning),
                                     fontSize = 12.sp,
                                     color = Color(0xFFC62828),
                                     fontWeight = FontWeight.SemiBold
@@ -249,7 +255,7 @@ fun TrailDetailScreen(
 
                     Spacer(modifier = Modifier.height(16.dp))
 
-                    // Elevation Profile (real DEM elevations from routePoints when present)
+                    // Elevation Profile
                     val elevationProfile = if (trail.routePoints.size >= 2) {
                         val step = trail.distanceKm / (trail.routePoints.size - 1)
                         trail.routePoints.mapIndexed { idx, pt ->
@@ -271,7 +277,7 @@ fun TrailDetailScreen(
                         latitude = trail.startLat,
                         longitude = trail.startLon,
                         elevationMeters = trail.elevationGainMeters + 1800,
-                        regionName = trail.region.displayName
+                        regionName = stringResource(trail.region.labelRes)
                     )
 
                     Spacer(modifier = Modifier.height(16.dp))
@@ -286,7 +292,7 @@ fun TrailDetailScreen(
 
                     // Description
                     Text(
-                        text = "Описание маршрута",
+                        text = stringResource(R.string.trail_description_title),
                         fontSize = 16.sp,
                         fontWeight = FontWeight.Bold
                     )
@@ -313,7 +319,7 @@ fun TrailDetailScreen(
                         ) {
                             Icon(Icons.Default.Map, contentDescription = null, modifier = Modifier.size(18.dp))
                             Spacer(modifier = Modifier.size(6.dp))
-                            Text("На карту")
+                            Text(stringResource(R.string.trail_open_map))
                         }
 
                         OutlinedButton(
@@ -327,14 +333,14 @@ fun TrailDetailScreen(
                                 modifier = Modifier.size(18.dp)
                             )
                             Spacer(modifier = Modifier.size(6.dp))
-                            Text(if (trail.isSavedOffline) "Сохранено" else "Скачать GPX")
+                            Text(if (trail.isSavedOffline) stringResource(R.string.trail_saved_btn) else stringResource(R.string.trail_download_gpx))
                         }
                     }
 
                     Spacer(modifier = Modifier.height(12.dp))
 
                     Text(
-                        text = "Построить маршрут до старта:",
+                        text = stringResource(R.string.trail_build_route_to_start),
                         fontSize = 12.sp,
                         color = TextMuted
                     )
@@ -349,28 +355,36 @@ fun TrailDetailScreen(
 
                     OutlinedButton(
                         onClick = {
-                            val shareText = buildString {
-                                append("🏔️ Маршрут QazaqTour: ${trail.name}\n")
-                                append("📍 Регион: ${trail.region.displayName}\n")
-                                append("📏 Дистанция: ${trail.distanceKm} км • +${trail.elevationGainMeters} м\n")
-                                append("📶 Связь: ${if (trail.infrastructure.hasCellSignal) "Есть" else "Нет (нужен офлайн GPX)"}")
+                            val regName = context.getString(trail.region.labelRes)
+                            val hasSignal = if (trail.infrastructure.hasCellSignal) {
+                                context.getString(R.string.trail_cell_yes)
+                            } else {
+                                context.getString(R.string.trail_cell_no)
                             }
+                            val shareText = context.getString(
+                                R.string.trail_share_format,
+                                trail.name,
+                                regName,
+                                trail.distanceKm,
+                                trail.elevationGainMeters,
+                                hasSignal
+                            )
                             val intent = Intent(Intent.ACTION_SEND).apply {
                                 type = "text/plain"
                                 putExtra(Intent.EXTRA_SUBJECT, trail.name)
                                 putExtra(Intent.EXTRA_TEXT, shareText)
                             }
-                            context.startActivity(Intent.createChooser(intent, "Поделиться маршрутом"))
+                            context.startActivity(Intent.createChooser(intent, context.getString(R.string.common_share)))
                         },
                         modifier = Modifier.fillMaxWidth().height(48.dp),
                         shape = RoundedCornerShape(12.dp)
                     ) {
                         Icon(Icons.Default.Share, contentDescription = null, modifier = Modifier.size(18.dp))
                         Spacer(modifier = Modifier.size(6.dp))
-                        Text("Поделиться маршрутом")
+                        Text(stringResource(R.string.common_share))
                     }
 
-                    if (state.exportSuccessMessage != null) {
+                    if (state.exportSuccessMessageRes != null) {
                         Spacer(modifier = Modifier.height(12.dp))
                         Surface(
                             color = Color(0xFFE8F5E9),
@@ -378,7 +392,7 @@ fun TrailDetailScreen(
                             modifier = Modifier.fillMaxWidth()
                         ) {
                             Text(
-                                text = state.exportSuccessMessage.orEmpty(),
+                                text = stringResource(state.exportSuccessMessageRes!!),
                                 fontSize = 13.sp,
                                 color = MountainGreenPrimary,
                                 modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)
@@ -401,7 +415,7 @@ fun TrailDetailScreen(
                                 horizontalArrangement = Arrangement.SpaceBetween,
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
-                                Text("Отзывы туристов (${reviews.size})", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                Text("${stringResource(R.string.trail_reviews_title)} (${reviews.size})", fontSize = 16.sp, fontWeight = FontWeight.Bold)
                                 if (reviews.isNotEmpty()) {
                                     Text("★ ${String.format(java.util.Locale.US, "%.1f", avg)}", fontWeight = FontWeight.Bold, color = Color(0xFFF57F17))
                                 }
@@ -418,7 +432,7 @@ fun TrailDetailScreen(
                             }
 
                             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                                Text("Оценка:", fontSize = 12.sp, color = TextMuted)
+                                Text(stringResource(R.string.review_rating_label), fontSize = 12.sp, color = TextMuted)
                                 (1..5).forEach { star ->
                                     IconButton(onClick = { newRating = star }, modifier = Modifier.size(28.dp)) {
                                         Icon(
@@ -434,7 +448,7 @@ fun TrailDetailScreen(
                             OutlinedTextField(
                                 value = newReviewText,
                                 onValueChange = { newReviewText = it },
-                                placeholder = { Text("Напишите отзыв о маршруте...", fontSize = 13.sp) },
+                                placeholder = { Text(stringResource(R.string.review_text_hint), fontSize = 13.sp) },
                                 modifier = Modifier.fillMaxWidth(),
                                 shape = RoundedCornerShape(12.dp)
                             )
@@ -442,14 +456,14 @@ fun TrailDetailScreen(
                             OutlinedButton(
                                 onClick = {
                                     if (newReviewText.isNotBlank()) {
-                                        CommunityStore.addReview(trail.id, trail.name, "Турист", newRating, newReviewText.trim())
+                                        CommunityStore.addReview(trail.id, trail.name, "", newRating, newReviewText.trim())
                                         newReviewText = ""
                                     }
                                 },
                                 modifier = Modifier.fillMaxWidth(),
                                 shape = RoundedCornerShape(12.dp)
                             ) {
-                                Text("Оставить отзыв")
+                                Text(stringResource(R.string.trail_write_review))
                             }
                         }
                     }

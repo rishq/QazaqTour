@@ -6,22 +6,22 @@ import kotlinx.serialization.Serializable
  * Geographic regions of Kazakhstan covered by QazaqTour.
  */
 @Serializable
-enum class Region(val displayName: String) {
-    ALMATY("Алматы и Алатау"),
-    KOLSAY("Кольсай и Чарын"),
-    BURABAY("Бурабай"),
-    MANGYSTAU("Мангистау"),
-    EAST_KZ("Восточный КЗ")
+enum class Region {
+    ALMATY,
+    KOLSAY,
+    BURABAY,
+    MANGYSTAU,
+    EAST_KZ
 }
 
 /**
  * Route difficulty levels suitable for tourists and hikers.
  */
 @Serializable
-enum class Difficulty(val displayName: String) {
-    EASY("Легкий"),
-    MODERATE("Средний"),
-    HARD("Сложный")
+enum class Difficulty {
+    EASY,
+    MODERATE,
+    HARD
 }
 
 /**

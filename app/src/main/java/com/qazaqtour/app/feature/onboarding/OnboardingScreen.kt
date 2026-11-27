@@ -35,27 +35,31 @@ import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
 import kotlinx.coroutines.launch
 
+import androidx.annotation.StringRes
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
+
 data class OnboardingPage(
     val emoji: String,
-    val title: String,
-    val description: String
+    @StringRes val titleRes: Int,
+    @StringRes val descriptionRes: Int
 )
 
 private val onboardingPages = listOf(
     OnboardingPage(
         emoji = "🏔️",
-        title = "Маршруты Казахстана",
-        description = "Кольсай, Чарын, Бурабай, Бозжыра — лучшие тропы страны с подробными описаниями и GPS-треками."
+        titleRes = R.string.onboarding_title_1,
+        descriptionRes = R.string.onboarding_desc_1
     ),
     OnboardingPage(
         emoji = "📡",
-        title = "Работает без связи",
-        description = "Скачайте маршруты заранее. Карта, трекер и AI-гид доступны офлайн — даже на Кольсае без мобильной сети."
+        titleRes = R.string.onboarding_title_2,
+        descriptionRes = R.string.onboarding_desc_2
     ),
     OnboardingPage(
-        emoji = "🤖",
-        title = "AI-гид Gemini",
-        description = "Подберет маршрут под вашу физическую форму, время и предпочтения. Работает и в офлайн-режиме с локальной базой."
+        emoji = "🌿",
+        titleRes = R.string.onboarding_title_3,
+        descriptionRes = R.string.onboarding_desc_3
     )
 )
 
@@ -80,7 +84,7 @@ fun OnboardingScreen(
             horizontalArrangement = Arrangement.End
         ) {
             TextButton(onClick = onFinish) {
-                Text("Пропустить", color = TextMuted)
+                Text(stringResource(R.string.onboarding_skip), color = TextMuted)
             }
         }
 
@@ -97,7 +101,7 @@ fun OnboardingScreen(
                 Text(text = item.emoji, fontSize = 72.sp)
                 Spacer(modifier = Modifier.height(24.dp))
                 Text(
-                    text = item.title,
+                    text = stringResource(item.titleRes),
                     fontSize = 26.sp,
                     fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.onBackground,
@@ -105,7 +109,7 @@ fun OnboardingScreen(
                 )
                 Spacer(modifier = Modifier.height(12.dp))
                 Text(
-                    text = item.description,
+                    text = stringResource(item.descriptionRes),
                     fontSize = 15.sp,
                     color = TextMuted,
                     textAlign = TextAlign.Center,
@@ -147,7 +151,7 @@ fun OnboardingScreen(
             colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
         ) {
             Text(
-                text = if (pagerState.currentPage < onboardingPages.size - 1) "Далее" else "Начать исследовать! 🚀",
+                text = if (pagerState.currentPage < onboardingPages.size - 1) stringResource(R.string.onboarding_next) else stringResource(R.string.onboarding_start_btn),
                 fontSize = 16.sp,
                 fontWeight = FontWeight.Bold,
                 color = Color.White

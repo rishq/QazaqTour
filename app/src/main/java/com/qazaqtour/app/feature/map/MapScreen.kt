@@ -62,6 +62,9 @@ import org.maplibre.android.style.layers.Property
 import org.maplibre.android.style.layers.PropertyFactory
 import org.maplibre.android.style.sources.GeoJsonSource
 
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
+
 data class MapUiState(
     val activeTrail: Trail? = null,
     val pois: List<MapPoi> = emptyList(),
@@ -121,11 +124,7 @@ class MapViewModel(
                         el.tags["amenity"] == "toilets" -> "RESTROOM"
                         else -> "VIEWPOINT"
                     }
-                    val name = el.tags["name"] ?: when (cat) {
-                        "WATER" -> "Родник"
-                        "RESTROOM" -> "Туалет"
-                        else -> "Смотровая точка"
-                    }
+                    val name = el.tags["name"] ?: cat
                     MapPoi("osm-${el.id}", name, cat, elLat, elLon)
                 }
                 if (livePois.isNotEmpty()) {
@@ -241,7 +240,7 @@ fun MapScreen(
                             fontWeight = FontWeight.Bold
                         )
                         Text(
-                            text = "${state.activeTrail?.distanceKm} км • +${state.activeTrail?.elevationGainMeters} м",
+                            text = "${stringResource(R.string.unit_format_distance_km, state.activeTrail?.distanceKm ?: 0.0)} • ${stringResource(R.string.unit_format_elevation_gain_m, state.activeTrail?.elevationGainMeters ?: 0)}",
                             fontSize = 12.sp,
                             color = Color.Gray
                         )
@@ -262,7 +261,7 @@ fun MapScreen(
                 contentColor = MountainGreenPrimary,
                 modifier = Modifier.size(48.dp)
             ) {
-                Icon(Icons.Default.Layers, contentDescription = "Слои")
+                Icon(Icons.Default.Layers, contentDescription = stringResource(R.string.map_toggle_offline))
             }
 
             FloatingActionButton(
@@ -278,7 +277,7 @@ fun MapScreen(
                 contentColor = Color.White,
                 modifier = Modifier.size(48.dp)
             ) {
-                Icon(Icons.Default.MyLocation, contentDescription = "Мое местоположение")
+                Icon(Icons.Default.MyLocation, contentDescription = stringResource(R.string.map_location_permission))
             }
         }
     }
@@ -290,7 +289,7 @@ private fun buildTrailGeoJson(trail: Trail?, lat: Double, lon: Double): String {
     } else {
         "[$lon, $lat], [${lon + 0.008}, ${lat + 0.010}], [${lon + 0.022}, ${lat + 0.018}]"
     }
-    val name = trail?.name ?: "Маршрут"
+    val name = trail?.name ?: "Trail"
     return """
         {
           "type": "FeatureCollection",

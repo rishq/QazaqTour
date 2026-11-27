@@ -24,9 +24,10 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
-import java.util.Locale
 
 /**
  * Lightweight elevation profile chart drawn with Compose Canvas.
@@ -50,7 +51,7 @@ fun ElevationProfileChart(
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(
-                text = "Профиль высоты",
+                text = stringResource(R.string.trail_elevation_profile),
                 fontSize = 16.sp,
                 fontWeight = FontWeight.Bold
             )
@@ -58,13 +59,13 @@ fun ElevationProfileChart(
 
             Row {
                 Text(
-                    text = "${(minAlt + 50).toInt()} м",
+                    text = stringResource(R.string.unit_format_elevation_m, (minAlt + 50).toInt()),
                     fontSize = 10.sp,
                     color = TextMuted
                 )
                 Spacer(modifier = Modifier.weight(1f))
                 Text(
-                    text = "${(maxAlt - 50).toInt()} м",
+                    text = stringResource(R.string.unit_format_elevation_m, (maxAlt - 50).toInt()),
                     fontSize = 10.sp,
                     color = TextMuted
                 )
@@ -135,9 +136,17 @@ fun ElevationProfileChart(
             Spacer(modifier = Modifier.height(4.dp))
 
             Row {
-                Text("0 км", fontSize = 10.sp, color = TextMuted)
+                Text(
+                    text = stringResource(R.string.unit_format_distance_km, 0.0),
+                    fontSize = 10.sp,
+                    color = TextMuted
+                )
                 Spacer(modifier = Modifier.weight(1f))
-                Text("${String.format(Locale.US, "%.1f", maxDist)} км", fontSize = 10.sp, color = TextMuted)
+                Text(
+                    text = stringResource(R.string.unit_format_distance_km, maxDist),
+                    fontSize = 10.sp,
+                    color = TextMuted
+                )
             }
         }
     }

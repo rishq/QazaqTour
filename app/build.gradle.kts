@@ -99,6 +99,8 @@ dependencies {
     // UI & Media
     implementation(libs.coil.compose)
     implementation(libs.androidx.splashscreen)
+    implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.exifinterface)
 
     // DataStore
     implementation(libs.androidx.datastore.preferences)
@@ -118,6 +120,11 @@ dependencies {
     // Unit Testing
     testImplementation(libs.junit)
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0")
+
+    // Android Testing & Room Migration Testing
+    androidTestImplementation(libs.androidx.test.ext.junit)
+    androidTestImplementation(libs.androidx.test.runner)
+    androidTestImplementation(libs.room.testing)
 
     debugImplementation(libs.androidx.ui.tooling)
 }

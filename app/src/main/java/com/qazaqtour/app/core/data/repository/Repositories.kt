@@ -27,6 +27,8 @@ import kotlin.math.roundToInt
 import kotlin.math.sin
 import kotlin.math.sqrt
 
+import com.qazaqtour.app.R
+
 class TrailRepository(
     private val context: Context,
     private val trailDao: TrailDao,
@@ -74,11 +76,11 @@ class TrailRepository(
     suspend fun discoverTrailsFromOsm(region: Region): Result<Int> = withContext(Dispatchers.IO) {
         runCatching {
             val searchQuery = when (region) {
-                Region.ALMATY -> "ущелье Алматы"
-                Region.KOLSAY -> "озеро Кольсай Чарын"
-                Region.BURABAY -> "гора Бурабай Боровое"
-                Region.MANGYSTAU -> "каньон Мангистау"
-                Region.EAST_KZ -> "гора Алтай Катон-Карагай"
+                Region.ALMATY -> context.getString(R.string.osm_query_almaty)
+                Region.KOLSAY -> context.getString(R.string.osm_query_kolsay)
+                Region.BURABAY -> context.getString(R.string.osm_query_burabay)
+                Region.MANGYSTAU -> context.getString(R.string.osm_query_mangystau)
+                Region.EAST_KZ -> context.getString(R.string.osm_query_east_kz)
             }
             val places = overpassApi.searchPlaces(query = searchQuery, limit = 6)
             val existingNames = trailDao.getAllTrails().first().map { it.name.lowercase() }.toSet()
@@ -101,7 +103,7 @@ class TrailRepository(
                     distanceKm = 8.4,
                     elevationGainMeters = 470,
                     durationMinutes = 190,
-                    description = "Природная локация и пеший маршрут (${place.displayName.substringBeforeLast(",")}).",
+                    description = context.getString(R.string.trail_default_osm_desc, place.displayName.substringBeforeLast(",")),
                     imageResName = "osm_trail",
                     gpxAssetPath = "",
                     startLat = lat,
@@ -140,13 +142,13 @@ class TrailRepository(
         val firstPt = routePoints.firstOrNull()
         val trail = Trail(
             id = "user-${System.currentTimeMillis()}",
-            name = title.ifBlank { "Мой горный маршрут" },
+            name = title.ifBlank { context.getString(R.string.trail_default_user_name) },
             region = region,
             difficulty = difficulty,
             distanceKm = ((distanceKm * 10).roundToInt() / 10.0).coerceAtLeast(0.1),
             elevationGainMeters = elevationGainMeters,
             durationMinutes = durationMinutes.coerceAtLeast(10),
-            description = "Пользовательский маршрут, записанный с помощью GPS-трекера QazaqTour.",
+            description = context.getString(R.string.trail_default_user_desc),
             imageResName = "user_trail",
             gpxAssetPath = "",
             startLat = firstPt?.lat ?: 43.1333,

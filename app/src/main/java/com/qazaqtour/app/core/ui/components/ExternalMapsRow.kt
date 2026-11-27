@@ -19,10 +19,14 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-enum class MapProvider(val label: String, val packageName: String) {
-    TWO_GIS("2ГИС", "ru.dublgis.dgismobile"),
-    GOOGLE("Google Maps", "com.google.android.apps.maps"),
-    YANDEX("Яндекс", "ru.yandex.yandexnavi")
+import androidx.annotation.StringRes
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
+
+enum class MapProvider(@StringRes val labelRes: Int, val packageName: String) {
+    TWO_GIS(R.string.trail_open_2gis, "ru.dublgis.dgismobile"),
+    GOOGLE(R.string.trail_open_google, "com.google.android.apps.maps"),
+    YANDEX(R.string.trail_open_yandex, "ru.yandex.yandexnavi")
 }
 
 fun openInExternalMap(context: Context, provider: MapProvider, latitude: Double, longitude: Double, label: String) {
@@ -44,7 +48,7 @@ fun openInExternalMap(context: Context, provider: MapProvider, latitude: Double,
         try {
             context.startActivity(Intent(Intent.ACTION_VIEW, webUri))
         } catch (_: Exception) {
-            Toast.makeText(context, "Не найдено приложение карт", Toast.LENGTH_SHORT).show()
+            Toast.makeText(context, context.getString(R.string.weather_app_not_found), Toast.LENGTH_SHORT).show()
         }
     }
 }
@@ -69,7 +73,7 @@ fun ExternalMapsRow(
                 border = BorderStroke(1.dp, Color.Black.copy(alpha = 0.12f))
             ) {
                 Text(
-                    text = provider.label,
+                    text = stringResource(provider.labelRes),
                     fontSize = 12.sp,
                     color = MaterialTheme.colorScheme.onSurface,
                     modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp)

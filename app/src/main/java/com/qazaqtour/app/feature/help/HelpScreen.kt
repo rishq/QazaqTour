@@ -38,25 +38,28 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.annotation.StringRes
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
 
-private data class EmergencyContact(val emoji: String, val title: String, val number: String)
+private data class EmergencyContact(val emoji: String, @StringRes val titleRes: Int, val number: String)
 
 private val EMERGENCY_CONTACTS = listOf(
-    EmergencyContact("🚨", "Единый номер спасения", "112"),
-    EmergencyContact("⛰️", "РОСО МЧС (горноспасатели Алматы)", "+7 727 372-15-60"),
-    EmergencyContact("🚑", "Скорая медицинская помощь", "103"),
-    EmergencyContact("🚓", "Полиция", "102"),
-    EmergencyContact("🌲", "Лесная охрана (Иле-Алатау)", "+7 727 297-07-72")
+    EmergencyContact("🚨", R.string.help_service_112, "112"),
+    EmergencyContact("⛰️", R.string.help_service_roso, "+7 727 372-15-60"),
+    EmergencyContact("🚑", R.string.help_service_103, "103"),
+    EmergencyContact("🚓", R.string.help_service_police, "102"),
+    EmergencyContact("🌲", R.string.help_service_forest, "+7 727 297-07-72")
 )
 
-private val VISIT_RULES = listOf(
-    "Сообщите близким точный маршрут и время возвращения до выхода в горы.",
-    "Скачайте GPX и карту маршрута заранее — в ущельях связь пропадает.",
-    "Берите минимум 1.5–2 литра воды на человека, теплую куртку и пауэрбанк.",
-    "Не сходите с маркированной тропы в сумерках и при ухудшении погоды.",
-    "Уносите весь мусор с собой — берегите нацпарки Казахстана."
+private val VISIT_RULES_RES = listOf(
+    R.string.help_tip_1,
+    R.string.help_tip_2,
+    R.string.help_tip_3,
+    R.string.help_tip_4,
+    R.string.help_tip_5
 )
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -71,10 +74,10 @@ fun HelpScreen(onBackClick: () -> Unit) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Помощь и SOS", fontWeight = FontWeight.Bold) },
+                title = { Text(stringResource(R.string.help_title), fontWeight = FontWeight.Bold) },
                 navigationIcon = {
                     IconButton(onClick = onBackClick) {
-                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Назад")
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.common_back))
                     }
                 }
             )
@@ -98,13 +101,13 @@ fun HelpScreen(onBackClick: () -> Unit) {
                         verticalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
                         Text(
-                            "Если нужна экстренная помощь",
+                            stringResource(R.string.help_banner_title),
                             fontSize = 18.sp,
                             fontWeight = FontWeight.Bold,
                             color = Color.White
                         )
                         Text(
-                            "Единый номер спасения — 112. Работает без баланса и SIM-карты, звонок бесплатный.",
+                            stringResource(R.string.help_banner_desc),
                             fontSize = 13.sp,
                             color = Color.White.copy(alpha = 0.92f)
                         )
@@ -117,14 +120,14 @@ fun HelpScreen(onBackClick: () -> Unit) {
                                 contentColor = Color(0xFF8C2B1E)
                             )
                         ) {
-                            Text("Позвонить 112", fontWeight = FontWeight.Bold)
+                            Text(stringResource(R.string.help_call_112_btn), fontWeight = FontWeight.Bold)
                         }
                     }
                 }
             }
 
             item {
-                Text("Экстренные службы РК", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                Text(stringResource(R.string.help_emergency_title), fontSize = 16.sp, fontWeight = FontWeight.Bold)
             }
 
             item {
@@ -144,10 +147,10 @@ fun HelpScreen(onBackClick: () -> Unit) {
                                 Text(contact.emoji, fontSize = 20.sp)
                                 Spacer(Modifier.width(12.dp))
                                 Column(modifier = Modifier.weight(1f)) {
-                                    Text(contact.title, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+                                    Text(stringResource(contact.titleRes), fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
                                     Text(contact.number, fontSize = 12.sp, color = TextMuted)
                                 }
-                                Text("Позвонить", fontSize = 12.sp, fontWeight = FontWeight.Bold, color = MountainGreenPrimary)
+                                Text(stringResource(R.string.help_call_btn), fontSize = 12.sp, fontWeight = FontWeight.Bold, color = MountainGreenPrimary)
                             }
                             if (idx < EMERGENCY_CONTACTS.lastIndex) {
                                 HorizontalDivider(color = Color.Black.copy(alpha = 0.06f))
@@ -158,7 +161,7 @@ fun HelpScreen(onBackClick: () -> Unit) {
             }
 
             item {
-                Text("Правила безопасности в горах", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                Text(stringResource(R.string.help_tips_title), fontSize = 16.sp, fontWeight = FontWeight.Bold)
             }
 
             item {
@@ -170,8 +173,8 @@ fun HelpScreen(onBackClick: () -> Unit) {
                         modifier = Modifier.padding(16.dp),
                         verticalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
-                        VISIT_RULES.forEach { rule ->
-                            Text("• $rule", fontSize = 13.sp, color = TextMuted, lineHeight = 19.sp)
+                        VISIT_RULES_RES.forEach { ruleRes ->
+                            Text("• ${stringResource(ruleRes)}", fontSize = 13.sp, color = TextMuted, lineHeight = 19.sp)
                         }
                     }
                 }

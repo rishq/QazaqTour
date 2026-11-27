@@ -37,8 +37,12 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
+import com.qazaqtour.app.core.ui.model.labelRes
+
 data class AuthUiState(
-    val userName: String = "Турист",
+    val userName: String = "",
     val fitnessLevel: Difficulty = Difficulty.MODERATE,
     val isCompleted: Boolean = false
 )
@@ -61,7 +65,7 @@ class AuthViewModel(
     fun continueAsGuest(onSuccess: () -> Unit) {
         viewModelScope.launch {
             userPreferencesDataStore.saveUserProfile(
-                userName = _uiState.value.userName.ifBlank { "Турист" },
+                userName = _uiState.value.userName.trim(),
                 fitnessLevel = _uiState.value.fitnessLevel.name,
                 isGuest = true
             )
@@ -88,7 +92,7 @@ fun AuthScreen(
         verticalArrangement = Arrangement.Center
     ) {
         Text(
-            text = "QazaqTour 🏔️",
+            text = "QazaqTour",
             fontSize = 32.sp,
             fontWeight = FontWeight.Bold,
             color = MountainGreenPrimary
@@ -97,7 +101,7 @@ fun AuthScreen(
         Spacer(modifier = Modifier.height(8.dp))
 
         Text(
-            text = "Пешие тропы и экотуризм Казахстана без зависимости от мобильной связи",
+            text = stringResource(R.string.auth_desc),
             fontSize = 14.sp,
             color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.7f),
             textAlign = TextAlign.Center
@@ -108,7 +112,7 @@ fun AuthScreen(
         OutlinedTextField(
             value = state.userName,
             onValueChange = viewModel::onNameChanged,
-            label = { Text("Как вас зовут?") },
+            label = { Text(stringResource(R.string.auth_name_hint)) },
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(12.dp),
             singleLine = true
@@ -117,7 +121,7 @@ fun AuthScreen(
         Spacer(modifier = Modifier.height(20.dp))
 
         Text(
-            text = "Ваш уровень физической подготовки:",
+            text = stringResource(R.string.auth_fitness_level),
             fontSize = 13.sp,
             fontWeight = FontWeight.SemiBold,
             modifier = Modifier.fillMaxWidth()
@@ -133,7 +137,7 @@ fun AuthScreen(
                 FilterChip(
                     selected = state.fitnessLevel == diff,
                     onClick = { viewModel.onFitnessLevelChanged(diff) },
-                    label = { Text(diff.displayName) }
+                    label = { Text(stringResource(diff.labelRes)) }
                 )
             }
         }
@@ -149,7 +153,7 @@ fun AuthScreen(
             colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
         ) {
             Text(
-                text = "Начать исследовать (Как гость)",
+                text = stringResource(R.string.auth_guest_btn),
                 fontSize = 16.sp,
                 fontWeight = FontWeight.Bold,
                 color = Color.White

@@ -21,6 +21,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.Trail
 import com.qazaqtour.app.core.ui.components.TrailCard
@@ -50,14 +52,14 @@ fun FavoritesScreen(
             .padding(16.dp)
     ) {
         Text(
-            text = "Сохраненные маршруты",
+            text = stringResource(R.string.lists_offline_downloads),
             fontSize = 22.sp,
             fontWeight = FontWeight.Bold,
             color = MaterialTheme.colorScheme.onBackground
         )
         Spacer(modifier = Modifier.height(4.dp))
         Text(
-            text = "Доступны оффлайн в горах без связи",
+            text = stringResource(R.string.lists_offline_desc),
             fontSize = 13.sp,
             color = TextMuted
         )
@@ -72,12 +74,12 @@ fun FavoritesScreen(
                 Text(text = "📥", fontSize = 48.sp)
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(
-                    text = "Вы пока не сохранили ни одного маршрута.",
+                    text = stringResource(R.string.lists_empty),
                     fontSize = 14.sp,
                     color = TextMuted
                 )
                 Text(
-                    text = "Нажмите «Скачать GPX» на карточке маршрута.",
+                    text = stringResource(R.string.lists_empty_hint),
                     fontSize = 13.sp,
                     color = TextMuted
                 )

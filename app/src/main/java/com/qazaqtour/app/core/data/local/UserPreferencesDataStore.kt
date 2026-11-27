@@ -33,7 +33,7 @@ class UserPreferencesDataStore(private val context: Context) {
     }
 
     val userNameFlow: Flow<String> = context.dataStore.data.map { prefs ->
-        prefs[KEY_USER_NAME] ?: "Турист"
+        prefs[KEY_USER_NAME] ?: ""
     }
 
     val fitnessLevelFlow: Flow<String> = context.dataStore.data.map { prefs ->

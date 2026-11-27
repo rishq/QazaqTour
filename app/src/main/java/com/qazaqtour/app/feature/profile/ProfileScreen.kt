@@ -16,8 +16,6 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountCircle
-import androidx.compose.material.icons.filled.DownloadDone
-import androidx.compose.material.icons.filled.History
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -33,11 +31,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.qazaqtour.app.R
 import com.qazaqtour.app.core.data.local.CommunityStore
 import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.data.repository.TrackingRepository
@@ -53,9 +53,10 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
+import java.util.Locale
 
 data class ProfileUiState(
-    val selectedTab: Int = 0 // 0: Офлайн-маршруты, 1: История походов
+    val selectedTab: Int = 0 // 0: Offline, 1: Tracks, 2: Feed
 )
 
 class ProfileViewModel(
@@ -65,7 +66,7 @@ class ProfileViewModel(
 ) : ViewModel() {
 
     val userName: StateFlow<String> = userPreferencesDataStore.userNameFlow
-        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), "Турист")
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), "")
 
     val savedTrails: StateFlow<List<Trail>> = trailRepository.savedTrails
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
@@ -89,7 +90,8 @@ fun ProfileScreen(
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsState()
-    val userName by viewModel.userName.collectAsState()
+    val rawUserName by viewModel.userName.collectAsState()
+    val userName = rawUserName.ifBlank { stringResource(R.string.profile_default_name) }
     val savedTrails by viewModel.savedTrails.collectAsState()
     val recordedTracks by viewModel.recordedTracks.collectAsState()
 
@@ -123,7 +125,7 @@ fun ProfileScreen(
                         fontWeight = FontWeight.Bold
                     )
                     Text(
-                        text = "Паспорт горного туриста РК",
+                        text = stringResource(R.string.profile_passport_title),
                         fontSize = 12.sp,
                         color = TextMuted
                     )
@@ -134,7 +136,7 @@ fun ProfileScreen(
                 shape = RoundedCornerShape(12.dp),
                 colors = ButtonDefaults.outlinedButtonColors(contentColor = Color(0xFFB3402F))
             ) {
-                Text("SOS", fontWeight = FontWeight.Bold, fontSize = 12.sp)
+                Text(stringResource(R.string.profile_sos_btn), fontWeight = FontWeight.Bold, fontSize = 12.sp)
             }
         }
 
@@ -151,15 +153,15 @@ fun ProfileScreen(
                 horizontalArrangement = Arrangement.SpaceAround
             ) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text("Пройдено", fontSize = 11.sp, color = TextMuted)
-                    Text(String.format("%.1f км", totalKm), fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                    Text(stringResource(R.string.profile_stat_distance), fontSize = 11.sp, color = TextMuted)
+                    Text(stringResource(R.string.unit_format_distance_km, totalKm), fontSize = 16.sp, fontWeight = FontWeight.Bold)
                 }
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text("Набор высоты", fontSize = 11.sp, color = TextMuted)
-                    Text("+$totalElev м", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                    Text(stringResource(R.string.profile_stat_elevation), fontSize = 11.sp, color = TextMuted)
+                    Text(stringResource(R.string.unit_format_elevation_gain_m, totalElev), fontSize = 16.sp, fontWeight = FontWeight.Bold)
                 }
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text("Походов", fontSize = 11.sp, color = TextMuted)
+                    Text(stringResource(R.string.profile_stat_activities), fontSize = 11.sp, color = TextMuted)
                     Text("${recordedTracks.size}", fontSize = 16.sp, fontWeight = FontWeight.Bold)
                 }
             }
@@ -176,17 +178,17 @@ fun ProfileScreen(
             Tab(
                 selected = state.selectedTab == 0,
                 onClick = { viewModel.selectTab(0) },
-                text = { Text("Оффлайн (${savedTrails.size})", fontSize = 12.sp, maxLines = 1) }
+                text = { Text("${stringResource(R.string.profile_tab_offline)} (${savedTrails.size})", fontSize = 12.sp, maxLines = 1) }
             )
             Tab(
                 selected = state.selectedTab == 1,
                 onClick = { viewModel.selectTab(1) },
-                text = { Text("Треки (${recordedTracks.size})", fontSize = 12.sp, maxLines = 1) }
+                text = { Text("${stringResource(R.string.profile_tab_tracks)} (${recordedTracks.size})", fontSize = 12.sp, maxLines = 1) }
             )
             Tab(
                 selected = state.selectedTab == 2,
                 onClick = { viewModel.selectTab(2) },
-                text = { Text("Лента (${CommunityStore.activity.size})", fontSize = 12.sp, maxLines = 1) }
+                text = { Text("${stringResource(R.string.profile_tab_feed)} (${CommunityStore.activity.size})", fontSize = 12.sp, maxLines = 1) }
             )
         }
 
@@ -217,7 +219,7 @@ fun ProfileScreen(
                             Text(track.title, fontWeight = FontWeight.Bold, fontSize = 15.sp)
                             Spacer(modifier = Modifier.height(4.dp))
                             Text(
-                                "${String.format("%.2f", track.distanceKm)} км • +${track.elevationGainMeters} м • ${track.durationSeconds / 60} мин",
+                                "${String.format(Locale.US, "%.2f", track.distanceKm)} ${stringResource(R.string.unit_km)} • +${track.elevationGainMeters} ${stringResource(R.string.unit_m)} • ${track.durationSeconds / 60} ${stringResource(R.string.unit_min)}",
                                 fontSize = 12.sp,
                                 color = TextMuted
                             )
@@ -233,7 +235,7 @@ fun ProfileScreen(
                 if (CommunityStore.activity.isEmpty()) {
                     item {
                         Text(
-                            "Здесь появятся ваши просмотры, сохранения, отзывы и эко-сигналы.",
+                            stringResource(R.string.profile_feed_empty),
                             fontSize = 13.sp,
                             color = TextMuted
                         )

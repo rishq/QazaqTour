@@ -28,6 +28,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
 import com.qazaqtour.app.core.ui.theme.TextMuted
 
 /**
@@ -51,12 +54,12 @@ fun TrailPhotoGallery(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "Фотогалерея",
+                    text = stringResource(R.string.activity_photos),
                     fontSize = 16.sp,
                     fontWeight = FontWeight.Bold
                 )
                 Text(
-                    text = "${imageUrls.size} фото",
+                    text = pluralStringResource(R.plurals.plurals_photos_count, imageUrls.size, imageUrls.size),
                     fontSize = 12.sp,
                     color = TextMuted
                 )

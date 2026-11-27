@@ -80,20 +80,33 @@ import org.koin.androidx.compose.koinViewModel
 import org.koin.compose.koinInject
 import org.koin.core.parameter.parametersOf
 
-sealed class Screen(val route: String, val title: String, val icon: ImageVector? = null) {
-    data object Onboarding : Screen("onboarding", "Добро пожаловать")
-    data object Auth : Screen("auth", "Вход")
-    data object Catalog : Screen("catalog", "Каталог", Icons.Default.Landscape)
-    data object Favorites : Screen("favorites", "Избранное", Icons.Default.Bookmark)
-    data object Map : Screen("map?trailId={trailId}", "Карта", Icons.Default.Map) {
+import androidx.annotation.StringRes
+import androidx.compose.ui.res.stringResource
+import com.qazaqtour.app.R
+
+sealed class Screen(val route: String, @StringRes val titleRes: Int, val icon: ImageVector? = null) {
+    data object Onboarding : Screen("onboarding", R.string.nav_onboarding)
+    data object Auth : Screen("auth", R.string.nav_auth)
+    data object Catalog : Screen("catalog", R.string.nav_catalog, Icons.Default.Landscape)
+    data object Favorites : Screen("favorites", R.string.nav_favorites, Icons.Default.Bookmark)
+    data object Map : Screen("map?trailId={trailId}", R.string.nav_map, Icons.Default.Map) {
         fun createRoute(trailId: String? = null): String =
             if (trailId != null) "map?trailId=$trailId" else "map"
     }
-    data object Tracker : Screen("tracker", "Трекер", Icons.Default.Timeline)
-    data object Profile : Screen("profile", "Профиль", Icons.Default.AccountCircle)
-    data object Help : Screen("help", "Помощь и SOS")
-    data object Detail : Screen("detail/{trailId}", "Детали") {
+    data object Tracker : Screen("tracker", R.string.nav_tracker, Icons.Default.Timeline)
+    data object Profile : Screen("profile", R.string.nav_profile, Icons.Default.AccountCircle)
+    data object Help : Screen("help", R.string.nav_help)
+    data object Detail : Screen("detail/{trailId}", R.string.nav_detail) {
         fun createRoute(trailId: String) = "detail/$trailId"
+    }
+    data object EditProfile : Screen("profile/edit", R.string.nav_edit_profile)
+    data object Settings : Screen("settings", R.string.nav_settings)
+    data object Achievements : Screen("achievements", R.string.nav_achievements)
+    data object ActivityDetail : Screen("activity/{activityId}", R.string.activity_detail_title) {
+        fun createRoute(activityId: Long) = "activity/$activityId"
+    }
+    data object TrailListDetail : Screen("list/{listId}", R.string.lists_title) {
+        fun createRoute(listId: String) = "list/$listId"
     }
 }
 
@@ -290,6 +303,7 @@ private fun FloatingIslandBottomBar(
             ) {
                 items.forEach { item ->
                     val selected = currentRoute == item.route
+                    val title = stringResource(item.titleRes)
                     val pillColor by animateColorAsState(
                         targetValue = if (selected) MountainGreenPrimary.copy(alpha = 0.14f) else Color.Transparent,
                         animationSpec = spring(stiffness = Spring.StiffnessMediumLow),
@@ -329,7 +343,7 @@ private fun FloatingIslandBottomBar(
                             item.icon?.let { icon ->
                                 Icon(
                                     imageVector = icon,
-                                    contentDescription = item.title,
+                                    contentDescription = title,
                                     tint = contentColor,
                                     modifier = Modifier
                                         .size(20.dp)
@@ -339,7 +353,7 @@ private fun FloatingIslandBottomBar(
                         }
                         Spacer(modifier = Modifier.height(2.dp))
                         Text(
-                            text = item.title,
+                            text = title,
                             fontSize = 10.sp,
                             fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
                             color = contentColor,
