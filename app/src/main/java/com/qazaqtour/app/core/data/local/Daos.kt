@@ -23,6 +23,9 @@ interface TrailDao {
 
     @Query("UPDATE trails SET isSavedOffline = :saved WHERE id = :id")
     suspend fun updateSavedStatus(id: String, saved: Boolean)
+
+    @Query("DELETE FROM trails WHERE id LIKE 'user-%'")
+    suspend fun deleteUserCustomTrails()
 }
 
 @Dao

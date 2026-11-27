@@ -711,6 +711,7 @@ class SettingsRepositoryImpl(
     private val userPhotoDao: UserPhotoDao,
     private val achievementDao: AchievementDao,
     private val ecoReportDao: EcoReportDao,
+    private val trailDao: TrailDao,
     private val gpxExporter: GpxExporter
 ) : SettingsRepository {
 
@@ -807,6 +808,7 @@ class SettingsRepositoryImpl(
         trailReviewDao.deleteAllUserReviews()
         userPhotoDao.deleteAllUserPhotos()
         achievementDao.deleteAllUserAchievements()
+        trailDao.deleteUserCustomTrails()
         userProfileDao.deleteProfile()
 
         // Recreate clean system lists

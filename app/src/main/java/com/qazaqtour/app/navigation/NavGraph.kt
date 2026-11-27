@@ -301,6 +301,22 @@ fun QazaqTourAppNavigation(
                 )
             }
 
+            composable(Screen.Settings.route) {
+                val settingsViewModel: com.qazaqtour.app.feature.settings.SettingsViewModel = koinViewModel()
+                val deleteSuccessMessage = stringResource(R.string.settings_delete_all_success)
+                com.qazaqtour.app.feature.settings.SettingsScreen(
+                    viewModel = settingsViewModel,
+                    onBackClick = { navController.popBackStack() },
+                    onNavigateToHelp = { navController.navigate(Screen.Help.route) },
+                    onDataDeleted = {
+                        scope.launch {
+                            snackbarHostState.showSnackbar(deleteSuccessMessage)
+                        }
+                        navController.popBackStack(Screen.Profile.route, inclusive = false)
+                    }
+                )
+            }
+
             composable(
                 route = Screen.ActivityDetail.route,
                 arguments = listOf(navArgument("activityId") { type = NavType.LongType })

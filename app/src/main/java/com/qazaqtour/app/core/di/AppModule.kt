@@ -88,7 +88,7 @@ val appModule = module {
     }
     single<com.qazaqtour.app.core.domain.repository.SettingsRepository> {
         com.qazaqtour.app.core.data.repository.SettingsRepositoryImpl(
-            androidContext(), get(), get(), get(), get(), get(), get(), get(), get(), get(), get()
+            androidContext(), get(), get(), get(), get(), get(), get(), get(), get(), get(), get(), get()
         )
     }
 
@@ -185,6 +185,7 @@ val appModule = module {
     }
     viewModel { com.qazaqtour.app.feature.profile.EditProfileViewModel(get()) }
     viewModel { com.qazaqtour.app.feature.achievements.AchievementsViewModel(get()) }
+    viewModel { com.qazaqtour.app.feature.settings.SettingsViewModel(get()) }
     viewModel { AiAdvisorViewModel(get(), get()) }
     viewModel { FavoritesViewModel(get(), get()) }
 }
