@@ -151,7 +151,17 @@ val appModule = module {
     viewModel { CatalogViewModel(get()) }
     viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get()) }
     viewModel { MapViewModel(get(), get()) }
-    viewModel { TrackerViewModel(get(), get()) }
+    viewModel { TrackerViewModel(get(), get(), get()) }
+    viewModel { (activityId: Long) ->
+        com.qazaqtour.app.feature.activity.ActivityDetailViewModel(
+            activityId = activityId,
+            activityRepository = get(),
+            trailRepository = get(),
+            completionsRepository = get(),
+            photosRepository = get(),
+            settingsRepository = get()
+        )
+    }
     viewModel {
         ProfileViewModel(
             profileRepository = get(),

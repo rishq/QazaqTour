@@ -228,7 +228,12 @@ fun QazaqTourAppNavigation(
 
             composable(Screen.Tracker.route) {
                 val trackerViewModel: TrackerViewModel = koinViewModel()
-                TrackerScreen(viewModel = trackerViewModel)
+                TrackerScreen(
+                    viewModel = trackerViewModel,
+                    onNavigateToActivityDetail = { activityId ->
+                        navController.navigate(Screen.ActivityDetail.createRoute(activityId))
+                    }
+                )
             }
 
             composable(Screen.Profile.route) {
@@ -257,6 +262,21 @@ fun QazaqTourAppNavigation(
 
             composable(Screen.Help.route) {
                 HelpScreen(onBackClick = { navController.popBackStack() })
+            }
+
+            composable(
+                route = Screen.ActivityDetail.route,
+                arguments = listOf(navArgument("activityId") { type = NavType.LongType })
+            ) { backStackEntry ->
+                val activityId = backStackEntry.arguments?.getLong("activityId") ?: 0L
+                val activityViewModel: com.qazaqtour.app.feature.activity.ActivityDetailViewModel = koinViewModel { parametersOf(activityId) }
+                com.qazaqtour.app.feature.activity.ActivityDetailScreen(
+                    viewModel = activityViewModel,
+                    onBackClick = { navController.popBackStack() },
+                    onNavigateToTrail = { trailId ->
+                        navController.navigate(Screen.Detail.createRoute(trailId))
+                    }
+                )
             }
 
             composable(

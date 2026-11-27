@@ -65,6 +65,7 @@ interface CompletionsRepository {
     fun completions(): Flow<List<CompletionWithTrail>>
     suspend fun markCompleted(trailId: String, dateMillis: Long, activityId: Long? = null)
     suspend fun unmark(completionId: String)
+    suspend fun unmarkByActivityId(activityId: Long)
     fun isCompleted(trailId: String): Flow<Boolean>
 }
 

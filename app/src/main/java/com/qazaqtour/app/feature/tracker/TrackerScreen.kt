@@ -19,8 +19,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.OpenInNew
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.ReportProblem
@@ -29,6 +31,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -59,6 +62,7 @@ import com.qazaqtour.app.core.domain.model.Difficulty
 import com.qazaqtour.app.core.domain.model.GeoPoint
 import com.qazaqtour.app.core.domain.model.Region
 import com.qazaqtour.app.core.domain.model.TrackMetrics
+import com.qazaqtour.app.core.domain.repository.ActivityRepository
 import com.qazaqtour.app.core.domain.util.TrackMetricsCalculator
 import com.qazaqtour.app.core.domain.util.VoiceGuide
 import com.qazaqtour.app.core.ui.theme.EcoRed
@@ -81,12 +85,15 @@ data class TrackerUiState(
     val accuracyMeters: Float? = null,
     val lastPoint: GeoPoint? = null,
     val ecoReportsCount: Int = 0,
+    val activityType: String = "HIKE",
+    val savedActivityId: Long? = null,
     @StringRes val saveMessageRes: Int? = null
 )
 
 class TrackerViewModel(
     private val trackingRepository: TrackingRepository,
-    private val trailRepository: TrailRepository
+    private val trailRepository: TrailRepository,
+    private val activityRepository: ActivityRepository
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(TrackerUiState())
@@ -103,7 +110,6 @@ class TrackerViewModel(
             }
         }
 
-        // Collect real GPS fixes emitted by TrackingForegroundService
         viewModelScope.launch {
             TrackingForegroundService.recordedPoints.collect { points ->
                 if (!_uiState.value.isRecording || _uiState.value.isPaused) return@collect
@@ -126,7 +132,6 @@ class TrackerViewModel(
             }
         }
 
-        // Elapsed timer loop
         viewModelScope.launch {
             while (true) {
                 delay(1000)
@@ -134,6 +139,12 @@ class TrackerViewModel(
                     _uiState.update { it.copy(elapsedSeconds = it.elapsedSeconds + 1) }
                 }
             }
+        }
+    }
+
+    fun setActivityType(type: String) {
+        if (!_uiState.value.isRecording) {
+            _uiState.update { it.copy(activityType = type) }
         }
     }
 
@@ -158,7 +169,8 @@ class TrackerViewModel(
                 isPaused = false,
                 elapsedSeconds = 0,
                 metrics = TrackMetrics(),
-                saveMessageRes = null
+                saveMessageRes = null,
+                savedActivityId = null
             )
         }
     }
@@ -188,17 +200,26 @@ class TrackerViewModel(
             val points = TrackingForegroundService.recordedPoints.value
             val distKm = _uiState.value.metrics.distanceMeters / 1000.0
             val elevM = _uiState.value.metrics.elevationGainMeters.toInt()
-            val hikePrefix = context.getString(R.string.tracker_default_hike_prefix)
+
+            val typePrefix = when (_uiState.value.activityType) {
+                "WALK" -> context.getString(R.string.activity_type_walk)
+                "RUN" -> context.getString(R.string.activity_type_run)
+                "BIKE" -> context.getString(R.string.activity_type_bike)
+                else -> context.getString(R.string.activity_type_hike)
+            }
             val dateStr = SimpleDateFormat("dd.MM HH:mm", Locale.getDefault()).format(startedAtMillis)
-            val title = "$hikePrefix $dateStr"
-            trackingRepository.saveRecordedTrack(
+            val title = context.getString(R.string.activity_default_title, typePrefix, dateStr)
+
+            val savedId = activityRepository.saveRecordedActivity(
                 title = title,
+                activityType = _uiState.value.activityType,
                 distanceKm = distKm,
                 elevationGainMeters = elevM,
                 durationSeconds = _uiState.value.elapsedSeconds,
                 startedAtMillis = startedAtMillis,
                 points = points
             )
+
             if (publishToCatalog) {
                 trailRepository.publishRecordedTrackAsTrail(
                     title = title,
@@ -210,12 +231,14 @@ class TrackerViewModel(
                     points = points
                 )
             }
+
             TrackingForegroundService.clearPoints()
             _uiState.update {
                 it.copy(
                     isRecording = false,
                     isPaused = false,
-                    saveMessageRes = if (publishToCatalog) R.string.tracker_saved_published else R.string.tracker_saved_success
+                    saveMessageRes = if (publishToCatalog) R.string.tracker_saved_published else R.string.tracker_saved_success,
+                    savedActivityId = savedId
                 )
             }
         }
@@ -244,6 +267,7 @@ class TrackerViewModel(
 @Composable
 fun TrackerScreen(
     viewModel: TrackerViewModel,
+    onNavigateToActivityDetail: (Long) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsState()
@@ -292,6 +316,7 @@ fun TrackerScreen(
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.SpaceBetween
     ) {
+        // Top status row
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.SpaceBetween,
@@ -320,6 +345,7 @@ fun TrackerScreen(
             }
         }
 
+        // Timer and metrics card
         Card(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(24.dp),
@@ -374,27 +400,81 @@ fun TrackerScreen(
             }
         }
 
+        // Saved Notification Banner / Snackbar
         if (state.saveMessageRes != null) {
             Surface(
                 color = Color(0xFFE8F5E9),
-                shape = RoundedCornerShape(10.dp)
+                shape = RoundedCornerShape(12.dp),
+                modifier = Modifier.fillMaxWidth()
             ) {
-                Text(
-                    text = stringResource(state.saveMessageRes!!),
-                    fontSize = 13.sp,
-                    color = MountainGreenPrimary,
-                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)
-                )
+                Row(
+                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Text(
+                        text = stringResource(state.saveMessageRes!!),
+                        fontSize = 13.sp,
+                        color = MountainGreenPrimary,
+                        modifier = Modifier.weight(1f)
+                    )
+                    if (state.savedActivityId != null) {
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Button(
+                            onClick = { onNavigateToActivityDetail(state.savedActivityId!!) },
+                            shape = RoundedCornerShape(8.dp),
+                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
+                            colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
+                        ) {
+                            Icon(Icons.Default.OpenInNew, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(modifier = Modifier.width(4.dp))
+                            Text(stringResource(R.string.tracker_save_open), fontSize = 12.sp)
+                        }
+                    }
+                }
             }
         }
 
+        // Activity type selector when not recording
+        if (!state.isRecording) {
+            Column(modifier = Modifier.fillMaxWidth()) {
+                Text(
+                    text = stringResource(R.string.tracker_select_activity_type),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = TextMuted
+                )
+                Spacer(modifier = Modifier.height(6.dp))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    val types = listOf(
+                        "HIKE" to R.string.activity_type_hike,
+                        "WALK" to R.string.activity_type_walk,
+                        "RUN" to R.string.activity_type_run,
+                        "BIKE" to R.string.activity_type_bike
+                    )
+                    types.forEach { (typeKey, labelRes) ->
+                        FilterChip(
+                            selected = state.activityType == typeKey,
+                            onClick = { viewModel.setActivityType(typeKey) },
+                            label = { Text(stringResource(labelRes), fontSize = 12.sp) }
+                        )
+                    }
+                }
+            }
+        }
+
+        // Bottom action controls
         Column(
             modifier = Modifier.fillMaxWidth(),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             OutlinedButton(
                 onClick = viewModel::reportEcoIncident,
-                modifier = Modifier.fillMaxWidth().height(48.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(48.dp),
                 shape = RoundedCornerShape(12.dp),
                 contentPadding = PaddingValues(horizontal = 8.dp),
                 colors = ButtonDefaults.outlinedButtonColors(contentColor = EcoRed)
@@ -413,7 +493,9 @@ fun TrackerScreen(
             if (!state.isRecording) {
                 Button(
                     onClick = { startWithPermissionCheck() },
-                    modifier = Modifier.fillMaxWidth().height(56.dp),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(56.dp),
                     shape = RoundedCornerShape(16.dp),
                     colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
                 ) {
@@ -428,7 +510,9 @@ fun TrackerScreen(
                 ) {
                     Button(
                         onClick = { viewModel.pauseTracking(context) },
-                        modifier = Modifier.weight(1f).height(56.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(56.dp),
                         shape = RoundedCornerShape(16.dp),
                         colors = ButtonDefaults.buttonColors(
                             containerColor = if (state.isPaused) MountainGreenPrimary else Color(0xFFFFB300)
@@ -442,9 +526,11 @@ fun TrackerScreen(
                     Button(
                         onClick = {
                             voiceGuide.speak(context.getString(R.string.tracker_voice_finish))
-                            viewModel.stopAndSaveTracking(context, publishToCatalog = true)
+                            viewModel.stopAndSaveTracking(context, publishToCatalog = false)
                         },
-                        modifier = Modifier.weight(1f).height(56.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .height(56.dp),
                         shape = RoundedCornerShape(16.dp),
                         colors = ButtonDefaults.buttonColors(containerColor = EcoRed)
                     ) {
