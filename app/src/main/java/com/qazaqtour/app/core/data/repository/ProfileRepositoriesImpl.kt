@@ -374,6 +374,15 @@ class CompletionsRepositoryImpl(
         achievementsRepository.recompute()
     }
 
+    override suspend fun unmarkAllForTrail(trailId: String) = withContext(Dispatchers.IO) {
+        trailCompletionDao.deleteCompletionsForTrail(trailId)
+        achievementsRepository.recompute()
+    }
+
+    override fun completionsForTrail(trailId: String): Flow<List<TrailCompletionEntity>> {
+        return trailCompletionDao.getCompletionsForTrail(trailId)
+    }
+
     override fun isCompleted(trailId: String): Flow<Boolean> = trailCompletionDao.isTrailCompleted(trailId)
 }
 

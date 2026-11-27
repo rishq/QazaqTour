@@ -42,7 +42,7 @@
 | Фаза 4 | Репозитории, инициализатор, замена CommunityStore | ВЫПОЛНЕНО | feat(profile): phase 4 repositories & app initializer | 9 репозиториев поверх Room, AppInitializer (seed, backfill, recompute), CommunityStore удален |
 | Фаза 5 | Профиль: шапка, статистика, вкладки, ред. | ВЫПОЛНЕНО | feat(profile): phase 5 profile screen redesign | Шапка, 2x3 статы с фильтрами по времени, горизонтальная лента достижений, 5 вкладок (активности, списки, пройденные, отзывы, фото), диалог создания списка, редактирование профиля |
 | Фаза 6 | Экран активности и трекер | ВЫПОЛНЕНО | feat(profile): phase 6 activity detail & tracker integration | ActivityDetailScreen, TrackMapView, Douglas-Peucker simplifier, 2x3 metrics, elevation chart, inline edit, link/unlink trail, photos, GPX export, TrackerScreen activity types & open snackbar |
-| Фаза 7 | Списки и пройденные | ОЖИДАЕТ | | |
+| Фаза 7 | Списки и пройденные | ВЫПОЛНЕНО | feat(profile): phase 7 lists and completions | TrailListDetailScreen, TrailListDetailViewModel, FavoritesScreen with TrailListsContent and offline drilldown, TrailDetailScreen favorite toggle, list membership bottom sheet, mark completed with DatePicker and completions menu |
 | Фаза 8 | Отзывы и фото | ОЖИДАЕТ | | |
 | Фаза 9 | Достижения | ОЖИДАЕТ | | |
 | Фаза 10 | Настройки (язык, единицы, экспорт, удаление) | ОЖИДАЕТ | | |

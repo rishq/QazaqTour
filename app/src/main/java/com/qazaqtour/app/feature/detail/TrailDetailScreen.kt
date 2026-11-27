@@ -2,6 +2,7 @@ package com.qazaqtour.app.feature.detail
 
 import android.content.Intent
 import androidx.annotation.StringRes
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -12,32 +13,51 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.filled.BookmarkBorder
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.CheckCircleOutline
 import androidx.compose.material.icons.filled.CloudDownload
+import androidx.compose.material.icons.filled.DeleteOutline
 import androidx.compose.material.icons.filled.DownloadDone
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Star
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.DatePicker
+import androidx.compose.material3.DatePickerDialog
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SelectableDates
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.rememberDatePickerState
+import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -55,10 +75,16 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.R
+import com.qazaqtour.app.core.data.local.ListWithCount
+import com.qazaqtour.app.core.data.local.TrailCompletionEntity
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.Review
 import com.qazaqtour.app.core.domain.model.Trail
+import com.qazaqtour.app.core.domain.repository.CompletionsRepository
+import com.qazaqtour.app.core.domain.repository.ListsRepository
 import com.qazaqtour.app.core.domain.repository.ReviewsRepository
+import com.qazaqtour.app.core.domain.util.ListNameValidationResult
+import com.qazaqtour.app.core.domain.util.ListNameValidator
 import com.qazaqtour.app.core.ui.components.DifficultyBadge
 import com.qazaqtour.app.core.ui.components.ElevationPoint
 import com.qazaqtour.app.core.ui.components.ElevationProfileChart
@@ -76,9 +102,14 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 data class TrailDetailUiState(
     val trailState: UiState<Trail> = UiState.Loading,
@@ -89,13 +120,31 @@ data class TrailDetailUiState(
 class TrailDetailViewModel(
     private val trailId: String,
     private val trailRepository: TrailRepository,
-    private val reviewsRepository: ReviewsRepository
+    private val reviewsRepository: ReviewsRepository,
+    private val listsRepository: ListsRepository,
+    private val completionsRepository: CompletionsRepository
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(TrailDetailUiState())
     val uiState: StateFlow<TrailDetailUiState> = _uiState.asStateFlow()
 
     val reviews: StateFlow<List<Review>> = reviewsRepository.reviewsFor(trailId)
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
+    val isFavorite: StateFlow<Boolean> = listsRepository.membership(trailId)
+        .map { it.contains("local:favorites") }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
+
+    val listMembership: StateFlow<Set<String>> = listsRepository.membership(trailId)
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptySet())
+
+    val allLists: StateFlow<List<ListWithCount>> = listsRepository.lists()
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
+    val isCompleted: StateFlow<Boolean> = completionsRepository.isCompleted(trailId)
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
+
+    val completions: StateFlow<List<TrailCompletionEntity>> = completionsRepository.completionsForTrail(trailId)
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     init {
@@ -132,6 +181,41 @@ class TrailDetailViewModel(
             reviewsRepository.upsertMyReview(trailId, rating, text, System.currentTimeMillis())
         }
     }
+
+    fun toggleFavorite() {
+        viewModelScope.launch {
+            listsRepository.toggleFavorite(trailId)
+        }
+    }
+
+    fun toggleListMembership(listId: String) {
+        viewModelScope.launch {
+            if (listMembership.value.contains(listId)) {
+                listsRepository.removeTrail(listId, trailId)
+            } else {
+                listsRepository.addTrail(listId, trailId)
+            }
+        }
+    }
+
+    fun createListAndAddTrail(name: String) {
+        viewModelScope.launch {
+            val newListId = listsRepository.create(name)
+            listsRepository.addTrail(newListId, trailId)
+        }
+    }
+
+    fun markCompleted(dateMillis: Long) {
+        viewModelScope.launch {
+            completionsRepository.markCompleted(trailId, dateMillis)
+        }
+    }
+
+    fun unmarkCompleted() {
+        viewModelScope.launch {
+            completionsRepository.unmarkAllForTrail(trailId)
+        }
+    }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -143,7 +227,19 @@ fun TrailDetailScreen(
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsState()
+    val isFavorite by viewModel.isFavorite.collectAsState()
+    val listMembership by viewModel.listMembership.collectAsState()
+    val allLists by viewModel.allLists.collectAsState()
+    val isCompleted by viewModel.isCompleted.collectAsState()
+    val completions by viewModel.completions.collectAsState()
     val context = LocalContext.current
+
+    var showListSheet by remember { mutableStateOf(false) }
+    var showDatePicker by remember { mutableStateOf(false) }
+    var showCompletionMenu by remember { mutableStateOf(false) }
+    var showCreateListDialog by remember { mutableStateOf(false) }
+    var newListNameInput by remember { mutableStateOf("") }
+    var newListNameValidation by remember { mutableStateOf<ListNameValidationResult>(ListNameValidationResult.Valid) }
 
     Scaffold(
         modifier = modifier.fillMaxSize(),
@@ -153,6 +249,15 @@ fun TrailDetailScreen(
                 navigationIcon = {
                     IconButton(onClick = onBackClick) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.common_back))
+                    }
+                },
+                actions = {
+                    IconButton(onClick = { viewModel.toggleFavorite() }) {
+                        Icon(
+                            imageVector = if (isFavorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
+                            contentDescription = stringResource(R.string.lists_favorites),
+                            tint = if (isFavorite) Color.Red else MaterialTheme.colorScheme.onSurface
+                        )
                     }
                 }
             )
@@ -171,6 +276,7 @@ fun TrailDetailScreen(
                 val reviews by viewModel.reviews.collectAsState()
                 var newRating by remember { mutableIntStateOf(5) }
                 var newReviewText by remember { mutableStateOf("") }
+
                 Column(
                     modifier = Modifier
                         .fillMaxSize()
@@ -313,9 +419,9 @@ fun TrailDetailScreen(
                         color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.85f)
                     )
 
-                    Spacer(modifier = Modifier.height(24.dp))
+                    Spacer(modifier = Modifier.height(20.dp))
 
-                    // Action buttons
+                    // Primary Action buttons (Row 1: Map + Offline Download)
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(12.dp)
@@ -343,6 +449,79 @@ fun TrailDetailScreen(
                             )
                             Spacer(modifier = Modifier.size(6.dp))
                             Text(if (trail.isSavedOffline) stringResource(R.string.trail_saved_btn) else stringResource(R.string.trail_download_gpx))
+                        }
+                    }
+
+                    Spacer(modifier = Modifier.height(10.dp))
+
+                    // Secondary Action buttons (Row 2: Add to List + Mark Completed)
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        // Add to list button
+                        OutlinedButton(
+                            onClick = { showListSheet = true },
+                            modifier = Modifier.weight(1f).height(48.dp),
+                            shape = RoundedCornerShape(12.dp)
+                        ) {
+                            Icon(Icons.Default.BookmarkBorder, contentDescription = null, modifier = Modifier.size(18.dp))
+                            Spacer(modifier = Modifier.size(6.dp))
+                            Text(stringResource(R.string.trail_add_to_list))
+                        }
+
+                        // Mark completed button with menu
+                        Box(modifier = Modifier.weight(1f)) {
+                            if (isCompleted) {
+                                val latestDate = completions.firstOrNull()?.completedAtMillis
+                                val dateStr = if (latestDate != null) {
+                                    SimpleDateFormat("dd.MM.yy", Locale.getDefault()).format(Date(latestDate))
+                                } else ""
+                                val labelText = stringResource(R.string.trail_completed_date, dateStr)
+
+                                Button(
+                                    onClick = { showCompletionMenu = true },
+                                    modifier = Modifier.fillMaxWidth().height(48.dp),
+                                    shape = RoundedCornerShape(12.dp),
+                                    colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
+                                ) {
+                                    Icon(Icons.Default.CheckCircle, contentDescription = null, modifier = Modifier.size(18.dp))
+                                    Spacer(modifier = Modifier.size(4.dp))
+                                    Text(labelText, fontSize = 12.sp, maxLines = 1)
+                                }
+
+                                DropdownMenu(
+                                    expanded = showCompletionMenu,
+                                    onDismissRequest = { showCompletionMenu = false }
+                                ) {
+                                    DropdownMenuItem(
+                                        text = { Text(stringResource(R.string.trail_add_another_completion)) },
+                                        leadingIcon = { Icon(Icons.Default.Add, contentDescription = null) },
+                                        onClick = {
+                                            showCompletionMenu = false
+                                            showDatePicker = true
+                                        }
+                                    )
+                                    DropdownMenuItem(
+                                        text = { Text(stringResource(R.string.trail_remove_completion)) },
+                                        leadingIcon = { Icon(Icons.Default.DeleteOutline, contentDescription = null) },
+                                        onClick = {
+                                            showCompletionMenu = false
+                                            viewModel.unmarkCompleted()
+                                        }
+                                    )
+                                }
+                            } else {
+                                OutlinedButton(
+                                    onClick = { showDatePicker = true },
+                                    modifier = Modifier.fillMaxWidth().height(48.dp),
+                                    shape = RoundedCornerShape(12.dp)
+                                ) {
+                                    Icon(Icons.Default.CheckCircleOutline, contentDescription = null, modifier = Modifier.size(18.dp))
+                                    Spacer(modifier = Modifier.size(6.dp))
+                                    Text(stringResource(R.string.trail_mark_completed), fontSize = 12.sp, maxLines = 1)
+                                }
+                            }
                         }
                     }
 
@@ -479,6 +658,155 @@ fun TrailDetailScreen(
                     }
                 }
             }
+        }
+    }
+
+    // ModalBottomSheet for Lists membership
+    if (showListSheet) {
+        ModalBottomSheet(
+            onDismissRequest = { showListSheet = false },
+            sheetState = rememberModalBottomSheetState()
+        ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 24.dp, vertical = 12.dp)
+            ) {
+                Text(
+                    text = stringResource(R.string.lists_sheet_title),
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold
+                )
+                Spacer(modifier = Modifier.height(14.dp))
+
+                allLists.forEach { list ->
+                    val displayName = when (list.type) {
+                        "FAVORITES" -> stringResource(R.string.lists_favorites)
+                        "WANT_TO_DO" -> stringResource(R.string.lists_want_to_do)
+                        else -> list.name
+                    }
+                    val isChecked = listMembership.contains(list.id)
+
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable { viewModel.toggleListMembership(list.id) }
+                            .padding(vertical = 8.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Checkbox(
+                            checked = isChecked,
+                            onCheckedChange = { viewModel.toggleListMembership(list.id) }
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(
+                            text = displayName,
+                            style = MaterialTheme.typography.bodyMedium,
+                            fontWeight = FontWeight.Medium
+                        )
+                    }
+                }
+
+                Spacer(modifier = Modifier.height(12.dp))
+
+                OutlinedButton(
+                    onClick = {
+                        newListNameInput = ""
+                        newListNameValidation = ListNameValidationResult.Valid
+                        showCreateListDialog = true
+                    },
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(12.dp)
+                ) {
+                    Icon(Icons.Default.Add, contentDescription = null, modifier = Modifier.size(18.dp))
+                    Spacer(modifier = Modifier.width(6.dp))
+                    Text(stringResource(R.string.lists_sheet_new))
+                }
+
+                Spacer(modifier = Modifier.height(32.dp))
+            }
+        }
+    }
+
+    // Create List Dialog from BottomSheet
+    if (showCreateListDialog) {
+        val existingNames = allLists.map { it.name }
+        AlertDialog(
+            onDismissRequest = { showCreateListDialog = false },
+            title = { Text(stringResource(R.string.lists_create_dialog_title)) },
+            text = {
+                Column {
+                    OutlinedTextField(
+                        value = newListNameInput,
+                        onValueChange = { newListNameInput = it },
+                        label = { Text(stringResource(R.string.lists_name_hint)) },
+                        singleLine = true,
+                        isError = newListNameValidation != ListNameValidationResult.Valid,
+                        supportingText = {
+                            when (newListNameValidation) {
+                                ListNameValidationResult.Empty -> Text(stringResource(R.string.lists_validation_empty))
+                                ListNameValidationResult.TooLong -> Text(stringResource(R.string.lists_validation_length))
+                                ListNameValidationResult.Duplicate -> Text(stringResource(R.string.lists_validation_duplicate))
+                                ListNameValidationResult.Valid -> Unit
+                            }
+                        },
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
+            },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        val validation = ListNameValidator.validate(newListNameInput, existingNames)
+                        if (validation == ListNameValidationResult.Valid) {
+                            viewModel.createListAndAddTrail(newListNameInput.trim())
+                            showCreateListDialog = false
+                        } else {
+                            newListNameValidation = validation
+                        }
+                    }
+                ) {
+                    Text(stringResource(R.string.common_save))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showCreateListDialog = false }) {
+                    Text(stringResource(R.string.common_cancel))
+                }
+            }
+        )
+    }
+
+    // DatePicker Dialog for Mark Completed
+    if (showDatePicker) {
+        val datePickerState = rememberDatePickerState(
+            initialSelectedDateMillis = System.currentTimeMillis(),
+            selectableDates = object : SelectableDates {
+                override fun isSelectableDate(utcTimeMillis: Long): Boolean {
+                    return utcTimeMillis <= System.currentTimeMillis()
+                }
+            }
+        )
+        DatePickerDialog(
+            onDismissRequest = { showDatePicker = false },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        val dateMillis = datePickerState.selectedDateMillis ?: System.currentTimeMillis()
+                        viewModel.markCompleted(dateMillis)
+                        showDatePicker = false
+                    }
+                ) {
+                    Text(stringResource(R.string.common_confirm))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showDatePicker = false }) {
+                    Text(stringResource(R.string.common_cancel))
+                }
+            }
+        ) {
+            DatePicker(state = datePickerState)
         }
     }
 }

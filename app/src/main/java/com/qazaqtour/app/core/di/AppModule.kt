@@ -149,7 +149,7 @@ val appModule = module {
     // ViewModels
     viewModel { AuthViewModel(get()) }
     viewModel { CatalogViewModel(get()) }
-    viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get()) }
+    viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get(), get(), get()) }
     viewModel { MapViewModel(get(), get()) }
     viewModel { TrackerViewModel(get(), get(), get()) }
     viewModel { (activityId: Long) ->
@@ -160,6 +160,13 @@ val appModule = module {
             completionsRepository = get(),
             photosRepository = get(),
             settingsRepository = get()
+        )
+    }
+    viewModel { (listId: String) ->
+        com.qazaqtour.app.feature.lists.TrailListDetailViewModel(
+            listId = listId,
+            listsRepository = get(),
+            trailRepository = get()
         )
     }
     viewModel {
@@ -178,5 +185,5 @@ val appModule = module {
     }
     viewModel { com.qazaqtour.app.feature.profile.EditProfileViewModel(get()) }
     viewModel { AiAdvisorViewModel(get(), get()) }
-    viewModel { FavoritesViewModel(get()) }
+    viewModel { FavoritesViewModel(get(), get()) }
 }

@@ -66,6 +66,8 @@ interface CompletionsRepository {
     suspend fun markCompleted(trailId: String, dateMillis: Long, activityId: Long? = null)
     suspend fun unmark(completionId: String)
     suspend fun unmarkByActivityId(activityId: Long)
+    suspend fun unmarkAllForTrail(trailId: String)
+    fun completionsForTrail(trailId: String): Flow<List<com.qazaqtour.app.core.data.local.TrailCompletionEntity>>
     fun isCompleted(trailId: String): Flow<Boolean>
 }
 

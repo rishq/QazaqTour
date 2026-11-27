@@ -204,6 +204,9 @@ fun QazaqTourAppNavigation(
                     viewModel = favoritesViewModel,
                     onTrailClick = { trailId ->
                         navController.navigate(Screen.Detail.createRoute(trailId))
+                    },
+                    onNavigateToList = { listId ->
+                        navController.navigate(Screen.TrailListDetail.createRoute(listId))
                     }
                 )
             }
@@ -272,6 +275,21 @@ fun QazaqTourAppNavigation(
                 val activityViewModel: com.qazaqtour.app.feature.activity.ActivityDetailViewModel = koinViewModel { parametersOf(activityId) }
                 com.qazaqtour.app.feature.activity.ActivityDetailScreen(
                     viewModel = activityViewModel,
+                    onBackClick = { navController.popBackStack() },
+                    onNavigateToTrail = { trailId ->
+                        navController.navigate(Screen.Detail.createRoute(trailId))
+                    }
+                )
+            }
+
+            composable(
+                route = Screen.TrailListDetail.route,
+                arguments = listOf(navArgument("listId") { type = NavType.StringType })
+            ) { backStackEntry ->
+                val listId = backStackEntry.arguments?.getString("listId") ?: ""
+                val listViewModel: com.qazaqtour.app.feature.lists.TrailListDetailViewModel = koinViewModel { parametersOf(listId) }
+                com.qazaqtour.app.feature.lists.TrailListDetailScreen(
+                    viewModel = listViewModel,
                     onBackClick = { navController.popBackStack() },
                     onNavigateToTrail = { trailId ->
                         navController.navigate(Screen.Detail.createRoute(trailId))

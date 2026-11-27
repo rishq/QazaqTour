@@ -187,6 +187,9 @@ interface TrailCompletionDao {
     @Query("UPDATE trail_completions SET deletedAtMillis = :deletedAt WHERE activityId = :activityId AND deletedAtMillis IS NULL")
     suspend fun deleteCompletionByActivityId(activityId: Long, deletedAt: Long = System.currentTimeMillis())
 
+    @Query("UPDATE trail_completions SET deletedAtMillis = :deletedAt WHERE trailId = :trailId AND deletedAtMillis IS NULL")
+    suspend fun deleteCompletionsForTrail(trailId: String, deletedAt: Long = System.currentTimeMillis())
+
     @Query("DELETE FROM trail_completions WHERE userId = :userId")
     suspend fun deleteAllUserCompletions(userId: String = "local")
 }
