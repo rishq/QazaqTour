@@ -2,6 +2,7 @@ package com.qazaqtour.app.core.data.repository
 
 import android.content.Context
 import com.qazaqtour.app.core.data.local.EcoReportEntity
+import com.qazaqtour.app.core.data.local.EcoReportDao
 import com.qazaqtour.app.core.data.local.RecordedTrackEntity
 import com.qazaqtour.app.core.data.local.TrackDao
 import com.qazaqtour.app.core.data.local.TrailDao
@@ -17,19 +18,18 @@ import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.domain.util.AppLanguage
 import com.qazaqtour.app.core.domain.model.Trail
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
-import kotlin.math.asin
-import kotlin.math.cos
 import kotlin.math.roundToInt
-import kotlin.math.sin
-import kotlin.math.sqrt
 
 import com.qazaqtour.app.R
 
@@ -46,6 +46,7 @@ class TrailRepository(
     private val userPreferencesDataStore: UserPreferencesDataStore
 ) {
     private val json = Json { ignoreUnknownKeys = true }
+    private val seedMutex = Mutex()
 
     private val i18nMap: Map<String, Map<String, TrailI18nEntry>> by lazy {
         runCatching {
@@ -100,13 +101,15 @@ class TrailRepository(
     }
 
     suspend fun seedDatabaseIfEmpty() = withContext(Dispatchers.IO) {
-        val existing = trailDao.getAllTrails().first()
-        if (existing.isEmpty()) {
-            val jsonString = context.assets.open("data/trails_seed.json")
-                .bufferedReader()
-                .use { it.readText() }
-            val seedTrails: List<Trail> = json.decodeFromString(jsonString)
-            trailDao.insertAll(seedTrails.map { TrailEntity.fromDomain(it) })
+        seedMutex.withLock {
+            val existing = trailDao.getAllTrails().first()
+            if (existing.isEmpty()) {
+                val jsonString = context.assets.open("data/trails_seed.json")
+                    .bufferedReader()
+                    .use { it.readText() }
+                val seedTrails: List<Trail> = json.decodeFromString(jsonString)
+                trailDao.insertAll(seedTrails.map { TrailEntity.fromDomain(it) })
+            }
         }
     }
 
@@ -115,7 +118,7 @@ class TrailRepository(
      * for the given Kazakhstan region and caches them into Room for offline use.
      */
     suspend fun discoverTrailsFromOsm(region: Region): Result<Int> = withContext(Dispatchers.IO) {
-        runCatching {
+        try {
             val searchQuery = when (region) {
                 Region.ALMATY -> context.getString(R.string.osm_query_almaty)
                 Region.KOLSAY -> context.getString(R.string.osm_query_kolsay)
@@ -163,7 +166,11 @@ class TrailRepository(
             if (discovered.isNotEmpty()) {
                 trailDao.insertAll(discovered.map { TrailEntity.fromDomain(it) })
             }
-            discovered.size
+            Result.success(discovered.size)
+        } catch (exception: CancellationException) {
+            throw exception
+        } catch (exception: Throwable) {
+            Result.failure(exception)
         }
     }
 
@@ -208,24 +215,12 @@ class TrailRepository(
         trail
     }
 
-    private fun computePathDistanceKm(pts: List<RoutePoint>): Double {
-        var total = 0.0
-        for (i in 1 until pts.size) {
-            val a = pts[i - 1]
-            val b = pts[i]
-            val dLat = Math.toRadians(b.lat - a.lat)
-            val dLon = Math.toRadians(b.lon - a.lon)
-            val h = sin(dLat / 2) * sin(dLat / 2) +
-                cos(Math.toRadians(a.lat)) * cos(Math.toRadians(b.lat)) *
-                sin(dLon / 2) * sin(dLon / 2)
-            total += 2 * 6371.0 * asin(sqrt(h))
-        }
-        return total
-    }
 }
 
 class TrackingRepository(
-    private val trackDao: TrackDao
+    private val trackDao: TrackDao,
+    private val ecoReportDao: EcoReportDao,
+    private val achievementsRepository: com.qazaqtour.app.core.domain.repository.AchievementsRepository
 ) {
     private val json = Json { ignoreUnknownKeys = true }
 
@@ -246,7 +241,7 @@ class TrackingRepository(
         }
     }
 
-    val ecoReportsCount: Flow<Int> = trackDao.getEcoReportsCount()
+    val ecoReportsCount: Flow<Int> = ecoReportDao.getEcoReportsCount()
 
     suspend fun saveRecordedTrack(
         title: String,
@@ -259,14 +254,16 @@ class TrackingRepository(
         val pointsJson = json.encodeToString(points)
         trackDao.insertTrack(
             RecordedTrackEntity(
+                uuid = java.util.UUID.randomUUID().toString(),
                 title = title,
                 distanceKm = distanceKm,
                 elevationGainMeters = elevationGainMeters,
                 durationSeconds = durationSeconds,
                 startedAtMillis = startedAtMillis,
-                pointsJson = pointsJson
+                pointsJson = pointsJson,
+                updatedAtMillis = System.currentTimeMillis()
             )
-        )
+        ).also { achievementsRepository.recompute() }
     }
 
     suspend fun submitEcoReport(
@@ -275,7 +272,7 @@ class TrackingRepository(
         category: String,
         note: String
     ): Long = withContext(Dispatchers.IO) {
-        trackDao.insertEcoReport(
+        ecoReportDao.insertEcoReport(
             EcoReportEntity(
                 latitude = latitude,
                 longitude = longitude,
@@ -283,6 +280,6 @@ class TrackingRepository(
                 note = note,
                 timestampMillis = System.currentTimeMillis()
             )
-        )
+        ).also { achievementsRepository.recompute() }
     }
 }

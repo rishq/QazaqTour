@@ -2,9 +2,9 @@ name: Android CI
 
 on:
   push:
-    branches: [ "dev-clean" ]
+    branches: [ "dev-clean", "main" ]
   pull_request:
-    branches: [ "dev-clean" ]
+    branches: [ "dev-clean", "main" ]
 
 jobs:
   build:
@@ -27,6 +27,11 @@ jobs:
         env:
           ORG_GRADLE_PROJECT_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: ./gradlew testDebugUnitTest --no-daemon
+
+      - name: Run lint
+        env:
+          ORG_GRADLE_PROJECT_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: ./gradlew lintDebug --no-daemon
 
       - name: Build Debug APK
         env:

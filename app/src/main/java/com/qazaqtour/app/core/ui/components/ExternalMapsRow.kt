@@ -14,7 +14,6 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -48,7 +47,7 @@ fun openInExternalMap(context: Context, provider: MapProvider, latitude: Double,
         try {
             context.startActivity(Intent(Intent.ACTION_VIEW, webUri))
         } catch (_: Exception) {
-            Toast.makeText(context, context.getString(R.string.weather_app_not_found), Toast.LENGTH_SHORT).show()
+            Toast.makeText(context, context.getString(R.string.maps_app_not_found), Toast.LENGTH_SHORT).show()
         }
     }
 }
@@ -70,7 +69,7 @@ fun ExternalMapsRow(
                 onClick = { openInExternalMap(context, provider, latitude, longitude, label) },
                 shape = RoundedCornerShape(50),
                 color = MaterialTheme.colorScheme.surface,
-                border = BorderStroke(1.dp, Color.Black.copy(alpha = 0.12f))
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
             ) {
                 Text(
                     text = stringResource(provider.labelRes),

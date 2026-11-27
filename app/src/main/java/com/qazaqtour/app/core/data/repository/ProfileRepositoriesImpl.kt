@@ -2,6 +2,7 @@ package com.qazaqtour.app.core.data.repository
 
 import android.content.Context
 import android.net.Uri
+import androidx.room.withTransaction
 import com.qazaqtour.app.core.data.local.ActivitySummary
 import com.qazaqtour.app.core.data.local.AchievementDao
 import com.qazaqtour.app.core.data.local.EcoReportDao
@@ -48,6 +49,7 @@ import com.qazaqtour.app.core.domain.util.AchievementProgress
 import com.qazaqtour.app.core.domain.util.AchievementSnapshot
 import com.qazaqtour.app.core.domain.util.ActivityMetricsCalculator
 import com.qazaqtour.app.core.domain.util.GpxExporter
+import com.qazaqtour.app.core.domain.util.ImageProcessor
 import com.qazaqtour.app.core.domain.util.UnitSystem
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -58,6 +60,7 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.firstOrNull
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
@@ -111,17 +114,25 @@ class ProfileRepositoryImpl(
 
     override suspend fun setAvatar(file: File) = withContext(Dispatchers.IO) {
         val avatarsDir = File(context.filesDir, "avatars").apply { mkdirs() }
-        val targetFile = File(avatarsDir, "avatar_${System.currentTimeMillis()}.jpg")
+        val targetFile = File(avatarsDir, "avatar_${UUID.randomUUID()}.jpg")
         file.copyTo(targetFile, overwrite = true)
 
         val current = userProfileDao.getProfile()
         val now = System.currentTimeMillis()
-        if (current != null) {
-            current.avatarFile?.let { old ->
-                val oldFile = File(avatarsDir, old)
-                if (oldFile.exists()) oldFile.delete()
-            }
-            userProfileDao.upsertProfile(current.copy(avatarFile = targetFile.name, updatedAtMillis = now))
+        current?.avatarFile?.let { old ->
+            val oldFile = File(avatarsDir, old)
+            if (oldFile.exists() && oldFile != targetFile) oldFile.delete()
+        }
+        val updated = current?.copy(avatarFile = targetFile.name, updatedAtMillis = now)
+            ?: UserProfileEntity(
+                displayName = "",
+                avatarFile = targetFile.name,
+                createdAtMillis = now,
+                updatedAtMillis = now
+            )
+        userProfileDao.upsertProfile(updated)
+        if (file.parentFile?.canonicalFile == File(context.cacheDir, "processed_images").canonicalFile && file != targetFile) {
+            file.delete()
         }
     }
 
@@ -233,8 +244,7 @@ class ActivityRepositoryImpl(
     override suspend fun exportGpx(id: Long): String? = withContext(Dispatchers.IO) {
         val track = trackDao.getTrackEntity(id) ?: return@withContext null
         val points = loadPoints(id)
-        val routePoints = points.map { com.qazaqtour.app.core.domain.model.RoutePoint(it.latitude, it.longitude, it.altitudeMeters) }
-        val gpxXml = gpxExporter.buildGpxXml(track.title, routePoints)
+        val gpxXml = gpxExporter.buildGpxFromGeoPoints(track.title, points, track.startedAtMillis)
 
         val exportsDir = File(context.cacheDir, "exports").apply { mkdirs() }
         val file = File(exportsDir, "${track.uuid}.gpx")
@@ -302,11 +312,11 @@ class ListsRepositoryImpl(
     }
 
     override suspend fun rename(listId: String, newName: String) = withContext(Dispatchers.IO) {
-        trailListDao.renameList(listId, newName.trim())
+        if (listId !in SYSTEM_LIST_IDS) trailListDao.renameList(listId, newName.trim())
     }
 
     override suspend fun delete(listId: String) = withContext(Dispatchers.IO) {
-        trailListDao.softDeleteList(listId)
+        if (listId !in SYSTEM_LIST_IDS) trailListDao.softDeleteList(listId)
     }
 
     override suspend fun addTrail(listId: String, trailId: String) = withContext(Dispatchers.IO) {
@@ -320,12 +330,24 @@ class ListsRepositoryImpl(
     override fun membership(trailId: String): Flow<Set<String>> = trailListDao.getListsForTrail(trailId).map { it.toSet() }
 
     override suspend fun toggleFavorite(trailId: String) = withContext(Dispatchers.IO) {
+        ensureFavoritesList()
         val isFav = trailListDao.isFavorite(trailId).first()
         if (isFav) {
             trailListDao.deleteListItem("local:favorites", trailId)
         } else {
             trailListDao.insertListItem(TrailListItemEntity("local:favorites", trailId, System.currentTimeMillis()))
         }
+    }
+
+    private suspend fun ensureFavoritesList() {
+        if (trailListDao.getListById("local:favorites") == null) {
+            val now = System.currentTimeMillis()
+            trailListDao.insertList(TrailListEntity("local:favorites", "local", "FAVORITES", "", now, now))
+        }
+    }
+
+    private companion object {
+        val SYSTEM_LIST_IDS = setOf("local:favorites", "local:want_to_do")
     }
 }
 
@@ -367,6 +389,7 @@ class CompletionsRepositoryImpl(
 
     override suspend fun unmark(completionId: String) = withContext(Dispatchers.IO) {
         trailCompletionDao.deleteCompletion(completionId)
+        achievementsRepository.recompute()
     }
 
     override suspend fun unmarkByActivityId(activityId: Long) = withContext(Dispatchers.IO) {
@@ -501,15 +524,8 @@ class PhotosRepositoryImpl(
         reviewId: String?,
         caption: String
     ): UserPhoto = withContext(Dispatchers.IO) {
-        val photosDir = File(context.filesDir, "photos").apply { mkdirs() }
-        val fileName = "photo_${UUID.randomUUID()}.jpg"
-        val targetFile = File(photosDir, fileName)
-
-        context.contentResolver.openInputStream(uri)?.use { input ->
-            FileOutputStream(targetFile).use { output ->
-                input.copyTo(output)
-            }
-        }
+        val processed = ImageProcessor.processPhoto(context, uri) ?: error("Unable to process selected photo")
+        val (fileName, targetFile) = moveProcessedPhoto(processed)
 
         val now = System.currentTimeMillis()
         val entity = UserPhotoEntity(
@@ -534,10 +550,10 @@ class PhotosRepositoryImpl(
         reviewId: String?,
         caption: String
     ): UserPhoto = withContext(Dispatchers.IO) {
-        val photosDir = File(context.filesDir, "photos").apply { mkdirs() }
-        val fileName = "photo_${UUID.randomUUID()}.jpg"
-        val targetFile = File(photosDir, fileName)
-        photoFile.copyTo(targetFile, overwrite = true)
+        val sourceUri = Uri.fromFile(photoFile)
+        val processed = ImageProcessor.processPhoto(context, sourceUri) ?: error("Unable to process camera photo")
+        val (fileName, targetFile) = moveProcessedPhoto(processed)
+        if (photoFile.exists() && photoFile != targetFile) photoFile.delete()
 
         val now = System.currentTimeMillis()
         val entity = UserPhotoEntity(
@@ -564,6 +580,17 @@ class PhotosRepositoryImpl(
     }
 
     override fun count(): Flow<Int> = userPhotoDao.getPhotosCount()
+
+    private fun moveProcessedPhoto(processed: File): Pair<String, File> {
+        val photosDir = File(context.filesDir, "photos").apply { mkdirs() }
+        val fileName = "photo_${UUID.randomUUID()}.jpg"
+        val targetFile = File(photosDir, fileName)
+        processed.copyTo(targetFile, overwrite = true)
+        if (processed != targetFile && processed.parentFile?.canonicalFile == File(context.cacheDir, "processed_images").canonicalFile) {
+            processed.delete()
+        }
+        return fileName to targetFile
+    }
 }
 
 class AchievementsRepositoryImpl(
@@ -580,7 +607,16 @@ class AchievementsRepositoryImpl(
     override val events: SharedFlow<AchievementUnlocked> = _events.asSharedFlow()
 
     override fun progress(): Flow<List<AchievementProgress>> {
-        return achievementDao.getUnlockedAchievements().map { unlockedEntities ->
+        return combine(
+            achievementDao.getUnlockedAchievements(),
+            trackDao.countActivities(),
+            trailCompletionDao.getAllCompletions(),
+            ecoReportDao.getEcoReportsCount(),
+            trailReviewDao.getMyReviews(),
+            userPhotoDao.getPhotosCount()
+        ) { values ->
+            @Suppress("UNCHECKED_CAST")
+            val unlockedEntities = values[0] as List<UnlockedAchievementEntity>
             val unlockedMap = unlockedEntities.associate { it.achievementId to it.unlockedAtMillis }
             val snapshot = buildSnapshot()
             AchievementEngine.evaluate(snapshot).map { prog ->
@@ -591,7 +627,7 @@ class AchievementsRepositoryImpl(
                     prog
                 }
             }
-        }
+        }.flowOn(Dispatchers.IO)
     }
 
     override suspend fun recompute() = withContext(Dispatchers.IO) {
@@ -633,7 +669,7 @@ class AchievementsRepositoryImpl(
 
         val completedHardTrail = completedTrailObjects.any { it.difficulty == "HARD" }
 
-        val tracks = trackDao.getAllRecordedTracks().firstOrNull() ?: emptyList()
+        val tracks = trackDao.getAllSummaries().firstOrNull() ?: emptyList()
         val earlyBirdActivity = tracks.any { track ->
             val localTime = Instant.ofEpochMilli(track.startedAtMillis).atZone(ZoneId.systemDefault()).toLocalTime()
             localTime.hour in 4..6
@@ -682,7 +718,7 @@ class StatsRepositoryImpl(
             val elev = (array[2] as? Int) ?: 0
             val dur = (array[3] as? Long) ?: 0L
             val longest = (array[4] as? Double) ?: 0.0
-            val maxAlt = (array[5] as? Double) ?: 0.0
+            val maxAlt = array[5] as? Double
             @Suppress("UNCHECKED_CAST")
             val completions = (array[6] as? List<TrailCompletionEntity>) ?: emptyList()
 
@@ -693,7 +729,7 @@ class StatsRepositoryImpl(
                 totalElevationGainMeters = elev,
                 totalMovingTimeSeconds = dur,
                 longestActivityKm = longest,
-                maxAltitudeMeters = if (maxAlt > 0.0) maxAlt else null,
+                maxAltitudeMeters = maxAlt,
                 uniqueTrailsCompleted = uniqueCompleted
             )
         }
@@ -712,7 +748,8 @@ class SettingsRepositoryImpl(
     private val achievementDao: AchievementDao,
     private val ecoReportDao: EcoReportDao,
     private val trailDao: TrailDao,
-    private val gpxExporter: GpxExporter
+    private val gpxExporter: GpxExporter,
+    private val database: com.qazaqtour.app.core.data.local.QazaqTourDatabase
 ) : SettingsRepository {
 
     private val json = Json { ignoreUnknownKeys = true; prettyPrint = true }
@@ -727,31 +764,41 @@ class SettingsRepositoryImpl(
 
     override suspend fun exportAllData(outputUri: Uri): Boolean = withContext(Dispatchers.IO) {
         runCatching {
-            context.contentResolver.openOutputStream(outputUri)?.use { outStream ->
+            val outStream = context.contentResolver.openOutputStream(outputUri) ?: return@withContext false
+            outStream.use {
                 ZipOutputStream(outStream).use { zip ->
                     // 1. profile.json
                     val profile = userProfileDao.getProfile()
                     zip.putNextEntry(ZipEntry("profile.json"))
-                    zip.write(json.encodeToString(profile).toByteArray())
+                    zip.write(json.encodeToString(profile?.toExportDto()).toByteArray())
                     zip.closeEntry()
 
                     // 2. activities.json and GPX files
                     val tracks = trackDao.getAllRecordedTracks().first()
                     zip.putNextEntry(ZipEntry("activities.json"))
-                    zip.write(json.encodeToString(tracks).toByteArray())
+                    zip.write(json.encodeToString(tracks.map { it.toExportDto() }).toByteArray())
                     zip.closeEntry()
 
                     for (tr in tracks) {
                         val points = runCatching { Json.decodeFromString<List<GeoPoint>>(tr.pointsJson) }.getOrDefault(emptyList())
-                        val rPoints = points.map { com.qazaqtour.app.core.domain.model.RoutePoint(it.latitude, it.longitude, it.altitudeMeters) }
-                        val gpx = gpxExporter.buildGpxXml(tr.title, rPoints)
+                        val gpx = gpxExporter.buildGpxFromGeoPoints(tr.title, points, tr.startedAtMillis)
                         zip.putNextEntry(ZipEntry("activities/${tr.uuid}.gpx"))
                         zip.write(gpx.toByteArray())
                         zip.closeEntry()
                     }
 
                     // 3. lists.json
-                    val lists = trailListDao.getListsWithCount().first()
+                    val lists = trailListDao.getListsWithCount().first().map { list ->
+                        ExportTrailListDto(
+                            id = list.id,
+                            userId = list.userId,
+                            type = list.type,
+                            name = list.name,
+                            createdAtMillis = list.createdAtMillis,
+                            updatedAtMillis = list.updatedAtMillis,
+                            trailIds = trailListDao.getTrailIdsForList(list.id).first()
+                        )
+                    }
                     zip.putNextEntry(ZipEntry("lists.json"))
                     zip.write(json.encodeToString(lists).toByteArray())
                     zip.closeEntry()
@@ -759,25 +806,30 @@ class SettingsRepositoryImpl(
                     // 4. completions.json
                     val completions = trailCompletionDao.getAllCompletions().first()
                     zip.putNextEntry(ZipEntry("completions.json"))
-                    zip.write(json.encodeToString(completions).toByteArray())
+                    zip.write(json.encodeToString(completions.map { it.toExportDto() }).toByteArray())
                     zip.closeEntry()
 
                     // 5. reviews.json (only user's reviews)
-                    val myReviews = trailReviewDao.getMyReviews().first()
+                    val myReviews = trailReviewDao.getMyReviews().first().filter { it.isSeed == 0 }
                     zip.putNextEntry(ZipEntry("reviews.json"))
-                    zip.write(json.encodeToString(myReviews).toByteArray())
+                    zip.write(json.encodeToString(myReviews.map { it.toExportDto() }).toByteArray())
                     zip.closeEntry()
 
                     // 6. achievements.json
                     val achievements = achievementDao.getAllUnlockedList()
                     zip.putNextEntry(ZipEntry("achievements.json"))
-                    zip.write(json.encodeToString(achievements).toByteArray())
+                    zip.write(json.encodeToString(achievements.map { it.toExportDto() }).toByteArray())
                     zip.closeEntry()
 
                     // 7. photos
                     val photosDir = File(context.filesDir, "photos")
+                    val photos = userPhotoDao.getAllPhotos().first()
+                    zip.putNextEntry(ZipEntry("photos.json"))
+                    zip.write(json.encodeToString(photos.map { it.toExportDto() }).toByteArray())
+                    zip.closeEntry()
                     if (photosDir.exists()) {
-                        photosDir.listFiles()?.forEach { photoFile ->
+                        photos.forEach { photo ->
+                            val photoFile = File(photosDir, photo.fileName)
                             if (photoFile.isFile) {
                                 zip.putNextEntry(ZipEntry("photos/${photoFile.name}"))
                                 photoFile.inputStream().use { it.copyTo(zip) }
@@ -800,24 +852,22 @@ class SettingsRepositoryImpl(
     }
 
     override suspend fun deleteAllUserData() = withContext(Dispatchers.IO) {
-        // Delete records in Room
-        trackDao.deleteAllUserTracks()
-        ecoReportDao.deleteAllUserReports()
-        trailListDao.deleteAllUserLists()
-        trailCompletionDao.deleteAllUserCompletions()
-        trailReviewDao.deleteAllUserReviews()
-        userPhotoDao.deleteAllUserPhotos()
-        achievementDao.deleteAllUserAchievements()
-        trailDao.deleteUserCustomTrails()
-        userProfileDao.deleteProfile()
-
-        // Recreate clean system lists
         val now = System.currentTimeMillis()
-        trailListDao.insertList(TrailListEntity("local:favorites", "local", "FAVORITES", "", now, now))
-        trailListDao.insertList(TrailListEntity("local:want_to_do", "local", "WANT_TO_DO", "", now, now))
-
-        // Recreate default empty profile
-        userProfileDao.upsertProfile(UserProfileEntity("local", "", "", "", null, "MODERATE", now, now))
+        database.withTransaction {
+            trackDao.deleteAllUserTracks()
+            ecoReportDao.deleteAllUserReports()
+            trailListDao.deleteAllUserLists()
+            trailCompletionDao.deleteAllUserCompletions()
+            trailReviewDao.deleteAllUserReviews()
+            userPhotoDao.deleteAllUserPhotos()
+            achievementDao.deleteAllUserAchievements()
+            trailDao.deleteUserCustomTrails()
+            userProfileDao.deleteProfile()
+            trailListDao.insertList(TrailListEntity("local:favorites", "local", "FAVORITES", "", now, now))
+            trailListDao.insertList(TrailListEntity("local:want_to_do", "local", "WANT_TO_DO", "", now, now))
+            userProfileDao.upsertProfile(UserProfileEntity("local", "", "", "", null, "MODERATE", now, now))
+        }
+        userPreferencesDataStore.clearUserProfile()
 
         // Delete photo and avatar files from storage
         File(context.filesDir, "photos").deleteRecursively()

@@ -87,6 +87,18 @@ class ActivityMetricsCalculatorTest {
     }
 
     @Test
+    fun `GPS teleport is filtered out of distance and moving time`() {
+        val start = GeoPoint(43.0, 76.0, 1000.0, 5f, 1_000L)
+        // ~15 km in one second is physically impossible and must not inflate the track.
+        val teleport = GeoPoint(43.1, 76.1, 1010.0, 5f, 2_000L)
+
+        val result = calculator.calculate(listOf(start, teleport))
+
+        assertEquals(0.0, result.distanceMeters, 0.001)
+        assertEquals(0L, result.movingTimeSeconds)
+    }
+
+    @Test
     fun `distance and elevation match TrackMetricsCalculator on identical points`() {
         val points = listOf(
             GeoPoint(43.1000, 76.9000, 1500.0, 5f, 1000L),

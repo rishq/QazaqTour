@@ -30,7 +30,7 @@ import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -57,6 +57,8 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.CancellationException
 
 import android.content.Context
 import androidx.compose.ui.res.stringResource
@@ -81,29 +83,32 @@ class AiTrailAdvisor(
         }
     }
 
-    suspend fun recommend(userQuery: String, catalog: List<Trail>): Result<String> = runCatching {
+    suspend fun recommend(userQuery: String, catalog: List<Trail>): Result<String> = try {
         if (apiKey.isBlank()) {
-            return Result.success(fallbackOfflineRecommendation(userQuery, catalog))
-        }
+            Result.success(fallbackOfflineRecommendation(userQuery, catalog))
+        } else {
+            val langCode = AppLanguage.current().code
+            val contextTrails = catalog.joinToString("\n") {
+                val regName = str(it.region.labelRes)
+                val diffName = str(it.difficulty.labelRes)
+                "- ${it.name} ($regName): $diffName, ${it.distanceKm} km, " +
+                    "${it.durationMinutes} min, cell=${it.infrastructure.hasCellSignal}, restrooms=${it.infrastructure.hasRestrooms}, water=${it.infrastructure.hasWaterSource}"
+            }
+            val systemInstruction = "${str(R.string.advisor_system_instruction)}\nRespond in language: $langCode."
+            val prompt = "$systemInstruction\n\nCatalog:\n$contextTrails\n\nQuery: $userQuery"
 
-        val langCode = AppLanguage.current().code
-        val contextTrails = catalog.joinToString("\n") {
-            val regName = str(it.region.labelRes)
-            val diffName = str(it.difficulty.labelRes)
-            "- ${it.name} ($regName): $diffName, ${it.distanceKm} km, " +
-                "${it.durationMinutes} min, cell=${it.infrastructure.hasCellSignal}, restrooms=${it.infrastructure.hasRestrooms}, water=${it.infrastructure.hasWaterSource}"
+            val response = api.generateContent(
+                apiKey = apiKey,
+                body = GeminiRequest(listOf(GeminiContent(listOf(GeminiPart(prompt)))))
+            )
+            Result.success(response.candidates.firstOrNull()?.content?.parts?.firstOrNull()?.text
+                ?: fallbackOfflineRecommendation(userQuery, catalog)
+            )
         }
-        val systemInstruction = "${str(R.string.advisor_system_instruction)}\nRespond in language: $langCode."
-        val prompt = "$systemInstruction\n\nCatalog:\n$contextTrails\n\nQuery: $userQuery"
-
-        val response = api.generateContent(
-            apiKey = apiKey,
-            body = GeminiRequest(listOf(GeminiContent(listOf(GeminiPart(prompt)))))
-        )
-        response.candidates.firstOrNull()?.content?.parts?.firstOrNull()?.text
-            ?: fallbackOfflineRecommendation(userQuery, catalog)
-    }.recover {
-        fallbackOfflineRecommendation(userQuery, catalog)
+    } catch (exception: CancellationException) {
+        throw exception
+    } catch (_: Throwable) {
+        Result.success(fallbackOfflineRecommendation(userQuery, catalog))
     }
 
     private fun fallbackOfflineRecommendation(query: String, catalog: List<Trail>): String {
@@ -159,6 +164,7 @@ class AiAdvisorViewModel(
 
     private val _uiState = MutableStateFlow(AiAdvisorUiState())
     val uiState: StateFlow<AiAdvisorUiState> = _uiState.asStateFlow()
+    private var askJob: Job? = null
 
     fun onQueryChanged(q: String) {
         _uiState.update { it.copy(query = q) }
@@ -168,7 +174,8 @@ class AiAdvisorViewModel(
         val queryText = customPrompt ?: _uiState.value.query
         if (queryText.isBlank()) return
 
-        viewModelScope.launch {
+        askJob?.cancel()
+        askJob = viewModelScope.launch {
             _uiState.update { it.copy(query = queryText, isLoading = true, recommendation = null) }
             val trails = trailRepository.allTrails.first()
             val result = advisor.recommend(queryText, trails)
@@ -188,7 +195,7 @@ fun AiAdvisorSheet(
     viewModel: AiAdvisorViewModel,
     onDismiss: () -> Unit
 ) {
-    val state by viewModel.uiState.collectAsState()
+    val state by viewModel.uiState.collectAsStateWithLifecycle()
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
@@ -286,13 +293,13 @@ fun AiAdvisorSheet(
                 Card(
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(14.dp),
-                    colors = CardDefaults.cardColors(containerColor = Color(0xFFF1F8E9))
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer)
                 ) {
                     Text(
                         text = formatAdvisorText(state.recommendation.orEmpty()),
                         fontSize = 13.sp,
                         lineHeight = 20.sp,
-                        color = Color(0xFF1B5E20),
+                        color = MaterialTheme.colorScheme.onSecondaryContainer,
                         modifier = Modifier.padding(16.dp)
                     )
                 }

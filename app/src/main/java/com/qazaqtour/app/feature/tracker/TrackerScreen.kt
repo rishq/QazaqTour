@@ -39,7 +39,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
-import androidx.compose.runtime.collectAsState
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
@@ -104,6 +104,23 @@ class TrackerViewModel(
     private var startedAtMillis: Long = 0
 
     init {
+        // Recover an in-progress session after process death / configuration change.
+        val restored = TrackingForegroundService.snapshotPoints()
+        if (restored.isNotEmpty()) {
+            var restoredMetrics = TrackMetrics()
+            restored.forEach { restoredMetrics = calculator.processPoint(it) }
+            processedPointCount = restored.size
+            startedAtMillis = restored.first().timestampMillis
+            _uiState.update {
+                it.copy(
+                    isRecording = true,
+                    isPaused = false,
+                    lastPoint = restored.last(),
+                    metrics = restoredMetrics
+                )
+            }
+        }
+
         viewModelScope.launch {
             trackingRepository.ecoReportsCount.collect { count ->
                 _uiState.update { it.copy(ecoReportsCount = count) }
@@ -153,7 +170,7 @@ class TrackerViewModel(
         processedPointCount = 0
         startedAtMillis = System.currentTimeMillis()
 
-        TrackingForegroundService.clearPoints()
+        TrackingForegroundService.clearPoints(context)
         val startTitle = context.getString(R.string.tracker_service_title)
         val activeText = context.getString(R.string.tracker_service_active)
         val intent = Intent(context, TrackingForegroundService::class.java).apply {
@@ -191,13 +208,15 @@ class TrackerViewModel(
     }
 
     fun stopAndSaveTracking(context: Context, publishToCatalog: Boolean = false) {
+        // Snapshot before sending STOP: the service removes the location callback on STOP,
+        // so reading afterwards can race with the final in-flight fixes.
+        val points = TrackingForegroundService.snapshotPoints()
         val stopIntent = Intent(context, TrackingForegroundService::class.java).apply {
             action = TrackingForegroundService.ACTION_STOP
         }
         context.startService(stopIntent)
 
         viewModelScope.launch {
-            val points = TrackingForegroundService.recordedPoints.value
             val distKm = _uiState.value.metrics.distanceMeters / 1000.0
             val elevM = _uiState.value.metrics.elevationGainMeters.toInt()
 
@@ -232,7 +251,7 @@ class TrackerViewModel(
                 )
             }
 
-            TrackingForegroundService.clearPoints()
+            TrackingForegroundService.clearPoints(context)
             _uiState.update {
                 it.copy(
                     isRecording = false,
@@ -270,19 +289,27 @@ fun TrackerScreen(
     onNavigateToActivityDetail: (Long) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
-    val state by viewModel.uiState.collectAsState()
+    val state by viewModel.uiState.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val voiceGuide = remember { VoiceGuide(context) }
     DisposableEffect(Unit) {
         onDispose { voiceGuide.shutdown() }
     }
 
+    val notificationPermissionLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.RequestPermission()
+    ) { /* Tracking still works; the notification simply may not be visible. */ }
     val permissionLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.RequestMultiplePermissions()
     ) { grants ->
         val fineGranted = grants[Manifest.permission.ACCESS_FINE_LOCATION] == true ||
             grants[Manifest.permission.ACCESS_COARSE_LOCATION] == true
         if (fineGranted) {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+                ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+            ) {
+                notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+            }
             viewModel.startTracking(context)
         }
     }
@@ -294,6 +321,11 @@ fun TrackerScreen(
         ) == PackageManager.PERMISSION_GRANTED
 
         if (hasLocation) {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+                ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+            ) {
+                notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+            }
             voiceGuide.speak(context.getString(R.string.tracker_voice_start))
             viewModel.startTracking(context)
         } else {

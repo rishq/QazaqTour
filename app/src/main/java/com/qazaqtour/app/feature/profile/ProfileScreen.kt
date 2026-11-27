@@ -59,7 +59,7 @@ import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -122,17 +122,17 @@ fun ProfileScreen(
     val scope = rememberCoroutineScope()
     val snackbarHostState = remember { SnackbarHostState() }
 
-    val profile by viewModel.profile.collectAsState()
-    val unitSystem by viewModel.unitSystem.collectAsState()
-    val stats by viewModel.stats.collectAsState()
-    val activities by viewModel.activities.collectAsState()
-    val lists by viewModel.lists.collectAsState()
-    val offlineCount by viewModel.offlineTrailsCount.collectAsState()
-    val completions by viewModel.completions.collectAsState()
-    val reviews by viewModel.reviews.collectAsState()
-    val photos by viewModel.photos.collectAsState()
-    val achievements by viewModel.achievements.collectAsState()
-    val uiState by viewModel.uiState.collectAsState()
+    val profile by viewModel.profile.collectAsStateWithLifecycle()
+    val unitSystem by viewModel.unitSystem.collectAsStateWithLifecycle()
+    val stats by viewModel.stats.collectAsStateWithLifecycle()
+    val activities by viewModel.activities.collectAsStateWithLifecycle()
+    val lists by viewModel.lists.collectAsStateWithLifecycle()
+    val offlineCount by viewModel.offlineTrailsCount.collectAsStateWithLifecycle()
+    val completions by viewModel.completions.collectAsStateWithLifecycle()
+    val reviews by viewModel.reviews.collectAsStateWithLifecycle()
+    val photos by viewModel.photos.collectAsStateWithLifecycle()
+    val achievements by viewModel.achievements.collectAsStateWithLifecycle()
+    val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
     var selectedTab by rememberSaveable { mutableIntStateOf(uiState.selectedTab) }
     var isBioExpanded by remember { mutableStateOf(false) }

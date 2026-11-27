@@ -20,26 +20,29 @@ object TrackSimplifier {
     private fun rdp(points: List<GeoPoint>, epsilon: Double): List<GeoPoint> {
         if (points.size < 3) return points
 
-        var maxDist = 0.0
-        var index = 0
-        val first = points.first()
-        val last = points.last()
-
-        for (i in 1 until points.size - 1) {
-            val dist = perpendicularDistance(points[i], first, last)
-            if (dist > maxDist) {
-                maxDist = dist
-                index = i
+        val keep = BooleanArray(points.size)
+        keep[0] = true
+        keep[points.lastIndex] = true
+        val pending = ArrayDeque<Pair<Int, Int>>()
+        pending.addLast(0 to points.lastIndex)
+        while (pending.isNotEmpty()) {
+            val (start, end) = pending.removeLast()
+            var maxDist = 0.0
+            var splitIndex = -1
+            for (i in start + 1 until end) {
+                val dist = perpendicularDistance(points[i], points[start], points[end])
+                if (dist > maxDist) {
+                    maxDist = dist
+                    splitIndex = i
+                }
+            }
+            if (splitIndex >= 0 && maxDist > epsilon) {
+                keep[splitIndex] = true
+                pending.addLast(start to splitIndex)
+                pending.addLast(splitIndex to end)
             }
         }
-
-        return if (maxDist > epsilon) {
-            val left = rdp(points.subList(0, index + 1), epsilon)
-            val right = rdp(points.subList(index, points.size), epsilon)
-            left.dropLast(1) + right
-        } else {
-            listOf(first, last)
-        }
+        return points.filterIndexed { index, _ -> keep[index] }
     }
 
     private fun perpendicularDistance(p: GeoPoint, a: GeoPoint, b: GeoPoint): Double {

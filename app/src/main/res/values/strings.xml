@@ -430,6 +430,7 @@
     <string name="unit_mph">миль/ч</string>
     <string name="unit_sec">сек</string>
     <string name="weather_app_not_found">Не найдено приложение карт</string>
+    <string name="maps_app_not_found">Не удалось открыть приложение карт</string>
     <string name="weather_condition_clear">Ясно</string>
     <string name="weather_condition_cloudy">Облачно</string>
     <string name="weather_condition_fog">Туман</string>
@@ -448,6 +449,9 @@
     <string name="weather_warning_cold">⚠️ Мороз! Возьмите теплую одежду, термос и запасные батарейки.</string>
     <string name="weather_warning_wind">⚠️ Сильный ветер на хребте. Не рекомендуется выходить на открытые гребни.</string>
     <string name="weather_wind">💨 %1$d км/ч</string>
+    <string name="weather_wind_mph">💨 %1$d миль/ч</string>
+    <string name="weather_temp_f">%1$d°F</string>
+    <string name="weather_feels_like_f">Ощущается %1$d°F</string>
     <plurals name="plurals_activities_count">
         <item quantity="few">%1$d активности</item>
         <item quantity="many">%1$d активностей</item>

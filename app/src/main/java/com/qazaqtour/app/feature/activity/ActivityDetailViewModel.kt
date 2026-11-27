@@ -13,7 +13,7 @@ import com.qazaqtour.app.core.domain.repository.ActivityRepository
 import com.qazaqtour.app.core.domain.repository.CompletionsRepository
 import com.qazaqtour.app.core.domain.repository.PhotosRepository
 import com.qazaqtour.app.core.domain.repository.SettingsRepository
-import com.qazaqtour.app.core.domain.util.ImageProcessor
+import com.qazaqtour.app.core.domain.util.GeoMath
 import com.qazaqtour.app.core.domain.util.TrailMatcher
 import com.qazaqtour.app.core.domain.util.UnitSystem
 import com.qazaqtour.app.core.ui.components.ElevationPoint
@@ -24,12 +24,10 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.CoroutineScope
 import java.io.File
-import kotlin.math.asin
-import kotlin.math.cos
-import kotlin.math.sin
-import kotlin.math.sqrt
 
 data class ActivityDetailUiState(
     val activity: ActivityDetail? = null,
@@ -58,13 +56,16 @@ class ActivityDetailViewModel(
     private val trailRepository: TrailRepository,
     private val completionsRepository: CompletionsRepository,
     private val photosRepository: PhotosRepository,
-    private val settingsRepository: SettingsRepository
+    private val settingsRepository: SettingsRepository,
+    private val applicationScope: CoroutineScope
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(ActivityDetailUiState())
     val uiState: StateFlow<ActivityDetailUiState> = _uiState.asStateFlow()
 
     private var notesSaveJob: Job? = null
+    private var pointsLoaded = false
+    private var notesDirty = false
 
     init {
         loadActivity()
@@ -74,17 +75,15 @@ class ActivityDetailViewModel(
 
     private fun loadActivity() {
         viewModelScope.launch {
-            val trails = trailRepository.allTrails.first()
-            _uiState.update { it.copy(allTrails = trails) }
-
-            activityRepository.observe(activityId).collect { detail ->
+            combine(activityRepository.observe(activityId), trailRepository.allTrails) { detail, trails -> detail to trails }
+                .collect { (detail, trails) ->
                 if (detail == null) {
                     _uiState.update { it.copy(isLoading = false, isDeleted = true) }
                     return@collect
                 }
 
-                val pts = activityRepository.loadPoints(activityId)
-                val elevPts = buildElevationPoints(pts)
+                val pts = if (pointsLoaded) _uiState.value.points else activityRepository.loadPoints(activityId).also { pointsLoaded = true }
+                val elevPts = if (_uiState.value.elevationPoints.isNotEmpty() || pts.size < 2) _uiState.value.elevationPoints else buildElevationPoints(pts)
 
                 val linked = detail.trailId?.let { id -> trails.find { it.id == id } }
                 val suggested = if (linked == null && pts.isNotEmpty()) {
@@ -99,7 +98,7 @@ class ActivityDetailViewModel(
                         elevationPoints = elevPts,
                         linkedTrail = linked,
                         suggestedTrail = suggested,
-                        notes = detail.notes,
+                        notes = if (it.activity == null || !notesDirty) detail.notes else it.notes,
                         titleInput = detail.title,
                         isLoading = false
                     )
@@ -186,6 +185,7 @@ class ActivityDetailViewModel(
 
     fun onNotesChanged(newNotes: String) {
         _uiState.update { it.copy(notes = newNotes) }
+        notesDirty = true
         notesSaveJob?.cancel()
         notesSaveJob = viewModelScope.launch {
             delay(600)
@@ -197,7 +197,7 @@ class ActivityDetailViewModel(
         val detail = _uiState.value.activity ?: return
         val currentNotes = _uiState.value.notes
         if (detail.notes == currentNotes) return
-        viewModelScope.launch {
+        applicationScope.launch {
             activityRepository.update(
                 id = detail.id,
                 title = detail.title,
@@ -206,6 +206,7 @@ class ActivityDetailViewModel(
                 rating = detail.rating,
                 trailId = detail.trailId
             )
+            notesDirty = false
         }
     }
 
@@ -232,6 +233,7 @@ class ActivityDetailViewModel(
                 rating = detail.rating,
                 trailId = trailId
             )
+            completionsRepository.unmarkByActivityId(detail.id)
             completionsRepository.markCompleted(
                 trailId = trailId,
                 dateMillis = detail.startedAtMillis,
@@ -268,6 +270,7 @@ class ActivityDetailViewModel(
         val detail = _uiState.value.activity ?: return
         viewModelScope.launch {
             activityRepository.softDelete(detail.id)
+            completionsRepository.unmarkByActivityId(detail.id)
             _uiState.update { it.copy(showDeleteDialog = false, isDeleted = true) }
             onDeleted()
         }
@@ -286,12 +289,7 @@ class ActivityDetailViewModel(
 
     fun addPhotoUri(context: Context, uri: Uri) {
         viewModelScope.launch {
-            val processedFile = ImageProcessor.processPhoto(context, uri)
-            if (processedFile != null) {
-                photosRepository.addFromCamera(photoFile = processedFile, activityId = activityId)
-            } else {
-                photosRepository.addFromUri(uri = uri, activityId = activityId)
-            }
+            photosRepository.addFromUri(uri = uri, activityId = activityId)
         }
     }
 
@@ -313,19 +311,19 @@ class ActivityDetailViewModel(
     }
 
     private fun buildElevationPoints(points: List<GeoPoint>): List<ElevationPoint> {
-        val withAlt = points.filter { it.altitudeMeters != null }
+        val withAlt = points.filter { it.altitudeMeters.isFinite() }
         if (withAlt.size < 2) return emptyList()
 
         var cumulativeKm = 0.0
         val result = ArrayList<ElevationPoint>(withAlt.size)
-        result.add(ElevationPoint(0.0, withAlt[0].altitudeMeters!!))
+        result.add(ElevationPoint(0.0, withAlt[0].altitudeMeters))
 
         for (i in 1 until withAlt.size) {
             val p1 = withAlt[i - 1]
             val p2 = withAlt[i]
-            val distKm = haversineDistanceMeters(p1.latitude, p1.longitude, p2.latitude, p2.longitude) / 1000.0
+            val distKm = GeoMath.haversineMeters(p1.latitude, p1.longitude, p2.latitude, p2.longitude) / 1000.0
             cumulativeKm += distKm
-            result.add(ElevationPoint(cumulativeKm, p2.altitudeMeters!!))
+            result.add(ElevationPoint(cumulativeKm, p2.altitudeMeters))
         }
 
         if (result.size <= 200) return result
@@ -339,13 +337,4 @@ class ActivityDetailViewModel(
         return decimated
     }
 
-    private fun haversineDistanceMeters(lat1: Double, lon1: Double, lat2: Double, lon2: Double): Double {
-        val earthRadius = 6_371_000.0
-        val dLat = Math.toRadians(lat2 - lat1)
-        val dLon = Math.toRadians(lon2 - lon1)
-        val rLat1 = Math.toRadians(lat1)
-        val rLat2 = Math.toRadians(lat2)
-        val a = sin(dLat / 2) * sin(dLat / 2) + cos(rLat1) * cos(rLat2) * sin(dLon / 2) * sin(dLon / 2)
-        return 2 * earthRadius * asin(sqrt(a))
-    }
 }

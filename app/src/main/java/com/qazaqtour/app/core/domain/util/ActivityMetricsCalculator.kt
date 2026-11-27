@@ -1,10 +1,6 @@
 package com.qazaqtour.app.core.domain.util
 
 import com.qazaqtour.app.core.domain.model.GeoPoint
-import kotlin.math.asin
-import kotlin.math.cos
-import kotlin.math.sin
-import kotlin.math.sqrt
 
 data class ActivityMetrics(
     val distanceMeters: Double = 0.0,
@@ -20,7 +16,8 @@ class ActivityMetricsCalculator(
     private val minStepMeters: Double = 2.0,
     private val elevationHysteresisMeters: Double = 3.0,
     private val minMovingSpeedMps: Double = 0.3,
-    private val maxMovingSegmentSeconds: Long = 120L
+    private val maxMovingSegmentSeconds: Long = 120L,
+    private val maxReasonableSpeedMps: Double = 40.0
 ) {
 
     fun calculate(points: List<GeoPoint>, durationSeconds: Long = 0L): ActivityMetrics {
@@ -59,8 +56,11 @@ class ActivityMetricsCalculator(
                 continue
             }
 
-            val stepDist = haversineMeters(prev, pt)
-            if (stepDist < minStepMeters) {
+            val stepDist = GeoMath.haversineMeters(prev.latitude, prev.longitude, pt.latitude, pt.longitude)
+            val dtMillis = pt.timestampMillis - prev.timestampMillis
+            val dtSeconds = if (dtMillis > 0L) dtMillis / 1000L else 0L
+            val speedMps = if (dtSeconds > 0L) stepDist / dtSeconds else Double.POSITIVE_INFINITY
+            if (stepDist < minStepMeters || !speedMps.isFinite() || speedMps > maxReasonableSpeedMps) {
                 continue
             }
 
@@ -77,10 +77,7 @@ class ActivityMetricsCalculator(
             totalDistance += stepDist
 
             // Moving time check
-            val dtMillis = pt.timestampMillis - prev.timestampMillis
-            val dtSeconds = if (dtMillis > 0L) dtMillis / 1000L else 0L
             if (dtSeconds in 1L..maxMovingSegmentSeconds) {
-                val speedMps = stepDist / dtSeconds.toDouble()
                 if (speedMps >= minMovingSpeedMps) {
                     totalMovingSeconds += dtSeconds
                     movingDistance += stepDist
@@ -102,20 +99,4 @@ class ActivityMetricsCalculator(
         )
     }
 
-    private fun haversineMeters(p1: GeoPoint, p2: GeoPoint): Double {
-        val lat1 = Math.toRadians(p1.latitude)
-        val lon1 = Math.toRadians(p1.longitude)
-        val lat2 = Math.toRadians(p2.latitude)
-        val lon2 = Math.toRadians(p2.longitude)
-
-        val dLat = lat2 - lat1
-        val dLon = lon2 - lon1
-
-        val a = sin(dLat / 2) * sin(dLat / 2) +
-            cos(lat1) * cos(lat2) *
-            sin(dLon / 2) * sin(dLon / 2)
-
-        val c = 2 * asin(sqrt(a))
-        return 6371000.0 * c
-    }
 }

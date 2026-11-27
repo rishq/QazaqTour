@@ -3,6 +3,7 @@ package com.qazaqtour.app.core.di
 import androidx.room.Room
 import com.qazaqtour.app.BuildConfig
 import com.qazaqtour.app.core.data.local.MIGRATION_3_4
+import com.qazaqtour.app.core.data.local.MIGRATION_4_5
 import com.qazaqtour.app.core.data.local.QazaqTourDatabase
 import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.data.remote.GeminiApi
@@ -30,8 +31,13 @@ import org.koin.dsl.module
 import retrofit2.Retrofit
 import retrofit2.converter.kotlinx.serialization.asConverterFactory
 import java.util.concurrent.TimeUnit
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 
 val appModule = module {
+
+    single<CoroutineScope> { CoroutineScope(SupervisorJob() + Dispatchers.IO) }
 
     // Database & DataStore
     single {
@@ -40,7 +46,8 @@ val appModule = module {
             QazaqTourDatabase::class.java,
             "qazaqtour_offline.db"
         )
-            .addMigrations(MIGRATION_3_4)
+            .addMigrations(MIGRATION_3_4, MIGRATION_4_5)
+            .fallbackToDestructiveMigrationFrom(1, 2)
             .build()
     }
     single { get<QazaqTourDatabase>().trailDao() }
@@ -56,7 +63,7 @@ val appModule = module {
 
     // Repositories
     single { TrailRepository(androidContext(), get(), get(), get()) }
-    single { TrackingRepository(get()) }
+    single { TrackingRepository(get(), get(), get()) }
     factory { TrackMetricsCalculator() }
     factory { com.qazaqtour.app.core.domain.util.GpxExporter() }
     factory { com.qazaqtour.app.core.domain.util.ActivityMetricsCalculator() }
@@ -88,7 +95,7 @@ val appModule = module {
     }
     single<com.qazaqtour.app.core.domain.repository.SettingsRepository> {
         com.qazaqtour.app.core.data.repository.SettingsRepositoryImpl(
-            androidContext(), get(), get(), get(), get(), get(), get(), get(), get(), get(), get(), get()
+            androidContext(), get(), get(), get(), get(), get(), get(), get(), get(), get(), get(), get(), get()
         )
     }
 
@@ -99,7 +106,8 @@ val appModule = module {
     // Networking & Gemini API
     single {
         val logging = HttpLoggingInterceptor().apply {
-            level = HttpLoggingInterceptor.Level.BODY
+            redactHeader("x-goog-api-key")
+            level = if (BuildConfig.DEBUG) HttpLoggingInterceptor.Level.BASIC else HttpLoggingInterceptor.Level.NONE
         }
         OkHttpClient.Builder()
             .addInterceptor(logging)
@@ -147,7 +155,7 @@ val appModule = module {
     }
 
     // ViewModels
-    viewModel { AuthViewModel(get()) }
+    viewModel { AuthViewModel(get(), get()) }
     viewModel { CatalogViewModel(get()) }
     viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get(), get(), get(), get()) }
     viewModel { MapViewModel(get(), get()) }
@@ -159,7 +167,8 @@ val appModule = module {
             trailRepository = get(),
             completionsRepository = get(),
             photosRepository = get(),
-            settingsRepository = get()
+            settingsRepository = get(),
+            applicationScope = get()
         )
     }
     viewModel { (listId: String) ->

@@ -28,11 +28,13 @@ import androidx.annotation.StringRes
 import androidx.compose.ui.res.stringResource
 import com.qazaqtour.app.R
 import com.qazaqtour.app.core.data.remote.WeatherApi
+import com.qazaqtour.app.core.domain.util.UnitSystem
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
 import org.koin.compose.koinInject
 import java.util.Calendar
 import kotlin.math.roundToInt
+import kotlinx.coroutines.CancellationException
 
 /**
  * Live weather widget backed by Open-Meteo API with automatic offline fallback
@@ -50,12 +52,33 @@ fun WeatherWidget(
     var weather by remember(latitude, longitude, elevationMeters) {
         mutableStateOf(estimateOfflineWeather(elevationMeters))
     }
+    val isImperial = LocalUnitSystem.current == UnitSystem.IMPERIAL
+    val toFahrenheit = { celsius: Int -> (celsius * 9.0 / 5.0 + 32.0).roundToInt() }
+    val temperatureText = if (isImperial) {
+        stringResource(R.string.weather_temp_f, toFahrenheit(weather.tempCelsius))
+    } else {
+        "${weather.tempCelsius}°C"
+    }
+    val feelsLikeText = if (isImperial) {
+        stringResource(R.string.weather_feels_like_f, toFahrenheit(weather.feelsLike))
+    } else {
+        stringResource(R.string.weather_feels_like, weather.feelsLike)
+    }
+    val windText = if (isImperial) {
+        stringResource(R.string.weather_wind_mph, (weather.windKmH * 0.621371).roundToInt())
+    } else {
+        stringResource(R.string.weather_wind, weather.windKmH)
+    }
 
     LaunchedEffect(latitude, longitude) {
-        runCatching {
+        val dto = try {
             weatherApi.getCurrentWeather(latitude, longitude).current
-        }.onSuccess { dto ->
-            if (dto != null) {
+        } catch (exception: CancellationException) {
+            throw exception
+        } catch (_: Throwable) {
+            null
+        }
+        if (dto != null) {
                 val (emoji, conditionRes) = mapWmoCode(dto.weatherCode)
                 val temp = dto.temperature2m.roundToInt()
                 val feels = dto.apparentTemperature.roundToInt()
@@ -70,7 +93,6 @@ fun WeatherWidget(
                     isLive = true,
                     warningRes = warningRes
                 )
-            }
         }
     }
 
@@ -108,11 +130,11 @@ fun WeatherWidget(
                     Text(stringResource(weather.conditionRes), fontSize = 12.sp, color = TextMuted)
                 }
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text("${weather.tempCelsius}°C", fontSize = 24.sp, fontWeight = FontWeight.Bold)
-                    Text(stringResource(R.string.weather_feels_like, weather.feelsLike), fontSize = 11.sp, color = TextMuted)
+                    Text(temperatureText, fontSize = 24.sp, fontWeight = FontWeight.Bold)
+                    Text(feelsLikeText, fontSize = 11.sp, color = TextMuted)
                 }
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text(stringResource(R.string.weather_wind, weather.windKmH), fontSize = 13.sp)
+                    Text(windText, fontSize = 13.sp)
                     Text(regionName, fontSize = 11.sp, color = TextMuted)
                 }
             }

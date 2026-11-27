@@ -36,7 +36,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.collectAsState
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -129,7 +129,7 @@ fun QazaqTourAppNavigation(
 ) {
     val prefs: UserPreferencesDataStore = koinInject()
     val achievementsRepository: com.qazaqtour.app.core.domain.repository.AchievementsRepository = koinInject()
-    val onboardingSeen by prefs.onboardingSeenFlow.collectAsState(initial = true)
+    val onboardingSeen by prefs.onboardingSeenFlow.collectAsStateWithLifecycle(initialValue = true)
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
     val snackbarHostState = remember { SnackbarHostState() }
@@ -224,10 +224,17 @@ fun QazaqTourAppNavigation(
                 )
             }
 
-            composable(Screen.Favorites.route) {
+            composable(
+                route = Screen.Favorites.route + "?offline={offline}",
+                arguments = listOf(navArgument("offline") {
+                    type = NavType.BoolType
+                    defaultValue = false
+                })
+            ) { entry ->
                 val favoritesViewModel: FavoritesViewModel = koinViewModel()
                 FavoritesScreen(
                     viewModel = favoritesViewModel,
+                    startOfflineOnly = entry.arguments?.getBoolean("offline") ?: false,
                     onTrailClick = { trailId ->
                         navController.navigate(Screen.Detail.createRoute(trailId))
                     },
@@ -277,7 +284,7 @@ fun QazaqTourAppNavigation(
                     onNavigateToTrailDetail = { trailId -> navController.navigate(Screen.Detail.createRoute(trailId)) },
                     onNavigateToListDetail = { listId -> navController.navigate(Screen.TrailListDetail.createRoute(listId)) },
                     onNavigateToTracker = { navController.navigate(Screen.Tracker.route) },
-                    onNavigateToOfflineTrails = { navController.navigate(Screen.Favorites.route) }
+                    onNavigateToOfflineTrails = { navController.navigate("${Screen.Favorites.route}?offline=true") }
                 )
             }
 

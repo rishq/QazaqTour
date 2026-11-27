@@ -49,6 +49,7 @@ import org.maplibre.android.style.layers.CircleLayer
 import org.maplibre.android.style.layers.LineLayer
 import org.maplibre.android.style.layers.Property
 import org.maplibre.android.style.layers.PropertyFactory
+import org.maplibre.android.style.expressions.Expression
 import org.maplibre.android.style.sources.GeoJsonSource
 
 @Composable
@@ -90,24 +91,31 @@ fun TrackMapView(
     val lifecycleOwner = LocalLifecycleOwner.current
 
     remember { MapLibre.getInstance(context) }
-    val mapView = remember { MapView(context) }
+    val mapView = remember { MapView(context).also { it.onCreate(null) } }
     var mapLibreMap by remember { mutableStateOf<MapLibreMap?>(null) }
+    var styleReady by remember { mutableStateOf(false) }
 
     DisposableEffect(lifecycleOwner, mapView) {
+        var destroyed = false
         val observer = LifecycleEventObserver { _, event ->
             when (event) {
                 Lifecycle.Event.ON_START -> mapView.onStart()
                 Lifecycle.Event.ON_RESUME -> mapView.onResume()
                 Lifecycle.Event.ON_PAUSE -> mapView.onPause()
                 Lifecycle.Event.ON_STOP -> mapView.onStop()
-                Lifecycle.Event.ON_DESTROY -> mapView.onDestroy()
+                Lifecycle.Event.ON_DESTROY -> if (!destroyed) {
+                    mapView.onDestroy()
+                    destroyed = true
+                }
                 else -> Unit
             }
         }
         lifecycleOwner.lifecycle.addObserver(observer)
         onDispose {
             lifecycleOwner.lifecycle.removeObserver(observer)
-            mapView.onDestroy()
+            mapView.onPause()
+            mapView.onStop()
+            if (!destroyed) mapView.onDestroy()
         }
     }
 
@@ -156,11 +164,18 @@ fun TrackMapView(
         """.trimIndent()
     }
 
-    LaunchedEffect(mapLibreMap, lineGeoJson, startFinishGeoJson, simplifiedPoints) {
+    LaunchedEffect(mapLibreMap) {
         val map = mapLibreMap ?: return@LaunchedEffect
         val styleUrl = "asset://map/demo-style.json"
-
         map.setStyle(Style.Builder().fromUri(styleUrl)) { style ->
+            styleReady = true
+        }
+    }
+
+    LaunchedEffect(mapLibreMap, styleReady, lineGeoJson, startFinishGeoJson, simplifiedPoints) {
+        val map = mapLibreMap ?: return@LaunchedEffect
+        if (!styleReady) return@LaunchedEffect
+        val style = map.style ?: return@LaunchedEffect
             val trackSourceId = "track-line-source"
             val trackLayerId = "track-line-layer"
             val markersSourceId = "track-markers-source"
@@ -191,7 +206,7 @@ fun TrackMapView(
                         PropertyFactory.circleRadius(7f),
                         PropertyFactory.circleStrokeColor(AndroidColor.WHITE),
                         PropertyFactory.circleStrokeWidth(2.5f)
-                    )
+                    ).withFilter(Expression.eq(Expression.get("role"), Expression.literal("start")))
                 )
 
                 // Finish marker (red)
@@ -201,7 +216,7 @@ fun TrackMapView(
                         PropertyFactory.circleRadius(7f),
                         PropertyFactory.circleStrokeColor(AndroidColor.WHITE),
                         PropertyFactory.circleStrokeWidth(2.5f)
-                    )
+                    ).withFilter(Expression.eq(Expression.get("role"), Expression.literal("finish")))
                 )
             } else {
                 (style.getSource(markersSourceId) as? GeoJsonSource)?.setGeoJson(startFinishGeoJson)
@@ -220,7 +235,6 @@ fun TrackMapView(
                     map.animateCamera(CameraUpdateFactory.newCameraPosition(CameraPosition.Builder().target(center).zoom(13.0).build()))
                 }
             }
-        }
     }
 
     Box(

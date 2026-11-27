@@ -80,21 +80,16 @@ interface TrackDao {
     @Query("SELECT COALESCE(SUM(COALESCE(movingTimeSeconds, durationSeconds)), 0) FROM recorded_tracks WHERE userId = :userId AND deletedAtMillis IS NULL AND startedAtMillis >= :fromMillis")
     fun sumDurationSeconds(userId: String = "local", fromMillis: Long = 0L): Flow<Long>
 
-    @Query("SELECT COALESCE(MAX(maxAltitudeMeters), 0.0) FROM recorded_tracks WHERE userId = :userId AND deletedAtMillis IS NULL AND startedAtMillis >= :fromMillis")
-    fun maxAltitudeMeters(userId: String = "local", fromMillis: Long = 0L): Flow<Double>
+    @Query("SELECT MAX(maxAltitudeMeters) FROM recorded_tracks WHERE userId = :userId AND deletedAtMillis IS NULL AND startedAtMillis >= :fromMillis")
+    fun maxAltitudeMeters(userId: String = "local", fromMillis: Long = 0L): Flow<Double?>
 
     @Query("SELECT COALESCE(MAX(distanceKm), 0.0) FROM recorded_tracks WHERE userId = :userId AND deletedAtMillis IS NULL AND startedAtMillis >= :fromMillis")
     fun maxDistanceKm(userId: String = "local", fromMillis: Long = 0L): Flow<Double>
 
-    // Legacy method for backward compatibility
+    // Legacy method for backward compatibility. New feature code should prefer summaries.
     @Query("SELECT * FROM recorded_tracks WHERE deletedAtMillis IS NULL ORDER BY startedAtMillis DESC")
     fun getAllRecordedTracks(): Flow<List<RecordedTrackEntity>>
 
-    @Insert
-    suspend fun insertEcoReport(report: EcoReportEntity): Long
-
-    @Query("SELECT COUNT(*) FROM eco_reports")
-    fun getEcoReportsCount(): Flow<Int>
 }
 
 @Dao
@@ -145,7 +140,7 @@ interface TrailListDao {
     @Query("SELECT trailId FROM trail_list_items WHERE listId = :listId ORDER BY addedAtMillis DESC")
     fun getTrailIdsForList(listId: String): Flow<List<String>>
 
-    @Query("SELECT listId FROM trail_list_items WHERE trailId = :trailId")
+    @Query("SELECT i.listId FROM trail_list_items i INNER JOIN trail_lists l ON l.id = i.listId WHERE i.trailId = :trailId AND l.deletedAtMillis IS NULL")
     fun getListsForTrail(trailId: String): Flow<List<String>>
 
     @Query("SELECT EXISTS(SELECT 1 FROM trail_list_items WHERE listId = 'local:favorites' AND trailId = :trailId)")
@@ -202,13 +197,13 @@ interface TrailReviewDao {
     @Query("SELECT * FROM trail_reviews WHERE trailId = :trailId AND deletedAtMillis IS NULL ORDER BY createdAtMillis DESC")
     fun getReviewsForTrail(trailId: String): Flow<List<TrailReviewEntity>>
 
-    @Query("SELECT * FROM trail_reviews WHERE userId = :userId AND deletedAtMillis IS NULL ORDER BY createdAtMillis DESC")
+    @Query("SELECT * FROM trail_reviews WHERE userId = :userId AND isSeed = 0 AND deletedAtMillis IS NULL ORDER BY createdAtMillis DESC")
     fun getMyReviews(userId: String = "local"): Flow<List<TrailReviewEntity>>
 
-    @Query("SELECT * FROM trail_reviews WHERE trailId = :trailId AND userId = :userId AND deletedAtMillis IS NULL LIMIT 1")
+    @Query("SELECT * FROM trail_reviews WHERE trailId = :trailId AND userId = :userId AND isSeed = 0 AND deletedAtMillis IS NULL LIMIT 1")
     fun observeMyReviewForTrail(trailId: String, userId: String = "local"): Flow<TrailReviewEntity?>
 
-    @Query("SELECT * FROM trail_reviews WHERE trailId = :trailId AND userId = :userId AND deletedAtMillis IS NULL LIMIT 1")
+    @Query("SELECT * FROM trail_reviews WHERE trailId = :trailId AND userId = :userId AND isSeed = 0 AND deletedAtMillis IS NULL LIMIT 1")
     suspend fun getMyReviewForTrail(trailId: String, userId: String = "local"): TrailReviewEntity?
 
     @Query("SELECT COALESCE(AVG(rating), 0.0) FROM trail_reviews WHERE trailId = :trailId AND deletedAtMillis IS NULL")
@@ -216,6 +211,9 @@ interface TrailReviewDao {
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertReview(review: TrailReviewEntity)
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insertSeedReview(review: TrailReviewEntity)
 
     @Query("UPDATE trail_reviews SET deletedAtMillis = :deletedAt WHERE id = :id")
     suspend fun softDeleteReview(id: String, deletedAt: Long = System.currentTimeMillis())

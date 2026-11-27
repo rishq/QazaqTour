@@ -231,10 +231,10 @@
     "startLat": 43.149,
     "startLon": 77.081,
     "imageUrls": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Airport%2C_Almaty_%28P1180254%29.jpg/960px-Airport%2C_Almaty_%28P1180254%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Alaport07.JPG/960px-Alaport07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/At_Alma-Arasan_valley%2C_Trans-Ili_Alatau._Panoramic_view_-_panoramio.jpg/960px-At_Alma-Arasan_valley%2C_Trans-Ili_Alatau._Panoramic_view_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Big_Almaty_Lake%2C_Trans-Ili_Alatau%2C_Tian_Shan.jpg/960px-Big_Almaty_Lake%2C_Trans-Ili_Alatau%2C_Tian_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      "https://upload.wikimedia.org/wikipedia/commons/b/b1/At_Alma-Arasan_valley%2C_Trans-Ili_Alatau._Panoramic_view_-_panoramio.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e5/Big_Almaty_Lake%2C_Trans-Ili_Alatau%2C_Tian_Shan.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b1/At_Alma-Arasan_valley%2C_Trans-Ili_Alatau._Panoramic_view_-_panoramio.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e5/Big_Almaty_Lake%2C_Trans-Ili_Alatau%2C_Tian_Shan.jpg"
     ],
     "routePoints": [
       {

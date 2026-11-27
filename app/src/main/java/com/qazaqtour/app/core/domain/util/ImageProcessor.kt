@@ -10,13 +10,12 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
-import java.util.UUID
 
 object ImageProcessor {
 
     suspend fun processAvatar(context: Context, sourceUri: Uri): File? = withContext(Dispatchers.IO) {
         runCatching {
-            val avatarsDir = File(context.filesDir, "avatars").apply { mkdirs() }
+            val processedDir = File(context.cacheDir, "processed_images").apply { mkdirs() }
             val bitmap = decodeSampledBitmap(context, sourceUri, 512, 512) ?: return@withContext null
             val rotated = applyExifRotation(context, sourceUri, bitmap)
             val square = cropToSquare(rotated)
@@ -25,7 +24,7 @@ object ImageProcessor {
             if (rotated != bitmap) rotated.recycle()
             if (bitmap != scaled) bitmap.recycle()
 
-            val avatarFile = File(avatarsDir, "avatar_${System.currentTimeMillis()}.jpg")
+            val avatarFile = File.createTempFile("avatar_", ".jpg", processedDir)
             FileOutputStream(avatarFile).use { out ->
                 scaled.compress(Bitmap.CompressFormat.JPEG, 88, out)
             }
@@ -36,7 +35,7 @@ object ImageProcessor {
 
     suspend fun processPhoto(context: Context, sourceUri: Uri): File? = withContext(Dispatchers.IO) {
         runCatching {
-            val photosDir = File(context.filesDir, "photos").apply { mkdirs() }
+            val processedDir = File(context.cacheDir, "processed_images").apply { mkdirs() }
             val bitmap = decodeSampledBitmap(context, sourceUri, 1600, 1600) ?: return@withContext null
             val rotated = applyExifRotation(context, sourceUri, bitmap)
 
@@ -53,7 +52,7 @@ object ImageProcessor {
             }
             if (bitmap != finalBitmap && bitmap != rotated) bitmap.recycle()
 
-            val photoFile = File(photosDir, "${UUID.randomUUID()}.jpg")
+            val photoFile = File.createTempFile("photo_", ".jpg", processedDir)
             FileOutputStream(photoFile).use { out ->
                 finalBitmap.compress(Bitmap.CompressFormat.JPEG, 85, out)
             }

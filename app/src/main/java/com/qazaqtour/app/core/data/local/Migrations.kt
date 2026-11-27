@@ -153,3 +153,10 @@ val MIGRATION_3_4 = object : Migration(3, 4) {
         )
     }
 }
+
+/** Keeps old seeded rows out of the local user's review namespace. */
+val MIGRATION_4_5 = object : Migration(4, 5) {
+    override fun migrate(db: SupportSQLiteDatabase) {
+        db.execSQL("UPDATE trail_reviews SET userId = 'seed' WHERE id LIKE 'seed-%' AND isSeed = 1")
+    }
+}

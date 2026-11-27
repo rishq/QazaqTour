@@ -7,10 +7,12 @@ import android.app.NotificationManager
 import android.app.Service
 import android.content.Context
 import android.content.Intent
+import android.content.pm.ServiceInfo
 import android.os.Build
 import android.os.IBinder
 import android.os.Looper
 import androidx.core.app.NotificationCompat
+import androidx.core.app.ServiceCompat
 import com.google.android.gms.location.FusedLocationProviderClient
 import com.google.android.gms.location.LocationCallback
 import com.google.android.gms.location.LocationRequest
@@ -30,11 +32,16 @@ class TrackingForegroundService : Service() {
 
     private lateinit var fusedLocationClient: FusedLocationProviderClient
     private var locationCallback: LocationCallback? = null
+    private var isPaused = false
 
     override fun onCreate() {
         super.onCreate()
         fusedLocationClient = LocationServices.getFusedLocationProviderClient(this)
         createNotificationChannel()
+        TrackingSessionStore.load(this)?.let { (points, paused) ->
+            _recordedPoints.value = points
+            isPaused = paused
+        }
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -45,18 +52,30 @@ class TrackingForegroundService : Service() {
         when (intent?.action) {
             ACTION_STOP -> {
                 stopLocationUpdates()
+                TrackingSessionStore.save(this, _recordedPoints.value, paused = false)
                 stopForeground(STOP_FOREGROUND_REMOVE)
                 stopSelf()
                 return START_NOT_STICKY
             }
             ACTION_PAUSE -> {
+                isPaused = true
                 stopLocationUpdates()
+                TrackingSessionStore.save(this, _recordedPoints.value, paused = true)
                 updateNotification(pausedText, title)
                 return START_STICKY
             }
             else -> {
+                // A sticky restart with no explicit action must not silently resume a paused recording.
+                if (intent == null && isPaused) {
+                    updateNotification(pausedText, title)
+                    return START_STICKY
+                }
+                isPaused = false
                 val notification = buildNotification(activeText, title)
-                startForeground(NOTIFICATION_ID, notification)
+                ServiceCompat.startForeground(
+                    this, NOTIFICATION_ID, notification,
+                    ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION
+                )
                 startLocationUpdates()
                 return START_STICKY
             }
@@ -74,15 +93,23 @@ class TrackingForegroundService : Service() {
 
         val callback = object : LocationCallback() {
             override fun onLocationResult(result: LocationResult) {
+                val now = System.currentTimeMillis()
                 for (location in result.locations) {
+                    // Cached fixes from FusedLocationProvider must not anchor a new track.
+                    if (location.time <= 0L || now - location.time > 10_000L) continue
+                    if (!location.hasAltitude()) continue
+                    val lat = location.latitude
+                    val lon = location.longitude
+                    val alt = location.altitude
+                    if (!lat.isFinite() || !lon.isFinite() || !alt.isFinite()) continue
                     val point = GeoPoint(
-                        latitude = location.latitude,
-                        longitude = location.longitude,
-                        altitudeMeters = if (location.hasAltitude()) location.altitude else 0.0,
+                        latitude = lat,
+                        longitude = lon,
+                        altitudeMeters = alt,
                         accuracyMeters = location.accuracy,
                         timestampMillis = location.time
                     )
-                    addPoint(point)
+                    addFix(point)
                 }
             }
         }
@@ -93,6 +120,13 @@ class TrackingForegroundService : Service() {
                 callback,
                 Looper.getMainLooper()
             )
+        }
+    }
+
+    private fun addFix(point: GeoPoint) {
+        addPoint(point)
+        if (_recordedPoints.value.size % 5 == 0) {
+            TrackingSessionStore.save(this, _recordedPoints.value, isPaused)
         }
     }
 
@@ -156,8 +190,11 @@ class TrackingForegroundService : Service() {
             _recordedPoints.value = _recordedPoints.value + point
         }
 
-        fun clearPoints() {
+        fun snapshotPoints(): List<GeoPoint> = _recordedPoints.value
+
+        fun clearPoints(context: Context? = null) {
             _recordedPoints.value = emptyList()
+            if (context != null) TrackingSessionStore.clear(context)
         }
     }
 }

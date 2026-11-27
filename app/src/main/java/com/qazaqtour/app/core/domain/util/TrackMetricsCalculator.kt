@@ -2,10 +2,6 @@ package com.qazaqtour.app.core.domain.util
 
 import com.qazaqtour.app.core.domain.model.GeoPoint
 import com.qazaqtour.app.core.domain.model.TrackMetrics
-import kotlin.math.asin
-import kotlin.math.cos
-import kotlin.math.sin
-import kotlin.math.sqrt
 
 /**
  * Calculates cumulative hiking distance and smoothed elevation gain from raw GPS updates.
@@ -42,7 +38,7 @@ class TrackMetricsCalculator(
             return currentMetrics
         }
 
-        val stepDistance = haversineMeters(previous, point)
+        val stepDistance = GeoMath.haversineMeters(previous.latitude, previous.longitude, point.latitude, point.longitude)
         if (stepDistance < minStepMeters) return currentMetrics
 
         val anchor = lastElevationAnchor ?: point.altitudeMeters
@@ -71,15 +67,4 @@ class TrackMetricsCalculator(
         currentMetrics = TrackMetrics()
     }
 
-    private fun haversineMeters(a: GeoPoint, b: GeoPoint): Double {
-        val earthRadius = 6_371_000.0
-        val dLat = Math.toRadians(b.latitude - a.latitude)
-        val dLon = Math.toRadians(b.longitude - a.longitude)
-        val lat1 = Math.toRadians(a.latitude)
-        val lat2 = Math.toRadians(b.latitude)
-        val h = sin(dLat / 2) * sin(dLat / 2) +
-            cos(lat1) * cos(lat2) *
-            sin(dLon / 2) * sin(dLon / 2)
-        return 2 * earthRadius * asin(sqrt(h))
-    }
 }

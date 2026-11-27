@@ -93,13 +93,15 @@ class TrailListDetailViewModel(
     }
 
     fun onRenameInputChanged(newName: String) {
-        _uiState.update { it.copy(renameInput = newName) }
+        _uiState.update { it.copy(renameInput = newName, renameValidation = ListNameValidationResult.Valid) }
     }
 
     fun saveRename() {
         val newName = _uiState.value.renameInput.trim()
         viewModelScope.launch {
-            val existingNames = listsRepository.lists().first().map { it.name }
+            val existingNames = listsRepository.lists().first()
+                .filterNot { it.id == listId }
+                .map { it.name }
             val validation = ListNameValidator.validate(newName, existingNames)
             if (validation != ListNameValidationResult.Valid) {
                 _uiState.update { it.copy(renameValidation = validation) }

@@ -105,4 +105,38 @@ class MigrationTest {
 
         db.close()
     }
+
+    @Test
+    @Throws(IOException::class)
+    fun migrate4To5_movesSeedReviewsOutOfLocalNamespace() {
+        var db = helper.createDatabase(testDb, 4).apply {
+            execSQL(
+                """
+                INSERT INTO trail_reviews
+                    (id, userId, trailId, authorName, rating, text, createdAtMillis, updatedAtMillis, isSeed)
+                VALUES ('seed-1', 'local', 'trail', 'Seed Author', 5, 'seed', 1, 1, 1)
+                """.trimIndent()
+            )
+            execSQL(
+                """
+                INSERT INTO trail_reviews
+                    (id, userId, trailId, authorName, rating, text, createdAtMillis, updatedAtMillis, isSeed)
+                VALUES ('user-1', 'local', 'trail', 'User', 4, 'mine', 1, 1, 0)
+                """.trimIndent()
+            )
+            close()
+        }
+
+        db = helper.runMigrationsAndValidate(testDb, 5, true, MIGRATION_4_5)
+        val seedCursor = db.query("SELECT userId FROM trail_reviews WHERE id = 'seed-1'")
+        assertTrue(seedCursor.moveToFirst())
+        assertEquals("seed", seedCursor.getString(0))
+        seedCursor.close()
+
+        val userCursor = db.query("SELECT userId FROM trail_reviews WHERE id = 'user-1'")
+        assertTrue(userCursor.moveToFirst())
+        assertEquals("local", userCursor.getString(0))
+        userCursor.close()
+        db.close()
+    }
 }

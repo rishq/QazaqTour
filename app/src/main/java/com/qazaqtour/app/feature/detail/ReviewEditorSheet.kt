@@ -92,6 +92,7 @@ fun ReviewEditorSheet(
     var rating by remember { mutableIntStateOf(initialRating) }
     var text by remember { mutableStateOf(initialText) }
     var visitedAt by remember { mutableStateOf(initialVisitedAt) }
+    val dateFormat = remember { SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()) }
 
     val pendingUris = remember { mutableStateListOf<Uri>() }
     val pendingFiles = remember { mutableStateListOf<File>() }
@@ -105,7 +106,7 @@ fun ReviewEditorSheet(
     val currentPhotosCount = existingPhotos.size + pendingUris.size + pendingFiles.size
 
     val galleryLauncher = rememberLauncherForActivityResult(
-        contract = ActivityResultContracts.PickMultipleVisualMedia(maxItems = maxPhotos - currentPhotosCount)
+        contract = ActivityResultContracts.PickMultipleVisualMedia(maxItems = maxPhotos)
     ) { uris ->
         val remaining = maxPhotos - (existingPhotos.size + pendingUris.size + pendingFiles.size)
         uris.take(remaining.coerceAtLeast(0)).forEach { uri ->
@@ -189,7 +190,7 @@ fun ReviewEditorSheet(
                 Icon(Icons.Default.CalendarToday, contentDescription = null, modifier = Modifier.size(16.dp))
                 Spacer(modifier = Modifier.width(8.dp))
                 val dateText = if (visitedAt != null) {
-                    SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()).format(Date(visitedAt!!))
+                    dateFormat.format(Date(visitedAt!!))
                 } else {
                     stringResource(R.string.review_select_date)
                 }
@@ -424,7 +425,6 @@ fun ReviewEditorSheet(
                             .fillMaxWidth()
                             .clickable {
                                 showPhotoSourceDialog = false
-                                val remaining = maxPhotos - currentPhotosCount
                                 galleryLauncher.launch(
                                     androidx.activity.result.PickVisualMediaRequest(
                                         ActivityResultContracts.PickVisualMedia.ImageOnly

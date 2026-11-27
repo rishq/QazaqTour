@@ -19,7 +19,10 @@ val SkyBlueAccent = Color(0xFF0288D1)
 val WarmSand = Color(0xFFF9F7F1)
 val SurfaceCard = Color(0xFFFFFFFF)
 val TextDark = Color(0xFF1C1B1F)
-val TextMuted = Color(0xFF616161)
+/** Muted text/icon color that adapts to the active (user-selectable) theme. */
+@get:Composable
+val TextMuted: Color
+    get() = MaterialTheme.colorScheme.onSurfaceVariant
 val EcoRed = Color(0xFFD32F2F)
 val LevelBronze = Color(0xFFCD7F32)
 val LevelSilver = Color(0xFFC0C0C0)

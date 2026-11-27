@@ -7,12 +7,19 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import androidx.datastore.preferences.core.emptyPreferences
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.map
+import java.io.IOException
 
 private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "user_prefs")
 
 class UserPreferencesDataStore(private val context: Context) {
+
+    private val preferences: Flow<Preferences> = context.dataStore.data.catch { exception ->
+        if (exception is IOException) emit(emptyPreferences()) else throw exception
+    }
 
     private val KEY_IS_GUEST = booleanPreferencesKey("is_guest")
     private val KEY_USER_NAME = stringPreferencesKey("user_name")
@@ -22,31 +29,31 @@ class UserPreferencesDataStore(private val context: Context) {
     private val KEY_UNIT_SYSTEM = stringPreferencesKey("unit_system")
     private val KEY_THEME_MODE = stringPreferencesKey("theme_mode")
 
-    val languageFlow: Flow<String> = context.dataStore.data.map { prefs ->
+    val languageFlow: Flow<String> = preferences.map { prefs ->
         prefs[KEY_LANGUAGE] ?: "system"
     }
 
-    val unitSystemFlow: Flow<String> = context.dataStore.data.map { prefs ->
+    val unitSystemFlow: Flow<String> = preferences.map { prefs ->
         prefs[KEY_UNIT_SYSTEM] ?: "metric"
     }
 
-    val themeModeFlow: Flow<String> = context.dataStore.data.map { prefs ->
+    val themeModeFlow: Flow<String> = preferences.map { prefs ->
         prefs[KEY_THEME_MODE] ?: "system"
     }
 
-    val isGuestFlow: Flow<Boolean> = context.dataStore.data.map { prefs ->
+    val isGuestFlow: Flow<Boolean> = preferences.map { prefs ->
         prefs[KEY_IS_GUEST] ?: false
     }
 
-    val onboardingSeenFlow: Flow<Boolean> = context.dataStore.data.map { prefs ->
+    val onboardingSeenFlow: Flow<Boolean> = preferences.map { prefs ->
         prefs[KEY_ONBOARDING_SEEN] ?: false
     }
 
-    val userNameFlow: Flow<String> = context.dataStore.data.map { prefs ->
+    val userNameFlow: Flow<String> = preferences.map { prefs ->
         prefs[KEY_USER_NAME] ?: ""
     }
 
-    val fitnessLevelFlow: Flow<String> = context.dataStore.data.map { prefs ->
+    val fitnessLevelFlow: Flow<String> = preferences.map { prefs ->
         prefs[KEY_FITNESS_LEVEL] ?: "MODERATE"
     }
 
@@ -79,6 +86,14 @@ class UserPreferencesDataStore(private val context: Context) {
     suspend fun setThemeMode(mode: String) {
         context.dataStore.edit { prefs ->
             prefs[KEY_THEME_MODE] = mode
+        }
+    }
+
+    suspend fun clearUserProfile() {
+        context.dataStore.edit { prefs ->
+            prefs.remove(KEY_USER_NAME)
+            prefs.remove(KEY_FITNESS_LEVEL)
+            prefs.remove(KEY_IS_GUEST)
         }
     }
 }

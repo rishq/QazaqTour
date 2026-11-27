@@ -18,7 +18,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -67,11 +67,12 @@ fun FavoritesScreen(
     viewModel: FavoritesViewModel,
     onTrailClick: (String) -> Unit,
     onNavigateToList: (String) -> Unit = {},
+    startOfflineOnly: Boolean = false,
     modifier: Modifier = Modifier
 ) {
-    val lists by viewModel.lists.collectAsState()
-    val savedTrails by viewModel.savedTrails.collectAsState()
-    var viewingOfflineOnly by rememberSaveable { mutableStateOf(false) }
+    val lists by viewModel.lists.collectAsStateWithLifecycle()
+    val savedTrails by viewModel.savedTrails.collectAsStateWithLifecycle()
+    var viewingOfflineOnly by rememberSaveable(startOfflineOnly) { mutableStateOf(startOfflineOnly) }
 
     if (viewingOfflineOnly) {
         Column(

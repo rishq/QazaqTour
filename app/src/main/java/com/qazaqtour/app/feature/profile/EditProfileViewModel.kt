@@ -26,7 +26,8 @@ data class EditProfileUiState(
     val pendingAvatarUri: Uri? = null,
     val avatarRemoved: Boolean = false,
     val isSaving: Boolean = false,
-    val saveSuccess: Boolean = false
+    val saveSuccess: Boolean = false,
+    val saveError: Boolean = false
 ) {
     val isDirty: Boolean
         get() = initialProfile != null && (
@@ -86,6 +87,10 @@ class EditProfileViewModel(
         _uiState.update { it.copy(pendingAvatarUri = uri, avatarRemoved = false) }
     }
 
+    fun onErrorShown() {
+        _uiState.update { it.copy(saveError = false) }
+    }
+
     fun onAvatarRemoved() {
         _uiState.update { it.copy(pendingAvatarUri = null, avatarRemoved = true) }
     }
@@ -99,9 +104,11 @@ class EditProfileViewModel(
 
             if (state.pendingAvatarUri != null) {
                 val processedFile = ImageProcessor.processAvatar(context, state.pendingAvatarUri)
-                if (processedFile != null) {
-                    profileRepository.setAvatar(processedFile)
+                if (processedFile == null) {
+                    _uiState.update { it.copy(isSaving = false, saveError = true) }
+                    return@launch
                 }
+                profileRepository.setAvatar(processedFile)
             } else if (state.avatarRemoved) {
                 profileRepository.removeAvatar()
             }

@@ -59,13 +59,13 @@ fun ElevationProfileChart(
 
             Row {
                 Text(
-                    text = stringResource(R.string.unit_format_elevation_m, (minAlt + 50).toInt()),
+                    text = formatElevationMeters(minAlt + 50),
                     fontSize = 10.sp,
                     color = TextMuted
                 )
                 Spacer(modifier = Modifier.weight(1f))
                 Text(
-                    text = stringResource(R.string.unit_format_elevation_m, (maxAlt - 50).toInt()),
+                    text = formatElevationMeters(maxAlt - 50),
                     fontSize = 10.sp,
                     color = TextMuted
                 )
@@ -137,13 +137,13 @@ fun ElevationProfileChart(
 
             Row {
                 Text(
-                    text = stringResource(R.string.unit_format_distance_km, 0.0),
+                    text = formatDistanceKm(0.0),
                     fontSize = 10.sp,
                     color = TextMuted
                 )
                 Spacer(modifier = Modifier.weight(1f))
                 Text(
-                    text = stringResource(R.string.unit_format_distance_km, maxDist),
+                    text = formatDistanceKm(maxDist),
                     fontSize = 10.sp,
                     color = TextMuted
                 )

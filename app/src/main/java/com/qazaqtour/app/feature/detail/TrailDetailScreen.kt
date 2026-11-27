@@ -63,7 +63,7 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.rememberDatePickerState
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -210,12 +210,7 @@ class TrailDetailViewModel(
         viewModelScope.launch {
             val reviewId = reviewsRepository.upsertMyReview(trailId, rating, text, visitedAt)
             pendingUris.forEach { uri ->
-                val processed = ImageProcessor.processPhoto(context, uri)
-                if (processed != null) {
-                    photosRepository.addFromCamera(photoFile = processed, trailId = trailId, reviewId = reviewId)
-                } else {
-                    photosRepository.addFromUri(uri = uri, trailId = trailId, reviewId = reviewId)
-                }
+                photosRepository.addFromUri(uri = uri, trailId = trailId, reviewId = reviewId)
             }
             pendingFiles.forEach { file ->
                 photosRepository.addFromCamera(photoFile = file, trailId = trailId, reviewId = reviewId)
@@ -265,9 +260,9 @@ class TrailDetailViewModel(
         }
     }
 
-    fun unmarkCompleted() {
+    fun unmarkCompleted(completionId: String) {
         viewModelScope.launch {
-            completionsRepository.unmarkAllForTrail(trailId)
+            completionsRepository.unmark(completionId)
         }
     }
 }
@@ -280,15 +275,17 @@ fun TrailDetailScreen(
     onOpenOnMap: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val state by viewModel.uiState.collectAsState()
-    val isFavorite by viewModel.isFavorite.collectAsState()
-    val listMembership by viewModel.listMembership.collectAsState()
-    val allLists by viewModel.allLists.collectAsState()
-    val isCompleted by viewModel.isCompleted.collectAsState()
-    val completions by viewModel.completions.collectAsState()
-    val myReview by viewModel.myReview.collectAsState()
-    val myReviewPhotos by viewModel.myReviewPhotos.collectAsState()
+    val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val isFavorite by viewModel.isFavorite.collectAsStateWithLifecycle()
+    val listMembership by viewModel.listMembership.collectAsStateWithLifecycle()
+    val allLists by viewModel.allLists.collectAsStateWithLifecycle()
+    val isCompleted by viewModel.isCompleted.collectAsStateWithLifecycle()
+    val completions by viewModel.completions.collectAsStateWithLifecycle()
+    val myReview by viewModel.myReview.collectAsStateWithLifecycle()
+    val myReviewPhotos by viewModel.myReviewPhotos.collectAsStateWithLifecycle()
     val context = LocalContext.current
+    val shortDateFormat = remember { SimpleDateFormat("dd.MM.yy", Locale.getDefault()) }
+    val fullDateFormat = remember { SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()) }
 
     var showListSheet by remember { mutableStateOf(false) }
     var showDatePicker by remember { mutableStateOf(false) }
@@ -331,7 +328,7 @@ fun TrailDetailScreen(
             is UiState.Empty -> Unit
             is UiState.Success -> {
                 val trail = result.data
-                val reviews by viewModel.reviews.collectAsState()
+                val reviews by viewModel.reviews.collectAsStateWithLifecycle()
 
                 Column(
                     modifier = Modifier
@@ -447,7 +444,7 @@ fun TrailDetailScreen(
                     WeatherWidget(
                         latitude = trail.startLat,
                         longitude = trail.startLon,
-                        elevationMeters = trail.elevationGainMeters + 1800,
+                        elevationMeters = trail.routePoints.map { it.ele }.filter { it.isFinite() }.firstOrNull()?.toInt() ?: 1800,
                         regionName = stringResource(trail.region.labelRes)
                     )
 
@@ -531,7 +528,7 @@ fun TrailDetailScreen(
                             if (isCompleted) {
                                 val latestDate = completions.firstOrNull()?.completedAtMillis
                                 val dateStr = if (latestDate != null) {
-                                    SimpleDateFormat("dd.MM.yy", Locale.getDefault()).format(Date(latestDate))
+                                    shortDateFormat.format(Date(latestDate))
                                 } else ""
                                 val labelText = stringResource(R.string.trail_completed_date, dateStr)
 
@@ -563,7 +560,7 @@ fun TrailDetailScreen(
                                         leadingIcon = { Icon(Icons.Default.DeleteOutline, contentDescription = null) },
                                         onClick = {
                                             showCompletionMenu = false
-                                            viewModel.unmarkCompleted()
+                                            completions.firstOrNull()?.id?.let(viewModel::unmarkCompleted)
                                         }
                                     )
                                 }
@@ -705,7 +702,7 @@ fun TrailDetailScreen(
                                         Row(verticalAlignment = Alignment.CenterVertically) {
                                             Text("★".repeat(userReview.rating), color = Color(0xFFFFB300), fontWeight = FontWeight.Bold, fontSize = 14.sp)
                                             Spacer(modifier = Modifier.width(8.dp))
-                                            val dateStr = SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()).format(Date(userReview.createdAtMillis))
+                                            val dateStr = fullDateFormat.format(Date(userReview.createdAtMillis))
                                             Text(dateStr, fontSize = 11.sp, color = TextMuted)
                                         }
 
@@ -767,7 +764,7 @@ fun TrailDetailScreen(
                                             verticalAlignment = Alignment.CenterVertically
                                         ) {
                                             Text(rev.authorName, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
-                                            val dateStr = SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()).format(Date(rev.createdAtMillis))
+                                            val dateStr = fullDateFormat.format(Date(rev.createdAtMillis))
                                             Text(dateStr, fontSize = 11.sp, color = TextMuted)
                                         }
                                         Text("★".repeat(rev.rating), color = Color(0xFFFFB300), fontSize = 12.sp)
@@ -820,7 +817,7 @@ fun TrailDetailScreen(
                     ) {
                         Checkbox(
                             checked = isChecked,
-                            onCheckedChange = { viewModel.toggleListMembership(list.id) }
+                            onCheckedChange = null
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(

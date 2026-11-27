@@ -47,8 +47,9 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -79,7 +80,7 @@ fun AchievementsScreen(
     onBackClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val achievements by viewModel.achievements.collectAsState()
+    val achievements by viewModel.achievements.collectAsStateWithLifecycle()
     val unlockedCount = achievements.count { it.isUnlocked }
     val totalCount = achievements.size.coerceAtLeast(16)
 
@@ -162,6 +163,7 @@ private fun AchievementGridCard(
     val isUnlocked = item.isUnlocked
     val icon = achievementIcon(item.id)
     val iconTint = achievementTint(item.id, isUnlocked)
+    val dateFormat = remember { SimpleDateFormat("dd.MM.yy", Locale.getDefault()) }
 
     Card(
         modifier = modifier
@@ -245,7 +247,7 @@ private fun AchievementGridCard(
                             modifier = Modifier.size(14.dp)
                         )
                         if (item.unlockedAtMillis != null) {
-                            val dateStr = SimpleDateFormat("dd.MM.yy", Locale.getDefault()).format(Date(item.unlockedAtMillis))
+                            val dateStr = dateFormat.format(Date(item.unlockedAtMillis))
                             Spacer(modifier = Modifier.size(4.dp))
                             Text(
                                 text = dateStr,

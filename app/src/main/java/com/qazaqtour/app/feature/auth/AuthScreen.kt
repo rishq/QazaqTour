@@ -17,7 +17,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -30,6 +30,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.domain.model.Difficulty
+import com.qazaqtour.app.core.domain.repository.ProfileRepository
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -48,7 +49,8 @@ data class AuthUiState(
 )
 
 class AuthViewModel(
-    private val userPreferencesDataStore: UserPreferencesDataStore
+    private val userPreferencesDataStore: UserPreferencesDataStore,
+    private val profileRepository: ProfileRepository
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(AuthUiState())
@@ -69,6 +71,13 @@ class AuthViewModel(
                 fitnessLevel = _uiState.value.fitnessLevel.name,
                 isGuest = true
             )
+            val currentProfile = profileRepository.getProfileSnapshot()
+            profileRepository.updateProfile(
+                displayName = _uiState.value.userName.trim(),
+                bio = currentProfile.bio,
+                city = currentProfile.city,
+                fitnessLevel = _uiState.value.fitnessLevel
+            )
             _uiState.update { it.copy(isCompleted = true) }
             onSuccess()
         }
@@ -81,7 +90,7 @@ fun AuthScreen(
     onNavigateToMain: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val state by viewModel.uiState.collectAsState()
+    val state by viewModel.uiState.collectAsStateWithLifecycle()
 
     Column(
         modifier = modifier

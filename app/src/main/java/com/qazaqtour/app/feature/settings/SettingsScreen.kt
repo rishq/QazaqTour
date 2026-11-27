@@ -47,7 +47,7 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.collectAsState
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -79,12 +79,12 @@ fun SettingsScreen(
     val context = LocalContext.current
     val snackbarHostState = remember { SnackbarHostState() }
 
-    val currentLanguage by viewModel.language.collectAsState()
-    val currentUnitSystem by viewModel.unitSystem.collectAsState()
-    val currentThemeMode by viewModel.themeMode.collectAsState()
-    val isExporting by viewModel.isExporting.collectAsState()
-    val exportResultRes by viewModel.exportResultRes.collectAsState()
-    val isDeleting by viewModel.isDeleting.collectAsState()
+    val currentLanguage by viewModel.language.collectAsStateWithLifecycle()
+    val currentUnitSystem by viewModel.unitSystem.collectAsStateWithLifecycle()
+    val currentThemeMode by viewModel.themeMode.collectAsStateWithLifecycle()
+    val isExporting by viewModel.isExporting.collectAsStateWithLifecycle()
+    val exportResultRes by viewModel.exportResultRes.collectAsStateWithLifecycle()
+    val isDeleting by viewModel.isDeleting.collectAsStateWithLifecycle()
 
     var showFirstDeleteDialog by remember { mutableStateOf(false) }
     var showSecondDeleteDialog by remember { mutableStateOf(false) }

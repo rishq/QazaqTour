@@ -49,10 +49,11 @@ import com.qazaqtour.app.core.ui.theme.TextMuted
 
 @Composable
 fun DifficultyBadge(difficulty: Difficulty, modifier: Modifier = Modifier) {
+    val colors = MaterialTheme.colorScheme
     val (bgColor, textColor) = when (difficulty) {
-        Difficulty.EASY -> Color(0xFFE8F5E9) to Color(0xFF2E7D32)
-        Difficulty.MODERATE -> Color(0xFFFFF8E1) to Color(0xFFF57F17)
-        Difficulty.HARD -> Color(0xFFFFEBEE) to Color(0xFFC62828)
+        Difficulty.EASY -> colors.tertiaryContainer to colors.onTertiaryContainer
+        Difficulty.MODERATE -> colors.secondaryContainer to colors.onSecondaryContainer
+        Difficulty.HARD -> colors.errorContainer to colors.onErrorContainer
     }
 
     Surface(
@@ -149,10 +150,10 @@ fun TrailCard(
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Default.Landscape, contentDescription = null, modifier = Modifier.size(16.dp), tint = TextMuted)
                     Spacer(modifier = Modifier.width(4.dp))
-                    Text(text = stringResource(R.string.unit_format_distance_km, trail.distanceKm), fontSize = 13.sp, color = TextMuted)
+                    Text(text = formatDistanceKm(trail.distanceKm), fontSize = 13.sp, color = TextMuted)
                 }
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(text = stringResource(R.string.unit_format_elevation_gain_m, trail.elevationGainMeters), fontSize = 13.sp, color = TextMuted)
+                    Text(text = formatElevationGain(trail.elevationGainMeters), fontSize = 13.sp, color = TextMuted)
                 }
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Default.Timer, contentDescription = null, modifier = Modifier.size(16.dp), tint = TextMuted)

@@ -9,3 +9,14 @@
 -dontwarn javax.annotation.**
 -keep class com.qazaqtour.app.core.domain.model.** { *; }
 -keep class com.qazaqtour.app.core.data.remote.** { *; }
+-keep @kotlinx.serialization.Serializable class ** { *; }
+-keepclassmembers class **$Companion { kotlinx.serialization.KSerializer serializer(...); }
+-keepclassmembers class ** { *** Companion; }
+-keep class com.qazaqtour.app.core.data.repository.Export** { *; }
+-keep class * extends androidx.room.RoomDatabase { *; }
+-keep class * implements androidx.room.RoomDatabase$Callback { *; }
+-keep class org.koin.** { *; }
+-keepattributes RuntimeVisibleAnnotations,RuntimeInvisibleAnnotations,AnnotationDefault
+-dontwarn retrofit2.**
+-dontwarn org.maplibre.**
+-keep class org.maplibre.** { *; }

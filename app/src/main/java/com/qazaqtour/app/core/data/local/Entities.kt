@@ -11,6 +11,9 @@ import com.qazaqtour.app.core.domain.model.RoutePoint
 import com.qazaqtour.app.core.domain.model.Trail
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
+import java.util.UUID
+
+private val entityJson = Json { ignoreUnknownKeys = true }
 
 @Entity(tableName = "trails")
 data class TrailEntity(
@@ -36,9 +39,8 @@ data class TrailEntity(
     val isSavedOffline: Boolean
 ) {
     fun toDomain(): Trail {
-        val json = Json { ignoreUnknownKeys = true }
-        val urls = runCatching { json.decodeFromString<List<String>>(imageUrlsJson) }.getOrDefault(emptyList())
-        val pts = runCatching { json.decodeFromString<List<RoutePoint>>(routePointsJson) }.getOrDefault(emptyList())
+        val urls = runCatching { entityJson.decodeFromString<List<String>>(imageUrlsJson) }.getOrDefault(emptyList())
+        val pts = runCatching { entityJson.decodeFromString<List<RoutePoint>>(routePointsJson) }.getOrDefault(emptyList())
         return Trail(
             id = id,
             name = name,
@@ -67,7 +69,6 @@ data class TrailEntity(
 
     companion object {
         fun fromDomain(trail: Trail): TrailEntity {
-            val json = Json { ignoreUnknownKeys = true }
             return TrailEntity(
                 id = trail.id,
                 name = trail.name,
@@ -81,8 +82,8 @@ data class TrailEntity(
                 gpxAssetPath = trail.gpxAssetPath,
                 startLat = trail.startLat,
                 startLon = trail.startLon,
-                imageUrlsJson = json.encodeToString(trail.imageUrls),
-                routePointsJson = json.encodeToString(trail.routePoints),
+                imageUrlsJson = entityJson.encodeToString(trail.imageUrls),
+                routePointsJson = entityJson.encodeToString(trail.routePoints),
                 hasCellSignal = trail.infrastructure.hasCellSignal,
                 hasRestrooms = trail.infrastructure.hasRestrooms,
                 hasWaterSource = trail.infrastructure.hasWaterSource,
@@ -104,7 +105,7 @@ data class TrailEntity(
 )
 data class RecordedTrackEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
-    val uuid: String = "",
+    val uuid: String = UUID.randomUUID().toString(),
     val userId: String = "local",
     val title: String,
     val activityType: String = "HIKE",

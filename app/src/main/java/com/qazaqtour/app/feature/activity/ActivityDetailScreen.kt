@@ -64,7 +64,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.collectAsState
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -90,6 +90,7 @@ import com.qazaqtour.app.core.domain.model.UserPhoto
 import com.qazaqtour.app.core.domain.util.UnitFormatter
 import com.qazaqtour.app.core.ui.components.ElevationProfileChart
 import com.qazaqtour.app.core.ui.components.TrackMapView
+import com.qazaqtour.app.core.ui.components.formatDistanceKm
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
 import com.qazaqtour.app.feature.profile.toDisplayString
@@ -108,7 +109,7 @@ fun ActivityDetailScreen(
     onNavigateToTrail: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val state by viewModel.uiState.collectAsState()
+    val state by viewModel.uiState.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val snackbarHostState = remember { SnackbarHostState() }
@@ -450,7 +451,7 @@ fun ActivityDetailScreen(
                                         overflow = TextOverflow.Ellipsis
                                     )
                                     Text(
-                                        text = "${linkedTrail.distanceKm} ${stringResource(R.string.unit_km)}",
+                                        text = formatDistanceKm(linkedTrail.distanceKm),
                                         style = MaterialTheme.typography.bodySmall,
                                         color = TextMuted
                                     )

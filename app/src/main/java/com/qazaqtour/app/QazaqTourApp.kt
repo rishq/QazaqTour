@@ -13,8 +13,11 @@ import org.koin.android.ext.koin.androidLogger
 import org.koin.core.context.startKoin
 import org.koin.core.logger.Level
 import org.maplibre.android.MapLibre
+import coil.ImageLoader
+import coil.ImageLoaderFactory
+import okhttp3.OkHttpClient
 
-class QazaqTourApp : Application() {
+class QazaqTourApp : Application(), ImageLoaderFactory {
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val appInitializer: AppInitializer by inject()
 
@@ -30,4 +33,14 @@ class QazaqTourApp : Application() {
             appInitializer.initialize()
         }
     }
+
+    override fun newImageLoader(): ImageLoader = ImageLoader.Builder(this)
+        .okHttpClient {
+            OkHttpClient.Builder()
+                .addInterceptor { chain ->
+                    chain.proceed(chain.request().newBuilder().header("User-Agent", "QazaqTour/1.0 (Android)").build())
+                }
+                .build()
+        }
+        .build()
 }

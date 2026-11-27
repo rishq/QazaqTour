@@ -76,10 +76,10 @@ class AppInitializer(
 
         // 3. Seed reviews
         for (seed in ReviewSeed.SEED_REVIEWS) {
-            trailReviewDao.insertReview(
+            trailReviewDao.insertSeedReview(
                 TrailReviewEntity(
                     id = seed.id,
-                    userId = "local",
+                    userId = "seed",
                     trailId = seed.trailId,
                     authorName = seed.authorName,
                     rating = seed.rating,
