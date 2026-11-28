@@ -35,7 +35,7 @@
     <string name="achievements_trails_5_desc">Complete 5 unique trails</string>
     <string name="achievements_trails_5_title">Five Trails</string>
     <string name="achievements_unlocked_on">Unlocked %1$s</string>
-    <string name="achievements_unlocked_snackbar">Achievement: %1$s</string>
+    <string name="achievements_new_title">New achievement!</string>
     <string name="achievements_view_btn">View</string>
     <string name="activity_add_photo">Add Photo</string>
     <string name="activity_default_title">%1$s %2$s</string>

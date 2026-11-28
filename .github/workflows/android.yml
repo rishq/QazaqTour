@@ -33,6 +33,9 @@ jobs:
         run: ./gradlew lintDebug --no-daemon
 
       - name: Build Debug APK
+        # Ships the AI guide key inside the APK. Set the GEMINI_API_KEY repository secret.
+        env:
+          ORG_GRADLE_PROJECT_GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: ./gradlew assembleDebug --no-daemon
 
       - name: Upload Debug APK

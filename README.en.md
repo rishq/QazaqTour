@@ -15,6 +15,7 @@ What works:
 - a map with place search, routing and voice prompts
 - background hike recording and GPX export
 - an AI guide on Gemini that picks a route locally when there is no key or internet
+- a notification and animation when you unlock an achievement
 - eco-signal (a marker for litter or damage, stored on the device for now), help and SOS screen, achievements
 - Russian, Kazakh and English, light and dark themes
 
@@ -61,6 +62,8 @@ Tests: `./gradlew testDebugUnitTest`.
 | Variable | Required | Purpose |
 |---|---|---|
 | `GEMINI_API_KEY` | no | AI guide answers through Google Gemini |
+
+The key is built into the APK, so anyone with the team's APK gets a working AI guide with no setup.
 
 All variables are listed in `.env.example` without real values. The `.env` file with keys is not committed: it is in `.gitignore`.
 

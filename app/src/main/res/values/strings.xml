@@ -35,7 +35,7 @@
     <string name="achievements_trails_5_desc">Пройдите 5 уникальных маршрутов</string>
     <string name="achievements_trails_5_title">Пятёрка маршрутов</string>
     <string name="achievements_unlocked_on">Получено %1$s</string>
-    <string name="achievements_unlocked_snackbar">Достижение: %1$s</string>
+    <string name="achievements_new_title">Новое достижение!</string>
     <string name="achievements_view_btn">Смотреть</string>
     <string name="activity_add_photo">Добавить фото</string>
     <string name="activity_default_title">%1$s %2$s</string>

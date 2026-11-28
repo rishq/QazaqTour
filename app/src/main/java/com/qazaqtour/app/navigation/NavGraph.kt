@@ -1,5 +1,14 @@
 package com.qazaqtour.app.navigation
 
+import com.qazaqtour.app.feature.achievements.notifyAchievement
+import com.qazaqtour.app.feature.achievements.AchievementCelebration
+import androidx.core.content.ContextCompat
+import androidx.compose.runtime.mutableStateListOf
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.compose.rememberLauncherForActivityResult
+import android.os.Build
+import android.content.pm.PackageManager
+import android.Manifest
 import androidx.compose.foundation.layout.displayCutout
 import androidx.compose.foundation.layout.union
 import androidx.compose.foundation.layout.windowInsetsPadding
@@ -53,10 +62,8 @@ import androidx.compose.material.icons.filled.Timeline
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
-import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -186,19 +193,27 @@ fun QazaqTourAppNavigation(
     val currentRoute = navBackStackEntry?.destination?.route
     val currentRouteBase = currentRoute?.substringBefore("?")
 
+    // Unlocked achievements wait here while their celebration is on screen.
+    val celebrations = remember { mutableStateListOf<String>() }
+    val awaitingPermission = remember { mutableStateListOf<String>() }
+    val notificationPermission = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        if (granted) awaitingPermission.forEach { notifyAchievement(context, it) }
+        awaitingPermission.clear()
+    }
     LaunchedEffect(Unit) {
         achievementsRepository.events.collect { unlocked ->
-            val titleRes = com.qazaqtour.app.core.domain.util.AchievementEngine.titleResFor(unlocked.achievementId)
-            val title = context.getString(titleRes)
-            val message = context.getString(R.string.achievements_unlocked_snackbar, title)
-            val actionLabel = context.getString(R.string.achievements_view_btn)
-            val result = snackbarHostState.showSnackbar(
-                message = message,
-                actionLabel = actionLabel,
-                duration = SnackbarDuration.Short
-            )
-            if (result == SnackbarResult.ActionPerformed) {
-                navController.navigate(Screen.Achievements.route) { launchSingleTop = true }
+            val id = unlocked.achievementId
+            celebrations += id
+            val needsPermission = Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+                ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+            if (needsPermission) {
+                // One dialog even when several achievements unlock at once.
+                awaitingPermission += id
+                if (awaitingPermission.size == 1) notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
+            } else {
+                notifyAchievement(context, id)
             }
         }
     }
@@ -508,6 +523,16 @@ fun QazaqTourAppNavigation(
                     }
                 )
         }
+    }
+    celebrations.firstOrNull()?.let { id ->
+        AchievementCelebration(
+            achievementId = id,
+            onView = {
+                celebrations.clear()
+                navController.navigate(Screen.Achievements.route) { launchSingleTop = true }
+            },
+            onDismiss = { celebrations.remove(id) }
+        )
     }
     }
 }

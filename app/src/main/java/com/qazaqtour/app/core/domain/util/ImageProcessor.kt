@@ -22,9 +22,8 @@ object ImageProcessor {
             val rotated = applyExifRotation(context, sourceUri, bitmap)
             val square = cropToSquare(rotated)
             val scaled = Bitmap.createScaledBitmap(square, 512, 512, true)
-            if (scaled != square && square != rotated && square != bitmap) square.recycle()
-            if (rotated != bitmap) rotated.recycle()
-            if (bitmap != scaled) bitmap.recycle()
+            // The steps may hand back their input unchanged; never recycle the one being saved.
+            setOf(bitmap, rotated, square).filter { it !== scaled }.forEach { it.recycle() }
 
             val avatarFile = File.createTempFile("avatar_", ".jpg", processedDir)
             FileOutputStream(avatarFile).use { out ->
@@ -74,9 +73,10 @@ object ImageProcessor {
             inJustDecodeBounds = true
             if (preferRgb565) inPreferredConfig = Bitmap.Config.RGB_565
         }
-        context.contentResolver.openInputStream(uri)?.use {
-            BitmapFactory.decodeStream(it, null, options)
-        } ?: return null
+        // A bounds-only decode always returns null, so only a missing stream is a failure.
+        val boundsStream = context.contentResolver.openInputStream(uri) ?: return null
+        boundsStream.use { BitmapFactory.decodeStream(it, null, options) }
+        if (options.outWidth <= 0 || options.outHeight <= 0) return null
 
         options.inSampleSize = calculateInSampleSize(options, reqWidth, reqHeight)
         options.inJustDecodeBounds = false

@@ -35,7 +35,7 @@
     <string name="achievements_trails_5_desc">5 түрлі маршруттан өтіңіз</string>
     <string name="achievements_trails_5_title">Бес маршрут</string>
     <string name="achievements_unlocked_on">%1$s алынды</string>
-    <string name="achievements_unlocked_snackbar">Жетістік: %1$s</string>
+    <string name="achievements_new_title">Жаңа жетістік!</string>
     <string name="achievements_view_btn">Қарау</string>
     <string name="activity_add_photo">Фото қосу</string>
     <string name="activity_default_title">%1$s %2$s</string>
