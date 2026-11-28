@@ -1,5 +1,21 @@
 package com.qazaqtour.app.feature.map
 
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.positionChange
+import androidx.compose.ui.input.pointer.util.VelocityTracker
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalHapticFeedback
 import android.Manifest
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
@@ -134,7 +150,7 @@ import java.util.Locale
 import kotlin.math.roundToInt
 
 private val MapBlack = Color(0xFF111311)
-private val MapGreen = Color(0xFF7BE05A)
+private val MapGreen = Color(0xFF93D4AE)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -449,12 +465,12 @@ fun MapScreen(
         ) {
             Surface(
                 modifier = Modifier.fillMaxWidth(),
-                shape = RoundedCornerShape(18.dp),
-                color = Color.White,
+                shape = RoundedCornerShape(16.dp),
+                color = MaterialTheme.colorScheme.surface,
                 shadowElevation = 6.dp
             ) {
                 Row(
-                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
+                    modifier = Modifier.heightIn(min = 48.dp).padding(start = 16.dp, end = 4.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Icon(
@@ -469,7 +485,7 @@ fun MapScreen(
                         onValueChange = viewModel::onSearchQueryChange,
                         singleLine = true,
                         textStyle = MaterialTheme.typography.bodyMedium.copy(
-                            color = Color(0xFF1C1B1F),
+                            color = MaterialTheme.colorScheme.onSurface,
                             fontWeight = FontWeight.Medium
                         ),
                         cursorBrush = SolidColor(MountainGreenPrimary),
@@ -496,7 +512,7 @@ fun MapScreen(
                     } else if (state.searchQuery.isNotEmpty()) {
                         IconButton(
                             onClick = viewModel::clearSearch,
-                            modifier = Modifier.size(28.dp)
+                            modifier = Modifier.size(48.dp)
                         ) {
                             Icon(
                                 imageVector = Icons.Default.Close,
@@ -515,7 +531,7 @@ fun MapScreen(
                         .fillMaxWidth()
                         .padding(top = 8.dp),
                     shape = RoundedCornerShape(16.dp),
-                    color = Color.White,
+                    color = MaterialTheme.colorScheme.surface,
                     shadowElevation = 6.dp
                 ) {
                     Column {
@@ -527,7 +543,8 @@ fun MapScreen(
                                         viewModel.selectSearchResult(result)
                                         keyboardController?.hide()
                                     }
-                                    .padding(horizontal = 16.dp, vertical = 10.dp),
+                                    .heightIn(min = 48.dp)
+                                    .padding(horizontal = 16.dp, vertical = 8.dp),
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Icon(
@@ -599,7 +616,7 @@ fun MapScreen(
                             .padding(top = 8.dp)
                             .width(220.dp),
                         shape = RoundedCornerShape(16.dp),
-                        color = Color.White,
+                        color = MaterialTheme.colorScheme.surface,
                         shadowElevation = 6.dp
                     ) {
                         Column(modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp)) {
@@ -683,11 +700,15 @@ fun MapScreen(
         }
 
         val selectedPlace = state.selectedPlace
+        val haptics = LocalHapticFeedback.current
+        LaunchedEffect(selectedPlace?.id) {
+            if (selectedPlace != null) haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+        }
         if (selectedPlace != null) {
             ModalBottomSheet(
                 onDismissRequest = viewModel::clearSelection,
                 sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
-                containerColor = Color.White,
+                containerColor = MaterialTheme.colorScheme.surface,
                 dragHandle = { BottomSheetDefaults.DragHandle() }
             ) {
                 PlaceSheetContent(
@@ -720,9 +741,36 @@ private fun PlaceSheetContent(
     }
     val travelSeconds = distanceMeters?.let { it / 1000.0 * 60.0 + 300.0 }
 
+    val lift = remember(place.id) { Animatable(0f) }
+    val scope = rememberCoroutineScope()
+    val threshold = with(LocalDensity.current) { 64.dp.toPx() }
+
     Column(
         modifier = Modifier
             .fillMaxWidth()
+            .pointerInput(place.id) {
+                val trailId = place.trailId ?: return@pointerInput
+                awaitEachGesture {
+                    val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+                    val velocity = VelocityTracker()
+                    var delta = Offset.Zero
+                    var change = down
+                    while (change.pressed) {
+                        change = awaitPointerEvent(PointerEventPass.Initial).changes
+                            .firstOrNull { it.id == down.id } ?: break
+                        velocity.addPosition(change.uptimeMillis, change.position)
+                        delta += change.positionChange()
+                        // Rubber band: the sheet is already fully expanded.
+                        val target = (delta.y * 0.25f).coerceAtMost(0f)
+                        scope.launch { lift.snapTo(target) }
+                    }
+                    val vertical = delta.y < 0 && -delta.y > kotlin.math.abs(delta.x)
+                    val flung = velocity.calculateVelocity().y < -1500f && -delta.y > viewConfiguration.touchSlop
+                    if (vertical && (-delta.y > threshold || flung)) onOpenTrail(trailId)
+                    scope.launch { lift.animateTo(0f, spring()) }
+                }
+            }
+            .graphicsLayer { translationY = lift.value }
             .padding(bottom = 28.dp)
     ) {
         Box(
@@ -800,7 +848,7 @@ private fun PlaceSheetContent(
                 text = place.name,
                 fontSize = 23.sp,
                 fontWeight = FontWeight.Bold,
-                color = MapBlack,
+                color = MaterialTheme.colorScheme.onSurface,
                 lineHeight = 27.sp
             )
             Spacer(modifier = Modifier.height(6.dp))
@@ -878,11 +926,7 @@ private fun PlaceSheetContent(
                     modifier = Modifier
                         .weight(1.35f)
                         .height(48.dp),
-                    shape = RoundedCornerShape(14.dp),
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = MapGreen,
-                        contentColor = MapBlack
-                    )
+                    shape = RoundedCornerShape(14.dp)
                 ) {
                     Icon(
                         imageVector = Icons.Default.NearMe,
@@ -921,7 +965,7 @@ private fun SheetMetric(
                 text = value,
                 fontSize = 15.sp,
                 fontWeight = FontWeight.Bold,
-                color = MapBlack
+                color = MaterialTheme.colorScheme.onSurface
             )
             Text(
                 text = label,
@@ -1055,7 +1099,7 @@ private fun RoutePreviewCard(
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 OutlinedButton(
                     onClick = onCancel,
-                    modifier = Modifier.height(46.dp),
+                    modifier = Modifier.height(48.dp),
                     shape = RoundedCornerShape(14.dp),
                     colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White),
                     border = androidx.compose.foundation.BorderStroke(
@@ -1068,7 +1112,7 @@ private fun RoutePreviewCard(
                 if (state.routeError == RouteError.FAILED) {
                     OutlinedButton(
                         onClick = onRetry,
-                        modifier = Modifier.height(46.dp),
+                        modifier = Modifier.height(48.dp),
                         shape = RoundedCornerShape(14.dp),
                         colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White),
                         border = androidx.compose.foundation.BorderStroke(
@@ -1084,7 +1128,7 @@ private fun RoutePreviewCard(
                     enabled = state.route != null,
                     modifier = Modifier
                         .weight(1f)
-                        .height(46.dp),
+                        .height(48.dp),
                     shape = RoundedCornerShape(14.dp),
                     colors = ButtonDefaults.buttonColors(
                         containerColor = MapGreen,
@@ -1110,27 +1154,25 @@ private fun TravelModeChip(
     selected: Boolean,
     onClick: () -> Unit
 ) {
-    Row(
-        modifier = Modifier
-            .clip(RoundedCornerShape(50))
-            .background(if (selected) Color.White else Color.White.copy(alpha = 0.12f))
-            .clickable(onClick = onClick)
-            .padding(horizontal = 12.dp, vertical = 7.dp),
-        verticalAlignment = Alignment.CenterVertically
+    Surface(
+        onClick = onClick,
+        shape = RoundedCornerShape(50),
+        color = if (selected) Color.White else Color.White.copy(alpha = 0.12f),
+        contentColor = if (selected) MapBlack else Color.White
     ) {
-        Icon(
-            imageVector = travelModeIcon(mode),
-            contentDescription = null,
-            tint = if (selected) MapBlack else Color.White,
-            modifier = Modifier.size(15.dp)
-        )
-        Spacer(modifier = Modifier.width(5.dp))
-        Text(
-            text = stringResource(mode.labelRes),
-            fontSize = 12.sp,
-            fontWeight = FontWeight.SemiBold,
-            color = if (selected) MapBlack else Color.White
-        )
+        Row(
+            modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Icon(travelModeIcon(mode), contentDescription = null, modifier = Modifier.size(16.dp))
+            Spacer(modifier = Modifier.width(4.dp))
+            Text(
+                text = stringResource(mode.labelRes),
+                fontSize = 12.sp,
+                fontWeight = FontWeight.SemiBold,
+                maxLines = 1
+            )
+        }
     }
 }
 
@@ -1140,26 +1182,24 @@ private fun CategoryChip(
     selected: Boolean,
     onClick: () -> Unit
 ) {
-    Surface(
-        modifier = Modifier
-            .clip(RoundedCornerShape(50))
-            .clickable(onClick = onClick),
+    val haptics = LocalHapticFeedback.current
+    FilterChip(
+        selected = selected,
+        onClick = {
+            haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+            onClick()
+        },
+        label = { Text(label, maxLines = 1) },
         shape = RoundedCornerShape(50),
-        color = if (selected) MapBlack else Color.White.copy(alpha = 0.94f),
-        contentColor = if (selected) Color.White else MapBlack,
-        shadowElevation = 3.dp,
-        border = if (selected) null else androidx.compose.foundation.BorderStroke(
-            1.dp,
-            Color.Black.copy(alpha = 0.08f)
-        )
-    ) {
-        Text(
-            text = label,
-            fontSize = 12.sp,
-            fontWeight = FontWeight.SemiBold,
-            modifier = Modifier.padding(horizontal = 13.dp, vertical = 8.dp)
-        )
-    }
+        colors = FilterChipDefaults.filterChipColors(
+            containerColor = MaterialTheme.colorScheme.surface,
+            labelColor = MaterialTheme.colorScheme.onSurface,
+            selectedContainerColor = MaterialTheme.colorScheme.primary,
+            selectedLabelColor = MaterialTheme.colorScheme.onPrimary
+        ),
+        elevation = FilterChipDefaults.filterChipElevation(elevation = 2.dp),
+        border = null
+    )
 }
 
 @Composable
@@ -1170,14 +1210,12 @@ private fun MapControlButton(
     highlighted: Boolean = false
 ) {
     Surface(
-        modifier = Modifier
-            .size(42.dp)
-            .clip(CircleShape)
-            .clickable(onClick = onClick),
+        onClick = onClick,
+        modifier = Modifier.size(48.dp),
         shape = CircleShape,
-        color = if (highlighted) MountainGreenPrimary else MapBlack,
-        contentColor = Color.White,
-        shadowElevation = 5.dp
+        color = if (highlighted) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surface,
+        contentColor = if (highlighted) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface,
+        shadowElevation = 4.dp
     ) {
         Box(contentAlignment = Alignment.Center) {
             Icon(
@@ -1205,7 +1243,7 @@ private fun LayerRow(
             text = title,
             fontSize = 13.sp,
             fontWeight = FontWeight.Medium,
-            color = MapBlack,
+            color = MaterialTheme.colorScheme.onSurface,
             modifier = Modifier.weight(1f)
         )
         Switch(

@@ -1,5 +1,10 @@
 package com.qazaqtour.app.feature.tracker
 
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
 import android.Manifest
 import android.content.Context
 import android.content.Intent
@@ -315,6 +320,9 @@ fun TrackerScreen(
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val context = LocalContext.current
+    val haptics = LocalHapticFeedback.current
+    val tick = { haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove) }
+    val buzz = { haptics.performHapticFeedback(HapticFeedbackType.LongPress) }
     val voiceGuide = remember { VoiceGuide(context) }
     DisposableEffect(Unit) {
         onDispose { voiceGuide.shutdown() }
@@ -368,9 +376,10 @@ fun TrackerScreen(
         modifier = modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
-            .padding(20.dp),
+            .verticalScroll(rememberScrollState())
+            .padding(16.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.SpaceBetween
+        verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         // Top status row
         Row(
@@ -409,7 +418,7 @@ fun TrackerScreen(
             elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
         ) {
             Column(
-                modifier = Modifier.padding(24.dp),
+                modifier = Modifier.padding(16.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 val hours = state.elapsedSeconds / 3600
@@ -427,7 +436,7 @@ fun TrackerScreen(
 
                 Text(stringResource(R.string.tracker_time_elapsed), fontSize = 11.sp, color = TextMuted, letterSpacing = 1.sp)
 
-                Spacer(modifier = Modifier.height(24.dp))
+                Spacer(modifier = Modifier.height(16.dp))
 
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -459,7 +468,7 @@ fun TrackerScreen(
         // Saved Notification Banner / Snackbar
         if (state.saveMessageRes != null) {
             Surface(
-                color = Color(0xFFE8F5E9),
+                color = MaterialTheme.colorScheme.secondaryContainer,
                 shape = RoundedCornerShape(12.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
@@ -472,7 +481,7 @@ fun TrackerScreen(
                         Text(
                             text = stringResource(msgRes),
                             fontSize = 13.sp,
-                            color = MountainGreenPrimary,
+                            color = MaterialTheme.colorScheme.onSecondaryContainer,
                             modifier = Modifier.weight(1f)
                         )
                     }
@@ -503,7 +512,7 @@ fun TrackerScreen(
                 )
                 Spacer(modifier = Modifier.height(6.dp))
                 Row(
-                    modifier = Modifier.fillMaxWidth(),
+                    modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     val types = listOf(
@@ -515,7 +524,7 @@ fun TrackerScreen(
                     types.forEach { (typeKey, labelRes) ->
                         FilterChip(
                             selected = state.activityType == typeKey,
-                            onClick = { viewModel.setActivityType(typeKey) },
+                            onClick = { tick(); viewModel.setActivityType(typeKey) },
                             label = { Text(stringResource(labelRes), fontSize = 12.sp) }
                         )
                     }
@@ -535,7 +544,7 @@ fun TrackerScreen(
                     .height(48.dp),
                 shape = RoundedCornerShape(12.dp),
                 contentPadding = PaddingValues(horizontal = 8.dp),
-                colors = ButtonDefaults.outlinedButtonColors(contentColor = EcoRed)
+                colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error)
             ) {
                 Icon(Icons.Default.ReportProblem, contentDescription = null, modifier = Modifier.size(16.dp))
                 Spacer(modifier = Modifier.size(6.dp))
@@ -550,7 +559,7 @@ fun TrackerScreen(
 
             if (!state.isRecording) {
                 Button(
-                    onClick = { startWithPermissionCheck() },
+                    onClick = { buzz(); startWithPermissionCheck() },
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(56.dp),
@@ -567,22 +576,24 @@ fun TrackerScreen(
                     horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
                     Button(
-                        onClick = { viewModel.pauseTracking(context) },
+                        onClick = { buzz(); viewModel.pauseTracking(context) },
                         modifier = Modifier
                             .weight(1f)
                             .height(56.dp),
                         shape = RoundedCornerShape(16.dp),
                         colors = ButtonDefaults.buttonColors(
-                            containerColor = if (state.isPaused) MountainGreenPrimary else Color(0xFFFFB300)
+                            containerColor = if (state.isPaused) MountainGreenPrimary else Color(0xFFFFB300),
+                            contentColor = if (state.isPaused) MaterialTheme.colorScheme.onPrimary else Color.Black
                         )
                     ) {
                         Icon(if (state.isPaused) Icons.Default.PlayArrow else Icons.Default.Pause, contentDescription = null)
                         Spacer(modifier = Modifier.size(6.dp))
-                        Text(stringResource(if (state.isPaused) R.string.tracker_resume else R.string.tracker_pause))
+                        Text(stringResource(if (state.isPaused) R.string.tracker_resume else R.string.tracker_pause), maxLines = 1)
                     }
 
                     Button(
                         onClick = {
+                            buzz()
                             voiceGuide.speak(context.getString(R.string.tracker_voice_finish))
                             viewModel.stopAndSaveTracking(context, publishToCatalog = false)
                         },
@@ -590,11 +601,11 @@ fun TrackerScreen(
                             .weight(1f)
                             .height(56.dp),
                         shape = RoundedCornerShape(16.dp),
-                        colors = ButtonDefaults.buttonColors(containerColor = EcoRed)
+                        colors = ButtonDefaults.buttonColors(containerColor = EcoRed, contentColor = Color.White)
                     ) {
                         Icon(Icons.Default.Stop, contentDescription = null)
                         Spacer(modifier = Modifier.size(6.dp))
-                        Text(stringResource(R.string.tracker_finish))
+                        Text(stringResource(R.string.tracker_finish), maxLines = 1)
                     }
                 }
             }

@@ -1,5 +1,19 @@
 package com.qazaqtour.app.feature.detail
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.material.icons.filled.Landscape
+import androidx.compose.material.icons.filled.Warning
+import androidx.compose.material3.FilledIconButton
+import androidx.compose.material3.IconButtonDefaults
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.text.style.TextOverflow
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -129,6 +143,8 @@ data class TrailDetailUiState(
     val isExportingGpx: Boolean = false,
     @StringRes val exportSuccessMessageRes: Int? = null
 )
+
+private val HERO_HEIGHT = 240.dp
 
 class TrailDetailViewModel(
     private val trailId: String,
@@ -296,33 +312,65 @@ fun TrailDetailScreen(
     var showReviewEditor by remember { mutableStateOf(false) }
     var showDeleteReviewDialog by remember { mutableStateOf(false) }
 
+    val scrollState = rememberScrollState()
+    val haptics = LocalHapticFeedback.current
+    val collapseDistance = with(LocalDensity.current) { (HERO_HEIGHT - 64.dp).toPx() }
+    val trailOrNull = (state.trailState as? UiState.Success)?.data
+
     Scaffold(
         modifier = modifier.fillMaxSize(),
-        topBar = {
-            TopAppBar(
-                title = { Text(stringResource(R.string.trail_details), fontSize = 18.sp, fontWeight = FontWeight.Bold) },
-                navigationIcon = {
-                    IconButton(onClick = onBackClick) {
-                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.common_back))
-                    }
-                },
-                actions = {
-                    IconButton(onClick = { viewModel.toggleFavorite() }) {
-                        Icon(
-                            imageVector = if (isFavorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
-                            contentDescription = stringResource(R.string.lists_favorites),
-                            tint = if (isFavorite) Color.Red else MaterialTheme.colorScheme.onSurface
-                        )
+        bottomBar = {
+            trailOrNull?.let { trail ->
+                Surface(color = MaterialTheme.colorScheme.surface, shadowElevation = 8.dp) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .navigationBarsPadding()
+                            .padding(horizontal = 16.dp, vertical = 8.dp),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Button(
+                            onClick = { onOpenOnMap(trail.id) },
+                            modifier = Modifier.weight(1f).height(48.dp),
+                            shape = RoundedCornerShape(12.dp),
+                            contentPadding = PaddingValues(horizontal = 8.dp)
+                        ) {
+                            Icon(Icons.Default.Map, contentDescription = null, modifier = Modifier.size(18.dp))
+                            Spacer(modifier = Modifier.size(8.dp))
+                            Text(stringResource(R.string.trail_open_map), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        }
+                        OutlinedButton(
+                            onClick = {
+                                haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                                viewModel.toggleOfflineSaved(trail)
+                            },
+                            modifier = Modifier.weight(1f).height(48.dp),
+                            shape = RoundedCornerShape(12.dp),
+                            contentPadding = PaddingValues(horizontal = 8.dp)
+                        ) {
+                            Icon(
+                                if (trail.isSavedOffline) Icons.Default.DownloadDone else Icons.Default.CloudDownload,
+                                contentDescription = null,
+                                modifier = Modifier.size(18.dp)
+                            )
+                            Spacer(modifier = Modifier.size(8.dp))
+                            Text(
+                                if (trail.isSavedOffline) stringResource(R.string.trail_saved_btn) else stringResource(R.string.trail_download_gpx),
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
                     }
                 }
-            )
+            }
         }
     ) { padding ->
+        Box(modifier = Modifier.fillMaxSize().padding(padding)) {
         when (val result = state.trailState) {
-            is UiState.Loading -> LoadingView(modifier = Modifier.padding(padding))
+            is UiState.Loading -> LoadingView(modifier = Modifier.padding(top = 64.dp))
             is UiState.Error -> {
-                Box(modifier = Modifier.fillMaxSize().padding(padding), contentAlignment = Alignment.Center) {
-                    Text(stringResource(R.string.trail_not_found), color = Color.Red)
+                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    Text(stringResource(R.string.trail_not_found), color = MaterialTheme.colorScheme.error)
                 }
             }
             is UiState.Empty -> Unit
@@ -333,10 +381,37 @@ fun TrailDetailScreen(
                 Column(
                     modifier = Modifier
                         .fillMaxSize()
-                        .padding(padding)
-                        .verticalScroll(rememberScrollState())
-                        .padding(16.dp)
+                        .verticalScroll(scrollState)
                 ) {
+                  Box(
+                      modifier = Modifier
+                          .fillMaxWidth()
+                          .height(HERO_HEIGHT)
+                          .clipToBounds()
+                          .background(MaterialTheme.colorScheme.surfaceVariant)
+                  ) {
+                      Box(
+                          // Parallax: the photo scrolls at half speed.
+                          modifier = Modifier.fillMaxSize().graphicsLayer { translationY = scrollState.value * 0.5f },
+                          contentAlignment = Alignment.Center
+                      ) {
+                          Icon(
+                              Icons.Default.Landscape,
+                              contentDescription = null,
+                              tint = MaterialTheme.colorScheme.outline,
+                              modifier = Modifier.size(64.dp)
+                          )
+                          trail.imageUrls.firstOrNull()?.let { url ->
+                              AsyncImage(
+                                  model = url,
+                                  contentDescription = trail.name,
+                                  modifier = Modifier.fillMaxSize(),
+                                  contentScale = ContentScale.Crop
+                              )
+                          }
+                      }
+                  }
+                  Column(modifier = Modifier.background(MaterialTheme.colorScheme.background).padding(16.dp)) {
                     // Header Card
                     Card(
                         modifier = Modifier.fillMaxWidth(),
@@ -427,12 +502,14 @@ fun TrailDetailScreen(
                             InfrastructureRow(infra = trail.infrastructure)
                             Spacer(modifier = Modifier.height(8.dp))
                             if (!trail.infrastructure.hasCellSignal) {
-                                Text(
-                                    text = stringResource(R.string.trail_no_cell_warning),
-                                    fontSize = 12.sp,
-                                    color = Color(0xFFC62828),
-                                    fontWeight = FontWeight.SemiBold
-                                )
+                                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                    Icon(Icons.Default.Warning, contentDescription = null, tint = MaterialTheme.colorScheme.error, modifier = Modifier.size(16.dp))
+                                    Text(
+                                        text = stringResource(R.string.trail_no_cell_warning),
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = MaterialTheme.colorScheme.error
+                                    )
+                                }
                             }
                         }
                     }
@@ -489,39 +566,6 @@ fun TrailDetailScreen(
                     )
 
                     Spacer(modifier = Modifier.height(20.dp))
-
-                    // Primary Action buttons (Row 1: Map + Offline Download)
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        Button(
-                            onClick = { onOpenOnMap(trail.id) },
-                            modifier = Modifier.weight(1f).height(48.dp),
-                            shape = RoundedCornerShape(12.dp),
-                            colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
-                        ) {
-                            Icon(Icons.Default.Map, contentDescription = null, modifier = Modifier.size(18.dp))
-                            Spacer(modifier = Modifier.size(6.dp))
-                            Text(stringResource(R.string.trail_open_map))
-                        }
-
-                        OutlinedButton(
-                            onClick = { viewModel.toggleOfflineSaved(trail) },
-                            modifier = Modifier.weight(1f).height(48.dp),
-                            shape = RoundedCornerShape(12.dp)
-                        ) {
-                            Icon(
-                                if (trail.isSavedOffline) Icons.Default.DownloadDone else Icons.Default.CloudDownload,
-                                contentDescription = null,
-                                modifier = Modifier.size(18.dp)
-                            )
-                            Spacer(modifier = Modifier.size(6.dp))
-                            Text(if (trail.isSavedOffline) stringResource(R.string.trail_saved_btn) else stringResource(R.string.trail_download_gpx))
-                        }
-                    }
-
-                    Spacer(modifier = Modifier.height(10.dp))
 
                     // Secondary Action buttons (Row 2: Add to List + Mark Completed)
                     Row(
@@ -644,7 +688,7 @@ fun TrailDetailScreen(
                     state.exportSuccessMessageRes?.let { msgRes ->
                         Spacer(modifier = Modifier.height(12.dp))
                         Surface(
-                            color = Color(0xFFE8F5E9),
+                            color = MaterialTheme.colorScheme.secondaryContainer,
                             shape = RoundedCornerShape(10.dp),
                             modifier = Modifier.fillMaxWidth()
                         ) {
@@ -701,13 +745,13 @@ fun TrailDetailScreen(
                                             Row {
                                                 IconButton(
                                                     onClick = { showReviewEditor = true },
-                                                    modifier = Modifier.size(30.dp)
+                                                    modifier = Modifier.size(48.dp)
                                                 ) {
                                                     Icon(Icons.Default.Edit, contentDescription = null, tint = MountainGreenPrimary, modifier = Modifier.size(16.dp))
                                                 }
                                                 IconButton(
                                                     onClick = { showDeleteReviewDialog = true },
-                                                    modifier = Modifier.size(30.dp)
+                                                    modifier = Modifier.size(48.dp)
                                                 ) {
                                                     Icon(Icons.Default.Delete, contentDescription = null, tint = MaterialTheme.colorScheme.error, modifier = Modifier.size(16.dp))
                                                 }
@@ -793,10 +837,53 @@ fun TrailDetailScreen(
                             }
                         }
                     }
+                  }
+                }
+            }
+        }
+
+            // Collapsing top bar: transparent over the photo, solid once it scrolls away.
+            val collapsed = { if (trailOrNull == null) 1f else (scrollState.value / collapseDistance).coerceIn(0f, 1f) }
+            val barColor = MaterialTheme.colorScheme.surface
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .drawBehind { drawRect(barColor, alpha = collapsed()) }
+                    .padding(8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                val buttonColors = IconButtonDefaults.filledIconButtonColors(
+                    containerColor = barColor.copy(alpha = 0.85f),
+                    contentColor = MaterialTheme.colorScheme.onSurface
+                )
+                FilledIconButton(onClick = onBackClick, modifier = Modifier.size(48.dp), colors = buttonColors) {
+                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.common_back))
+                }
+                Text(
+                    text = trailOrNull?.name.orEmpty(),
+                    style = MaterialTheme.typography.titleMedium,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f).padding(horizontal = 8.dp).graphicsLayer { alpha = collapsed() }
+                )
+                FilledIconButton(
+                    onClick = {
+                        haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                        viewModel.toggleFavorite()
+                    },
+                    modifier = Modifier.size(48.dp),
+                    colors = buttonColors
+                ) {
+                    Icon(
+                        imageVector = if (isFavorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
+                        contentDescription = stringResource(R.string.lists_favorites),
+                        tint = if (isFavorite) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface
+                    )
                 }
             }
         }
     }
+
 
     // ModalBottomSheet for Lists membership
     if (showListSheet) {

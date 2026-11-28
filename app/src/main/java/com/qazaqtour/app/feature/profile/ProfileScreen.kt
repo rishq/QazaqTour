@@ -151,7 +151,7 @@ fun ProfileScreen(
     Box(modifier = modifier.fillMaxSize()) {
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(bottom = 90.dp)
+            contentPadding = PaddingValues(bottom = 16.dp)
         ) {
             // 1. Header (SOS, Settings, Avatar, Name, Location, Bio, Edit Button)
             item(key = "header") {
@@ -522,7 +522,7 @@ fun ProfileScreen(
                                     Icon(
                                         imageVector = Icons.Default.Star,
                                         contentDescription = null,
-                                        tint = if (item.isUnlocked) MountainGreenPrimary else Color.Gray,
+                                        tint = if (item.isUnlocked) MountainGreenPrimary else MaterialTheme.colorScheme.outline,
                                         modifier = Modifier.size(28.dp)
                                     )
                                     Spacer(modifier = Modifier.height(4.dp))
