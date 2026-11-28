@@ -90,3 +90,23 @@ This document summarizes the comprehensive technical audit fixes, UX modernizati
 - [x] Zero camera runtime permission crashes
 - [x] Clean architecture presentation layer decoupled in `TrailPresentation.kt`
 - [x] Safe Git merge/rebase and push to `main`
+
+---
+
+## 5. Phase 4 — Manual Testing Matrix & Emulator Verification
+
+Live manual validation was executed on AVD `qazaqtour_test` (`Pixel 6, Android 14, API 34`). Logcat logs captured in `logs/logcat_full_run.txt` (0 FATAL crashes, 0 ANRs, 0 unhandled exceptions).
+
+| # | Screen / Area | Action / Scenario | Expected | Actual | Severity | Status | Artifact |
+|---|---|---|---|---|---|---|---|
+| 1 | Onboarding | Clean start (`pm clear`), navigate pages 1–3, complete | No splash flicker, smooth page transitions, navigates to Catalog | All pages transitioned, onboarding completed without flicker | P0 | Verified | `shots/01_onboarding.png`<br>`shots/02_onboarding_page2.png`<br>`shots/03_onboarding_page3.png` |
+| 2 | Catalog | Inspect fresh catalog in English | Header "Trails", search input, filter button, 5 tabs in bottom bar | All components rendered, bottom bar flat with pill highlight | P0 | Verified | `shots/04_catalog.png` |
+| 3 | Favorites | Navigate from Catalog to Favorites tab | Bottom bar remains visible, Favorites tab highlighted, offline lists shown | Bottom bar stayed visible, tabs switched cleanly without disappearing | P0 | Verified | `shots/05_favorites.png` |
+| 4 | Map | Open Map screen | MapLibre map canvas initialized, attribution icon present, tabs responsive | Map rendered smoothly, zero Mapbox leaks or crashes | P0 | Verified | `shots/06_map.png` |
+| 5 | Tracker | Open GPS Tracker screen | GPS Ready indicator, timer `00:00:00`, distance `0.00`, elevation metrics | Tracker UI initialized cleanly with start button | P0 | Verified | `shots/07_tracker.png` |
+| 6 | Profile (EN) | Open Profile screen | SOS button, settings, user avatar, location & join date, edit button | Profile layout rendered with correct button proportions | P1 | Verified | `shots/08_profile.png` |
+| 7 | Profile (RU) | Change locale to Russian (`ru`) | "С нами с ноября 2026" (genitive case), centered "Редактировать профиль" button | Displayed "С нами с ноября 2026", button centered at bounds `[76,270][244,290]` | P1 | Verified | `shots/09_profile_ru.png` |
+| 8 | Catalog (RU) | Inspect Catalog in Russian | "Найдено: 12", cards with Russian category ("Озёра"), drive time ("🚗 11 ч из Алматы"), "Подробнее →" | Correct Russian texts, car emoji, drive time range, count header | P0 | Verified | `shots/10_catalog_ru.png` |
+| 9 | Detail Screen | Tap "Подробнее →" on Aksu-Zhabagly | Header "Детали маршрута", region "Южный Казахстан", elevation profile, eco fee | Opened detail screen with full trail metrics and elevation chart | P0 | Verified | `shots/11_detail_screen.png` |
+| 10 | Navigation Back | Tap Back button on Trail Detail | Returns to Catalog without closing app | Cleanly returned to Catalog screen | P0 | Verified | `shots/12_back_to_catalog.png` |
+

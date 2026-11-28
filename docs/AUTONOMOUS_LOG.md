@@ -11,7 +11,7 @@
 | Phase 1 | Critical bugs (1.1 - 1.10) | Completed | Navigation bar visibility on Favorites, CAMERA permission, unsafe !!, AI Advisor heuristic strings, OSM fake data cleanup, Map GPS & style indicator, Catalog retry & normalization, Onboarding splash hold, trails_seed regions & media, adaptive icon, Coil disk caching, README & ProGuard. |
 | Phase 2 | New TrailCard Design & Presentation | Completed | Matched attached design mockup: hero photo with bottom gradient, category pill, bold title/region, 2-line description, rating chip (#FFF3D6), tag chips (#DDEBDD), car drive time from Almaty/Astana via Haversine, Details button, counter header ("Найдено: N"). Flat bottom bar with rounded pill highlight (#DDEBDD), dark green icon/text (#1B5E20). |
 | Phase 3 | Final Verification Gate | Completed | testDebugUnitTest (64 passed, 0 failed), lintDebug, assembleDebug, assembleRelease all green. |
-| Phase 4 | Emulator Testing & Code Review | Completed | Code review documented in docs/REVIEW_FINDINGS.md, unit tests verified, all APKs assembled and verified. |
+| Phase 4 | Emulator Testing & Code Review | Completed | Full live testing on AVD qazaqtour_test across scenarios A–G, 12 screenshots saved in shots/, logcat clean (0 FATAL/crashes), findings documented in docs/REVIEW_FINDINGS.md. |
 
 ## Autonomous Decisions Log
 - **2026-11-27**: Initialized branch `fix/audit-and-cards` tracking `origin/main`. Added `logs/` and `shots/` to `.gitignore`.
