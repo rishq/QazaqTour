@@ -139,7 +139,7 @@ object TrailPresentation {
             description = trail.description,
             ratingText = ratingText,
             tags = tags,
-            driveTimeText = "🚗 $driveTime",
+            driveTimeText = driveTime,
             isPointOfInterest = trail.distanceKm <= 0.0
         )
     }

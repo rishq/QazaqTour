@@ -1,5 +1,22 @@
 package com.qazaqtour.app.feature.catalog
 
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.VerticalDivider
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.style.TextOverflow
+import com.qazaqtour.app.core.domain.repository.ListsRepository
+import com.qazaqtour.app.core.ui.theme.TextMuted
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.debounce
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -91,6 +108,7 @@ data class CatalogUiState(
 
 class CatalogViewModel(
     private val trailRepository: TrailRepository,
+    private val listsRepository: ListsRepository,
     /** Localized region name, so searching "Алматы"/"Almaty" matches the region. */
     private val regionLabel: (Region) -> String = { it.name }
 ) : ViewModel() {
@@ -103,6 +121,17 @@ class CatalogViewModel(
     private val _uiState = MutableStateFlow(CatalogUiState())
     val uiState: StateFlow<CatalogUiState> = _uiState.asStateFlow()
     private var observeJob: Job? = null
+
+    /** What the text field shows. Filtering is debounced, typing must not be. */
+    val searchQuery: StateFlow<String> = _searchQuery.asStateFlow()
+
+    val favoriteIds: StateFlow<Set<String>> = listsRepository.listTrailIds("local:favorites")
+        .map { it.toSet() }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptySet())
+
+    fun toggleFavorite(trailId: String) {
+        viewModelScope.launch { listsRepository.toggleFavorite(trailId) }
+    }
 
     init {
         viewModelScope.launch {
@@ -118,7 +147,7 @@ class CatalogViewModel(
             combine(
                 trailRepository.allTrails,
                 trailRepository.allTrailRatingStats,
-                _searchQuery,
+                _searchQuery.debounce { if (it.isEmpty()) 0L else 200L },
                 _selectedRegion,
                 _selectedDifficulty,
                 _isDiscoveringOsm,
@@ -228,173 +257,109 @@ fun CatalogScreen(
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
-    var filtersExpanded by remember { mutableStateOf(false) }
-    val hasActiveFilters = state.selectedRegion != null || state.selectedDifficulty != null
+    val query by viewModel.searchQuery.collectAsStateWithLifecycle()
+    val favoriteIds by viewModel.favoriteIds.collectAsStateWithLifecycle()
+    val haptics = LocalHapticFeedback.current
+    val focusManager = LocalFocusManager.current
+    val tick = { haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove) }
 
-    Scaffold(
-        modifier = modifier.fillMaxSize(),
-        floatingActionButton = {
-            FloatingActionButton(
-                onClick = onOpenAdvisor,
-                containerColor = MountainGreenPrimary,
-                shape = RoundedCornerShape(14.dp),
-                modifier = Modifier.height(42.dp)
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .padding(horizontal = 16.dp)
+    ) {
+            Row(
+                modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = stringResource(R.string.catalog_title),
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = MaterialTheme.colorScheme.onBackground,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f)
+                )
+                FilledTonalButton(
+                    onClick = onOpenAdvisor,
+                    modifier = Modifier.heightIn(min = 48.dp),
+                    contentPadding = PaddingValues(horizontal = 12.dp)
+                ) {
+                    Icon(Icons.Default.AutoAwesome, contentDescription = null, modifier = Modifier.size(16.dp))
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Text(stringResource(R.string.catalog_ai_guide), maxLines = 1)
+                }
+            }
+
+            Spacer(modifier = Modifier.height(8.dp))
+
+            Surface(
+                modifier = Modifier.fillMaxWidth().height(48.dp),
+                shape = RoundedCornerShape(12.dp),
+                color = MaterialTheme.colorScheme.surface,
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
             ) {
                 Row(
-                    modifier = Modifier.padding(horizontal = 12.dp),
-                    verticalAlignment = androidx.compose.ui.Alignment.CenterVertically
+                    modifier = Modifier.fillMaxSize().padding(start = 12.dp),
+                    verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Icon(
-                        Icons.Default.AutoAwesome,
-                        contentDescription = null,
-                        tint = Color.White,
-                        modifier = Modifier.size(16.dp)
-                    )
-                    Spacer(modifier = Modifier.width(6.dp))
-                    Text(stringResource(R.string.catalog_ai_guide), fontSize = 13.sp, fontWeight = FontWeight.Bold, color = Color.White)
+                    Icon(Icons.Default.Search, contentDescription = null, tint = TextMuted, modifier = Modifier.size(20.dp))
+                    Spacer(modifier = Modifier.width(8.dp))
+                    Box(modifier = Modifier.weight(1f), contentAlignment = Alignment.CenterStart) {
+                        if (query.isEmpty()) {
+                            Text(
+                                text = stringResource(R.string.catalog_search_hint),
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = TextMuted,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
+                        BasicTextField(
+                            value = query,
+                            onValueChange = viewModel::onSearchQueryChanged,
+                            singleLine = true,
+                            textStyle = MaterialTheme.typography.bodyMedium.copy(color = MaterialTheme.colorScheme.onSurface),
+                            cursorBrush = SolidColor(MountainGreenPrimary),
+                            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+                            keyboardActions = KeyboardActions(onSearch = { focusManager.clearFocus() }),
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                    if (query.isNotEmpty()) {
+                        IconButton(onClick = { viewModel.onSearchQueryChanged("") }, modifier = Modifier.size(48.dp)) {
+                            Icon(
+                                Icons.Default.Close,
+                                contentDescription = stringResource(R.string.catalog_clear_search),
+                                tint = TextMuted,
+                                modifier = Modifier.size(20.dp)
+                            )
+                        }
+                    }
                 }
             }
-        }
-    ) { padding ->
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(padding)
-                .padding(horizontal = 16.dp)
-        ) {
-            Spacer(modifier = Modifier.height(10.dp))
 
-            Text(
-                text = stringResource(R.string.catalog_title),
-                fontSize = 22.sp,
-                fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.onBackground
-            )
-
-            Spacer(modifier = Modifier.height(10.dp))
-
-            // Compact Search Bar + Collapsible Filter Toggle
             Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.CenterVertically
             ) {
-                Surface(
-                    modifier = Modifier
-                        .weight(1f)
-                        .height(44.dp),
-                    shape = RoundedCornerShape(12.dp),
-                    color = MaterialTheme.colorScheme.surface,
-                    shadowElevation = 1.dp
-                ) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .padding(horizontal = 12.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Icon(
-                            Icons.Default.Search,
-                            contentDescription = null,
-                            tint = Color.Gray,
-                            modifier = Modifier.size(18.dp)
-                        )
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Box(
-                            modifier = Modifier.weight(1f),
-                            contentAlignment = Alignment.CenterStart
-                        ) {
-                            if (state.searchQuery.isEmpty()) {
-                                Text(
-                                    text = stringResource(R.string.catalog_search_hint),
-                                    fontSize = 14.sp,
-                                    color = Color.Gray,
-                                    maxLines = 1
-                                )
-                            }
-                            BasicTextField(
-                                value = state.searchQuery,
-                                onValueChange = viewModel::onSearchQueryChanged,
-                                singleLine = true,
-                                textStyle = TextStyle(
-                                    fontSize = 14.sp,
-                                    color = MaterialTheme.colorScheme.onSurface
-                                ),
-                                cursorBrush = SolidColor(MountainGreenPrimary),
-                                modifier = Modifier.fillMaxWidth()
-                            )
-                        }
-                        if (state.searchQuery.isNotEmpty()) {
-                            IconButton(
-                                onClick = { viewModel.onSearchQueryChanged("") },
-                                modifier = Modifier.size(24.dp)
-                            ) {
-                                Icon(
-                                    Icons.Default.Close,
-                                    contentDescription = stringResource(R.string.catalog_clear_search),
-                                    tint = Color.Gray,
-                                    modifier = Modifier.size(16.dp)
-                                )
-                            }
-                        }
-                    }
+                Difficulty.entries.forEach { diff ->
+                    FilterChip(
+                        selected = state.selectedDifficulty == diff,
+                        onClick = { tick(); viewModel.onDifficultySelected(diff) },
+                        label = { Text(stringResource(diff.labelRes)) }
+                    )
                 }
-
-                Surface(
-                    onClick = { filtersExpanded = !filtersExpanded },
-                    modifier = Modifier.size(44.dp),
-                    shape = RoundedCornerShape(12.dp),
-                    color = if (filtersExpanded || hasActiveFilters) MountainGreenPrimary else MaterialTheme.colorScheme.surface,
-                    shadowElevation = 1.dp
-                ) {
-                    Box(contentAlignment = Alignment.Center) {
-                        Icon(
-                            Icons.Default.Tune,
-                            contentDescription = stringResource(R.string.catalog_filter_toggle),
-                            tint = if (filtersExpanded || hasActiveFilters) Color.White else MaterialTheme.colorScheme.onSurface,
-                            modifier = Modifier.size(20.dp)
-                        )
-                    }
+                VerticalDivider(modifier = Modifier.height(24.dp))
+                Region.entries.forEach { reg ->
+                    FilterChip(
+                        selected = state.selectedRegion == reg,
+                        onClick = { tick(); viewModel.onRegionSelected(reg) },
+                        label = { Text(stringResource(reg.labelRes)) }
+                    )
                 }
             }
-
-            AnimatedVisibility(visible = filtersExpanded) {
-                Column(modifier = Modifier.padding(top = 8.dp)) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .horizontalScroll(rememberScrollState()),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        Region.entries.forEach { reg ->
-                            FilterChip(
-                                selected = state.selectedRegion == reg,
-                                onClick = { viewModel.onRegionSelected(reg) },
-                                label = { Text(stringResource(reg.labelRes), fontSize = 12.sp) }
-                            )
-                        }
-                    }
-
-                    Spacer(modifier = Modifier.height(4.dp))
-
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .horizontalScroll(rememberScrollState()),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        Difficulty.entries.forEach { diff ->
-                            FilterChip(
-                                selected = state.selectedDifficulty == diff,
-                                onClick = { viewModel.onDifficultySelected(diff) },
-                                label = { Text(stringResource(diff.labelRes), fontSize = 12.sp) }
-                            )
-                        }
-                    }
-                }
-            }
-
-            Spacer(modifier = Modifier.height(10.dp))
 
             when (val result = state.trailsState) {
                 is UiState.Loading -> LoadingView()
@@ -402,7 +367,7 @@ fun CatalogScreen(
                     Text(
                         text = stringResource(R.string.catalog_empty_desc),
                         fontSize = 14.sp,
-                        color = Color.Gray,
+                        color = TextMuted,
                         modifier = Modifier.padding(top = 32.dp)
                     )
                 }
@@ -412,16 +377,14 @@ fun CatalogScreen(
                 is UiState.Success -> {
                     LazyColumn(
                         modifier = Modifier.fillMaxSize(),
-                        contentPadding = PaddingValues(bottom = 80.dp),
+                        contentPadding = PaddingValues(top = 4.dp, bottom = 16.dp),
                         verticalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
                         item(key = "header_found_count") {
                             Text(
                                 text = stringResource(R.string.catalog_found_count, result.data.size),
-                                fontSize = 20.sp,
-                                fontWeight = FontWeight.SemiBold,
-                                color = MaterialTheme.colorScheme.onBackground,
-                                modifier = Modifier.padding(vertical = 4.dp)
+                                style = MaterialTheme.typography.labelLarge,
+                                color = TextMuted
                             )
                         }
 
@@ -431,7 +394,9 @@ fun CatalogScreen(
                                 trail = trail,
                                 onClick = { onTrailClick(trail.id) },
                                 avgRating = stats?.avgRating ?: 0.0,
-                                reviewCount = stats?.reviewCount ?: 0
+                                reviewCount = stats?.reviewCount ?: 0,
+                                isFavorite = trail.id in favoriteIds,
+                                onToggleFavorite = { viewModel.toggleFavorite(trail.id) }
                             )
                         }
                         item {
@@ -455,7 +420,7 @@ fun CatalogScreen(
                                 OutlinedButton(
                                     onClick = viewModel::discoverMoreFromOsm,
                                     enabled = !state.isDiscoveringOsm,
-                                    modifier = Modifier.height(40.dp),
+                                    modifier = Modifier.heightIn(min = 48.dp),
                                     contentPadding = PaddingValues(horizontal = 18.dp, vertical = 0.dp),
                                     shape = RoundedCornerShape(10.dp)
                                 ) {
@@ -475,5 +440,4 @@ fun CatalogScreen(
                 }
             }
         }
-    }
 }

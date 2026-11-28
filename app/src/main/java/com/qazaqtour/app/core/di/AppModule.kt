@@ -177,7 +177,7 @@ val appModule = module {
     viewModel { AuthViewModel(get(), get()) }
     viewModel {
         val context = androidContext()
-        CatalogViewModel(get()) { region -> context.getString(region.labelRes) }
+        CatalogViewModel(get(), get()) { region -> context.getString(region.labelRes) }
     }
     viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get(), get(), get(), get()) }
     viewModel { MapViewModel(get(), get(), get()) }

@@ -1,7 +1,13 @@
 package com.qazaqtour.app.core.ui.components
 
+import androidx.compose.material.icons.filled.DirectionsCar
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.FavoriteBorder
+import androidx.compose.material3.FilledIconButton
+import androidx.compose.material3.IconButtonDefaults
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -33,7 +39,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
@@ -115,166 +120,137 @@ fun TrailCard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     avgRating: Double = 0.0,
-    reviewCount: Int = 0
+    reviewCount: Int = 0,
+    isFavorite: Boolean = false,
+    onToggleFavorite: (() -> Unit)? = null
 ) {
     val context = LocalContext.current
+    val haptics = LocalHapticFeedback.current
     val p = remember(trail, avgRating, reviewCount) {
         TrailPresentation.toPresentation(context, trail, avgRating, reviewCount)
     }
 
     Card(
-        modifier = modifier
-            .fillMaxWidth()
-            .clickable(onClick = onClick),
-        shape = RoundedCornerShape(26.dp),
-        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
+        onClick = onClick,
+        modifier = modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(16.dp),
+        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
     ) {
-        Column {
-            // Hero Photo Box with Category Pill and Title/Region
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(176.dp)
+                .background(MaterialTheme.colorScheme.surfaceVariant)
+        ) {
+            // Stays visible while the photo loads and when it fails (offline).
+            Icon(
+                Icons.Default.Landscape,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.outline,
+                modifier = Modifier.align(Alignment.Center).size(48.dp)
+            )
+            if (!p.heroImageUrl.isNullOrBlank()) {
+                AsyncImage(
+                    model = p.heroImageUrl,
+                    contentDescription = null,
+                    modifier = Modifier.fillMaxSize(),
+                    contentScale = ContentScale.Crop
+                )
+            }
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(230.dp)
-                    .clip(RoundedCornerShape(topStart = 26.dp, topEnd = 26.dp))
-                    .background(Color(0xFFE0E0E0))
+                    .height(120.dp)
+                    .align(Alignment.BottomCenter)
+                    .background(
+                        Brush.verticalGradient(listOf(Color.Transparent, Color.Black.copy(alpha = 0.85f)))
+                    )
+            )
+            Surface(
+                modifier = Modifier.align(Alignment.TopStart).padding(12.dp),
+                shape = RoundedCornerShape(8.dp),
+                color = MaterialTheme.colorScheme.surface
             ) {
-                if (!p.heroImageUrl.isNullOrBlank()) {
-                    AsyncImage(
-                        model = p.heroImageUrl,
-                        contentDescription = p.name,
-                        modifier = Modifier.fillMaxSize(),
-                        contentScale = ContentScale.Crop
-                    )
-                }
-
-                // Dark gradient overlay at bottom
-                Box(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(110.dp)
-                        .align(Alignment.BottomCenter)
-                        .background(
-                            Brush.verticalGradient(
-                                colors = listOf(Color.Transparent, Color.Black.copy(alpha = 0.82f))
-                            )
-                        )
+                Text(
+                    text = p.categoryText,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    style = MaterialTheme.typography.labelMedium,
+                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
                 )
-
-                // Category pill top-left
-                Surface(
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .padding(14.dp),
-                    shape = RoundedCornerShape(16.dp),
-                    color = Color.White.copy(alpha = 0.95f),
-                    shadowElevation = 2.dp
-                ) {
-                    Text(
-                        text = p.categoryText,
-                        color = Color(0xFF1B5E20),
-                        fontSize = 14.sp,
-                        fontWeight = FontWeight.SemiBold,
-                        modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp)
+            }
+            if (onToggleFavorite != null) {
+                FilledIconButton(
+                    onClick = {
+                        haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                        onToggleFavorite()
+                    },
+                    modifier = Modifier.align(Alignment.TopEnd).padding(4.dp).size(48.dp),
+                    colors = IconButtonDefaults.filledIconButtonColors(
+                        containerColor = Color.Black.copy(alpha = 0.45f),
+                        contentColor = Color.White
                     )
-                }
-
-                // Title and Area subtitle at bottom-left
-                Column(
-                    modifier = Modifier
-                        .align(Alignment.BottomStart)
-                        .padding(horizontal = 16.dp, vertical = 14.dp)
                 ) {
-                    Text(
-                        text = p.name,
-                        color = Color.White,
-                        fontSize = 26.sp,
-                        fontWeight = FontWeight.Bold,
-                        lineHeight = 30.sp
-                    )
-                    Spacer(modifier = Modifier.height(2.dp))
-                    Text(
-                        text = p.areaSubtitle,
-                        color = Color.White.copy(alpha = 0.9f),
-                        fontSize = 14.sp,
-                        fontWeight = FontWeight.Normal
+                    Icon(
+                        if (isFavorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
+                        contentDescription = stringResource(R.string.lists_favorites),
+                        tint = if (isFavorite) Color(0xFFFF6B6B) else Color.White
                     )
                 }
             }
-
-            // Body content below hero
-            Column(modifier = Modifier.padding(16.dp)) {
-                // Description (2 lines with ellipsis)
+            Column(modifier = Modifier.align(Alignment.BottomStart).padding(12.dp)) {
                 Text(
-                    text = p.description,
-                    fontSize = 14.sp,
-                    color = TextMuted,
+                    text = p.name,
+                    color = Color.White,
+                    style = MaterialTheme.typography.titleLarge,
                     maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                    lineHeight = 20.sp
+                    overflow = TextOverflow.Ellipsis
                 )
+                Text(
+                    text = p.areaSubtitle,
+                    color = Color.White.copy(alpha = 0.9f),
+                    style = MaterialTheme.typography.bodyMedium,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+        }
 
-                Spacer(modifier = Modifier.height(10.dp))
-
-                // Chips Row: Rating Chip + Tag Chips
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    if (p.ratingText != null) {
-                        Surface(
-                            shape = RoundedCornerShape(10.dp),
-                            color = Color(0xFFFFF3D6)
-                        ) {
-                            Text(
-                                text = p.ratingText,
-                                color = Color(0xFF5D4037),
-                                fontSize = 12.sp,
-                                fontWeight = FontWeight.SemiBold,
-                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
-                            )
-                        }
-                    }
-
-                    for (tag in p.tags) {
-                        Surface(
-                            shape = RoundedCornerShape(10.dp),
-                            color = Color(0xFFDDEBDD)
-                        ) {
-                            Text(
-                                text = tag,
-                                color = Color(0xFF1B5E20),
-                                fontSize = 12.sp,
-                                fontWeight = FontWeight.SemiBold,
-                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
-                            )
-                        }
-                    }
+        Column(modifier = Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                DifficultyBadge(trail.difficulty)
+                Text(
+                    text = if (p.isPointOfInterest) "" else
+                        "${trail.distanceKm} ${stringResource(R.string.unit_km)} · +${trail.elevationGainMeters} ${stringResource(R.string.unit_m)}",
+                    style = MaterialTheme.typography.labelLarge,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f)
+                )
+                p.ratingText?.let {
+                    Text(text = it, style = MaterialTheme.typography.labelLarge, maxLines = 1)
                 }
-
-                Spacer(modifier = Modifier.height(14.dp))
-
-                // Bottom Row: Drive Time from City + Details Button
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Text(
-                        text = p.driveTimeText,
-                        fontSize = 13.sp,
-                        color = TextMuted,
-                        fontWeight = FontWeight.Medium
-                    )
-
-                    Text(
-                        text = stringResource(R.string.trail_details_btn),
-                        fontSize = 14.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = Color(0xFF1B5E20)
-                    )
-                }
+            }
+            Text(
+                text = p.description,
+                style = MaterialTheme.typography.bodyMedium,
+                color = TextMuted,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis
+            )
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Icon(Icons.Default.DirectionsCar, contentDescription = null, tint = TextMuted, modifier = Modifier.size(16.dp))
+                Text(
+                    text = p.driveTimeText,
+                    style = MaterialTheme.typography.labelMedium,
+                    color = TextMuted,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
             }
         }
     }
@@ -294,7 +270,7 @@ fun ErrorView(message: String, onRetry: () -> Unit, modifier: Modifier = Modifie
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
-        Text(text = message, color = Color(0xFFC62828), fontSize = 14.sp)
+        Text(text = message, color = MaterialTheme.colorScheme.error, fontSize = 14.sp)
         Spacer(modifier = Modifier.height(8.dp))
         OutlinedButton(onClick = onRetry) {
             Text(text = stringResource(R.string.common_retry))
