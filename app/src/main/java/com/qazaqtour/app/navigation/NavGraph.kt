@@ -141,7 +141,6 @@ sealed class Screen(val route: String, @StringRes val titleRes: Int, val icon: I
 
 val BottomNavItems = listOf(
     Screen.Catalog,
-    Screen.Favorites,
     Screen.Map,
     Screen.Tracker,
     Screen.Profile
@@ -360,7 +359,7 @@ fun QazaqTourAppNavigation(
                     onNavigateToTrailDetail = { trailId -> navController.navigate(Screen.Detail.createRoute(trailId)) },
                     onNavigateToListDetail = { listId -> navController.navigate(Screen.TrailListDetail.createRoute(listId)) },
                     onNavigateToTracker = { navController.navigateToTab(Screen.Tracker.route) },
-                    onNavigateToSaved = { navController.navigateToTab(Screen.Favorites.route) },
+                    onNavigateToSaved = { navController.navigate(Screen.Favorites.route) },
                     onNavigateToOfflineTrails = { navController.navigate("${Screen.Favorites.route}?offline=true") }
                 )
             }

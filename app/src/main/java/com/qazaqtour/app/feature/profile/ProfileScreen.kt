@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.profile
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -185,71 +186,78 @@ fun ProfileScreen(
                             Text(text = stringResource(R.string.profile_sos_btn), fontWeight = FontWeight.Bold)
                         }
 
-                        IconButton(onClick = onNavigateToSaved) {
-                            Icon(
-                                imageVector = Icons.Default.Bookmark,
-                                contentDescription = stringResource(R.string.nav_favorites)
-                            )
-                        }
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            IconButton(onClick = onNavigateToSaved) {
+                                Icon(
+                                    imageVector = Icons.Default.Bookmark,
+                                    contentDescription = stringResource(R.string.nav_favorites)
+                                )
+                            }
 
-                        IconButton(onClick = onNavigateToSettings) {
-                            Icon(
-                                imageVector = Icons.Default.Settings,
-                                contentDescription = stringResource(R.string.settings_title)
-                            )
+                            IconButton(onClick = onNavigateToSettings) {
+                                Icon(
+                                    imageVector = Icons.Default.Settings,
+                                    contentDescription = stringResource(R.string.settings_title)
+                                )
+                            }
                         }
                     }
 
                     Spacer(modifier = Modifier.height(8.dp))
 
-                    // Avatar 88dp with edit pencil badge
+                    // Avatar 88dp with edit pencil badge (unclipped, positioned at bottom-end like modern social apps)
                     Box(
                         modifier = Modifier
-                            .size(88.dp)
-                            .clip(CircleShape)
-                            .background(MaterialTheme.colorScheme.primaryContainer)
+                            .size(94.dp)
                             .clickable { onNavigateToEditProfile() },
                         contentAlignment = Alignment.Center
                     ) {
-                        val avatarFile = profile.avatarFile?.let { File(File(context.filesDir, "avatars"), it) }
-                        if (avatarFile != null && avatarFile.exists()) {
-                            AsyncImage(
-                                model = avatarFile,
-                                contentDescription = profile.displayName,
-                                modifier = Modifier.fillMaxSize(),
-                                contentScale = ContentScale.Crop
-                            )
-                        } else {
-                            val initial = profile.displayName.trim().firstOrNull()?.uppercase() ?: "T"
-                            Text(
-                                text = initial,
-                                fontSize = 34.sp,
-                                fontWeight = FontWeight.Bold,
-                                color = MaterialTheme.colorScheme.onPrimaryContainer
-                            )
-                        }
-
-                        // Pencil edit badge
                         Box(
                             modifier = Modifier
-                                .fillMaxSize()
-                                .padding(2.dp),
-                            contentAlignment = Alignment.BottomEnd
+                                .size(88.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.primaryContainer),
+                            contentAlignment = Alignment.Center
                         ) {
-                            Surface(
-                                shape = CircleShape,
-                                color = MaterialTheme.colorScheme.primary,
-                                shadowElevation = 2.dp,
-                                modifier = Modifier.size(26.dp)
-                            ) {
-                                Box(contentAlignment = Alignment.Center) {
-                                    Icon(
-                                        imageVector = Icons.Default.Edit,
-                                        contentDescription = stringResource(R.string.profile_edit_btn),
-                                        tint = MaterialTheme.colorScheme.onPrimary,
-                                        modifier = Modifier.size(14.dp)
-                                    )
-                                }
+                            val avatarFile = profile.avatarFile?.let { File(File(context.filesDir, "avatars"), it) }
+                            if (avatarFile != null && avatarFile.exists()) {
+                                AsyncImage(
+                                    model = avatarFile,
+                                    contentDescription = profile.displayName,
+                                    modifier = Modifier.fillMaxSize(),
+                                    contentScale = ContentScale.Crop
+                                )
+                            } else {
+                                val initial = profile.displayName.trim().firstOrNull()?.uppercase() ?: "T"
+                                Text(
+                                    text = initial,
+                                    fontSize = 34.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    color = MaterialTheme.colorScheme.onPrimaryContainer
+                                )
+                            }
+                        }
+
+                        // Pencil edit badge (drawn on top of avatar border, not clipped)
+                        Surface(
+                            shape = CircleShape,
+                            color = MaterialTheme.colorScheme.primary,
+                            shadowElevation = 3.dp,
+                            border = BorderStroke(2.dp, MaterialTheme.colorScheme.surface),
+                            modifier = Modifier
+                                .align(Alignment.BottomEnd)
+                                .size(28.dp)
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                Icon(
+                                    imageVector = Icons.Default.Edit,
+                                    contentDescription = stringResource(R.string.profile_edit_btn),
+                                    tint = MaterialTheme.colorScheme.onPrimary,
+                                    modifier = Modifier.size(14.dp)
+                                )
                             }
                         }
                     }
