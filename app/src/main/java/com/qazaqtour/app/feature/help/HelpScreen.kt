@@ -146,7 +146,7 @@ fun HelpScreen(onBackClick: () -> Unit) {
                             ) {
                                 Text(contact.emoji, fontSize = 20.sp)
                                 Spacer(Modifier.width(12.dp))
-                                Column(modifier = Modifier.weight(1f)) {
+                                Column(modifier = Modifier.weight(1f).padding(end = 8.dp)) {
                                     Text(stringResource(contact.titleRes), fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
                                     Text(contact.number, fontSize = 12.sp, color = TextMuted)
                                 }

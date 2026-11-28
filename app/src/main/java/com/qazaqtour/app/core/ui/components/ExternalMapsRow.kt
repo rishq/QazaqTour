@@ -1,5 +1,7 @@
 package com.qazaqtour.app.core.ui.components
 
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -61,7 +63,7 @@ fun ExternalMapsRow(
 ) {
     val context = LocalContext.current
     Row(
-        modifier = modifier,
+        modifier = modifier.horizontalScroll(rememberScrollState()),
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         MapProvider.entries.forEach { provider ->

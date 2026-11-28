@@ -469,22 +469,23 @@ fun TrailDetailScreen(
                             } else {
                                 Row(
                                     modifier = Modifier.fillMaxWidth(),
-                                    horizontalArrangement = Arrangement.SpaceAround
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp)
                                 ) {
-                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                        Text(stringResource(R.string.activity_metrics_distance), fontSize = 11.sp, color = TextMuted)
-                                        Text(formatDistanceKm(trail.distanceKm), fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                    Column(modifier = Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+                                        Text(stringResource(R.string.activity_metrics_distance), fontSize = 11.sp, color = TextMuted, textAlign = TextAlign.Center)
+                                        Text(formatDistanceKm(trail.distanceKm), fontSize = 16.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
                                     }
-                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                        Text(stringResource(R.string.trail_elevation_gain_label), fontSize = 11.sp, color = TextMuted)
-                                        Text(formatElevationGain(trail.elevationGainMeters), fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                    Column(modifier = Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+                                        Text(stringResource(R.string.trail_elevation_gain_label), fontSize = 11.sp, color = TextMuted, textAlign = TextAlign.Center)
+                                        Text(formatElevationGain(trail.elevationGainMeters), fontSize = 16.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
                                     }
-                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                        Text(stringResource(R.string.trail_time_label), fontSize = 11.sp, color = TextMuted)
+                                    Column(modifier = Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+                                        Text(stringResource(R.string.trail_time_label), fontSize = 11.sp, color = TextMuted, textAlign = TextAlign.Center)
                                         Text(
                                             "${trail.durationMinutes / 60} ${stringResource(R.string.unit_h)} ${trail.durationMinutes % 60} ${stringResource(R.string.unit_min)}",
                                             fontSize = 16.sp,
-                                            fontWeight = FontWeight.Bold
+                                            fontWeight = FontWeight.Bold,
+                                            textAlign = TextAlign.Center
                                         )
                                     }
                                 }

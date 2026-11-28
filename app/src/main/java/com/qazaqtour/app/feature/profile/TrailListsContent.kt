@@ -70,6 +70,7 @@ fun TrailListsContent(
         ) {
             Text(
                 text = stringResource(R.string.lists_my_lists),
+                modifier = Modifier.weight(1f).padding(end = 8.dp),
                 fontSize = 18.sp,
                 fontWeight = FontWeight.Bold,
                 color = MaterialTheme.colorScheme.onSurface
