@@ -9,7 +9,7 @@
         "asset://map/vector/{z}/{x}/{y}.pbf"
       ],
       "minzoom": 4,
-      "maxzoom": 10,
+      "maxzoom": 9,
       "attribution": "© OpenStreetMap contributors · OpenFreeMap"
     }
   },
