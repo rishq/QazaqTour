@@ -17,8 +17,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
@@ -28,6 +26,7 @@ import com.qazaqtour.app.core.domain.model.GeoPoint
 import com.qazaqtour.app.core.domain.model.RoutePoint
 import com.qazaqtour.app.core.domain.util.TrackSimplifier
 import com.qazaqtour.app.core.ui.theme.MapStyles
+import kotlinx.coroutines.delay
 import org.maplibre.android.MapLibre
 import org.maplibre.android.camera.CameraPosition
 import org.maplibre.android.camera.CameraUpdateFactory
@@ -35,7 +34,6 @@ import org.maplibre.android.geometry.LatLng
 import org.maplibre.android.location.LocationComponentActivationOptions
 import org.maplibre.android.location.LocationComponentOptions
 import org.maplibre.android.location.OnCameraTrackingChangedListener
-import org.maplibre.android.location.OnLocationCameraTransitionListener
 import org.maplibre.android.location.modes.CameraMode
 import org.maplibre.android.location.modes.RenderMode
 import org.maplibre.android.maps.MapLibreMap
@@ -66,6 +64,7 @@ private const val LAYER_HILLSHADE = "nav-hillshade"
 private const val SOURCE_DEM = "nav-dem"
 private const val FOLLOW_ZOOM = 17.0
 private const val FOLLOW_TILT = 55.0
+private const val CAMERA_TRANSITION_MS = 750L
 
 /** Handle for the on-screen zoom buttons and compass. */
 class NavMapController {
@@ -110,7 +109,6 @@ fun NavigationMapView(
 ) {
     val context = LocalContext.current
     val lifecycleOwner = LocalLifecycleOwner.current
-    val topPaddingPx = with(LocalDensity.current) { 240.dp.toPx() }
     val currentOnFollowingLost by rememberUpdatedState(onFollowingLost)
     val currentOnLongPress by rememberUpdatedState(onLongPress)
 
@@ -208,19 +206,21 @@ fun NavigationMapView(
         if (following) {
             val mode = if (northUp) CameraMode.TRACKING_GPS_NORTH else CameraMode.TRACKING_GPS
             val zoom = ready.cameraPosition.zoom.takeIf { it >= 14.0 } ?: FOLLOW_ZOOM
-            // MapLibre ignores padding during a mode transition, so apply it when that ends.
-            // The top padding keeps the arrow low on screen so more road ahead is visible.
-            val applyPadding = {
-                component.paddingWhileTracking(doubleArrayOf(0.0, topPaddingPx.toDouble(), 0.0, 0.0))
-            }
-            component.setCameraMode(mode, 750L, zoom, null, tilt, object : OnLocationCameraTransitionListener {
-                override fun onLocationCameraTransitionFinished(cameraMode: Int) = applyPadding()
-                override fun onLocationCameraTransitionCanceled(cameraMode: Int) = Unit
-            })
+            component.setCameraMode(mode, CAMERA_TRANSITION_MS, zoom, null, tilt, null)
         } else {
             component.cameraMode = CameraMode.NONE
             ready.animateCamera(CameraUpdateFactory.tiltTo(tilt))
         }
+    }
+
+    // Puts the arrow low in the area the panel leaves visible, so more road ahead shows.
+    // Waits because MapLibre ignores padding mid-transition and the panel animates its height.
+    LaunchedEffect(style, hasFix, following, northUp, tilted, bottomInsetPx) {
+        delay(CAMERA_TRANSITION_MS + 150)
+        val component = map?.locationComponent ?: return@LaunchedEffect
+        if (style == null || !following || !component.isLocationComponentActivated) return@LaunchedEffect
+        val visible = (mapView.height - bottomInsetPx).coerceAtLeast(0)
+        component.paddingWhileTracking(doubleArrayOf(0.0, visible * 0.45, 0.0, bottomInsetPx.toDouble()), 300L)
     }
 
     LaunchedEffect(map, bottomInsetPx) {
