@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.catalog
 
+import com.qazaqtour.app.core.ui.components.LocalBottomBarPadding
 import androidx.lifecycle.SavedStateHandle
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.heightIn
@@ -379,7 +380,7 @@ fun CatalogScreen(
                 is UiState.Success -> {
                     LazyColumn(
                         modifier = Modifier.fillMaxSize(),
-                        contentPadding = PaddingValues(top = 4.dp, bottom = 16.dp),
+                        contentPadding = PaddingValues(top = 4.dp, bottom = LocalBottomBarPadding.current + 12.dp),
                         verticalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
                         item(key = "header_found_count", contentType = "header_found_count") {

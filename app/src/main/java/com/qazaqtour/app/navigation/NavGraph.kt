@@ -1,5 +1,15 @@
 package com.qazaqtour.app.navigation
 
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalDensity
+import com.qazaqtour.app.core.ui.components.HideOnScrollState
+import com.qazaqtour.app.core.ui.components.LocalBottomBarPadding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.ui.unit.Dp
@@ -192,31 +202,24 @@ fun QazaqTourAppNavigation(
     val isMapRoute = currentRouteBase?.let { it == "map" || it.startsWith("navigation") } == true
     val showBottomBar = BottomNavItems.any { it.route.substringBefore("?") == currentRouteBase }
 
+    val barScroll = remember(scope) { HideOnScrollState(scope) }
+    val density = LocalDensity.current
+    val navigationBarHeight = WindowInsets.navigationBars.getBottom(density)
+    // The overlay's height includes the system navigation bar, which screens already avoid.
+    val barPadding = if (showBottomBar) {
+        with(density) { (barScroll.hiddenOffset - navigationBarHeight).coerceAtLeast(0).toDp() }
+    } else {
+        0.dp
+    }
+    // A new screen always starts with the bar in view.
+    LaunchedEffect(currentRouteBase) { barScroll.show() }
+
+    Box(modifier = Modifier.fillMaxSize()) {
     Scaffold(
-        snackbarHost = { SnackbarHost(snackbarHostState) },
-        bottomBar = {
-            if (showBottomBar) {
-                FloatingIslandBottomBar(
-                    items = BottomNavItems,
-                    currentRouteBase = currentRouteBase,
-                    onItemClick = { item ->
-                        val targetRoute = if (item is Screen.Map) Screen.Map.createRoute() else item.route.substringBefore("?")
-                        if (targetRoute != currentRouteBase) {
-                            if (targetRoute == Screen.Catalog.route) {
-                                if (!navController.popBackStack(Screen.Catalog.route, inclusive = false)) {
-                                    navController.navigate(Screen.Catalog.route) {
-                                        launchSingleTop = true
-                                    }
-                                }
-                            } else {
-                                navController.navigateToTab(targetRoute)
-                            }
-                        }
-                    }
-                )
-            }
-        }
+        modifier = Modifier.nestedScroll(barScroll),
+        snackbarHost = { SnackbarHost(snackbarHostState, Modifier.padding(bottom = barPadding)) }
     ) { innerPadding ->
+        CompositionLocalProvider(LocalBottomBarPadding provides barPadding) {
         NavHost(
             navController = navController,
             startDestination = startDestination,
@@ -459,6 +462,7 @@ fun QazaqTourAppNavigation(
                 )
             }
         }
+        }
 
         if (showAiAdvisor) {
             val advisorViewModel: AiAdvisorViewModel = koinViewModel()
@@ -467,6 +471,38 @@ fun QazaqTourAppNavigation(
                 onDismiss = { showAiAdvisor = false }
             )
         }
+    }
+
+    if (showBottomBar) {
+        Box(
+            modifier = Modifier
+                .align(Alignment.BottomCenter)
+                .onSizeChanged { barScroll.hiddenOffset = it.height }
+                .graphicsLayer {
+                    translationY = barScroll.offset.value
+                    alpha = if (size.height > 0f) 1f - barScroll.offset.value / size.height else 1f
+                }
+        ) {
+                FloatingIslandBottomBar(
+                    items = BottomNavItems,
+                    currentRouteBase = currentRouteBase,
+                    onItemClick = { item ->
+                        val targetRoute = if (item is Screen.Map) Screen.Map.createRoute() else item.route.substringBefore("?")
+                        if (targetRoute != currentRouteBase) {
+                            if (targetRoute == Screen.Catalog.route) {
+                                if (!navController.popBackStack(Screen.Catalog.route, inclusive = false)) {
+                                    navController.navigate(Screen.Catalog.route) {
+                                        launchSingleTop = true
+                                    }
+                                }
+                            } else {
+                                navController.navigateToTab(targetRoute)
+                            }
+                        }
+                    }
+                )
+        }
+    }
     }
 }
 

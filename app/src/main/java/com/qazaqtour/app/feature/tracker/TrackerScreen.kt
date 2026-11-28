@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.tracker
 
+import com.qazaqtour.app.core.ui.components.LocalBottomBarPadding
 import androidx.lifecycle.SavedStateHandle
 import androidx.compose.foundation.layout.heightIn
 import android.widget.Toast
@@ -626,5 +627,8 @@ fun TrackerScreen(
                 }
             }
         }
+
+        // Lets the last button scroll clear of the floating bar.
+        Spacer(modifier = Modifier.height(LocalBottomBarPadding.current))
     }
 }

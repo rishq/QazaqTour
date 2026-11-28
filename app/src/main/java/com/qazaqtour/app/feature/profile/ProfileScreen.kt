@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.profile
 
+import com.qazaqtour.app.core.ui.components.LocalBottomBarPadding
 import androidx.compose.foundation.layout.heightIn
 import com.qazaqtour.app.core.ui.theme.StarAmber
 import androidx.compose.foundation.BorderStroke
@@ -154,7 +155,7 @@ fun ProfileScreen(
     Box(modifier = modifier.fillMaxSize()) {
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(bottom = 16.dp)
+            contentPadding = PaddingValues(bottom = LocalBottomBarPadding.current + 12.dp)
         ) {
             // 1. Header (SOS, Settings, Avatar, Name, Location, Bio, Edit Button)
             item(key = "header", contentType = "header") {

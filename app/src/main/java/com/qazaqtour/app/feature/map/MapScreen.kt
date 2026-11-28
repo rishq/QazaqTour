@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.map
 
+import com.qazaqtour.app.core.ui.components.LocalBottomBarPadding
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.foundation.layout.offset
 import androidx.compose.ui.unit.IntOffset
@@ -420,8 +421,16 @@ fun MapScreen(
         }
     }
 
+    val barPadding = LocalBottomBarPadding.current
+    val barPaddingPx = with(LocalDensity.current) { barPadding.roundToPx() }
+    LaunchedEffect(mapLibreMap, barPaddingPx) {
+        mapLibreMap?.uiSettings?.apply {
+            setLogoMargins(logoMarginLeft, logoMarginTop, logoMarginRight, barPaddingPx)
+            setAttributionMargins(attributionMarginLeft, attributionMarginTop, attributionMarginRight, barPaddingPx)
+        }
+    }
     val controlsBottomPadding by animateDpAsState(
-        targetValue = if (state.routeDestination != null) 270.dp else 16.dp,
+        targetValue = barPadding + if (state.routeDestination != null) 270.dp else 16.dp,
         label = "mapControlsPadding"
     )
 
@@ -690,7 +699,7 @@ fun MapScreen(
                         )
                     }
                 },
-                modifier = Modifier.align(Alignment.BottomCenter)
+                modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = barPadding)
             )
         }
 
