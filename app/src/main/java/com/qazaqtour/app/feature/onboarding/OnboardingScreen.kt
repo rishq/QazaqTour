@@ -103,6 +103,7 @@ fun OnboardingScreen(
                 Text(
                     text = stringResource(item.titleRes),
                     fontSize = 26.sp,
+                    lineHeight = 32.sp,
                     fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.onBackground,
                     textAlign = TextAlign.Center

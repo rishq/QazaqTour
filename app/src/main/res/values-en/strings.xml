@@ -262,7 +262,7 @@ Recommended: \"%1$s\" (%2$s).
     <string name="onboarding_skip">Skip</string>
     <string name="onboarding_start_btn">Start Journey</string>
     <string name="onboarding_title_1">Discover Kazakhstan Mountains</string>
-    <string name="onboarding_title_2">Works 100%% Offline</string>
+    <string name="onboarding_title_2">Works fully offline</string>
     <string name="onboarding_title_3">Protect Nature Together</string>
     <string name="osm_query_almaty">Almaty canyon gorge</string>
     <string name="osm_query_burabay">Burabay mountain</string>
