@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
+import android.app.PendingIntent
 import android.app.Service
 import android.content.Context
 import android.content.Intent
@@ -38,10 +39,8 @@ class TrackingForegroundService : Service() {
         super.onCreate()
         fusedLocationClient = LocationServices.getFusedLocationProviderClient(this)
         createNotificationChannel()
-        TrackingSessionStore.load(this)?.let { (points, paused) ->
-            _recordedPoints.value = points
-            isPaused = paused
-        }
+        restoreSession(this)
+        isPaused = _sessionPaused.value
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -59,9 +58,12 @@ class TrackingForegroundService : Service() {
             }
             ACTION_PAUSE -> {
                 isPaused = true
+                _sessionPaused.value = true
                 stopLocationUpdates()
                 TrackingSessionStore.save(this, _recordedPoints.value, paused = true)
-                updateNotification(pausedText, title)
+                // PAUSE arrives via startForegroundService(); startForeground() must be called
+                // again or the system kills the app if the service was (re)created for it.
+                if (!enterForeground(pausedText, title)) stopSelf()
                 return START_STICKY
             }
             else -> {
@@ -71,11 +73,12 @@ class TrackingForegroundService : Service() {
                     return START_STICKY
                 }
                 isPaused = false
-                val notification = buildNotification(activeText, title)
-                ServiceCompat.startForeground(
-                    this, NOTIFICATION_ID, notification,
-                    ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION
-                )
+                _sessionPaused.value = false
+                if (!enterForeground(activeText, title)) {
+                    // Background restarts of a location FGS are blocked on Android 12+.
+                    stopSelf()
+                    return START_NOT_STICKY
+                }
                 startLocationUpdates()
                 return START_STICKY
             }
@@ -163,11 +166,22 @@ class TrackingForegroundService : Service() {
         manager.notify(NOTIFICATION_ID, buildNotification(text, title))
     }
 
+    private fun enterForeground(text: String, title: String): Boolean = runCatching {
+        ServiceCompat.startForeground(
+            this, NOTIFICATION_ID, buildNotification(text, title),
+            ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION
+        )
+    }.isSuccess
+
     private fun buildNotification(text: String, title: String = "QazaqTour Tracker"): Notification {
+        val openApp = packageManager.getLaunchIntentForPackage(packageName)?.let {
+            PendingIntent.getActivity(this, 0, it, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
+        }
         return NotificationCompat.Builder(this, CHANNEL_ID)
             .setContentTitle(title)
             .setContentText(text)
             .setSmallIcon(android.R.drawable.ic_menu_mylocation)
+            .setContentIntent(openApp)
             .setOngoing(true)
             .build()
     }
@@ -190,10 +204,24 @@ class TrackingForegroundService : Service() {
             _recordedPoints.value = _recordedPoints.value + point
         }
 
+        private val _sessionPaused = MutableStateFlow(false)
+        /** Whether the current (possibly restored) session is paused. */
+        val sessionPaused: StateFlow<Boolean> = _sessionPaused.asStateFlow()
+
         fun snapshotPoints(): List<GeoPoint> = _recordedPoints.value
+
+        /** Reloads a session persisted before process death; no-op if one is already in memory. */
+        fun restoreSession(context: Context) {
+            if (_recordedPoints.value.isNotEmpty()) return
+            TrackingSessionStore.load(context)?.let { (points, paused) ->
+                _recordedPoints.value = points
+                _sessionPaused.value = paused
+            }
+        }
 
         fun clearPoints(context: Context? = null) {
             _recordedPoints.value = emptyList()
+            _sessionPaused.value = false
             if (context != null) TrackingSessionStore.clear(context)
         }
 

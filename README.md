@@ -23,7 +23,7 @@
 * **Локальные данные:** Room Database, Preferences DataStore.
 * **Сеть:** Retrofit 2, OkHttp 3, Kotlinx Serialization.
 * **Карты & Геолокация:** MapLibre Maps SDK (`org.maplibre.gl:android-sdk`), Google Play Services Location (`FusedLocationProviderClient`).
-* **ИИ:** Google Gemini 2.5 Flash API.
+* **ИИ:** Google Gemini API (`gemini-flash-lite-latest`).
 
 ---
 
@@ -38,7 +38,7 @@
    ```properties
    GEMINI_API_KEY=your_gemini_api_key
    ```
-5. Запустите сборку:
+4. Запустите сборку (нужен JDK 17; `JAVA_HOME` должен указывать на корень JDK, а не на `bin`):
    ```bash
    ./gradlew assembleDebug
    ```

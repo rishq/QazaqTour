@@ -60,6 +60,7 @@ import com.qazaqtour.app.core.ui.components.LoadingView
 import com.qazaqtour.app.core.ui.components.TrailCard
 import com.qazaqtour.app.core.ui.state.UiState
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -89,7 +90,9 @@ data class CatalogUiState(
 )
 
 class CatalogViewModel(
-    private val trailRepository: TrailRepository
+    private val trailRepository: TrailRepository,
+    /** Localized region name, so searching "Алматы"/"Almaty" matches the region. */
+    private val regionLabel: (Region) -> String = { it.name }
 ) : ViewModel() {
 
     private val _searchQuery = MutableStateFlow("")
@@ -97,16 +100,21 @@ class CatalogViewModel(
     private val _selectedDifficulty = MutableStateFlow<Difficulty?>(null)
     private val _isDiscoveringOsm = MutableStateFlow(false)
     private val _discoveryEvent = MutableStateFlow<DiscoveryEvent?>(null)
-    private val _retryTrigger = MutableStateFlow(0)
     private val _uiState = MutableStateFlow(CatalogUiState())
     val uiState: StateFlow<CatalogUiState> = _uiState.asStateFlow()
+    private var observeJob: Job? = null
 
     init {
         viewModelScope.launch {
-            trailRepository.seedDatabaseIfEmpty()
+            runCatching { trailRepository.seedDatabaseIfEmpty() }
         }
+        observe()
+    }
 
-        viewModelScope.launch {
+    // `catch` completes the flow, so retry must re-subscribe rather than poke a trigger.
+    private fun observe() {
+        observeJob?.cancel()
+        observeJob = viewModelScope.launch {
             combine(
                 trailRepository.allTrails,
                 trailRepository.allTrailRatingStats,
@@ -114,8 +122,7 @@ class CatalogViewModel(
                 _selectedRegion,
                 _selectedDifficulty,
                 _isDiscoveringOsm,
-                _discoveryEvent,
-                _retryTrigger
+                _discoveryEvent
             ) { args: Array<Any?> ->
                 @Suppress("UNCHECKED_CAST")
                 val trails = args[0] as List<Trail>
@@ -133,7 +140,8 @@ class CatalogViewModel(
                     filtered = filtered.filter { trail ->
                         val nameMatch = trail.name.lowercase().replace('ё', 'е').contains(normalizedQuery)
                         val descMatch = trail.description.lowercase().replace('ё', 'е').contains(normalizedQuery)
-                        val regionMatch = trail.region.name.lowercase().contains(normalizedQuery)
+                        val regionMatch = trail.region.name.lowercase().contains(normalizedQuery) ||
+                            regionLabel(trail.region).lowercase().replace('ё', 'е').contains(normalizedQuery)
                         nameMatch || descMatch || regionMatch
                     }
                 }
@@ -183,13 +191,15 @@ class CatalogViewModel(
     }
 
     fun retry() {
-        _retryTrigger.update { it + 1 }
+        _uiState.update { it.copy(trailsState = UiState.Loading) }
         viewModelScope.launch {
-            trailRepository.seedDatabaseIfEmpty()
+            runCatching { trailRepository.seedDatabaseIfEmpty() }
+            observe()
         }
     }
 
     fun discoverMoreFromOsm() {
+        if (_isDiscoveringOsm.value) return
         val targetRegion = _selectedRegion.value ?: Region.ALMATY
         viewModelScope.launch {
             _isDiscoveringOsm.value = true

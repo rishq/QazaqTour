@@ -110,3 +110,24 @@ Live manual validation was executed on AVD `qazaqtour_test` (`Pixel 6, Android 1
 | 9 | Detail Screen | Tap "Подробнее →" on Aksu-Zhabagly | Header "Детали маршрута", region "Южный Казахстан", elevation profile, eco fee | Opened detail screen with full trail metrics and elevation chart | P0 | Verified | `shots/11_detail_screen.png` |
 | 10 | Navigation Back | Tap Back button on Trail Detail | Returns to Catalog without closing app | Cleanly returned to Catalog screen | P0 | Verified | `shots/12_back_to_catalog.png` |
 
+---
+
+## 6. Phase 5 — Graph-Guided Review (2026-11-28)
+
+Code graph: `app/graphify-out/` (`GRAPH_REPORT.md`, `graph.html`). Refresh with `graphify update app` after code changes.
+
+| # | Area | Issue | Fix |
+|---|---|---|---|
+| 1 | `TrackingForegroundService` | `ACTION_PAUSE` arrives via `startForegroundService()` but never called `startForeground()`. If the service was recreated for it, the system kills the app. Sticky restarts could also throw `ForegroundServiceStartNotAllowedException`. | PAUSE re-enters foreground with the paused notification. `startForeground` failures stop the service instead of crashing. Tapping the notification opens the app. |
+| 2 | Tracker metrics | On resume, the first fix was measured from the last fix before the pause, so a straight line across the paused gap was added to distance and elevation. | `TrackMetricsCalculator.breakSegment()` runs on resume (unit-tested). |
+| 3 | Tracker restore | After process death the UI read only in-memory points (empty), dropped the paused flag and reset the timer to 0. The persisted session was ignored until the service happened to restart. | The VM restores the session from disk with its paused state and approximate elapsed time, and restarts the service if the session was active. |
+| 4 | Tracker save | A double tap on Stop saved duplicate activities. Published tracks were always tagged `Region.ALMATY`. | Save is guarded. The region comes from the nearest catalog trail. |
+| 5 | Navigation | Elevation gain counted the altitude change accumulated during a pause. | The altitude anchor resets on resume. |
+| 6 | Catalog | `.catch {}` completes the flow, so `retry()` after an error did nothing. Region search matched only enum names (`ALMATY`). Repeated taps on "Discover" ran overlapping requests. | `retry()` re-subscribes. Search matches localized region names. Discovery is guarded. |
+| 7 | App start | An uncaught exception in `AppInitializer` killed the process. Trails were seeded only when the Catalog VM was created. | Startup work is wrapped and logged, and seeding runs at app start. |
+| 8 | `MainActivity` | `startDestination` was recomputed after onboarding finished, which rebuilt the NavHost graph. | Computed once with `remember`. |
+| 9 | Theme | The light and dark schemes left container and surfaceVariant roles undefined, so M3's default purple showed through (e.g. the AI advisor card). | Green-tinted container, surfaceVariant and outline roles for both schemes. |
+| 10 | Bottom bar and tracker chip | Hardcoded light colours (grey text at about 4.6:1, poor in dark mode). Tabs had no selected/tab semantics. Icons and labels were announced twice. | Theme roles. `selectable(role = Tab)` in a `selectableGroup`. 48dp minimum target. Decorative icons have null descriptions. |
+
+Gate: `testDebugUnitTest` 70/70 passed, `assembleDebug` passed, `lintDebug` 0 errors.
+

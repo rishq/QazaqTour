@@ -6,8 +6,11 @@ import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -467,11 +470,12 @@ private fun FloatingIslandBottomBar(
             shape = RoundedCornerShape(28.dp),
             color = MaterialTheme.colorScheme.surface.copy(alpha = 0.97f),
             shadowElevation = 10.dp,
-            border = BorderStroke(0.5.dp, Color.Black.copy(alpha = 0.08f))
+            border = BorderStroke(0.5.dp, MaterialTheme.colorScheme.outlineVariant)
         ) {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
+                    .selectableGroup()
                     .padding(horizontal = 6.dp, vertical = 6.dp),
                 horizontalArrangement = Arrangement.SpaceEvenly,
                 verticalAlignment = Alignment.CenterVertically
@@ -480,12 +484,16 @@ private fun FloatingIslandBottomBar(
                     val selected = item.route.substringBefore("?") == currentRouteBase
                     val title = stringResource(item.titleRes)
                     val pillColor by animateColorAsState(
-                        targetValue = if (selected) Color(0xFFDDEBDD) else Color.Transparent,
+                        targetValue = if (selected) MaterialTheme.colorScheme.secondaryContainer else Color.Transparent,
                         animationSpec = spring(stiffness = Spring.StiffnessMediumLow),
                         label = "pillColor"
                     )
                     val contentColor by animateColorAsState(
-                        targetValue = if (selected) Color(0xFF1B5E20) else Color(0xFF757575),
+                        targetValue = if (selected) {
+                            MaterialTheme.colorScheme.onSecondaryContainer
+                        } else {
+                            MaterialTheme.colorScheme.onSurfaceVariant
+                        },
                         label = "contentColor"
                     )
                     val scale by animateFloatAsState(
@@ -500,10 +508,13 @@ private fun FloatingIslandBottomBar(
                     Column(
                         modifier = Modifier
                             .weight(1f)
-                            .clickable(
+                            .selectable(
+                                selected = selected,
+                                role = Role.Tab,
                                 interactionSource = remember { MutableInteractionSource() },
                                 indication = null
                             ) { onItemClick(item) }
+                            .heightIn(min = 48.dp)
                             .padding(vertical = 3.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.Center
@@ -518,7 +529,8 @@ private fun FloatingIslandBottomBar(
                             item.icon?.let { icon ->
                                 Icon(
                                     imageVector = icon,
-                                    contentDescription = title,
+                                    // The label below already names the tab; avoid double announcement.
+                                    contentDescription = null,
                                     tint = contentColor,
                                     modifier = Modifier
                                         .size(22.dp)

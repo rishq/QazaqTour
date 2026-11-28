@@ -8,6 +8,7 @@ import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.domain.repository.SettingsRepository
@@ -44,7 +45,11 @@ class MainActivity : AppCompatActivity() {
                     LocalMapDarkTheme provides isDark
                 ) {
                     onboardingSeen?.let { seen ->
-                        val startDestination = if (seen) Screen.Catalog.route else Screen.Onboarding.route
+                        // Decide once: finishing onboarding flips the pref, and a changed
+                        // startDestination would rebuild the NavHost graph and reset the back stack.
+                        val startDestination = remember {
+                            if (seen) Screen.Catalog.route else Screen.Onboarding.route
+                        }
                         QazaqTourAppNavigation(startDestination = startDestination)
                     }
                 }

@@ -1,6 +1,8 @@
 package com.qazaqtour.app
 
 import android.app.Application
+import android.util.Log
+import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.di.appModule
 import com.qazaqtour.app.core.domain.util.AppInitializer
 import kotlinx.coroutines.CoroutineScope
@@ -22,6 +24,7 @@ import okhttp3.OkHttpClient
 class QazaqTourApp : Application(), ImageLoaderFactory {
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val appInitializer: AppInitializer by inject()
+    private val trailRepository: TrailRepository by inject()
 
     override fun onCreate() {
         super.onCreate()
@@ -32,7 +35,11 @@ class QazaqTourApp : Application(), ImageLoaderFactory {
             modules(appModule)
         }
         appScope.launch {
-            appInitializer.initialize()
+            // An uncaught failure here would crash the whole process on startup.
+            runCatching { trailRepository.seedDatabaseIfEmpty() }
+                .onFailure { Log.e("QazaqTourApp", "Trail seeding failed", it) }
+            runCatching { appInitializer.initialize() }
+                .onFailure { Log.e("QazaqTourApp", "App initialization failed", it) }
         }
     }
 

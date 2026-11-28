@@ -197,6 +197,7 @@ class NavigationViewModel(
             pausedAtMillis?.let { totalPausedMillis += now - it }
             pausedAtMillis = null
             resetNextFix = true
+            lastAltitude = null
         } else {
             pausedAtMillis = now
         }

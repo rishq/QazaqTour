@@ -37,7 +37,16 @@ private val LightColorScheme = lightColorScheme(
     onPrimary = Color.White,
     onSecondary = Color.White,
     onBackground = TextDark,
-    onSurface = TextDark
+    onSurface = TextDark,
+    // Without these, M3 falls back to its default purple palette for containers.
+    primaryContainer = Color(0xFFC8E6C9),
+    onPrimaryContainer = Color(0xFF0B3D0F),
+    secondaryContainer = Color(0xFFDDEBDD),
+    onSecondaryContainer = MountainGreenPrimary,
+    surfaceVariant = Color(0xFFEEF2EC),
+    onSurfaceVariant = Color(0xFF5A6159),
+    outline = Color(0xFF8A9388),
+    outlineVariant = Color(0xFFE8ECE8)
 )
 
 private val DarkColorScheme = darkColorScheme(
@@ -49,7 +58,15 @@ private val DarkColorScheme = darkColorScheme(
     onPrimary = Color.Black,
     onSecondary = Color.White,
     onBackground = Color(0xFFE0E0E0),
-    onSurface = Color(0xFFE0E0E0)
+    onSurface = Color(0xFFE0E0E0),
+    primaryContainer = MountainGreenPrimary,
+    onPrimaryContainer = Color(0xFFC8E6C9),
+    secondaryContainer = Color(0xFF2A3B2B),
+    onSecondaryContainer = Color(0xFFC8E6C9),
+    surfaceVariant = Color(0xFF2A2F2A),
+    onSurfaceVariant = Color(0xFFBFC8BD),
+    outline = Color(0xFF8A9388),
+    outlineVariant = Color(0xFF3A403A)
 )
 
 val QazaqTourTypography = Typography(

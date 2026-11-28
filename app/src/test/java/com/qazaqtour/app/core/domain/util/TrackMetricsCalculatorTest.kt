@@ -100,4 +100,19 @@ class TrackMetricsCalculatorTest {
         assertEquals(0.0, metrics.distanceMeters, 0.001)
         assertEquals(0.0, metrics.elevationGainMeters, 0.001)
     }
+
+    @Test
+    fun `breakSegment keeps totals but does not bridge the paused gap`() {
+        val pt1 = GeoPoint(43.1287, 77.0805, 2000.0, 5.0f, 1000L)
+        val pt2 = GeoPoint(43.1300, 77.0820, 2020.0, 5.0f, 2000L)
+        calculator.processPoint(pt1)
+        val beforePause = calculator.processPoint(pt2)
+
+        calculator.breakSegment()
+        // Resumed ~8 km away and 500 m higher: neither should be counted.
+        val resumed = calculator.processPoint(GeoPoint(43.2000, 77.1500, 2520.0, 5.0f, 9000L))
+
+        assertEquals(beforePause.distanceMeters, resumed.distanceMeters, 0.001)
+        assertEquals(beforePause.elevationGainMeters, resumed.elevationGainMeters, 0.001)
+    }
 }

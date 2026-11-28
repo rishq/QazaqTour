@@ -14,6 +14,7 @@ import com.qazaqtour.app.core.data.repository.RoutingRepository
 import com.qazaqtour.app.core.data.repository.TrackingRepository
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.util.TrackMetricsCalculator
+import com.qazaqtour.app.core.ui.model.labelRes
 import com.qazaqtour.app.feature.advisor.AiAdvisorViewModel
 import com.qazaqtour.app.feature.advisor.AiTrailAdvisor
 import com.qazaqtour.app.feature.auth.AuthViewModel
@@ -174,7 +175,10 @@ val appModule = module {
 
     // ViewModels
     viewModel { AuthViewModel(get(), get()) }
-    viewModel { CatalogViewModel(get()) }
+    viewModel {
+        val context = androidContext()
+        CatalogViewModel(get()) { region -> context.getString(region.labelRes) }
+    }
     viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get(), get(), get(), get()) }
     viewModel { MapViewModel(get(), get(), get()) }
     viewModel { (args: com.qazaqtour.app.feature.navigation.NavigationArgs) ->
@@ -189,7 +193,7 @@ val appModule = module {
             trackingRepository = get()
         )
     }
-    viewModel { TrackerViewModel(get(), get(), get()) }
+    viewModel { TrackerViewModel(get(), get(), get(), androidContext()) }
     viewModel { (activityId: Long) ->
         com.qazaqtour.app.feature.activity.ActivityDetailViewModel(
             activityId = activityId,

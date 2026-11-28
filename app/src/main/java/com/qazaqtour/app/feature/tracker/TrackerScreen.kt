@@ -63,12 +63,16 @@ import com.qazaqtour.app.core.domain.model.GeoPoint
 import com.qazaqtour.app.core.domain.model.Region
 import com.qazaqtour.app.core.domain.model.TrackMetrics
 import com.qazaqtour.app.core.domain.repository.ActivityRepository
+import com.qazaqtour.app.core.domain.util.GeoMath
 import com.qazaqtour.app.core.domain.util.TrackMetricsCalculator
 import com.qazaqtour.app.core.domain.util.VoiceGuide
 import com.qazaqtour.app.core.ui.theme.EcoRed
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -93,7 +97,8 @@ data class TrackerUiState(
 class TrackerViewModel(
     private val trackingRepository: TrackingRepository,
     private val trailRepository: TrailRepository,
-    private val activityRepository: ActivityRepository
+    private val activityRepository: ActivityRepository,
+    private val appContext: Context
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(TrackerUiState())
@@ -102,11 +107,15 @@ class TrackerViewModel(
     private val calculator = TrackMetricsCalculator()
     private var processedPointCount = 0
     private var startedAtMillis: Long = 0
+    private var isSaving = false
 
     init {
         // Recover an in-progress session after process death / configuration change.
-        val restored = TrackingForegroundService.snapshotPoints()
-        if (restored.isNotEmpty()) {
+        viewModelScope.launch {
+            withContext(Dispatchers.IO) { TrackingForegroundService.restoreSession(appContext) }
+            val restored = TrackingForegroundService.snapshotPoints()
+            if (restored.isEmpty() || _uiState.value.isRecording) return@launch
+            val paused = TrackingForegroundService.sessionPaused.value
             var restoredMetrics = TrackMetrics()
             restored.forEach { restoredMetrics = calculator.processPoint(it) }
             processedPointCount = restored.size
@@ -114,11 +123,15 @@ class TrackerViewModel(
             _uiState.update {
                 it.copy(
                     isRecording = true,
-                    isPaused = false,
+                    isPaused = paused,
+                    // Approximation: wall-clock span of the recorded fixes.
+                    elapsedSeconds = (restored.last().timestampMillis - startedAtMillis) / 1000,
                     lastPoint = restored.last(),
                     metrics = restoredMetrics
                 )
             }
+            // The service may have been killed with the process; resume it (idempotent if alive).
+            if (!paused) sendServiceCommand(appContext, TrackingForegroundService.ACTION_START)
         }
 
         viewModelScope.launch {
@@ -171,14 +184,7 @@ class TrackerViewModel(
         startedAtMillis = System.currentTimeMillis()
 
         TrackingForegroundService.clearPoints(context)
-        val startTitle = context.getString(R.string.tracker_service_title)
-        val activeText = context.getString(R.string.tracker_service_active)
-        val intent = Intent(context, TrackingForegroundService::class.java).apply {
-            action = TrackingForegroundService.ACTION_START
-            putExtra(TrackingForegroundService.EXTRA_TITLE, startTitle)
-            putExtra(TrackingForegroundService.EXTRA_TEXT, activeText)
-        }
-        ContextCompat.startForegroundService(context, intent)
+        sendServiceCommand(context, TrackingForegroundService.ACTION_START)
 
         _uiState.update {
             it.copy(
@@ -194,20 +200,29 @@ class TrackerViewModel(
 
     fun pauseTracking(context: Context) {
         val nextPaused = !_uiState.value.isPaused
-        val pauseTitle = context.getString(R.string.tracker_service_title)
-        val pausedText = context.getString(R.string.tracker_service_paused)
-        val activeText = context.getString(R.string.tracker_service_active)
-        val intent = Intent(context, TrackingForegroundService::class.java).apply {
-            action = if (nextPaused) TrackingForegroundService.ACTION_PAUSE else TrackingForegroundService.ACTION_START
-            putExtra(TrackingForegroundService.EXTRA_TITLE, pauseTitle)
-            putExtra(TrackingForegroundService.EXTRA_PAUSED_TEXT, pausedText)
-            putExtra(TrackingForegroundService.EXTRA_TEXT, activeText)
-        }
-        ContextCompat.startForegroundService(context, intent)
+        // Movement while paused must not be bridged into one straight-line step on resume.
+        if (!nextPaused) calculator.breakSegment()
+        sendServiceCommand(
+            context,
+            if (nextPaused) TrackingForegroundService.ACTION_PAUSE else TrackingForegroundService.ACTION_START
+        )
         _uiState.update { it.copy(isPaused = nextPaused) }
     }
 
+    private fun sendServiceCommand(context: Context, action: String) {
+        val intent = Intent(context, TrackingForegroundService::class.java).apply {
+            this.action = action
+            putExtra(TrackingForegroundService.EXTRA_TITLE, context.getString(R.string.tracker_service_title))
+            putExtra(TrackingForegroundService.EXTRA_TEXT, context.getString(R.string.tracker_service_active))
+            putExtra(TrackingForegroundService.EXTRA_PAUSED_TEXT, context.getString(R.string.tracker_service_paused))
+        }
+        ContextCompat.startForegroundService(context, intent)
+    }
+
     fun stopAndSaveTracking(context: Context, publishToCatalog: Boolean = false) {
+        // Guard against double taps creating duplicate activities.
+        if (isSaving || !_uiState.value.isRecording) return
+        isSaving = true
         // Snapshot before sending STOP: the service removes the location callback on STOP,
         // so reading afterwards can race with the final in-flight fixes.
         val points = TrackingForegroundService.snapshotPoints()
@@ -242,7 +257,7 @@ class TrackerViewModel(
             if (publishToCatalog) {
                 trailRepository.publishRecordedTrackAsTrail(
                     title = title,
-                    region = Region.ALMATY,
+                    region = nearestRegion(points.firstOrNull()),
                     difficulty = if (distKm > 10.0) Difficulty.HARD else Difficulty.MODERATE,
                     distanceKm = distKm,
                     elevationGainMeters = elevM,
@@ -260,7 +275,16 @@ class TrackerViewModel(
                     savedActivityId = savedId
                 )
             }
-        }
+        }.invokeOnCompletion { isSaving = false }
+    }
+
+    /** Region of the catalog trail whose start is closest to [start]; Almaty if unknown. */
+    private suspend fun nearestRegion(start: GeoPoint?): Region {
+        if (start == null) return Region.ALMATY
+        return trailRepository.allTrails.first()
+            .filterNot { it.id.startsWith("user-") }
+            .minByOrNull { GeoMath.haversineMeters(start.latitude, start.longitude, it.startLat, it.startLon) }
+            ?.region ?: Region.ALMATY
     }
 
     fun reportEcoIncident() {
@@ -365,13 +389,13 @@ fun TrackerScreen(
                 else -> stringResource(R.string.tracker_status_searching)
             }
             Surface(
-                color = if (state.isRecording) Color(0xFFE8F5E9) else Color(0xFFEEEEEE),
+                color = if (state.isRecording) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceVariant,
                 shape = RoundedCornerShape(10.dp)
             ) {
                 Text(
                     text = statusText,
                     fontSize = 11.sp,
-                    color = if (state.isRecording) MountainGreenPrimary else Color.DarkGray,
+                    color = if (state.isRecording) MaterialTheme.colorScheme.onSecondaryContainer else MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
                 )
             }

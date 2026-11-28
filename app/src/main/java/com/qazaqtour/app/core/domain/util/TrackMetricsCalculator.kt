@@ -61,6 +61,15 @@ class TrackMetricsCalculator(
         return currentMetrics
     }
 
+    /**
+     * Starts a new segment (e.g. after a pause) while keeping accumulated totals,
+     * so movement during the gap is not counted as a straight-line step.
+     */
+    fun breakSegment() {
+        lastAccepted = null
+        lastElevationAnchor = null
+    }
+
     fun reset() {
         lastAccepted = null
         lastElevationAnchor = null
