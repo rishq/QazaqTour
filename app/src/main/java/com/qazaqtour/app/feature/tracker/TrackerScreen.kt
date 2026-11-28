@@ -78,9 +78,7 @@ import com.qazaqtour.app.core.domain.util.VoiceGuide
 import com.qazaqtour.app.core.ui.theme.EcoRed
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
 import com.qazaqtour.app.core.ui.theme.TextMuted
-import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.withContext
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -121,7 +119,7 @@ class TrackerViewModel(
     init {
         // Recover an in-progress session after process death / configuration change.
         viewModelScope.launch {
-            withContext(Dispatchers.IO) { TrackingForegroundService.restoreSession(appContext) }
+            TrackingForegroundService.restoreSession(appContext)
             val restored = TrackingForegroundService.snapshotPoints()
             if (restored.isEmpty() || _uiState.value.isRecording) return@launch
             val paused = TrackingForegroundService.sessionPaused.value

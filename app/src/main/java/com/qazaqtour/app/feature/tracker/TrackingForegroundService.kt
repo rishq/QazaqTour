@@ -1,5 +1,11 @@
 package com.qazaqtour.app.feature.tracker
 
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.launch
 import com.qazaqtour.app.R
 import android.annotation.SuppressLint
 import android.app.Notification
@@ -34,14 +40,16 @@ class TrackingForegroundService : Service() {
 
     private lateinit var fusedLocationClient: FusedLocationProviderClient
     private var locationCallback: LocationCallback? = null
-    private var isPaused = false
+    private val serviceScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    private lateinit var restore: Job
+    private var latestStartId = 0
 
     override fun onCreate() {
         super.onCreate()
         fusedLocationClient = LocationServices.getFusedLocationProviderClient(this)
         createNotificationChannel()
-        restoreSession(this)
-        isPaused = _sessionPaused.value
+        // The disk read runs on IO; every command waits for it before touching the session.
+        restore = serviceScope.launch { restoreSession(applicationContext) }
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -49,42 +57,61 @@ class TrackingForegroundService : Service() {
         val activeText = intent?.getStringExtra(EXTRA_TEXT) ?: getString(R.string.tracker_service_active)
         val pausedText = intent?.getStringExtra(EXTRA_PAUSED_TEXT) ?: getString(R.string.tracker_service_paused)
 
+        // startForeground() stays synchronous. Work that depends on the restored session
+        // runs afterwards, and only if no newer command has arrived.
+        latestStartId = startId
         when (intent?.action) {
             ACTION_STOP -> {
                 stopLocationUpdates()
-                TrackingSessionStore.save(this, _recordedPoints.value, paused = false)
-                stopForeground(STOP_FOREGROUND_REMOVE)
-                stopSelf()
+                serviceScope.launch {
+                    restore.join()
+                    _sessionPaused.value = false
+                    persist().join()
+                    if (latestStartId != startId) return@launch
+                    stopForeground(STOP_FOREGROUND_REMOVE)
+                    stopSelf(startId)
+                }
                 return START_NOT_STICKY
             }
             ACTION_PAUSE -> {
-                isPaused = true
                 _sessionPaused.value = true
                 stopLocationUpdates()
-                TrackingSessionStore.save(this, _recordedPoints.value, paused = true)
                 // PAUSE arrives via startForegroundService(); startForeground() must be called
                 // again or the system kills the app if the service was (re)created for it.
-                if (!enterForeground(pausedText, title)) stopSelf()
+                val inForeground = enterForeground(pausedText, title)
+                serviceScope.launch {
+                    restore.join()
+                    if (latestStartId != startId) return@launch
+                    _sessionPaused.value = true
+                    persist().join()
+                    if (!inForeground) stopSelf(startId)
+                }
                 return START_STICKY
             }
             else -> {
-                // A sticky restart with no explicit action must not silently resume a paused recording.
-                if (intent == null && isPaused) {
-                    if (!enterForeground(pausedText, title)) stopSelf()
-                    return START_STICKY
-                }
-                isPaused = false
-                _sessionPaused.value = false
                 if (!enterForeground(activeText, title)) {
                     // Background restarts of a location FGS are blocked on Android 12+.
                     stopSelf()
                     return START_NOT_STICKY
                 }
-                startLocationUpdates()
+                serviceScope.launch {
+                    restore.join()
+                    if (latestStartId != startId) return@launch
+                    // A sticky restart with no explicit action must not silently resume a paused recording.
+                    if (intent == null && _sessionPaused.value) {
+                        enterForeground(pausedText, title)
+                    } else {
+                        _sessionPaused.value = false
+                        startLocationUpdates()
+                    }
+                }
                 return START_STICKY
             }
         }
     }
+
+    private fun persist(): Job =
+        TrackingSessionStore.save(this) { _recordedPoints.value to _sessionPaused.value }
 
     @SuppressLint("MissingPermission")
     private fun startLocationUpdates() {
@@ -129,9 +156,7 @@ class TrackingForegroundService : Service() {
 
     private fun addFix(point: GeoPoint) {
         addPoint(point)
-        if (_recordedPoints.value.size % 5 == 0) {
-            TrackingSessionStore.save(this, _recordedPoints.value, isPaused)
-        }
+        if (_recordedPoints.value.size % 5 == 0) persist()
     }
 
     private fun stopLocationUpdates() {
@@ -145,6 +170,7 @@ class TrackingForegroundService : Service() {
 
     override fun onDestroy() {
         stopLocationUpdates()
+        serviceScope.cancel()
         super.onDestroy()
     }
 
@@ -206,16 +232,21 @@ class TrackingForegroundService : Service() {
 
         fun snapshotPoints(): List<GeoPoint> = _recordedPoints.value
 
+        /** Bumped by [clearPoints] so a read that started earlier cannot bring old points back. */
+        private var generation = 0
+
         /** Reloads a session persisted before process death; no-op if one is already in memory. */
-        fun restoreSession(context: Context) {
+        suspend fun restoreSession(context: Context) {
             if (_recordedPoints.value.isNotEmpty()) return
-            TrackingSessionStore.load(context)?.let { (points, paused) ->
-                _recordedPoints.value = points
-                _sessionPaused.value = paused
-            }
+            val before = generation
+            val (points, paused) = TrackingSessionStore.load(context) ?: return
+            if (generation != before || _recordedPoints.value.isNotEmpty()) return
+            _recordedPoints.value = points
+            _sessionPaused.value = paused
         }
 
         fun clearPoints(context: Context? = null) {
+            generation++
             _recordedPoints.value = emptyList()
             _sessionPaused.value = false
             if (context != null) TrackingSessionStore.clear(context)
