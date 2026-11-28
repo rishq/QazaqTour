@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.advisor
 
+import java.util.Locale
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.ui.text.style.TextOverflow
@@ -106,26 +107,36 @@ class AiTrailAdvisor(
             val contextTrails = catalog.joinToString("\n") {
                 val regName = str(it.region.labelRes)
                 val diffName = str(it.difficulty.labelRes)
+                val cellText = if (it.infrastructure.hasCellSignal) "yes" else "no"
+                val waterText = if (it.infrastructure.hasWaterSource) "yes" else "no"
+                val restroomsText = if (it.infrastructure.hasRestrooms) "yes" else "no"
                 "- ${it.name} ($regName): $diffName, ${it.distanceKm} km, " +
-                    "${it.durationMinutes} min, cell=${it.infrastructure.hasCellSignal}, restrooms=${it.infrastructure.hasRestrooms}, water=${it.infrastructure.hasWaterSource}"
+                    "${it.durationMinutes} min, cell_signal=$cellText, restrooms=$restroomsText, water_source=$waterText"
             }
-            val systemInstruction = "${str(R.string.advisor_system_instruction)}\nRespond in language: $langCode."
+            // The resource has a language slot; reading it without the argument throws.
+            val language = Locale(langCode).getDisplayLanguage(Locale.ENGLISH)
+            val systemInstruction = str(R.string.advisor_system_instruction, language)
             val prompt = "$systemInstruction\n\nCatalog:\n$contextTrails\n\nQuery: $userQuery"
 
             val response = api.generateContent(
                 apiKey = apiKey,
                 body = GeminiRequest(listOf(GeminiContent(listOf(GeminiPart(prompt)))))
             )
-            val apiText = response.candidates.firstOrNull()?.content?.parts?.firstOrNull()?.text
-            if (apiText != null) {
-                Result.success(AdvisorResponse(apiText, isOffline = false))
+            val rawText = response.candidates.firstOrNull()?.content?.parts?.firstOrNull()?.text
+            if (rawText != null) {
+                val cleanedText = rawText
+                    .replace(Regex("""\s*\(?cell\s*=\s*(false|true)\)?|\s*\(?cell_signal\s*=\s*(no|yes)\)?""", RegexOption.IGNORE_CASE), "")
+                    .trim()
+                Result.success(AdvisorResponse(cleanedText, isOffline = false))
             } else {
                 Result.success(AdvisorResponse(fallbackOfflineRecommendation(userQuery, catalog), isOffline = true))
             }
         }
     } catch (exception: CancellationException) {
         throw exception
-    } catch (_: Throwable) {
+    } catch (error: Throwable) {
+        // Type only: a silent fallback hid a crash here, and messages may carry request data.
+        runCatching { android.util.Log.w("AiTrailAdvisor", "Gemini request failed: ${error.javaClass.simpleName}") }
         Result.success(AdvisorResponse(fallbackOfflineRecommendation(userQuery, catalog), isOffline = true))
     }
 

@@ -82,18 +82,16 @@
     <string name="advisor_chip_water_prompt">Beautiful trail to a mountain lake with clean water</string>
     <string name="advisor_error_network">Failed to get recommendation. Check your network.</string>
     <string name="advisor_hint">Ask: \"Where to go with kids for half a day?\" or \"Tough 10 km hike\"...</string>
-    <string name="advisor_no_match">Trails temporarily unavailable.</string>
+    <string name="advisor_no_match">No trails found for your query. Try adjusting your search or region.</string>
     <string name="advisor_offline_mode">(Offline Database Mode)</string>
-    <string name="advisor_offline_recommendation">🏔️ Offline recommendation:
-Recommended: \"%1$s\" (%2$s).
+    <string name="advisor_offline_recommendation">\"%1$s\" (%2$s)
 • Difficulty: %3$s
 • Distance: %4$s
 • Cell Coverage: %5$s
-
-💡 Tip: Carry sufficient water and comfortable trekking shoes.</string>
+Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="advisor_send">Send</string>
     <string name="advisor_subtitle">Smart mountain trail recommendation for Kazakhstan</string>
-    <string name="advisor_system_instruction">You are an experienced QazaqTour mountain hiking guide for Kazakhstan. Select 1-2 suitable trails strictly from the list below. Specify estimated time, difficulty level, cell coverage, and 2 safety/gear tips. Respond concisely in language: %1$s. Do not use markdown asterisks (**) or raw markdown formatting.</string>
+    <string name="advisor_system_instruction">You are a QazaqTour mountain guide for Kazakhstan. Your SOLE purpose is mountain trails and tourism in Kazakhstan. If a question is NOT about hiking, mountains, outdoor activities, or tourism in Kazakhstan, politely decline in one short sentence: \"I can only help with mountain trails and tourism in Kazakhstan.\" Recommend 1-2 trails STRICTLY from the catalog below. Keep responses concise, direct, and structured. Mention time, difficulty, mobile coverage (plain words: yes/no, never technical terms like cell=false), and 1-2 safety tips. Language: %1$s. No markdown formatting (**).</string>
     <string name="advisor_title">QazaqTour AI Guide</string>
     <string name="app_name">QazaqTour</string>
     <string name="auth_desc">Save hiking history and share your experiences</string>
