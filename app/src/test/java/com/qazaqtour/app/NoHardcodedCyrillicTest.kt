@@ -8,7 +8,10 @@ import java.util.regex.Pattern
 class NoHardcodedCyrillicTest {
 
     private val allowlist = setOf(
-        "ReviewSeed.kt"
+        // Seed content is localized data, not UI copy: the Russian baseline lives here and the
+        // per-language variants sit next to it, both consumed through the app language.
+        "ReviewSeed.kt",
+        "ReviewSeedI18n.kt"
     )
 
     private val cyrillicStringPattern = Pattern.compile("\"([^\"\\\\]*(\\\\.[^\"\\\\]*)*[\\u0400-\\u04FF]+[^\"\\\\]*(\\\\.[^\"\\\\]*)*)\"")

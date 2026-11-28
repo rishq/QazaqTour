@@ -10,6 +10,7 @@ import com.qazaqtour.app.core.data.repository.RoutingRepository
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.domain.model.RoutePlan
 import com.qazaqtour.app.core.domain.model.TravelMode
+import com.qazaqtour.app.core.domain.util.AppLanguage
 import com.qazaqtour.app.core.ui.model.TrailPresentation
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
@@ -348,7 +349,12 @@ class MapViewModel(
     private fun OverpassElement.toMapPlace(): MapPlace? {
         val placeLat = lat ?: center?.lat ?: return null
         val placeLon = lon ?: center?.lon ?: return null
-        val name = tags["name:ru"] ?: tags["name"] ?: tags["name:en"] ?: return null
+        val langCode = AppLanguage.current().code
+        val name = tags["name:$langCode"]
+            ?: tags["name:en"]
+            ?: tags["name:ru"]
+            ?: tags["name"]
+            ?: return null
         val category = when {
             tags["historic"] != null -> PlaceCategory.HISTORY
             tags["boundary"] == "national_park" ||
@@ -358,9 +364,10 @@ class MapViewModel(
             tags["natural"] == "water" -> PlaceCategory.LAKE
             else -> PlaceCategory.ATTRACTION
         }
-        val description = tags["description:ru"]
-            ?: tags["description"]
+        val description = tags["description:$langCode"]
             ?: tags["description:en"]
+            ?: tags["description:ru"]
+            ?: tags["description"]
             ?: ""
         return MapPlace(
             id = "osm-$id",

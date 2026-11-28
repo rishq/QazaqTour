@@ -2,6 +2,7 @@ package com.qazaqtour.app
 
 import android.app.Application
 import android.util.Log
+import com.qazaqtour.app.core.data.local.UserPreferencesDataStore
 import com.qazaqtour.app.core.data.repository.TrailRepository
 import com.qazaqtour.app.core.di.appModule
 import com.qazaqtour.app.core.domain.util.AppInitializer
@@ -25,6 +26,7 @@ class QazaqTourApp : Application(), ImageLoaderFactory {
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val appInitializer: AppInitializer by inject()
     private val trailRepository: TrailRepository by inject()
+    private val preferences: UserPreferencesDataStore by inject()
 
     override fun onCreate() {
         super.onCreate()
@@ -36,6 +38,8 @@ class QazaqTourApp : Application(), ImageLoaderFactory {
         }
         appScope.launch {
             // An uncaught failure here would crash the whole process on startup.
+            runCatching { preferences.syncLanguageWithPlatform() }
+                .onFailure { Log.e("QazaqTourApp", "Language sync failed", it) }
             runCatching { trailRepository.preloadI18n() }
                 .onFailure { Log.e("QazaqTourApp", "i18n preload failed", it) }
             runCatching { trailRepository.seedDatabaseIfEmpty() }

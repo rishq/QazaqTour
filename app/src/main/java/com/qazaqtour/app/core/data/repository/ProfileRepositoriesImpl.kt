@@ -8,6 +8,7 @@ import com.qazaqtour.app.core.data.local.AchievementDao
 import com.qazaqtour.app.core.data.local.EcoReportDao
 import com.qazaqtour.app.core.data.local.ListWithCount
 import com.qazaqtour.app.core.data.local.RecordedTrackEntity
+import com.qazaqtour.app.core.data.local.ReviewSeedI18n
 import com.qazaqtour.app.core.data.local.TrackDao
 import com.qazaqtour.app.core.data.local.TrailCompletionDao
 import com.qazaqtour.app.core.data.local.TrailCompletionEntity
@@ -48,6 +49,7 @@ import com.qazaqtour.app.core.domain.util.AchievementEngine
 import com.qazaqtour.app.core.domain.util.AchievementProgress
 import com.qazaqtour.app.core.domain.util.AchievementSnapshot
 import com.qazaqtour.app.core.domain.util.ActivityMetricsCalculator
+import com.qazaqtour.app.core.domain.util.AppLanguage
 import com.qazaqtour.app.core.domain.util.GpxExporter
 import com.qazaqtour.app.core.domain.util.ImageProcessor
 import com.qazaqtour.app.core.domain.util.UnitSystem
@@ -493,17 +495,22 @@ class ReviewsRepositoryImpl(
 
     override fun averageRating(trailId: String): Flow<Double> = trailReviewDao.getAverageRating(trailId)
 
-    private fun TrailReviewEntity.toDomain(): Review = Review(
-        id = id,
-        userId = userId,
-        trailId = trailId,
-        authorName = authorName,
-        rating = rating,
-        text = text,
-        visitedAtMillis = visitedAtMillis,
-        createdAtMillis = createdAtMillis,
-        isSeed = isSeed == 1
-    )
+    private fun TrailReviewEntity.toDomain(): Review {
+        // Demo reviews are stored once in the Russian baseline; swap in the wording that
+        // matches the current app language so they follow the rest of the UI.
+        val seedText = if (isSeed == 1) ReviewSeedI18n.forSeed(id, AppLanguage.current().code) else null
+        return Review(
+            id = id,
+            userId = userId,
+            trailId = trailId,
+            authorName = seedText?.authorName ?: authorName,
+            rating = rating,
+            text = seedText?.text ?: text,
+            visitedAtMillis = visitedAtMillis,
+            createdAtMillis = createdAtMillis,
+            isSeed = isSeed == 1
+        )
+    }
 }
 
 class PhotosRepositoryImpl(

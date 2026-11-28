@@ -9,8 +9,10 @@ import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import androidx.datastore.preferences.core.emptyPreferences
+import com.qazaqtour.app.core.domain.util.AppLanguage
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import java.io.IOException
 
@@ -81,6 +83,19 @@ class UserPreferencesDataStore(private val context: Context) {
         context.dataStore.edit { prefs ->
             prefs[KEY_LANGUAGE] = langCode
         }
+    }
+
+    /**
+     * Keeps the stored preference in step with the locale the UI actually renders with.
+     *
+     * The per-app language can also be changed from the OS settings screen, which bypasses the
+     * in-app picker and leaves the stored value stale. Content and the settings screen both read
+     * this value, so mirror the platform locale whenever one is pinned.
+     */
+    suspend fun syncLanguageWithPlatform() {
+        if (!AppLanguage.hasExplicitLocale()) return
+        val effective = AppLanguage.current().code
+        if (languageFlow.first() != effective) setLanguage(effective)
     }
 
     suspend fun setUnitSystem(unit: String) {

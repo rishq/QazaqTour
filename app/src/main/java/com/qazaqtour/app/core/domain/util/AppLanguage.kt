@@ -27,6 +27,10 @@ enum class AppLanguage(val code: String) {
             AppCompatDelegate.setApplicationLocales(localeList)
         }
 
+        /** True when a locale has been pinned for the app, either from the in-app setting or
+         *  from the OS per-app language screen. When false the app follows the system locale. */
+        fun hasExplicitLocale(): Boolean = !AppCompatDelegate.getApplicationLocales().isEmpty
+
         fun current(): AppLanguage {
             val appLocales = AppCompatDelegate.getApplicationLocales()
             if (!appLocales.isEmpty) {

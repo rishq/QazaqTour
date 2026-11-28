@@ -68,27 +68,51 @@ class TrailRepository(
         i18nMap
     }
 
-    private fun Trail.localize(langCode: String): Trail {
-        val effectiveLang = when (langCode.lowercase()) {
-            "kk" -> "kk"
-            "en" -> "en"
-            "ru" -> "ru"
-            else -> AppLanguage.current().code
-        }
-        if (effectiveLang == "ru") return this
-        val translations = i18nMap[id] ?: return this
-        val translation = translations[effectiveLang] ?: return this
+    /**
+     * Content has to follow the same locale the UI renders with, so the platform locale is the
+     * single source of truth here rather than the stored preference — the language can also be
+     * changed from the OS per-app language screen, which never touches the preference.
+     */
+    private fun Trail.localize(): Trail {
+        val langCode = AppLanguage.current().code
+        // Discovered and recorded trails have no curated translation: their text is generated,
+        // so rebuild it from resources instead of keeping the wording captured at insert time.
+        generatedDescription()?.let { return copy(description = it) }
+        if (langCode == "ru") return this
+        val translation = i18nMap[id]?.get(langCode) ?: return this
         return copy(
             name = translation.name,
             description = translation.description
         )
     }
 
+    /** Description for trails whose text is generated rather than authored, in the active language. */
+    private fun Trail.generatedDescription(): String? = when {
+        id.startsWith("osm-") -> context.getString(R.string.trail_default_osm_desc, osmAreaName())
+        id.startsWith("user-") -> context.getString(R.string.trail_default_user_desc)
+        else -> null
+    }
+
+    /**
+     * Area name for an OSM trail. New rows store the bare area, older rows stored the fully
+     * rendered sentence, where the area sits inside the trailing parentheses.
+     */
+    private fun Trail.osmAreaName(): String {
+        val text = description.trim()
+        val legacyArea = if (text.endsWith(").") && text.contains('(')) {
+            text.substringAfterLast('(').removeSuffix(").").trim()
+        } else {
+            ""
+        }
+        return legacyArea.ifBlank { text }.ifBlank { name }
+    }
+
     val allTrails: Flow<List<Trail>> = combine(
         trailDao.getAllTrails(),
         userPreferencesDataStore.languageFlow
-    ) { list, lang ->
-        list.map { it.toDomain().localize(lang) }.sortedBy { trail ->
+    ) { list, _ ->
+        // The preference is only a re-emission trigger; the locale itself is resolved per item.
+        list.map { it.toDomain().localize() }.sortedBy { trail ->
             when {
                 trail.id.startsWith("osm-") -> 1
                 trail.id.startsWith("user-") -> 2
@@ -100,13 +124,12 @@ class TrailRepository(
     val savedTrails: Flow<List<Trail>> = combine(
         trailDao.getSavedTrails(),
         userPreferencesDataStore.languageFlow
-    ) { list, lang ->
-        list.map { it.toDomain().localize(lang) }
+    ) { list, _ ->
+        list.map { it.toDomain().localize() }
     }
 
     suspend fun getTrailById(id: String): Trail? = withContext(Dispatchers.IO) {
-        val lang = userPreferencesDataStore.languageFlow.first()
-        trailDao.getTrailById(id)?.toDomain()?.localize(lang)
+        trailDao.getTrailById(id)?.toDomain()?.localize()
     }
 
     suspend fun toggleSavedOffline(id: String, saved: Boolean) = withContext(Dispatchers.IO) {
@@ -163,7 +186,7 @@ class TrailRepository(
                     distanceKm = 0.0,
                     elevationGainMeters = 0,
                     durationMinutes = 0,
-                    description = context.getString(R.string.trail_default_osm_desc, place.displayName.substringBeforeLast(",")),
+                    description = place.displayName.substringBeforeLast(","),
                     imageResName = "osm_trail",
                     gpxAssetPath = "",
                     startLat = lat,
