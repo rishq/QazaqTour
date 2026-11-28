@@ -1,5 +1,8 @@
 package com.qazaqtour.app.feature.activity
 
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.runtime.saveable.rememberSaveable
 import com.qazaqtour.app.core.ui.theme.StarAmber
@@ -259,8 +262,11 @@ fun ActivityDetailScreen(
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(innerPadding)
+                .padding(top = innerPadding.calculateTopPadding())
+                .consumeWindowInsets(PaddingValues(top = innerPadding.calculateTopPadding()))
+                .imePadding()
                 .verticalScroll(rememberScrollState())
+                .padding(bottom = innerPadding.calculateBottomPadding())
                 .padding(horizontal = 16.dp, vertical = 8.dp)
         ) {
             // 1. Map preview

@@ -107,12 +107,15 @@ fun AchievementsScreen(
     ) { innerPadding ->
         LazyVerticalGrid(
             columns = GridCells.Fixed(2),
-            contentPadding = PaddingValues(16.dp),
+            contentPadding = PaddingValues(
+                start = 16.dp, end = 16.dp, top = 16.dp,
+                bottom = innerPadding.calculateBottomPadding() + 16.dp
+            ),
             horizontalArrangement = Arrangement.spacedBy(12.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
             modifier = Modifier
                 .fillMaxSize()
-                .padding(innerPadding)
+                .padding(top = innerPadding.calculateTopPadding())
         ) {
             // Header summary item spanning both columns
             item(key = "summary", contentType = "summary", span = { GridItemSpan(2) }) {

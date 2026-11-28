@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.detail
 
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.runtime.saveable.listSaver
 import androidx.compose.runtime.toMutableStateList
@@ -154,6 +155,7 @@ fun ReviewEditorSheet(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 24.dp)
+                .imePadding()
                 .verticalScroll(rememberScrollState())
                 .padding(bottom = 32.dp)
         ) {

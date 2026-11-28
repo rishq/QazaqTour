@@ -1,5 +1,10 @@
 package com.qazaqtour.app.feature.profile
 
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.WindowInsets
 import com.qazaqtour.app.core.ui.components.LocalBottomBarPadding
 import androidx.compose.foundation.layout.heightIn
 import com.qazaqtour.app.core.ui.theme.StarAmber
@@ -44,6 +49,7 @@ import androidx.compose.material.icons.filled.Photo
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.Warning
+import androidx.compose.material3.ripple
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -154,10 +160,15 @@ fun ProfileScreen(
     }
     val chunkedPhotos = remember(photos) { photos.chunked(3) }
 
+    val statusBarHeight = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
+
     Box(modifier = modifier.fillMaxSize()) {
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(bottom = LocalBottomBarPadding.current + 12.dp)
+            contentPadding = PaddingValues(
+                top = statusBarHeight,
+                bottom = LocalBottomBarPadding.current + 12.dp
+            )
         ) {
             // 1. Header (SOS, Settings, Avatar, Name, Location, Bio, Edit Button)
             item(key = "header", contentType = "header") {
@@ -217,8 +228,11 @@ fun ProfileScreen(
                     Box(
                         modifier = Modifier
                             .size(94.dp)
-                            .clip(CircleShape)
-                            .clickable { onNavigateToEditProfile() },
+                            // No clip here: it would cut the badge in the corner.
+                            .clickable(
+                                interactionSource = null,
+                                indication = ripple(bounded = false, radius = 47.dp)
+                            ) { onNavigateToEditProfile() },
                         contentAlignment = Alignment.Center
                     ) {
                         Box(
@@ -912,11 +926,22 @@ fun ProfileScreen(
             }
         }
 
+        // Keeps status bar icons readable over scrolled content.
+        val protection = MaterialTheme.colorScheme.background
+        Box(
+            Modifier
+                .fillMaxWidth()
+                .height(statusBarHeight * 1.2f)
+                .background(
+                    Brush.verticalGradient(listOf(protection, protection.copy(alpha = 0.8f), Color.Transparent))
+                )
+        )
+
         SnackbarHost(
             hostState = snackbarHostState,
             modifier = Modifier
                 .align(Alignment.BottomCenter)
-                .padding(bottom = 80.dp)
+                .padding(bottom = LocalBottomBarPadding.current)
         )
     }
 
@@ -925,7 +950,7 @@ fun ProfileScreen(
         val photoFile = File(File(context.filesDir, "photos"), photo.fileName)
         Dialog(
             onDismissRequest = { viewModel.selectPhotoForViewer(null) },
-            properties = DialogProperties(usePlatformDefaultWidth = false)
+            properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false)
         ) {
             Surface(
                 modifier = Modifier.fillMaxSize(),
@@ -943,6 +968,7 @@ fun ProfileScreen(
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
+                            .safeDrawingPadding()
                             .padding(16.dp),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically

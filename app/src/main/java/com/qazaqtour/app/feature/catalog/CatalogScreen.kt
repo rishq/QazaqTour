@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.catalog
 
+import androidx.compose.foundation.layout.statusBarsPadding
 import com.qazaqtour.app.core.ui.components.LocalBottomBarPadding
 import androidx.lifecycle.SavedStateHandle
 import androidx.compose.foundation.BorderStroke
@@ -269,6 +270,7 @@ fun CatalogScreen(
     Column(
         modifier = modifier
             .fillMaxSize()
+            .statusBarsPadding()
             .padding(horizontal = 16.dp)
     ) {
             Row(

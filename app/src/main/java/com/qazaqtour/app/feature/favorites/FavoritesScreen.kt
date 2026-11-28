@@ -1,5 +1,9 @@
 package com.qazaqtour.app.feature.favorites
 
+import com.qazaqtour.app.core.ui.components.LocalBottomBarPadding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -79,7 +83,8 @@ fun FavoritesScreen(
         Column(
             modifier = modifier
                 .fillMaxSize()
-                .padding(16.dp)
+                .statusBarsPadding()
+                .padding(start = 16.dp, end = 16.dp, top = 16.dp)
         ) {
             Row(
                 verticalAlignment = Alignment.CenterVertically,
@@ -129,7 +134,7 @@ fun FavoritesScreen(
             } else {
                 LazyColumn(
                     modifier = Modifier.fillMaxSize(),
-                    contentPadding = PaddingValues(bottom = 16.dp),
+                    contentPadding = PaddingValues(bottom = LocalBottomBarPadding.current + 16.dp),
                     verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
                     items(savedTrails, key = { it.id }, contentType = { "savedTrails" }) { trail ->
@@ -142,7 +147,10 @@ fun FavoritesScreen(
         Column(
             modifier = modifier
                 .fillMaxSize()
+                .statusBarsPadding()
+                .verticalScroll(rememberScrollState())
                 .padding(16.dp)
+                .padding(bottom = LocalBottomBarPadding.current)
         ) {
             Row(
                 verticalAlignment = Alignment.CenterVertically,

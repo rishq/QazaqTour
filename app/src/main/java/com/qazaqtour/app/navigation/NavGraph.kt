@@ -1,5 +1,11 @@
 package com.qazaqtour.app.navigation
 
+import androidx.compose.foundation.layout.displayCutout
+import androidx.compose.foundation.layout.union
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.only
+import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.navigationBars
@@ -15,7 +21,6 @@ import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.ui.unit.Dp
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.foundation.interaction.collectIsPressedAsState
-import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.text.style.TextOverflow
@@ -36,7 +41,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -205,11 +209,10 @@ fun QazaqTourAppNavigation(
     val barScroll = remember(scope) { HideOnScrollState(scope) }
     val density = LocalDensity.current
     val navigationBarHeight = WindowInsets.navigationBars.getBottom(density)
-    // The overlay's height includes the system navigation bar, which screens already avoid.
-    val barPadding = if (showBottomBar) {
-        with(density) { (barScroll.hiddenOffset - navigationBarHeight).coerceAtLeast(0).toDp() }
-    } else {
-        0.dp
+    // Space covered at the bottom: the floating bar (its height includes the navigation bar),
+    // or just the navigation bar on screens without it.
+    val barPadding = with(density) {
+        (if (showBottomBar) maxOf(barScroll.hiddenOffset, navigationBarHeight) else navigationBarHeight).toDp()
     }
     // A new screen always starts with the bar in view.
     LaunchedEffect(currentRouteBase) { barScroll.show() }
@@ -217,16 +220,18 @@ fun QazaqTourAppNavigation(
     Box(modifier = Modifier.fillMaxSize()) {
     Scaffold(
         modifier = Modifier.nestedScroll(barScroll),
+        // Edge-to-edge: every screen applies its own system bar insets.
+        contentWindowInsets = WindowInsets(0, 0, 0, 0),
         snackbarHost = { SnackbarHost(snackbarHostState, Modifier.padding(bottom = barPadding)) }
     ) { innerPadding ->
         CompositionLocalProvider(LocalBottomBarPadding provides barPadding) {
         NavHost(
             navController = navController,
             startDestination = startDestination,
-            // consume: inner Scaffolds and top bars must not pad for the system bars a second time
             modifier = Modifier
                 .padding(innerPadding)
-                .consumeWindowInsets(innerPadding)
+                // Side insets only (cutout, landscape navigation bar).
+                .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
                 // Wide windows: keep lists and forms readable; maps use the full width.
                 .fillMaxWidth()
                 .wrapContentWidth()
@@ -517,7 +522,10 @@ private fun FloatingIslandBottomBar(
     Box(
         modifier = Modifier
             .fillMaxWidth()
-            .navigationBarsPadding()
+            .windowInsetsPadding(
+                WindowInsets.navigationBars.union(WindowInsets.displayCutout)
+                    .only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom)
+            )
             .padding(start = 16.dp, end = 16.dp, bottom = 12.dp, top = 8.dp),
         contentAlignment = Alignment.Center
     ) {

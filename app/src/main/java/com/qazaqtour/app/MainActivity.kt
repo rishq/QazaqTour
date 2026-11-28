@@ -1,5 +1,9 @@
 package com.qazaqtour.app
 
+import androidx.compose.runtime.DisposableEffect
+import androidx.activity.SystemBarStyle
+import android.os.Build
+import android.graphics.Color
 import androidx.compose.runtime.SideEffect
 import android.os.Bundle
 import androidx.activity.compose.setContent
@@ -39,6 +43,21 @@ class MainActivity : AppCompatActivity() {
                 "light" -> false
                 "dark" -> true
                 else -> isSystemInDarkTheme()
+            }
+            // System bar icons follow the app theme, which can differ from the system one.
+            DisposableEffect(isDark) {
+                enableEdgeToEdge(
+                    statusBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { isDark },
+                    navigationBarStyle = SystemBarStyle.auto(
+                        Color.argb(0xe6, 0xff, 0xff, 0xff),
+                        Color.argb(0x80, 0x1b, 0x1b, 0x1b)
+                    ) { isDark }
+                )
+                // The app draws its own bottom bars; no system scrim behind the navigation bar.
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                    window.isNavigationBarContrastEnforced = false
+                }
+                onDispose {}
             }
             QazaqTourTheme(darkTheme = isDark) {
                 CompositionLocalProvider(

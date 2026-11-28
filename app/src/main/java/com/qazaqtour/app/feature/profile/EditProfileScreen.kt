@@ -1,5 +1,8 @@
 package com.qazaqtour.app.feature.profile
 
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.foundation.layout.heightIn
 import android.net.Uri
@@ -33,6 +36,7 @@ import androidx.compose.material.icons.filled.CameraAlt
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Photo
+import androidx.compose.material3.ripple
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
@@ -164,8 +168,11 @@ fun EditProfileScreen(
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(paddingValues)
+                .padding(top = paddingValues.calculateTopPadding())
+                .consumeWindowInsets(PaddingValues(top = paddingValues.calculateTopPadding()))
+                .imePadding()
                 .verticalScroll(rememberScrollState())
+                .padding(bottom = paddingValues.calculateBottomPadding())
                 .padding(16.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
@@ -173,8 +180,11 @@ fun EditProfileScreen(
             Box(
                 modifier = Modifier
                     .size(104.dp)
-                    .clip(CircleShape)
-                    .clickable { showAvatarSheet = true },
+                    // No clip here: it would cut the badge in the corner.
+                    .clickable(
+                        interactionSource = null,
+                        indication = ripple(bounded = false, radius = 52.dp)
+                    ) { showAvatarSheet = true },
                 contentAlignment = Alignment.Center
             ) {
                 Box(

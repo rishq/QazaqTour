@@ -1,5 +1,9 @@
 package com.qazaqtour.app.feature.detail
 
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.runtime.saveable.rememberSaveable
 import com.qazaqtour.app.core.ui.theme.StarAmber
@@ -323,7 +327,8 @@ fun TrailDetailScreen(
 
     val scrollState = rememberScrollState()
     val haptics = LocalHapticFeedback.current
-    val collapseDistance = with(LocalDensity.current) { (HERO_HEIGHT - 64.dp).toPx() }
+    val statusBarPx = WindowInsets.statusBars.getTop(LocalDensity.current)
+    val collapseDistance = with(LocalDensity.current) { (HERO_HEIGHT - 64.dp).toPx() } - statusBarPx
     val trailOrNull = (state.trailState as? UiState.Success)?.data
 
     Scaffold(
@@ -374,9 +379,10 @@ fun TrailDetailScreen(
             }
         }
     ) { padding ->
-        Box(modifier = Modifier.fillMaxSize().padding(padding)) {
+        // No top padding: the hero photo draws behind the status bar.
+        Box(modifier = Modifier.fillMaxSize().padding(bottom = padding.calculateBottomPadding())) {
         when (val result = state.trailState) {
-            is UiState.Loading -> LoadingView(modifier = Modifier.padding(top = 64.dp))
+            is UiState.Loading -> LoadingView(modifier = Modifier.statusBarsPadding().padding(top = 64.dp))
             is UiState.Error -> {
                 Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                     Text(stringResource(R.string.trail_not_found), color = MaterialTheme.colorScheme.error)
@@ -858,7 +864,19 @@ fun TrailDetailScreen(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .drawBehind { drawRect(barColor, alpha = collapsed()) }
+                    .drawBehind {
+                        // Scrim so status bar icons stay readable over the photo.
+                        if (statusBarPx > 0) {
+                            drawRect(
+                                Brush.verticalGradient(
+                                    listOf(barColor.copy(alpha = 0.8f), Color.Transparent),
+                                    endY = statusBarPx * 1.2f
+                                )
+                            )
+                        }
+                        drawRect(barColor, alpha = collapsed())
+                    }
+                    .statusBarsPadding()
                     .padding(8.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {

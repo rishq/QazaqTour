@@ -30,6 +30,10 @@ android {
         }
         val geminiKey: String = localProps.getProperty("GEMINI_API_KEY")
             ?: project.findProperty("GEMINI_API_KEY")?.toString()
+            ?: Properties().apply {
+                val f = rootProject.file(".env")
+                if (f.exists()) f.inputStream().use { load(it) }
+            }.getProperty("GEMINI_API_KEY")?.trim()
             ?: ""
         buildConfigField("String", "GEMINI_API_KEY", "\"${geminiKey}\"")
     }

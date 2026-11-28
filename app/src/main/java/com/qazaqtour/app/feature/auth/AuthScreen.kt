@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.auth
 
+import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.heightIn
 import kotlinx.coroutines.Job
 import androidx.compose.foundation.background
@@ -101,6 +102,7 @@ fun AuthScreen(
         modifier = modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
+            .safeDrawingPadding()
             .padding(24.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center

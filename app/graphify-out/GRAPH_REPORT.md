@@ -1,225 +1,210 @@
 # Graph Report - app  (2026-11-28)
 
 ## Corpus Check
-- 121 files · ~75,661 words
+- 121 files · ~76,070 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 361 file(s) not represented in the graph (top: .pbf 336, .xml 12, .gpx 12)
 - WARNING: 361 of 488 files seen (74%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 1901 nodes · 5527 edges · 124 communities (54 shown, 70 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 113 edges (avg confidence: 0.85)
+- 1914 nodes · 5575 edges · 115 communities (48 shown, 67 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 129 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `b58bcf99`
+- Built from commit: `30ad072c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- MapScreen.kt
-- ProfileScreen.kt
+- ActivityDetailScreen.kt
 - UnitFormatter
 - TrailDetailScreen
 - Query
 - EditProfileViewModel.kt
 - QazaqTourDatabase
 - CommonComponents.kt
-- UnitSystem
-- Flow
+- AppLanguage
+- DeviceLocation.kt
 - TrailCard
+- Text
+- asserttrue
 - MapViewModel
 - ProfileViewModel
-- AchievementProgress
+- file
 - FloatingIsland.kt
-- ActivityRepository
+- ActivityRepositoryImpl
 - ActivityDetailViewModel
 - TrailListDetailViewModel.kt
 - .assertTrue
-- AppLanguage
+- ProfileScreen.kt
+- Trail
 - NavigationMapView.kt
 - TrackerViewModel
 - Screen
 - UserPreferencesDataStore
-- ProfileRepositoriesImpl.kt
+- Trail
 - Region
 - NavigationScreen
-- TrackMapView
 - TrailPresentation.kt
-- ProfileRepositoryInterfaces.kt
-- RoutePoint
+- TrailPresentation.kt
+- ProfileRepositoriesImpl.kt
+- TrackingSessionStore.kt
 - UnitPresentation.kt
 - GpxExporter
-- TrackingSessionStore
 - QazaqTourAppNavigation
-- LiveNavViewModel
+- .assertTrue
 - CatalogViewModel
 - PlaceCategory
 - AppModule.kt
 - MigrationTest.kt
 - WeatherWidget
 - AiAdvisorViewModel
-- TrackingSessionStore.kt
-- DiscoveryEvent
+- ActivityDetailViewModel.kt
+- RoutingApi.kt
 - AuthViewModel
-- AiTrailAdvisor.kt
-- asserttrue
-- MainActivity.kt
-- dp
+- TrackingSessionStore
+- ActivityRepository
+- ExternalMapsRow
 - GeoPoint
 - TrailMatcherTest.kt
 - MigrationTest.kt
 - FavoritesViewModel
-- .assertTrue
-- Flow
+- .clearPoints
+- TrackMapView
 - ExportDtos.kt
-- TravelMode
 - ProfileRepository
 - TrackMetrics
-- DeviceLocation.kt
-- Daos.kt
-- TravelMode
-- SecurityAndAuditTest.kt
+- MainActivity.kt
+- ActivityDetailScreen
 - VoiceGuide
+- AiAdvisorViewModel
+- TrailListDetailScreen
 - UiText.kt
 - UiState
-- SettingsScreen
+- Text
 - UserPhoto
 - MapScreen
 - ReviewEditorSheet
-- TrailReviewDao
-- ActivityDetailViewModel.kt
+- LocationCallback
+- SelectableDates
 - periodStartMillis
-- GeoMathAndSimplifierTest.kt
-- UnlockedAchievementEntity
+- .haversineMeters
+- RouteError
 - ReviewSeedI18nTest.kt
 - TrackingForegroundService
 - LiveMapOverlay.kt
 - GeminiApi.kt
-- TrailCompletionEntity
-- Theme.kt
-- UserPhotoEntity
 - UnitSystem
 - ListsRepository
-- AiTrailAdvisor
-- CompletionsRepository
-- AchievementEngineAndSeedTest.kt
-- setupMapStyle
-- NoHardcodedCyrillicTest.kt
-- TrailI18nTest.kt
 - SettingsRepositoryImpl
-- MapProvider
 - Converters
 - LocationCallback
 
 ## God Nodes (most connected - your core abstractions)
 1. `GeoPoint` - 68 edges
 2. `Trail` - 48 edges
-3. `ProfileViewModel` - 43 edges
-4. `TrailRepository` - 39 edges
-5. `ActivityDetailViewModel` - 38 edges
-6. `Difficulty` - 35 edges
-7. `MapViewModel` - 34 edges
-8. `TrackerScreen()` - 33 edges
-9. `Region` - 32 edges
-10. `Text` - 30 edges
+3. `Text` - 46 edges
+4. `ProfileViewModel` - 43 edges
+5. `TrailRepository` - 39 edges
+6. `ActivityDetailViewModel` - 38 edges
+7. `Difficulty` - 35 edges
+8. `MapViewModel` - 34 edges
+9. `TrackerScreen()` - 33 edges
+10. `Region` - 32 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `TrackerScreen()` --calls--> `Destination`  [INFERRED]
-  app/src/main/java/com/qazaqtour/app/feature/tracker/TrackerScreen.kt → app/src/main/java/com/qazaqtour/app/feature/tracker/LiveNavViewModel.kt
-- `TrackerScreen()` --calls--> `NavMapController`  [INFERRED]
-  app/src/main/java/com/qazaqtour/app/feature/tracker/TrackerScreen.kt → app/src/main/java/com/qazaqtour/app/feature/tracker/NavigationMapView.kt
-- `TrackerScreen()` --calls--> `NavigationMapView()`  [INFERRED]
-  app/src/main/java/com/qazaqtour/app/feature/tracker/TrackerScreen.kt → app/src/main/java/com/qazaqtour/app/feature/tracker/NavigationMapView.kt
-- `TrackingForegroundService` --calls--> `SessionClock`  [INFERRED]
-  app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingForegroundService.kt → app/src/main/java/com/qazaqtour/app/feature/tracker/TrackingSessionStore.kt
-- `FloatingIslandBottomBar()` --calls--> `Text`  [INFERRED]
-  app/src/main/java/com/qazaqtour/app/navigation/NavGraph.kt → app/src/main/java/com/qazaqtour/app/core/data/local/ReviewSeedI18n.kt
+- `EditProfileScreen()` --calls--> `Text`  [INFERRED]
+  app/src/main/java/com/qazaqtour/app/feature/profile/EditProfileScreen.kt → app/src/main/java/com/qazaqtour/app/core/data/local/ReviewSeedI18n.kt
+- `ProfileScreen()` --calls--> `Text`  [INFERRED]
+  app/src/main/java/com/qazaqtour/app/feature/profile/ProfileScreen.kt → app/src/main/java/com/qazaqtour/app/core/data/local/ReviewSeedI18n.kt
+- `ProfileScreen()` --calls--> `TrailListsContent()`  [INFERRED]
+  app/src/main/java/com/qazaqtour/app/feature/profile/ProfileScreen.kt → app/src/main/java/com/qazaqtour/app/feature/profile/TrailListsContent.kt
+- `StatCard()` --calls--> `Text`  [INFERRED]
+  app/src/main/java/com/qazaqtour/app/feature/profile/ProfileScreen.kt → app/src/main/java/com/qazaqtour/app/core/data/local/ReviewSeedI18n.kt
+- `ActivitySummaryCard()` --calls--> `Text`  [INFERRED]
+  app/src/main/java/com/qazaqtour/app/feature/profile/ProfileScreen.kt → app/src/main/java/com/qazaqtour/app/core/data/local/ReviewSeedI18n.kt
 
 ## Import Cycles
 - None detected.
 
-## Communities (124 total, 70 thin omitted)
+## Communities (115 total, 67 thin omitted)
 
 ### Community 2 - "UnitFormatter"
-Cohesion: 0.08
-Nodes (24): FormattedDuration, FormattedValue, UnitFormatter, UnitType, FT, H_MIN, KM, KMH (+16 more)
-
-### Community 3 - "TrailDetailScreen"
-Cohesion: 0.14
-Nodes (3): TrailDetailScreen(), SelectableDates, TrailDetailViewModel
+Cohesion: 0.09
+Nodes (21): FormattedDuration, FormattedValue, UnitFormatter, UnitType, FT, H_MIN, KM, KMH (+13 more)
 
 ### Community 5 - "Query"
-Cohesion: 0.13
-Nodes (5): TrackDao, TrailListDao, TrailRatingStats, ActivitySummary, RecordedTrackEntity
+Cohesion: 0.06
+Nodes (10): TrackDao, TrailCompletionDao, TrailDao, TrailListDao, TrailRatingStats, TrailReviewDao, UserPhotoDao, UserProfileDao (+2 more)
 
 ### Community 6 - "EditProfileViewModel.kt"
 Cohesion: 0.09
 Nodes (4): ImageProcessor, EditProfileScreen(), EditProfileUiState, EditProfileViewModel
 
 ### Community 7 - "QazaqTourDatabase"
-Cohesion: 0.11
-Nodes (7): UserProfileDao, QazaqTourDatabase, EcoReportEntity, TrailListEntity, TrailListItemEntity, UserProfileEntity, AppInitializer
+Cohesion: 0.09
+Nodes (13): AchievementDao, QazaqTourDatabase, EcoReportEntity, TrailCompletionEntity, TrailEntity, TrailListEntity, TrailListItemEntity, TrailReviewEntity (+5 more)
 
-### Community 10 - "Flow"
-Cohesion: 0.10
-Nodes (3): CompletionsRepositoryImpl, ListsRepositoryImpl, ReviewsRepositoryImpl
+### Community 9 - "AppLanguage"
+Cohesion: 0.17
+Nodes (4): AppLanguage, EN, KK, RU
+
+### Community 10 - "DeviceLocation.kt"
+Cohesion: 0.12
+Nodes (4): requestDeviceLocation(), LocationCallback, LocationListener, screenLocationUpdates()
 
 ### Community 11 - "TrailCard"
 Cohesion: 0.52
 Nodes (5): DifficultyBadge(), ErrorView(), InfrastructureRow(), LoadingView(), TrailCard()
 
-### Community 14 - "MapViewModel"
-Cohesion: 0.12
-Nodes (3): RoutingRepository, Viewport, MapViewModel
+### Community 12 - "Text"
+Cohesion: 0.22
+Nodes (15): InstructionCard(), maneuverTextRes(), NavigationStats(), Panel(), RoundControl(), SideControls(), SpeedLimitSign(), SpeedReadout() (+7 more)
+
+### Community 13 - "asserttrue"
+Cohesion: 0.15
+Nodes (4): TrailModelTest, TrailI18nTest, SeedTrail, TrailI18nData
 
 ### Community 15 - "ProfileViewModel"
-Cohesion: 0.09
-Nodes (7): ProfileStats, StatsPeriod, ALL_TIME, THIS_MONTH, THIS_YEAR, ProfileUiState, ProfileViewModel
+Cohesion: 0.08
+Nodes (10): ActivitySummary, StatsRepositoryImpl, ProfileStats, StatsPeriod, ALL_TIME, THIS_MONTH, THIS_YEAR, StatsRepository (+2 more)
 
-### Community 16 - "AchievementProgress"
-Cohesion: 0.11
-Nodes (9): AchievementEngine, AchievementProgress, AchievementSnapshot, AchievementGridCard(), achievementIcon(), AchievementsScreen(), achievementTint(), AchievementsViewModel (+1 more)
+### Community 16 - "file"
+Cohesion: 0.06
+Nodes (15): AchievementEngine, AchievementProgress, AchievementSnapshot, AchievementGridCard(), achievementIcon(), AchievementsScreen(), achievementTint(), AchievementsViewModel (+7 more)
 
 ### Community 21 - "TrailListDetailViewModel.kt"
-Cohesion: 0.05
-Nodes (27): ListWithCount, ListNameValidationResult, Duplicate, Empty, TooLong, Valid, ListNameValidator, ProfileValidationResult (+19 more)
+Cohesion: 0.06
+Nodes (26): ListWithCount, ListNameValidationResult, Duplicate, Empty, TooLong, Valid, ListNameValidator, ProfileValidationResult (+18 more)
 
-### Community 25 - "AppLanguage"
-Cohesion: 0.22
-Nodes (4): AppLanguage, EN, KK, RU
+### Community 25 - "Trail"
+Cohesion: 0.18
+Nodes (9): Difficulty, EASY, HARD, MODERATE, EcoReport, MapPoi, ParkInfrastructure, Trail (+1 more)
 
 ### Community 26 - "NavigationMapView.kt"
-Cohesion: 0.05
-Nodes (13): MapStyles, activatePuck(), addNavigationLayers(), isOnline(), line(), NavigationMapView(), OnCameraTrackingChangedListener, OnLocationCameraTransitionListener (+5 more)
+Cohesion: 0.06
+Nodes (11): MapStyles, activatePuck(), addNavigationLayers(), isOnline(), line(), NavigationMapView(), OnCameraTrackingChangedListener, visibility() (+3 more)
 
 ### Community 28 - "Screen"
 Cohesion: 0.10
 Nodes (15): Screen, Achievements, ActivityDetail, Auth, Catalog, Detail, EditProfile, Favorites (+7 more)
 
-### Community 30 - "ProfileRepositoriesImpl.kt"
-Cohesion: 0.09
-Nodes (5): StatsRepositoryImpl, TrackingRepository, TrailI18nEntry, TrailRepository, StatsRepository
+### Community 30 - "Trail"
+Cohesion: 0.18
+Nodes (3): TrackingRepository, TrailI18nEntry, TrailRepository
 
 ### Community 31 - "Region"
-Cohesion: 0.11
-Nodes (18): Difficulty, EASY, HARD, MODERATE, EcoReport, MapPoi, ParkInfrastructure, Region (+10 more)
+Cohesion: 0.16
+Nodes (11): Region, ALMATY, BURABAY, EAST_KZ, KOLSAY, MANGYSTAU, SOUTH_KZ, DiscoveryEvent (+3 more)
 
 ### Community 32 - "NavigationScreen"
-Cohesion: 0.14
-Nodes (13): buildNavPointGeoJson(), buildNavRouteGeoJson(), ElevationChart(), emptyCollection(), formatClock(), formatDistance(), formatPace(), NavigationScreen() (+5 more)
-
-### Community 34 - "TrailPresentation.kt"
 Cohesion: 0.16
-Nodes (3): TrailCardPresentation, TrailPresentation, TrailPresentationTest
+Nodes (14): PermissionPermanentlyDeniedDialog(), PermissionRationaleDialog(), buildNavPointGeoJson(), buildNavRouteGeoJson(), ElevationChart(), emptyCollection(), formatClock(), formatDistance() (+6 more)
 
-### Community 35 - "ProfileRepositoryInterfaces.kt"
-Cohesion: 0.16
-Nodes (6): AchievementUnlocked, CompletionWithTrail, Review, ReviewWithTrail, AchievementsRepository, ReviewsRepository
-
-### Community 36 - "RoutePoint"
-Cohesion: 0.34
-Nodes (3): RoutePoint, RouteGeometry, RouteGeometryTest
+### Community 35 - "ProfileRepositoriesImpl.kt"
+Cohesion: 0.10
+Nodes (7): AchievementsRepositoryImpl, CompletionsRepositoryImpl, ReviewsRepositoryImpl, AchievementUnlocked, Review, ReviewWithTrail, AchievementsRepository
 
 ### Community 37 - "UnitPresentation.kt"
 Cohesion: 0.44
@@ -233,13 +218,17 @@ Nodes (4): RecordedTrack, GpxExporter, GpxPoint, GpxExporterTest
 Cohesion: 0.14
 Nodes (7): HelpScreen(), NavigationArgs, OnboardingScreen(), FloatingIslandBottomBar(), navigateToTab(), QazaqTourAppNavigation(), Navigation
 
-### Community 41 - "LiveNavViewModel"
-Cohesion: 0.13
-Nodes (4): SpeedLimits, SpeedLimitWay, Destination, LiveNavViewModel
+### Community 41 - ".assertTrue"
+Cohesion: 0.05
+Nodes (19): RoutingRepository, RoutePoint, RoutePlan, RouteStep, TravelMode, BIKE, CAR, WALK (+11 more)
+
+### Community 42 - "CatalogViewModel"
+Cohesion: 0.17
+Nodes (3): CatalogScreen(), CatalogUiState, CatalogViewModel
 
 ### Community 43 - "PlaceCategory"
-Cohesion: 0.14
-Nodes (15): CameraTarget, MapPlace, PlaceCategory, ATTRACTION, HISTORY, LAKE, MOUNTAIN, PARK (+7 more)
+Cohesion: 0.19
+Nodes (12): CameraTarget, MapPlace, PlaceCategory, ATTRACTION, HISTORY, LAKE, MOUNTAIN, PARK (+4 more)
 
 ### Community 44 - "AppModule.kt"
 Cohesion: 0.22
@@ -250,56 +239,48 @@ Cohesion: 0.19
 Nodes (8): CurrentWeatherDto, OpenMeteoResponse, WeatherApi, buildWarning(), estimateOfflineWeather(), mapWmoCode(), TrailWeather, WeatherWidget()
 
 ### Community 47 - "AiAdvisorViewModel"
-Cohesion: 0.17
-Nodes (4): AiAdvisorSheet(), AiAdvisorUiState, AiAdvisorViewModel, formatAdvisorText()
+Cohesion: 0.21
+Nodes (3): AdvisorResponse, AiTrailAdvisor, AiTrailAdvisorTest
 
-### Community 49 - "DiscoveryEvent"
-Cohesion: 0.50
-Nodes (4): DiscoveryEvent, Added, Error, NotFound
+### Community 48 - "ActivityDetailViewModel.kt"
+Cohesion: 0.19
+Nodes (4): ActivityDetail, ElevationPoint, generateElevationProfile(), ActivityDetailUiState
+
+### Community 49 - "RoutingApi.kt"
+Cohesion: 0.36
+Nodes (8): ElevationResponse, OsrmGeometry, OsrmLeg, OsrmManeuver, OsrmResponse, OsrmRoute, OsrmStep, RoutingApi
 
 ### Community 51 - "AuthViewModel"
 Cohesion: 0.22
 Nodes (3): AuthScreen(), AuthUiState, AuthViewModel
 
-### Community 53 - "asserttrue"
-Cohesion: 0.16
-Nodes (3): TrailModelTest, StringResourcesParityTest, ParsedStrings
+### Community 56 - "ExternalMapsRow"
+Cohesion: 0.20
+Nodes (6): ExternalMapsRow(), MapProvider, GOOGLE, TWO_GIS, YANDEX, openInExternalMap()
 
 ### Community 57 - "GeoPoint"
 Cohesion: 0.22
 Nodes (3): ActivityMetrics, ActivityMetricsCalculator, ActivityMetricsCalculatorTest
-
-### Community 62 - "Flow"
-Cohesion: 0.36
-Nodes (8): ElevationResponse, OsrmGeometry, OsrmLeg, OsrmManeuver, OsrmResponse, OsrmRoute, OsrmStep, RoutingApi
 
 ### Community 63 - "ExportDtos.kt"
 Cohesion: 0.49
 Nodes (8): ExportAchievementDto, ExportCompletionDto, ExportPhotoDto, ExportProfileDto, ExportRecordedTrackDto, ExportReviewDto, ExportTrailListDto, toExportDto()
 
 ### Community 65 - "ProfileRepository"
-Cohesion: 0.22
-Nodes (3): ProfileRepositoryImpl, ProfileData, ProfileRepository
+Cohesion: 0.12
+Nodes (4): ListsRepositoryImpl, ProfileRepositoryImpl, ProfileData, ProfileRepository
 
 ### Community 66 - "TrackMetrics"
 Cohesion: 0.33
 Nodes (3): TrackMetrics, TrackMetricsCalculator, TrackerUiState
 
-### Community 67 - "DeviceLocation.kt"
-Cohesion: 0.11
-Nodes (4): requestDeviceLocation(), LocationCallback, LocationListener, screenLocationUpdates()
+### Community 68 - "ActivityDetailScreen"
+Cohesion: 0.48
+Nodes (3): ActivityDetailScreen(), MetricCell(), MetricsGrid()
 
-### Community 68 - "Daos.kt"
-Cohesion: 0.16
-Nodes (4): EcoReportDao, TrailDao, TrailEntity, AchievementsRepositoryImpl
-
-### Community 69 - "TravelMode"
-Cohesion: 0.22
-Nodes (9): RoutePlan, RouteStep, TravelMode, BIKE, CAR, WALK, NavigationEngine, NavProgress (+1 more)
-
-### Community 70 - "SecurityAndAuditTest.kt"
-Cohesion: 0.36
-Nodes (3): ReviewSeed, SeedReview, SecurityAndAuditTest
+### Community 70 - "AiAdvisorViewModel"
+Cohesion: 0.17
+Nodes (4): AiAdvisorSheet(), AiAdvisorUiState, AiAdvisorViewModel, formatAdvisorText()
 
 ### Community 72 - "UiText.kt"
 Cohesion: 0.36
@@ -309,73 +290,57 @@ Nodes (3): UiText, DynamicString, StringResource
 Cohesion: 0.25
 Nodes (6): UiState, Empty, Error, Loading, Success, TrailDetailUiState
 
-### Community 74 - "SettingsScreen"
-Cohesion: 0.47
-Nodes (3): SettingsRadioItem(), SettingsScreen(), SettingsSection()
+### Community 74 - "Text"
+Cohesion: 0.24
+Nodes (9): Text, SettingsRadioItem(), SettingsScreen(), SettingsSection(), DataRow(), SearchSheet(), SettingsSheet(), ToggleRow() (+1 more)
 
 ### Community 75 - "UserPhoto"
-Cohesion: 0.15
+Cohesion: 0.16
 Nodes (3): PhotosRepositoryImpl, UserPhoto, PhotosRepository
 
 ### Community 79 - "MapScreen"
-Cohesion: 0.23
-Nodes (13): CategoryChip(), categoryIcon(), formatDistanceMeters(), formatDuration(), haversineMeters(), LayerRow(), MapControlButton(), MapScreen() (+5 more)
+Cohesion: 0.14
+Nodes (18): buildRouteGeoJson(), buildUserGeoJson(), CategoryChip(), categoryIcon(), createMarkerBitmap(), emptyFeatureCollection(), formatDistanceMeters(), formatDuration() (+10 more)
 
-### Community 89 - "ActivityDetailViewModel.kt"
-Cohesion: 0.17
-Nodes (5): ActivityDetail, GeoMath, ElevationPoint, generateElevationProfile(), ActivityDetailUiState
+### Community 93 - "RouteError"
+Cohesion: 0.67
+Nodes (3): RouteError, FAILED, NO_LOCATION
 
-### Community 93 - "UnlockedAchievementEntity"
-Cohesion: 0.23
-Nodes (3): AchievementDao, UnlockedAchievementEntity, ExportSerializationTest
-
-### Community 99 - "LiveMapOverlay.kt"
-Cohesion: 0.11
-Nodes (19): Text, DataRow(), InstructionCard(), maneuverIcon(), maneuverTextRes(), NavigationStats(), Panel(), RoundControl() (+11 more)
+### Community 94 - "ReviewSeedI18nTest.kt"
+Cohesion: 0.24
+Nodes (4): ReviewSeed, SeedReview, ReviewSeedI18n, ReviewSeedI18nTest
 
 ### Community 100 - "GeminiApi.kt"
-Cohesion: 0.40
+Cohesion: 0.36
 Nodes (6): GeminiApi, GeminiCandidate, GeminiContent, GeminiPart, GeminiRequest, GeminiResponse
 
 ### Community 106 - "UnitSystem"
-Cohesion: 0.22
-Nodes (4): SettingsRepository, UnitSystem, IMPERIAL, METRIC
+Cohesion: 0.16
+Nodes (5): SettingsRepository, UnitSystem, IMPERIAL, METRIC, SettingsViewModel
 
-### Community 110 - "AchievementEngineAndSeedTest.kt"
-Cohesion: 0.39
-Nodes (3): AchievementEngineAndSeedTest, SeedTrail, TrailI18nEntry
-
-### Community 111 - "setupMapStyle"
-Cohesion: 0.29
-Nodes (5): buildRouteGeoJson(), buildUserGeoJson(), createMarkerBitmap(), emptyFeatureCollection(), setupMapStyle()
-
-### Community 113 - "TrailI18nTest.kt"
-Cohesion: 0.43
-Nodes (3): TrailI18nTest, SeedTrail, TrailI18nData
-
-### Community 115 - "MapProvider"
-Cohesion: 0.40
-Nodes (4): MapProvider, GOOGLE, TWO_GIS, YANDEX
+### Community 107 - "ListsRepository"
+Cohesion: 0.09
+Nodes (3): CompletionsRepository, ListsRepository, ReviewsRepository
 
 ## Knowledge Gaps
-- **70 isolated node(s):** `CAR`, `WALK`, `BIKE`, `Onboarding`, `Auth` (+65 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 469 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **70 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **70 isolated node(s):** `Duplicate`, `Empty`, `TooLong`, `Valid`, `BioTooLong` (+65 more)
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 476 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **67 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `GeoPoint` connect `.assertTrue` to `MapScreen.kt`, `QazaqTourDatabase`, `Flow`, `TrackingForegroundService.kt`, `ActivityRepository`, `NavigationMapView.kt`, `TrackerViewModel`, `ProfileRepositoriesImpl.kt`, `Region`, `TrackMapView`, `ProfileRepositoryInterfaces.kt`, `GpxExporter`, `TrackingSessionStore.kt`, `GeoPoint`, `TrackMetrics`, `SecurityAndAuditTest.kt`, `ActivityDetailViewModel.kt`, `GeoMathAndSimplifierTest.kt`, `TrackingForegroundService`, `Converters`?**
-  _High betweenness centrality (0.093) - this node is a cross-community bridge._
-- **What connects `CAR`, `WALK`, `BIKE` to the rest of the system?**
+- **Why does `GeoPoint` connect `.assertTrue` to `MapScreen.kt`, `QazaqTourDatabase`, `ActivityRepositoryImpl`, `ActivityDetailViewModel`, `Trail`, `NavigationMapView.kt`, `TrackerViewModel`, `Trail`, `TrailPresentation.kt`, `ProfileRepositoriesImpl.kt`, `TrackingSessionStore.kt`, `GpxExporter`, `ActivityDetailViewModel.kt`, `ActivityRepository`, `GeoPoint`, `.clearPoints`, `TrackMapView`, `TrackingForegroundService.kt`, `TrackMetrics`, `.haversineMeters`, `TrackingForegroundService`, `Converters`?**
+  _High betweenness centrality (0.084) - this node is a cross-community bridge._
+- **Are the 44 inferred relationships involving `Text` (e.g. with `PermissionPermanentlyDeniedDialog()` and `PermissionRationaleDialog()`) actually correct?**
+  _`Text` has 44 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `Duplicate`, `Empty`, `TooLong` to the rest of the system?**
   _70 weakly-connected nodes found - possible missing edges._
 - **Should `MapScreen.kt` be split into smaller, more focused modules?**
-  _Cohesion score 0.04607046070460705 - nodes in this community are weakly interconnected._
-- **Why does `Trail` connect `Region` to `ProfileScreen.kt`, `TrailPresentation.kt`, `ProfileRepositoryInterfaces.kt`, `RoutePoint`, `TrailDetailScreen`, `QazaqTourDatabase`, `CommonComponents.kt`, `UiState`, `TrailCard`, `AiTrailAdvisor`, `PlaceCategory`, `AiTrailAdvisor.kt`, `TrailListDetailViewModel.kt`, `CatalogScreen.kt`, `ActivityDetailViewModel.kt`, `TrailMatcherTest.kt`, `FavoritesViewModel`, `ProfileRepositoriesImpl.kt`?**
-  _High betweenness centrality (0.041) - this node is a cross-community bridge._
-- **Should `ProfileScreen.kt` be split into smaller, more focused modules?**
-  _Cohesion score 0.06134371957156767 - nodes in this community are weakly interconnected._
-- **Why does `TrailRepository` connect `ProfileRepositoriesImpl.kt` to `MapScreen.kt`, `ProfileScreen.kt`, `TrailDetailScreen`, `MapViewModel`, `ProfileViewModel`, `ActivityDetailViewModel`, `TrailListDetailViewModel.kt`, `CatalogScreen.kt`, `TrackerViewModel`, `UserPreferencesDataStore`, `Region`, `CatalogViewModel`, `AppModule.kt`, `MigrationTest.kt`, `AiAdvisorViewModel`, `AchievementGridCard`, `AiTrailAdvisor.kt`, `FavoritesViewModel`, `Daos.kt`, `ActivityDetailViewModel.kt`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
-- **Should `UnitFormatter` be split into smaller, more focused modules?**
-  _Cohesion score 0.07536231884057971 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.047784810126582276 - nodes in this community are weakly interconnected._
+- **Why does `TrailRepository` connect `Trail` to `MapScreen.kt`, `TrailDetailScreen`, `Query`, `MapViewModel`, `ProfileViewModel`, `ActivityDetailViewModel`, `TrailListDetailViewModel.kt`, `TrailDetailScreen.kt`, `Trail`, `TrackerViewModel`, `UserPreferencesDataStore`, `CatalogViewModel`, `AppModule.kt`, `MigrationTest.kt`, `ActivityDetailViewModel.kt`, `AchievementGridCard`, `CatalogScreen.kt`, `FavoritesViewModel`, `AiAdvisorViewModel`?**
+  _High betweenness centrality (0.047) - this node is a cross-community bridge._
+- **Should `ActivityDetailScreen.kt` be split into smaller, more focused modules?**
+  _Cohesion score 0.07407407407407407 - nodes in this community are weakly interconnected._
+- **Why does `Trail` connect `Trail` to `ActivityDetailScreen.kt`, `TrailDetailScreen`, `QazaqTourDatabase`, `CommonComponents.kt`, `TrailCard`, `asserttrue`, `TrailListDetailViewModel.kt`, `TrailDetailScreen.kt`, `Trail`, `Region`, `TrailPresentation.kt`, `TrailPresentation.kt`, `ProfileRepositoriesImpl.kt`, `.assertTrue`, `CatalogViewModel`, `PlaceCategory`, `AiAdvisorViewModel`, `ActivityDetailViewModel.kt`, `CatalogScreen.kt`, `TrailMatcherTest.kt`, `FavoritesViewModel`, `UiState`, `GeminiApi.kt`?**
+  _High betweenness centrality (0.042) - this node is a cross-community bridge._
