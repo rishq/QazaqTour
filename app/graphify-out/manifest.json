@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/core/ui/components/CommonComponents.kt": {
-    "mtime": 1795839467.747208,
-    "seen": 1795840468.6590474,
-    "ast_hash": "ff4d32e9f4ed82b2b9081f520b4ff211",
+    "mtime": 1795843143.883141,
+    "seen": 1795844503.4192715,
+    "ast_hash": "0b90c81187de00617b06e4df8dcc226a",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/core/ui/components/ElevationProfileChart.kt": {
@@ -282,9 +282,9 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/core/ui/components/ExternalMapsRow.kt": {
-    "mtime": 1795773445.4091666,
-    "seen": 1795837180.2703328,
-    "ast_hash": "f5bd4189ac73c299d7828c330ddd007b",
+    "mtime": 1795843923.315165,
+    "seen": 1795844503.4192715,
+    "ast_hash": "c5c87d0e84475eed730bf714ca396a59",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/core/ui/components/TrackMapView.kt": {
@@ -336,9 +336,9 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/core/ui/theme/Theme.kt": {
-    "mtime": 1795839358.227987,
-    "seen": 1795840468.6590474,
-    "ast_hash": "f082c36067e63fc8fa3a4c99f9522ebd",
+    "mtime": 1795843143.8755429,
+    "seen": 1795844503.4192715,
+    "ast_hash": "eb6dced3a4efd808167cfcfc7ae4cb1d",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/core/ui/util/UiText.kt": {
@@ -348,9 +348,9 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/achievements/AchievementsScreen.kt": {
-    "mtime": 1795839563.829994,
-    "seen": 1795840468.6590474,
-    "ast_hash": "52d6c48a54707a280bd2dbf648a29e9b",
+    "mtime": 1795843407.4416966,
+    "seen": 1795844503.4192715,
+    "ast_hash": "b0b613ebd79e3c96a12ba3d70441e53f",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/achievements/AchievementsViewModel.kt": {
@@ -360,9 +360,9 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailScreen.kt": {
-    "mtime": 1795824548.54297,
-    "seen": 1795837180.2703328,
-    "ast_hash": "638bd11ef1315c3a1d2637f3e1ccf30f",
+    "mtime": 1795843403.7550607,
+    "seen": 1795844503.4192715,
+    "ast_hash": "7e2343b4188eaf62b9cb36db9b4761f7",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/activity/ActivityDetailViewModel.kt": {
@@ -372,33 +372,33 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/advisor/AiTrailAdvisor.kt": {
-    "mtime": 1795824548.5439658,
-    "seen": 1795837180.2703328,
-    "ast_hash": "8dfb196da674ba629be9dca7b3d1f8a5",
+    "mtime": 1795843143.8766537,
+    "seen": 1795844503.4192715,
+    "ast_hash": "57e9d88615afbe1b6890db93b23ba0de",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/auth/AuthScreen.kt": {
-    "mtime": 1795773445.4116702,
-    "seen": 1795837180.2703328,
-    "ast_hash": "15e5aad1a68ee0509daf42db8cea4837",
+    "mtime": 1795843143.8776443,
+    "seen": 1795844503.4192715,
+    "ast_hash": "b923febaafe609e26f5e6d5f3663efa1",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/catalog/CatalogScreen.kt": {
-    "mtime": 1795839467.7482107,
-    "seen": 1795840468.6590474,
-    "ast_hash": "142a1dc3084867cd518461bf2ac82bd1",
+    "mtime": 1795843143.8898346,
+    "seen": 1795844503.4192715,
+    "ast_hash": "93eebaa96c53131af9deb3aeffef9d84",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/detail/ReviewEditorSheet.kt": {
-    "mtime": 1795824548.5449696,
-    "seen": 1795837180.2703328,
-    "ast_hash": "40bc4b47aa223b90398ea88439295a66",
+    "mtime": 1795843143.8806384,
+    "seen": 1795844503.4192715,
+    "ast_hash": "73f8b0d107fc0ff1ef815531cdc9be68",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/detail/TrailDetailScreen.kt": {
-    "mtime": 1795839579.0599062,
-    "seen": 1795840468.6590474,
-    "ast_hash": "53c6a14a26db027adc57a7ab9804836f",
+    "mtime": 1795843923.3183477,
+    "seen": 1795844503.4192715,
+    "ast_hash": "58a01e1571733a7a1a1cfe7d39da4244",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/favorites/FavoritesScreen.kt": {
@@ -408,9 +408,9 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/help/HelpScreen.kt": {
-    "mtime": 1795752464.2718973,
-    "seen": 1795837180.2703328,
-    "ast_hash": "db3425988f87fa2a5543b9102a67ce5f",
+    "mtime": 1795843923.3160768,
+    "seen": 1795844503.4192715,
+    "ast_hash": "816e0ecf1dad7743e24ab6d491febfa3",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/lists/TrailListDetailScreen.kt": {
@@ -432,21 +432,21 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/map/MapScreen.kt": {
-    "mtime": 1795840277.4292538,
-    "seen": 1795840468.6590474,
-    "ast_hash": "c5c30802b03fedcbc8bf649d444047d5",
+    "mtime": 1795843143.8898346,
+    "seen": 1795844503.4192715,
+    "ast_hash": "88f7411ce425fc8b17db517812b3f541",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/map/MapViewModel.kt": {
-    "mtime": 1795824548.5485425,
-    "seen": 1795837180.2703328,
-    "ast_hash": "a6637eb67c0e2cf7e05bf8859a1e5b34",
+    "mtime": 1795843143.8866076,
+    "seen": 1795844503.4192715,
+    "ast_hash": "04d293fb3b5b534d27af28789e080d17",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/navigation/NavigationScreen.kt": {
-    "mtime": 1795824548.5485425,
-    "seen": 1795837180.2703328,
-    "ast_hash": "0f68dfba395b2b50b0bf162a1dd17af7",
+    "mtime": 1795843143.8866076,
+    "seen": 1795844503.4192715,
+    "ast_hash": "87c32e5cf087c2ae87f0c8f32a7a5d23",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/navigation/NavigationViewModel.kt": {
@@ -456,27 +456,27 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/onboarding/OnboardingScreen.kt": {
-    "mtime": 1795752464.2743862,
-    "seen": 1795837180.2703328,
-    "ast_hash": "0e12521d5a0c5d96360d751799962ae1",
+    "mtime": 1795844054.8273869,
+    "seen": 1795844503.4192715,
+    "ast_hash": "0240a32511573e2f16dbbd6e962da361",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/profile/EditProfileScreen.kt": {
-    "mtime": 1795824548.5485425,
-    "seen": 1795837180.2703328,
-    "ast_hash": "a6071114f47a7bfbdf512d9bc2ee6b05",
+    "mtime": 1795843143.8854759,
+    "seen": 1795844503.4192715,
+    "ast_hash": "3ebd035773c39d5f5bf4f822096e381a",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/profile/EditProfileViewModel.kt": {
-    "mtime": 1795773445.4137123,
-    "seen": 1795837180.2703328,
-    "ast_hash": "15ff1360bff756a9f04cdf1a703f88b5",
+    "mtime": 1795843143.8854759,
+    "seen": 1795844503.4192715,
+    "ast_hash": "07484253703697f3606a1f5f098dc518",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/profile/ProfileScreen.kt": {
-    "mtime": 1795839641.9798625,
-    "seen": 1795840468.6590474,
-    "ast_hash": "93de2b8f6968ea3147324fdc066dc9ff",
+    "mtime": 1795843923.3173485,
+    "seen": 1795844503.4192715,
+    "ast_hash": "1742df8e7ffdd43856961cb9366a431f",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/profile/ProfileViewModel.kt": {
@@ -486,9 +486,9 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/profile/TrailListsContent.kt": {
-    "mtime": 1795839641.981393,
-    "seen": 1795840468.6590474,
-    "ast_hash": "48487cd888fdf988bd130ed353cf2a0f",
+    "mtime": 1795843923.3160768,
+    "seen": 1795844503.4192715,
+    "ast_hash": "fc4d0042f32e4b05aaea6a10a1294e4b",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/settings/SettingsScreen.kt": {
@@ -498,21 +498,21 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/settings/SettingsViewModel.kt": {
-    "mtime": 1795752464.2785726,
-    "seen": 1795837180.2703328,
-    "ast_hash": "f7b8b7bb8ae1484332d1590164a9e453",
+    "mtime": 1795843143.8854759,
+    "seen": 1795844503.4192715,
+    "ast_hash": "c38aefd5b6ffdd817413a955379c2b24",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/tracker/TrackerScreen.kt": {
-    "mtime": 1795839641.978357,
-    "seen": 1795840468.6590474,
-    "ast_hash": "9197c6fe78fd49e88375689d8484e81e",
+    "mtime": 1795843143.8786504,
+    "seen": 1795844503.4192715,
+    "ast_hash": "3056545a4044bebefbad478ec889e0b2",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/tracker/TrackingForegroundService.kt": {
-    "mtime": 1795837782.972295,
-    "seen": 1795840468.6590474,
-    "ast_hash": "f73d9c0b7d33a183923dd8e8cdc8fc65",
+    "mtime": 1795843143.879649,
+    "seen": 1795844503.4192715,
+    "ast_hash": "1f5deeeb7868d770837949872f98b5ce",
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/feature/tracker/TrackingSessionStore.kt": {
@@ -522,9 +522,9 @@
     "semantic_hash": ""
   },
   "src/main/java/com/qazaqtour/app/navigation/NavGraph.kt": {
-    "mtime": 1795839969.9159513,
-    "seen": 1795840468.6590474,
-    "ast_hash": "0316b0dd3fe918129d220556f0b50284",
+    "mtime": 1795843143.8786504,
+    "seen": 1795844503.4192715,
+    "ast_hash": "643b1ffa6d2ceafc190675ad4128c21c",
     "semantic_hash": ""
   },
   "src/test/java/com/qazaqtour/app/NoHardcodedCyrillicTest.kt": {
