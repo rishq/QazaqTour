@@ -1,44 +1,89 @@
-# QazaqTour 🏔️🇰🇿
+# itmeteam · Órleu Hack 2026
 
-> **QazaqTour** — мобильное приложение для хайкинга, пеших походов и экотуризма в Казахстане с акцентом на стабильную работу в условиях отсутствия связи (Кольсай, горные ущелья Заилийского Алатау, Бурабай, Чарын) и прозрачность экоинфраструктуры нацпарков.
+**Русский** | [Қазақша](README.kk.md) | [English](README.en.md)
 
----
+Репозиторий команды «itmeteam» на хакатоне Órleu Hack 2026 ([hackathon.kz](https://hackathon.kz)). Решение засчитывается по последнему коммиту на момент дедлайна.
 
-## ✨ Ключевые возможности MVP
+## О проекте
 
-* **Офлайн-каталог маршрутов:** База популярных троп (БАО, Кок-Жайляу, Кольсайские озёра, Чарынский каньон, Скала Окжетпес) с фильтрацией по регионам и сложности, работающая полностью без интернета.
-* **Инфраструктура нацпарков:** Прозрачная информация о наличии сотовой связи, родников, санитарных зон и экосборов.
-* **Картография MapLibre & GPX:** Интерактивная векторная карта с полилиниями треков, высотными профилями и экспортом в стандартный `.gpx`.
-* **Фоновый GPS-трекер:** Запись пройденного пути, расчет реальной дистанции (фильтр Гаверсинуса < 25м) и сглаженного набора высоты даже при заблокированном экране.
-* **Эко-сигнал:** Быстрая фиксация геометок скоплений мусора и повреждений инфраструктуры для передачи службам нацпарков.
-* **AI Trail Advisor:** Встроенный умный помощник на базе Google Gemini API (RAG-lite поверх локальной базы троп) с автоматическим переключением в офлайн-режим.
+QazaqTour помогает туристам и хайкерам в Казахстане выбрать маршрут и не потеряться там, где нет связи: в ущельях Заилийского Алатау, на Кольсае, на Чарыне. В Android-приложении уже работают каталог троп с информацией о связи, воде и экосборе, карта с навигацией, GPS-трекер и AI-гид. Данные пользователя хранятся на телефоне, регистрация и свой сервер не нужны.
 
----
+Что работает:
 
-## 🛠️ Стек технологий
+- 12 встроенных маршрутов с GPX-треками и профилем высоты, новые места подгружаются из OpenStreetMap
+- фильтры по сложности и региону, избранное, свои списки и отзывы
+- карта с поиском мест, построением пути и голосовыми подсказками
+- запись похода в фоне и экспорт трека в GPX
+- AI-гид на Gemini, который без ключа или интернета подбирает маршрут локально
+- эко-сигнал (метка мусора или поломки, пока сохраняется на устройстве), экран помощи и SOS, достижения
+- русский, казахский и английский языки, светлая и тёмная темы
 
-* **Язык & UI:** Kotlin, Jetpack Compose, Material Design 3, Navigation Compose.
-* **Архитектура:** MVI / UDF поверх MVVM, StateFlow, Coroutines.
-* **DI:** Koin (быстрая сборка, отсутствие сложной генерации).
-* **Локальные данные:** Room Database, Preferences DataStore.
-* **Сеть:** Retrofit 2, OkHttp 3, Kotlinx Serialization.
-* **Карты & Геолокация:** MapLibre Maps SDK (`org.maplibre.gl:android-sdk`), Google Play Services Location (`FusedLocationProviderClient`).
-* **ИИ:** Google Gemini API (`gemini-flash-lite-latest`).
+Без интернета доступны каталог, треки, запись похода и обзорная карта. Поиск, построение пути, погода и фотографии требуют сети.
 
----
+## Демо
 
-## 🚀 Быстрый старт
+[Презентация проекта (PPTX)](docs/presentation/QazaqTour.pptx)
 
-1. Склонируйте репозиторий:
-   ```bash
-   git clone https://github.com/rishq/QazaqTour.git
-   ```
-2. Откройте проект в **Android Studio Ladybug** (или новее).
-3. (Опционально) Укажите ключ Gemini API в `local.properties`:
-   ```properties
-   GEMINI_API_KEY=your_gemini_api_key
-   ```
-4. Запустите сборку (нужен JDK 17; `JAVA_HOME` должен указывать на корень JDK, а не на `bin`):
-   ```bash
-   ./gradlew assembleDebug
-   ```
+Готовый debug APK собирается в [GitHub Actions](https://github.com/rishq/QazaqTour/actions) при каждом пуше в `main` (артефакт `qazaqtour-debug-apk`).
+
+| Каталог | Маршрут | Карта | Трекер | AI-гид |
+|---|---|---|---|---|
+| ![Каталог](docs/presentation/img/catalog.jpg) | ![Маршрут](docs/presentation/img/detail.jpg) | ![Карта](docs/presentation/img/map.jpg) | ![Трекер](docs/presentation/img/tracker.jpg) | ![AI-гид](docs/presentation/img/advisor.jpg) |
+
+## Стек
+
+- Язык и UI: Kotlin 2.0, Jetpack Compose, Material 3, Navigation Compose
+- Архитектура: ViewModel с однонаправленным потоком данных, Coroutines, StateFlow, Koin
+- Хранение: Room, Preferences DataStore
+- Сеть: Retrofit, OkHttp, Kotlinx Serialization
+- Карты и геолокация: MapLibre Android SDK, Google Play Services Location
+- Внешние API: Google Gemini, Open-Meteo, OpenStreetMap (Overpass, Nominatim, routing.openstreetmap.de), высотные тайлы Terrarium
+- Проверки: JUnit, Android Lint, GitHub Actions
+
+## Как запустить
+
+Нужны JDK 17, Android SDK 35 и телефон или эмулятор с Android 8.0 (API 26) или новее.
+
+```bash
+git clone https://github.com/rishq/QazaqTour.git
+cd QazaqTour
+cp .env.example .env    # впишите свой ключ Gemini, можно оставить пустым
+./gradlew assembleDebug # APK: app/build/outputs/apk/debug/app-debug.apk
+./gradlew installDebug  # установка на подключённое устройство
+```
+
+Путь к Android SDK задаётся переменной `ANDROID_HOME` или строкой `sdk.dir` в `local.properties` (Android Studio создаёт её сама). `JAVA_HOME` должен указывать на корень JDK, а не на папку `bin`. В Windows вместо `./gradlew` используйте `.\gradlew.bat`.
+
+Тесты: `./gradlew testDebugUnitTest`.
+
+## Переменные окружения
+
+| Переменная | Нужна | Для чего |
+|---|---|---|
+| `GEMINI_API_KEY` | нет | ответы AI-гида через Google Gemini |
+
+Все переменные перечислены в `.env.example` без настоящих значений. Файл `.env` с ключами в репозиторий не попадает: он в `.gitignore`.
+
+## Структура проекта
+
+```
+app/src/main/java/com/qazaqtour/app/
+  core/data        Room, сеть, репозитории
+  core/domain      модели, интерфейсы репозиториев, расчёты
+  core/di          модуль Koin
+  core/ui          общие компоненты и тема
+  feature/         экраны: каталог, карта, трекер, профиль и другие
+  navigation/      граф навигации
+app/src/main/assets/   маршруты (JSON), GPX-треки, офлайн-карта
+app/src/main/res/      ресурсы и переводы (values, values-kk, values-en)
+app/src/test/          unit-тесты
+docs/presentation/     презентация и её исходник
+.github/workflows/     CI
+```
+
+## Команда
+
+| Участник | Роль |
+|---|---|
+| [rishq](https://github.com/rishq) | Android-разработка: данные, карты, GPS-трекер, интеграции с API, CI |
+| [wataee](https://github.com/wataee) | UI/UX: дизайн экранов на Compose, локализация, тестирование, презентация |

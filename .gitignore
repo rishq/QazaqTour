@@ -19,3 +19,8 @@ shots/
 # graphify (keep graph.json/GRAPH_REPORT.md/graph.html, ignore local cache)
 app/graphify-out/cache/
 app/graphify-out/.graphify_*
+
+# secrets
+.env
+
+node_modules/
