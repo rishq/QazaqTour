@@ -470,12 +470,12 @@ private fun FloatingIslandBottomBar(
         modifier = Modifier
             .fillMaxWidth()
             .navigationBarsPadding()
-            .padding(horizontal = 8.dp, vertical = 8.dp),
+            .padding(start = 16.dp, end = 16.dp, bottom = 12.dp),
         contentAlignment = Alignment.Center
     ) {
         Surface(
             modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(28.dp),
+            shape = RoundedCornerShape(32.dp),
             color = MaterialTheme.colorScheme.surface.copy(alpha = 0.97f),
             shadowElevation = 10.dp,
             border = BorderStroke(0.5.dp, MaterialTheme.colorScheme.outlineVariant)
@@ -484,7 +484,7 @@ private fun FloatingIslandBottomBar(
                 modifier = Modifier
                     .fillMaxWidth()
                     .selectableGroup()
-                    .padding(horizontal = 2.dp, vertical = 6.dp),
+                    .padding(horizontal = 6.dp, vertical = 8.dp),
                 horizontalArrangement = Arrangement.SpaceEvenly,
                 verticalAlignment = Alignment.CenterVertically
             ) {
@@ -517,8 +517,7 @@ private fun FloatingIslandBottomBar(
 
                     Column(
                         modifier = Modifier
-                            // Contiguous tabs (no dead gaps), wider for longer labels.
-                            .weight(title.length.coerceAtLeast(6).toFloat())
+                            .weight(1f)
                             .selectable(
                                 selected = selected,
                                 role = Role.Tab,
@@ -529,15 +528,15 @@ private fun FloatingIslandBottomBar(
                                 onItemClick(item)
                             }
                             .heightIn(min = 48.dp)
-                            .padding(vertical = 3.dp),
+                            .padding(bottom = 4.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.Center
                     ) {
                         Box(
                             modifier = Modifier
+                                .size(width = 52.dp, height = 32.dp)
                                 .clip(RoundedCornerShape(16.dp))
-                                .background(pillColor)
-                                .padding(horizontal = 14.dp, vertical = 4.dp),
+                                .background(pillColor),
                             contentAlignment = Alignment.Center
                         ) {
                             item.icon?.let { icon ->
@@ -547,15 +546,18 @@ private fun FloatingIslandBottomBar(
                                     contentDescription = null,
                                     tint = contentColor,
                                     modifier = Modifier
-                                        .size(22.dp)
+                                        .size(20.dp)
                                         .scale(scale)
                                     )
                             }
                         }
-                        Spacer(modifier = Modifier.height(2.dp))
+                        Spacer(modifier = Modifier.height(3.dp))
                         Text(
                             text = title,
-                            fontSize = 11.sp,
+                            fontSize = 10.sp,
+                            lineHeight = 14.sp,
+                            // Default tracking would truncate "Избранное" in a 1/5 slot at 320dp.
+                            letterSpacing = 0.sp,
                             fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
                             color = contentColor,
                             maxLines = 1,
