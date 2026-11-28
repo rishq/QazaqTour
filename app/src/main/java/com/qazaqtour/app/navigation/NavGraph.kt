@@ -180,7 +180,7 @@ fun QazaqTourAppNavigation(
                 duration = SnackbarDuration.Short
             )
             if (result == SnackbarResult.ActionPerformed) {
-                navController.navigate(Screen.Achievements.route)
+                navController.navigate(Screen.Achievements.route) { launchSingleTop = true }
             }
         }
     }
@@ -223,6 +223,7 @@ fun QazaqTourAppNavigation(
                     onFinish = {
                         scope.launch { prefs.setOnboardingSeen() }
                         navController.navigate(Screen.Catalog.route) {
+                            launchSingleTop = true
                             popUpTo(Screen.Onboarding.route) { inclusive = true }
                         }
                     }
@@ -235,6 +236,7 @@ fun QazaqTourAppNavigation(
                     viewModel = authViewModel,
                     onNavigateToMain = {
                         navController.navigate(Screen.Catalog.route) {
+                            launchSingleTop = true
                             popUpTo(Screen.Auth.route) { inclusive = true }
                         }
                     }
@@ -246,7 +248,7 @@ fun QazaqTourAppNavigation(
                 CatalogScreen(
                     viewModel = catalogViewModel,
                     onTrailClick = { trailId ->
-                        navController.navigate(Screen.Detail.createRoute(trailId))
+                        navController.navigate(Screen.Detail.createRoute(trailId)) { launchSingleTop = true }
                     },
                     onOpenAdvisor = { showAiAdvisor = true }
                 )
@@ -265,10 +267,10 @@ fun QazaqTourAppNavigation(
                     startOfflineOnly = entry.arguments?.getBoolean("offline") ?: false,
                     onBackClick = { navController.popBackStack() },
                     onTrailClick = { trailId ->
-                        navController.navigate(Screen.Detail.createRoute(trailId))
+                        navController.navigate(Screen.Detail.createRoute(trailId)) { launchSingleTop = true }
                     },
                     onNavigateToList = { listId ->
-                        navController.navigate(Screen.TrailListDetail.createRoute(listId))
+                        navController.navigate(Screen.TrailListDetail.createRoute(listId)) { launchSingleTop = true }
                     }
                 )
             }
@@ -291,12 +293,12 @@ fun QazaqTourAppNavigation(
                 MapScreen(
                     viewModel = mapViewModel,
                     onOpenTrail = { trailIdToOpen ->
-                        navController.navigate(Screen.Detail.createRoute(trailIdToOpen))
+                        navController.navigate(Screen.Detail.createRoute(trailIdToOpen)) { launchSingleTop = true }
                     },
                     onStartNavigation = { startLat, startLon, lat, lon, mode, name ->
                         navController.navigate(
                             Screen.Navigation.createRoute(startLat, startLon, lat, lon, mode, name)
-                        )
+                        ) { launchSingleTop = true }
                     }
                 )
             }
@@ -342,7 +344,7 @@ fun QazaqTourAppNavigation(
                 TrackerScreen(
                     viewModel = trackerViewModel,
                     onNavigateToActivityDetail = { activityId ->
-                        navController.navigate(Screen.ActivityDetail.createRoute(activityId))
+                        navController.navigate(Screen.ActivityDetail.createRoute(activityId)) { launchSingleTop = true }
                     }
                 )
             }
@@ -351,15 +353,15 @@ fun QazaqTourAppNavigation(
                 val profileViewModel: ProfileViewModel = koinViewModel()
                 ProfileScreen(
                     viewModel = profileViewModel,
-                    onNavigateToEditProfile = { navController.navigate(Screen.EditProfile.route) },
-                    onNavigateToSettings = { navController.navigate(Screen.Settings.route) },
-                    onNavigateToHelp = { navController.navigate(Screen.Help.route) },
-                    onNavigateToAchievements = { navController.navigate(Screen.Achievements.route) },
-                    onNavigateToActivityDetail = { activityId -> navController.navigate(Screen.ActivityDetail.createRoute(activityId)) },
-                    onNavigateToTrailDetail = { trailId -> navController.navigate(Screen.Detail.createRoute(trailId)) },
-                    onNavigateToListDetail = { listId -> navController.navigate(Screen.TrailListDetail.createRoute(listId)) },
+                    onNavigateToEditProfile = { navController.navigate(Screen.EditProfile.route) { launchSingleTop = true } },
+                    onNavigateToSettings = { navController.navigate(Screen.Settings.route) { launchSingleTop = true } },
+                    onNavigateToHelp = { navController.navigate(Screen.Help.route) { launchSingleTop = true } },
+                    onNavigateToAchievements = { navController.navigate(Screen.Achievements.route) { launchSingleTop = true } },
+                    onNavigateToActivityDetail = { activityId -> navController.navigate(Screen.ActivityDetail.createRoute(activityId)) { launchSingleTop = true } },
+                    onNavigateToTrailDetail = { trailId -> navController.navigate(Screen.Detail.createRoute(trailId)) { launchSingleTop = true } },
+                    onNavigateToListDetail = { listId -> navController.navigate(Screen.TrailListDetail.createRoute(listId)) { launchSingleTop = true } },
                     onNavigateToTracker = { navController.navigateToTab(Screen.Tracker.route) },
-                    onNavigateToSaved = { navController.navigate(Screen.Favorites.route) },
+                    onNavigateToSaved = { navController.navigate(Screen.Favorites.route) { launchSingleTop = true } },
                     onNavigateToOfflineTrails = { navController.navigate("${Screen.Favorites.route}?offline=true") }
                 )
             }
@@ -390,7 +392,7 @@ fun QazaqTourAppNavigation(
                 com.qazaqtour.app.feature.settings.SettingsScreen(
                     viewModel = settingsViewModel,
                     onBackClick = { navController.popBackStack() },
-                    onNavigateToHelp = { navController.navigate(Screen.Help.route) },
+                    onNavigateToHelp = { navController.navigate(Screen.Help.route) { launchSingleTop = true } },
                     onDataDeleted = {
                         com.qazaqtour.app.feature.tracker.TrackingForegroundService.stopService(context)
                         scope.launch {
@@ -411,7 +413,7 @@ fun QazaqTourAppNavigation(
                     viewModel = activityViewModel,
                     onBackClick = { navController.popBackStack() },
                     onNavigateToTrail = { trailId ->
-                        navController.navigate(Screen.Detail.createRoute(trailId))
+                        navController.navigate(Screen.Detail.createRoute(trailId)) { launchSingleTop = true }
                     }
                 )
             }
@@ -426,7 +428,7 @@ fun QazaqTourAppNavigation(
                     viewModel = listViewModel,
                     onBackClick = { navController.popBackStack() },
                     onNavigateToTrail = { trailId ->
-                        navController.navigate(Screen.Detail.createRoute(trailId))
+                        navController.navigate(Screen.Detail.createRoute(trailId)) { launchSingleTop = true }
                     }
                 )
             }
@@ -441,7 +443,7 @@ fun QazaqTourAppNavigation(
                     viewModel = detailViewModel,
                     onBackClick = { navController.popBackStack() },
                     onOpenOnMap = { id ->
-                        navController.navigate(Screen.Map.createRoute(id))
+                        navController.navigate(Screen.Map.createRoute(id)) { launchSingleTop = true }
                     }
                 )
             }

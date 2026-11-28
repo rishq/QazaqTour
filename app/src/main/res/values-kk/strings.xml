@@ -163,7 +163,7 @@
     <string name="lists_offline_downloads">Офлайн жүктелгендер</string>
     <string name="lists_remove_trail">Тізімнен алып тастау</string>
     <string name="lists_rename">Атын өзгерту</string>
-    <string name="lists_sheet_new">+ Тізім құру</string>
+    <string name="lists_sheet_new">Тізім құру</string>
     <string name="lists_sheet_title">Тізімге сақтау</string>
     <string name="lists_title">Маршрут тізімдері</string>
     <string name="lists_validation_duplicate">Мұндай атаумен тізім бар</string>
@@ -392,6 +392,7 @@
     <string name="tracker_eco_report_title">Маршруттан эко-сигнал</string>
     <string name="tracker_elevation_label">КӨТЕРІЛУ БИІКТІГІ (М)</string>
     <string name="tracker_finish">Аяқтау</string>
+    <string name="tracker_need_precise">Трек жазу үшін дәл геолокация қажет</string>
     <string name="tracker_pause">Кідірту</string>
     <string name="tracker_permission_location">Маршрутты жазу үшін нақты орынға рұқсат қажет</string>
     <string name="tracker_permission_notification">Үздіксіз фондық жазу үшін хабарландыруларды қосыңыз</string>
@@ -431,7 +432,7 @@
     <string name="trail_default_user_name">Менің тау маршрутым</string>
     <string name="trail_description_title">Маршрут сипаттамасы</string>
     <string name="trail_details">Маршрут мәліметтері</string>
-    <string name="trail_download_gpx">GPX жүктеп алу</string>
+    <string name="trail_download_gpx">Жүктеу</string>
     <string name="trail_ecofee_format">Экотөлем: %1$d ₸</string>
     <string name="trail_ecofee_free">Кіру тегін</string>
     <string name="trail_elevation_gain_label">Биіктік жинау</string>

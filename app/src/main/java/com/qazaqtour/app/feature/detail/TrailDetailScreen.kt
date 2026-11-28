@@ -1,5 +1,13 @@
 package com.qazaqtour.app.feature.detail
 
+import androidx.compose.runtime.saveable.rememberSaveable
+import com.qazaqtour.app.core.ui.theme.StarAmber
+import androidx.compose.ui.text.style.TextAlign
+import com.qazaqtour.app.core.ui.components.formatDistanceKm
+import com.qazaqtour.app.core.ui.components.formatElevationGain
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.window.DialogProperties
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.navigationBarsPadding
@@ -303,13 +311,13 @@ fun TrailDetailScreen(
     val shortDateFormat = remember { SimpleDateFormat("dd.MM.yy", Locale.getDefault()) }
     val fullDateFormat = remember { SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()) }
 
-    var showListSheet by remember { mutableStateOf(false) }
-    var showDatePicker by remember { mutableStateOf(false) }
+    var showListSheet by rememberSaveable { mutableStateOf(false) }
+    var showDatePicker by rememberSaveable { mutableStateOf(false) }
     var showCompletionMenu by remember { mutableStateOf(false) }
-    var showCreateListDialog by remember { mutableStateOf(false) }
-    var newListNameInput by remember { mutableStateOf("") }
+    var showCreateListDialog by rememberSaveable { mutableStateOf(false) }
+    var newListNameInput by rememberSaveable { mutableStateOf("") }
     var newListNameValidation by remember { mutableStateOf<ListNameValidationResult>(ListNameValidationResult.Valid) }
-    var showReviewEditor by remember { mutableStateOf(false) }
+    var showReviewEditor by rememberSaveable { mutableStateOf(false) }
     var showDeleteReviewDialog by remember { mutableStateOf(false) }
 
     val scrollState = rememberScrollState()
@@ -465,11 +473,11 @@ fun TrailDetailScreen(
                                 ) {
                                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                         Text(stringResource(R.string.activity_metrics_distance), fontSize = 11.sp, color = TextMuted)
-                                        Text("${trail.distanceKm} ${stringResource(R.string.unit_km)}", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                        Text(formatDistanceKm(trail.distanceKm), fontSize = 16.sp, fontWeight = FontWeight.Bold)
                                     }
                                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                         Text(stringResource(R.string.trail_elevation_gain_label), fontSize = 11.sp, color = TextMuted)
-                                        Text("+${trail.elevationGainMeters} ${stringResource(R.string.unit_m)}", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                        Text(formatElevationGain(trail.elevationGainMeters), fontSize = 16.sp, fontWeight = FontWeight.Bold)
                                     }
                                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                         Text(stringResource(R.string.trail_time_label), fontSize = 11.sp, color = TextMuted)
@@ -632,7 +640,7 @@ fun TrailDetailScreen(
                                 ) {
                                     Icon(Icons.Default.CheckCircleOutline, contentDescription = null, modifier = Modifier.size(18.dp))
                                     Spacer(modifier = Modifier.size(6.dp))
-                                    Text(stringResource(R.string.trail_mark_completed), fontSize = 12.sp, maxLines = 1)
+                                    Text(stringResource(R.string.trail_mark_completed), fontSize = 12.sp, lineHeight = 14.sp, maxLines = 2, textAlign = TextAlign.Center)
                                 }
                             }
                         }
@@ -718,7 +726,7 @@ fun TrailDetailScreen(
                             ) {
                                 Text("${stringResource(R.string.trail_reviews_title)} (${reviews.size})", fontSize = 16.sp, fontWeight = FontWeight.Bold)
                                 if (reviews.isNotEmpty()) {
-                                    Text("★ ${String.format(Locale.US, "%.1f", avg)}", fontWeight = FontWeight.Bold, color = Color(0xFFF57F17))
+                                    Text("★ ${String.format(Locale.US, "%.1f", avg)}", fontWeight = FontWeight.Bold, color = StarAmber)
                                 }
                             }
 
@@ -760,7 +768,7 @@ fun TrailDetailScreen(
 
                                         Spacer(modifier = Modifier.height(4.dp))
                                         Row(verticalAlignment = Alignment.CenterVertically) {
-                                            Text("★".repeat(userReview.rating), color = Color(0xFFFFB300), fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                                            Text("★".repeat(userReview.rating), color = StarAmber, fontWeight = FontWeight.Bold, fontSize = 14.sp)
                                             Spacer(modifier = Modifier.width(8.dp))
                                             val dateStr = fullDateFormat.format(Date(userReview.createdAtMillis))
                                             Text(dateStr, fontSize = 11.sp, color = TextMuted)
@@ -799,7 +807,7 @@ fun TrailDetailScreen(
                                     modifier = Modifier.fillMaxWidth(),
                                     shape = RoundedCornerShape(12.dp)
                                 ) {
-                                    Icon(Icons.Default.Star, contentDescription = null, modifier = Modifier.size(18.dp), tint = Color(0xFFFFB300))
+                                    Icon(Icons.Default.Star, contentDescription = null, modifier = Modifier.size(18.dp), tint = StarAmber)
                                     Spacer(modifier = Modifier.width(8.dp))
                                     Text(stringResource(R.string.trail_write_review))
                                 }
@@ -827,7 +835,7 @@ fun TrailDetailScreen(
                                             val dateStr = fullDateFormat.format(Date(rev.createdAtMillis))
                                             Text(dateStr, fontSize = 11.sp, color = TextMuted)
                                         }
-                                        Text("★".repeat(rev.rating), color = Color(0xFFFFB300), fontSize = 12.sp)
+                                        Text("★".repeat(rev.rating), color = StarAmber, fontSize = 12.sp)
                                         if (rev.text.isNotBlank()) {
                                             Spacer(modifier = Modifier.height(2.dp))
                                             Text(rev.text, fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.85f))
@@ -1011,7 +1019,10 @@ fun TrailDetailScreen(
                 }
             }
         )
+        val screenWidth = LocalConfiguration.current.screenWidthDp
         DatePickerDialog(
+            modifier = if (screenWidth < 360) Modifier.scale(screenWidth / 360f) else Modifier,
+            properties = DialogProperties(usePlatformDefaultWidth = false),
             onDismissRequest = { showDatePicker = false },
             confirmButton = {
                 Button(

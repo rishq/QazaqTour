@@ -174,6 +174,10 @@ class MapViewModel(
 
     fun setUserLocation(lat: Double, lon: Double) {
         _uiState.update { it.copy(userLat = lat, userLon = lon) }
+        // A route asked for before the first fix starts as soon as one arrives.
+        if (_uiState.value.routeDestination != null && _uiState.value.routeError == RouteError.NO_LOCATION) {
+            requestRoute()
+        }
     }
 
     fun toggleMapStyle() {

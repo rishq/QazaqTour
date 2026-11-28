@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.tracker
 
+import com.qazaqtour.app.R
 import android.annotation.SuppressLint
 import android.app.Notification
 import android.app.NotificationChannel
@@ -44,9 +45,9 @@ class TrackingForegroundService : Service() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        val title = intent?.getStringExtra(EXTRA_TITLE) ?: "QazaqTour Tracker"
-        val activeText = intent?.getStringExtra(EXTRA_TEXT) ?: "Track recording active..."
-        val pausedText = intent?.getStringExtra(EXTRA_PAUSED_TEXT) ?: "Track recording paused"
+        val title = intent?.getStringExtra(EXTRA_TITLE) ?: getString(R.string.tracker_service_title)
+        val activeText = intent?.getStringExtra(EXTRA_TEXT) ?: getString(R.string.tracker_service_active)
+        val pausedText = intent?.getStringExtra(EXTRA_PAUSED_TEXT) ?: getString(R.string.tracker_service_paused)
 
         when (intent?.action) {
             ACTION_STOP -> {
@@ -69,7 +70,7 @@ class TrackingForegroundService : Service() {
             else -> {
                 // A sticky restart with no explicit action must not silently resume a paused recording.
                 if (intent == null && isPaused) {
-                    updateNotification(pausedText, title)
+                    if (!enterForeground(pausedText, title)) stopSelf()
                     return START_STICKY
                 }
                 isPaused = false
@@ -151,19 +152,14 @@ class TrackingForegroundService : Service() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(
                 CHANNEL_ID,
-                "QazaqTour GPS Tracking",
+                getString(R.string.tracker_service_channel_name),
                 NotificationManager.IMPORTANCE_LOW
             ).apply {
-                description = "Background GPS route recording notifications"
+                description = getString(R.string.tracker_service_channel_desc)
             }
             val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
             manager.createNotificationChannel(channel)
         }
-    }
-
-    private fun updateNotification(text: String, title: String = "QazaqTour Tracker") {
-        val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-        manager.notify(NOTIFICATION_ID, buildNotification(text, title))
     }
 
     private fun enterForeground(text: String, title: String): Boolean = runCatching {

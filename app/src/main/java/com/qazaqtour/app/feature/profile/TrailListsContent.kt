@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.profile
 
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -206,7 +207,7 @@ fun CreateListDialog(
     onDismiss: () -> Unit,
     onConfirm: (String) -> Unit
 ) {
-    var name by remember { mutableStateOf("") }
+    var name by rememberSaveable { mutableStateOf("") }
     val validation = remember(name) { ListNameValidator.validate(name, existingNames) }
 
     val errorMessage = when (validation) {

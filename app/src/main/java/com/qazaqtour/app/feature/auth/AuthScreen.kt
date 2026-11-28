@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.auth
 
+import kotlinx.coroutines.Job
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -64,8 +65,11 @@ class AuthViewModel(
         _uiState.update { it.copy(fitnessLevel = level) }
     }
 
+    private var submitJob: Job? = null
+
     fun continueAsGuest(onSuccess: () -> Unit) {
-        viewModelScope.launch {
+        if (submitJob != null) return
+        submitJob = viewModelScope.launch {
             userPreferencesDataStore.saveUserProfile(
                 userName = _uiState.value.userName.trim(),
                 fitnessLevel = _uiState.value.fitnessLevel.name,
@@ -118,8 +122,16 @@ fun AuthScreen(
 
         Spacer(modifier = Modifier.height(36.dp))
 
+        // The name is optional, but when given it follows the Edit Profile rule.
+        val nameLength = state.userName.trim().length
+        val nameValid = nameLength == 0 || nameLength in 2..40
+
         OutlinedTextField(
             value = state.userName,
+            isError = !nameValid,
+            supportingText = if (nameValid) null else {
+                { Text(stringResource(R.string.profile_validation_name_length)) }
+            },
             onValueChange = viewModel::onNameChanged,
             label = { Text(stringResource(R.string.auth_name_hint)) },
             modifier = Modifier.fillMaxWidth(),
@@ -155,6 +167,7 @@ fun AuthScreen(
 
         Button(
             onClick = { viewModel.continueAsGuest(onNavigateToMain) },
+            enabled = nameValid,
             modifier = Modifier
                 .fillMaxWidth()
                 .height(52.dp),
@@ -164,8 +177,7 @@ fun AuthScreen(
             Text(
                 text = stringResource(R.string.auth_guest_btn),
                 fontSize = 16.sp,
-                fontWeight = FontWeight.Bold,
-                color = Color.White
+                fontWeight = FontWeight.Bold
             )
         }
     }

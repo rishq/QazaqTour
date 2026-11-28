@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.profile
 
+import com.qazaqtour.app.core.ui.theme.StarAmber
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
@@ -524,7 +525,7 @@ fun ProfileScreen(
                                 modifier = Modifier.width(130.dp)
                             ) {
                                 Column(
-                                    modifier = Modifier.padding(10.dp),
+                                    modifier = Modifier.fillMaxWidth().padding(10.dp),
                                     horizontalAlignment = Alignment.CenterHorizontally
                                 ) {
                                     Icon(
@@ -541,8 +542,8 @@ fun ProfileScreen(
                                         maxLines = 1,
                                         overflow = TextOverflow.Ellipsis
                                     )
-                                    val currentInt = item.current.toInt()
                                     val targetInt = item.target.toInt()
+                                    val currentInt = item.current.toInt().coerceAtMost(targetInt)
                                     Text(
                                         text = "$currentInt/$targetInt",
                                         fontSize = 11.sp,
@@ -831,7 +832,7 @@ fun ProfileScreen(
                                             Icon(
                                                 imageVector = Icons.Default.Star,
                                                 contentDescription = null,
-                                                tint = if (starIndex < review.rating) Color(0xFFFFB300) else Color.LightGray,
+                                                tint = if (starIndex < review.rating) StarAmber else MaterialTheme.colorScheme.outlineVariant,
                                                 modifier = Modifier.size(16.dp)
                                             )
                                         }
@@ -993,7 +994,8 @@ private fun StatCard(
                 text = label,
                 style = MaterialTheme.typography.labelSmall,
                 color = TextMuted,
-                maxLines = 1,
+                maxLines = 2,
+                textAlign = TextAlign.Center,
                 overflow = TextOverflow.Ellipsis
             )
         }

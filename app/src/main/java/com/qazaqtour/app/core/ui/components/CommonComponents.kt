@@ -225,7 +225,7 @@ fun TrailCard(
                 DifficultyBadge(trail.difficulty)
                 Text(
                     text = if (p.isPointOfInterest) "" else
-                        "${trail.distanceKm} ${stringResource(R.string.unit_km)} · +${trail.elevationGainMeters} ${stringResource(R.string.unit_m)}",
+                        "${formatDistanceKm(trail.distanceKm)} · ${formatElevationGain(trail.elevationGainMeters)}",
                     style = MaterialTheme.typography.labelLarge,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,

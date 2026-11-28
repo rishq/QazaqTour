@@ -163,7 +163,7 @@ Recommended: \"%1$s\" (%2$s).
     <string name="lists_offline_downloads">Downloaded for Offline</string>
     <string name="lists_remove_trail">Remove from list</string>
     <string name="lists_rename">Rename</string>
-    <string name="lists_sheet_new">+ New List</string>
+    <string name="lists_sheet_new">New List</string>
     <string name="lists_sheet_title">Save to List</string>
     <string name="lists_title">Trail Lists</string>
     <string name="lists_validation_duplicate">A list with this name already exists</string>
@@ -392,6 +392,7 @@ Recommended: \"%1$s\" (%2$s).
     <string name="tracker_eco_report_title">Trail eco-report</string>
     <string name="tracker_elevation_label">ELEVATION GAIN (M)</string>
     <string name="tracker_finish">Finish</string>
+    <string name="tracker_need_precise">Precise location is needed to record a track</string>
     <string name="tracker_pause">Pause</string>
     <string name="tracker_permission_location">Precise location permission is required to record trails</string>
     <string name="tracker_permission_notification">Enable notifications for background tracking</string>
@@ -431,7 +432,7 @@ Recommended: \"%1$s\" (%2$s).
     <string name="trail_default_user_name">My Mountain Trail</string>
     <string name="trail_description_title">Trail description</string>
     <string name="trail_details">Trail Details</string>
-    <string name="trail_download_gpx">Download GPX</string>
+    <string name="trail_download_gpx">Download</string>
     <string name="trail_ecofee_format">Eco-fee: %1$d ₸</string>
     <string name="trail_ecofee_free">Free entry</string>
     <string name="trail_elevation_gain_label">Elevation gain</string>

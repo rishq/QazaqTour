@@ -153,8 +153,7 @@ fun OnboardingScreen(
             Text(
                 text = if (pagerState.currentPage < onboardingPages.size - 1) stringResource(R.string.onboarding_next) else stringResource(R.string.onboarding_start_btn),
                 fontSize = 16.sp,
-                fontWeight = FontWeight.Bold,
-                color = Color.White
+                fontWeight = FontWeight.Bold
             )
         }
     }

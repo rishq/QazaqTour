@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.profile
 
+import kotlinx.coroutines.CancellationException
 import android.content.Context
 import android.net.Uri
 import androidx.lifecycle.ViewModel
@@ -97,11 +98,12 @@ class EditProfileViewModel(
 
     fun save(context: Context) {
         val state = _uiState.value
-        if (!state.canSave) return
+        if (!state.canSave || state.isSaving) return
+        // Set before launching so a second tap sees it.
+        _uiState.update { it.copy(isSaving = true) }
 
         viewModelScope.launch {
-            _uiState.update { it.copy(isSaving = true) }
-
+          try {
             if (state.pendingAvatarUri != null) {
                 val processedFile = ImageProcessor.processAvatar(context, state.pendingAvatarUri)
                 if (processedFile == null) {
@@ -121,6 +123,11 @@ class EditProfileViewModel(
             )
 
             _uiState.update { it.copy(isSaving = false, saveSuccess = true) }
+          } catch (e: CancellationException) {
+              throw e
+          } catch (_: Exception) {
+              _uiState.update { it.copy(isSaving = false, saveError = true) }
+          }
         }
     }
 }

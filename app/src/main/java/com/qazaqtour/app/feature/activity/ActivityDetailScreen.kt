@@ -1,5 +1,10 @@
 package com.qazaqtour.app.feature.activity
 
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.runtime.saveable.rememberSaveable
+import com.qazaqtour.app.core.ui.theme.StarAmber
+import androidx.compose.material3.minimumInteractiveComponentSize
+import androidx.compose.ui.text.style.TextAlign
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -116,7 +121,7 @@ fun ActivityDetailScreen(
     var showMenu by remember { mutableStateOf(false) }
     var showPhotoPickerSheet by remember { mutableStateOf(false) }
     var selectedPhotoForViewer by remember { mutableStateOf<UserPhoto?>(null) }
-    var tempCameraFile by remember { mutableStateOf<File?>(null) }
+    var tempCameraFile by rememberSaveable { mutableStateOf<File?>(null) }
 
     val galleryLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.PickMultipleVisualMedia(maxItems = 10)
@@ -338,7 +343,7 @@ fun ActivityDetailScreen(
                     )
                     Spacer(modifier = Modifier.height(6.dp))
                     Row(
-                        modifier = Modifier.fillMaxWidth(),
+                        modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
                         horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
                         val types = listOf(
@@ -370,12 +375,12 @@ fun ActivityDetailScreen(
                             val isFilled = activity.rating != null && star <= activity.rating
                             IconButton(
                                 onClick = { viewModel.updateRating(star) },
-                                modifier = Modifier.size(36.dp)
+                                modifier = Modifier.size(48.dp)
                             ) {
                                 Icon(
                                     imageVector = if (isFilled) Icons.Default.Star else Icons.Outlined.StarBorder,
                                     contentDescription = null,
-                                    tint = if (isFilled) Color(0xFFFFB300) else Color.Gray,
+                                    tint = if (isFilled) StarAmber else TextMuted,
                                     modifier = Modifier.size(28.dp)
                                 )
                             }
@@ -591,7 +596,7 @@ fun ActivityDetailScreen(
                                     color = Color.Black.copy(alpha = 0.6f),
                                     modifier = Modifier
                                         .align(Alignment.TopEnd)
-                                        .padding(4.dp)
+                                        .minimumInteractiveComponentSize()
                                         .size(22.dp)
                                         .clickable { viewModel.deletePhoto(photo.id) }
                                 ) {
@@ -900,9 +905,10 @@ private fun MetricCell(
     ) {
         Text(
             text = value,
-            style = MaterialTheme.typography.titleMedium,
+            style = MaterialTheme.typography.titleSmall,
             fontWeight = FontWeight.Bold,
-            maxLines = 1,
+            maxLines = 2,
+            textAlign = TextAlign.Center,
             overflow = TextOverflow.Ellipsis
         )
         Spacer(modifier = Modifier.height(2.dp))
@@ -910,7 +916,8 @@ private fun MetricCell(
             text = label,
             style = MaterialTheme.typography.labelSmall,
             color = TextMuted,
-            maxLines = 1,
+            maxLines = 2,
+            textAlign = TextAlign.Center,
             overflow = TextOverflow.Ellipsis
         )
     }

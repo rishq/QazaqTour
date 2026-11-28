@@ -1,5 +1,9 @@
 package com.qazaqtour.app.feature.advisor
 
+import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.ui.text.style.TextOverflow
+import com.qazaqtour.app.core.ui.theme.TextMuted
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -225,13 +229,15 @@ fun AiAdvisorSheet(
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
+        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
         shape = RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp)
     ) {
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(20.dp)
+                .imePadding()
                 .verticalScroll(rememberScrollState())
+                .padding(20.dp)
         ) {
             val context = androidx.compose.ui.platform.LocalContext.current
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -249,7 +255,7 @@ fun AiAdvisorSheet(
             Text(
                 text = stringResource(R.string.advisor_subtitle),
                 fontSize = 12.sp,
-                color = Color.Gray
+                color = TextMuted
             )
 
             Spacer(modifier = Modifier.height(14.dp))
@@ -287,7 +293,8 @@ fun AiAdvisorSheet(
                 OutlinedTextField(
                     value = state.query,
                     onValueChange = viewModel::onQueryChanged,
-                    placeholder = { Text(stringResource(R.string.advisor_hint), fontSize = 13.sp) },
+                    placeholder = { Text(stringResource(R.string.advisor_hint), fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                    maxLines = 3,
                     modifier = Modifier.weight(1f),
                     shape = RoundedCornerShape(12.dp)
                 )

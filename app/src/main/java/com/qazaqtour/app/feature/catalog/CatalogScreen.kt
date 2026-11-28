@@ -372,7 +372,7 @@ fun CatalogScreen(
                     )
                 }
                 is UiState.Error -> {
-                    ErrorView(message = result.message, onRetry = viewModel::retry)
+                    ErrorView(message = stringResource(R.string.common_error), onRetry = viewModel::retry)
                 }
                 is UiState.Success -> {
                     LazyColumn(

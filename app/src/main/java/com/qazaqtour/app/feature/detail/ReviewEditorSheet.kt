@@ -1,5 +1,11 @@
 package com.qazaqtour.app.feature.detail
 
+import androidx.compose.runtime.saveable.rememberSaveable
+import com.qazaqtour.app.core.ui.theme.StarAmber
+import androidx.compose.material3.minimumInteractiveComponentSize
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.window.DialogProperties
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -89,9 +95,9 @@ fun ReviewEditorSheet(
     onDeleteExistingPhoto: (String) -> Unit = {}
 ) {
     val context = LocalContext.current
-    var rating by remember { mutableIntStateOf(initialRating) }
-    var text by remember { mutableStateOf(initialText) }
-    var visitedAt by remember { mutableStateOf(initialVisitedAt) }
+    var rating by rememberSaveable { mutableIntStateOf(initialRating) }
+    var text by rememberSaveable { mutableStateOf(initialText) }
+    var visitedAt by rememberSaveable { mutableStateOf(initialVisitedAt) }
     val dateFormat = remember { SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()) }
 
     val pendingUris = remember { mutableStateListOf<Uri>() }
@@ -100,7 +106,7 @@ fun ReviewEditorSheet(
 
     var showDatePicker by remember { mutableStateOf(false) }
     var showPhotoSourceDialog by remember { mutableStateOf(false) }
-    var tempCameraFile by remember { mutableStateOf<File?>(null) }
+    var tempCameraFile by rememberSaveable { mutableStateOf<File?>(null) }
 
     val maxPhotos = 5
     val currentPhotosCount = existingPhotos.size + pendingUris.size + pendingFiles.size
@@ -162,12 +168,12 @@ fun ReviewEditorSheet(
                     val isFilled = star <= rating
                     IconButton(
                         onClick = { rating = star },
-                        modifier = Modifier.size(40.dp)
+                        modifier = Modifier.size(48.dp)
                     ) {
                         Icon(
                             imageVector = if (isFilled) Icons.Default.Star else Icons.Outlined.StarBorder,
                             contentDescription = null,
-                            tint = if (isFilled) Color(0xFFFFB300) else Color.Gray,
+                            tint = if (isFilled) StarAmber else TextMuted,
                             modifier = Modifier.size(32.dp)
                         )
                     }
@@ -272,7 +278,7 @@ fun ReviewEditorSheet(
                             color = Color.Black.copy(alpha = 0.6f),
                             modifier = Modifier
                                 .align(Alignment.TopEnd)
-                                .padding(3.dp)
+                                .minimumInteractiveComponentSize()
                                 .size(20.dp)
                                 .clickable {
                                     existingPhotos.remove(photo)
@@ -307,7 +313,7 @@ fun ReviewEditorSheet(
                             color = Color.Black.copy(alpha = 0.6f),
                             modifier = Modifier
                                 .align(Alignment.TopEnd)
-                                .padding(3.dp)
+                                .minimumInteractiveComponentSize()
                                 .size(20.dp)
                                 .clickable { pendingUris.remove(uri) }
                         ) {
@@ -339,7 +345,7 @@ fun ReviewEditorSheet(
                             color = Color.Black.copy(alpha = 0.6f),
                             modifier = Modifier
                                 .align(Alignment.TopEnd)
-                                .padding(3.dp)
+                                .minimumInteractiveComponentSize()
                                 .size(20.dp)
                                 .clickable { pendingFiles.remove(file) }
                         ) {
@@ -386,7 +392,10 @@ fun ReviewEditorSheet(
                 }
             }
         )
+        val screenWidth = LocalConfiguration.current.screenWidthDp
         DatePickerDialog(
+            modifier = if (screenWidth < 360) Modifier.scale(screenWidth / 360f) else Modifier,
+            properties = DialogProperties(usePlatformDefaultWidth = false),
             onDismissRequest = { showDatePicker = false },
             confirmButton = {
                 Button(

@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.navigation
 
+import androidx.compose.runtime.saveable.rememberSaveable
 import android.Manifest
 import android.content.pm.PackageManager
 import android.graphics.Color as AndroidColor
@@ -129,7 +130,7 @@ fun NavigationScreen(
     var styleReady by remember { mutableStateOf(false) }
     var created by remember { mutableStateOf(false) }
     var destroyed by remember { mutableStateOf(false) }
-    var reportNote by remember { mutableStateOf("") }
+    var reportNote by rememberSaveable { mutableStateOf("") }
 
     var hasLocationPermission by remember {
         mutableStateOf(
@@ -501,8 +502,8 @@ fun NavigationScreen(
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .clickable { viewModel.togglePanel() }
-                        .padding(vertical = 8.dp),
+                        .height(48.dp)
+                        .clickable { viewModel.togglePanel() },
                     contentAlignment = Alignment.Center
                 ) {
                     Box(
@@ -623,7 +624,7 @@ fun NavigationScreen(
                         }
                         Surface(
                             modifier = Modifier
-                                .size(46.dp)
+                                .size(48.dp)
                                 .clip(CircleShape)
                                 .clickable { viewModel.openReportDialog() },
                             shape = CircleShape,

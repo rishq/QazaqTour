@@ -77,9 +77,9 @@ class SettingsViewModel(
     fun deleteAllData(onDeleted: () -> Unit) {
         viewModelScope.launch {
             _isDeleting.value = true
-            settingsRepository.deleteAllUserData()
+            val deleted = runCatching { settingsRepository.deleteAllUserData() }.isSuccess
             _isDeleting.value = false
-            onDeleted()
+            if (deleted) onDeleted() else _exportResultRes.value = R.string.common_error
         }
     }
 }

@@ -1,5 +1,7 @@
 package com.qazaqtour.app.feature.profile
 
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.foundation.layout.heightIn
 import android.net.Uri
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
@@ -82,7 +84,7 @@ fun EditProfileScreen(
 
     var showDiscardDialog by remember { mutableStateOf(false) }
     var showAvatarSheet by remember { mutableStateOf(false) }
-    var cameraPhotoUri by remember { mutableStateOf<Uri?>(null) }
+    var cameraPhotoUri by rememberSaveable { mutableStateOf<Uri?>(null) }
 
     LaunchedEffect(uiState.saveSuccess) {
         if (uiState.saveSuccess) {
@@ -123,7 +125,7 @@ fun EditProfileScreen(
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(text = stringResource(R.string.profile_edit_title)) },
+                title = { Text(text = stringResource(R.string.nav_profile), maxLines = 1) },
                 navigationIcon = {
                     IconButton(
                         onClick = {
@@ -226,12 +228,9 @@ fun EditProfileScreen(
             }
 
             Spacer(modifier = Modifier.height(8.dp))
-            Text(
-                text = stringResource(R.string.profile_edit_avatar_change),
-                fontSize = 13.sp,
-                color = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.clickable { showAvatarSheet = true }
-            )
+            TextButton(onClick = { showAvatarSheet = true }, modifier = Modifier.heightIn(min = 48.dp)) {
+                Text(stringResource(R.string.profile_edit_avatar_change), fontSize = 13.sp)
+            }
 
             Spacer(modifier = Modifier.height(24.dp))
 

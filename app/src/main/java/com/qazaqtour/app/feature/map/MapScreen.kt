@@ -417,16 +417,6 @@ fun MapScreen(
         }
     }
 
-    LaunchedEffect(state.routeError) {
-        val error = state.routeError ?: return@LaunchedEffect
-        val message = when (error) {
-            RouteError.NO_LOCATION -> R.string.map_route_no_location
-            RouteError.FAILED -> R.string.map_route_failed
-        }
-        snackbarHostState.showSnackbar(context.getString(message))
-        viewModel.clearRouteError()
-    }
-
     val controlsBottomPadding by animateDpAsState(
         targetValue = if (state.routeDestination != null) 270.dp else 16.dp,
         label = "mapControlsPadding"
@@ -642,6 +632,8 @@ fun MapScreen(
                 .padding(end = 14.dp, bottom = controlsBottomPadding),
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
+            // The route card leaves no room for these on small screens.
+            if (state.routeDestination == null) {
             MapControlButton(
                 icon = Icons.Default.Add,
                 contentDescription = stringResource(R.string.map_zoom_in),
@@ -657,6 +649,7 @@ fun MapScreen(
                 contentDescription = stringResource(R.string.map_compass),
                 onClick = { mapLibreMap?.animateCamera(CameraUpdateFactory.bearingTo(0.0), 400) }
             )
+            }
             MapControlButton(
                 icon = Icons.Default.MyLocation,
                 contentDescription = stringResource(R.string.map_locate),
@@ -1021,7 +1014,10 @@ private fun RoutePreviewCard(
             }
 
             Spacer(modifier = Modifier.height(10.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(
+                modifier = Modifier.horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
                 TravelMode.entries.forEach { mode ->
                     TravelModeChip(
                         mode = mode,

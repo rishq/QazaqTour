@@ -1,5 +1,9 @@
 package com.qazaqtour.app.feature.tracker
 
+import android.widget.Toast
+import kotlinx.coroutines.CancellationException
+import com.qazaqtour.app.core.ui.components.formatDistanceKm
+import com.qazaqtour.app.core.ui.components.formatElevationGain
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -237,6 +241,7 @@ class TrackerViewModel(
         context.startService(stopIntent)
 
         viewModelScope.launch {
+          try {
             val distKm = _uiState.value.metrics.distanceMeters / 1000.0
             val elevM = _uiState.value.metrics.elevationGainMeters.toInt()
 
@@ -280,6 +285,12 @@ class TrackerViewModel(
                     savedActivityId = savedId
                 )
             }
+          } catch (e: CancellationException) {
+              throw e
+          } catch (_: Exception) {
+              // Points stay stored; the session is left paused so Finish can be retried.
+              _uiState.update { it.copy(isPaused = true, saveMessageRes = R.string.common_error) }
+          }
         }.invokeOnCompletion { isSaving = false }
     }
 
@@ -334,8 +345,11 @@ fun TrackerScreen(
     val permissionLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.RequestMultiplePermissions()
     ) { grants ->
-        val fineGranted = grants[Manifest.permission.ACCESS_FINE_LOCATION] == true ||
-            grants[Manifest.permission.ACCESS_COARSE_LOCATION] == true
+        // Coarse-only would "record" without ever receiving a fix.
+        val fineGranted = grants[Manifest.permission.ACCESS_FINE_LOCATION] == true
+        if (!fineGranted && grants.containsKey(Manifest.permission.ACCESS_FINE_LOCATION)) {
+            Toast.makeText(context, R.string.tracker_need_precise, Toast.LENGTH_LONG).show()
+        }
         if (fineGranted) {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
                 ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
@@ -444,22 +458,22 @@ fun TrackerScreen(
                 ) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                         Text(
-                            text = String.format(Locale.US, "%.2f", state.metrics.distanceMeters / 1000.0),
-                            fontSize = 32.sp,
+                            text = formatDistanceKm(state.metrics.distanceMeters / 1000.0),
+                            fontSize = 28.sp,
                             fontWeight = FontWeight.Bold,
                             color = MountainGreenPrimary
                         )
-                        Text(stringResource(R.string.tracker_distance_label), fontSize = 11.sp, color = TextMuted)
+                        Text(stringResource(R.string.activity_metrics_distance), fontSize = 11.sp, color = TextMuted)
                     }
 
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
                         Text(
-                            text = "+${state.metrics.elevationGainMeters.toInt()}",
-                            fontSize = 32.sp,
+                            text = formatElevationGain(state.metrics.elevationGainMeters.toInt()),
+                            fontSize = 28.sp,
                             fontWeight = FontWeight.Bold,
                             color = MountainGreenPrimary
                         )
-                        Text(stringResource(R.string.tracker_elevation_label), fontSize = 11.sp, color = TextMuted)
+                        Text(stringResource(R.string.trail_elevation_gain_label), fontSize = 11.sp, color = TextMuted)
                     }
                 }
             }

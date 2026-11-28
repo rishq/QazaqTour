@@ -274,7 +274,7 @@ private fun AchievementGridCard(
                     )
                     Spacer(modifier = Modifier.height(4.dp))
                     Text(
-                        text = "${item.current.toInt()} / ${item.target.toInt()}",
+                        text = "${minOf(item.current.toInt(), item.target.toInt())} / ${item.target.toInt()}",
                         fontSize = 10.sp,
                         color = TextMuted,
                         fontWeight = FontWeight.Medium

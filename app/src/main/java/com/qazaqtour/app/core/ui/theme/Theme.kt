@@ -1,5 +1,6 @@
 package com.qazaqtour.app.core.ui.theme
 
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
@@ -19,6 +20,11 @@ private val SpruceLight = Color(0xFF93D4AE)
 @get:Composable
 val MountainGreenPrimary: Color
     get() = MaterialTheme.colorScheme.primary
+/** Rating-star amber; darkened on light surfaces to stay readable. */
+@get:Composable
+val StarAmber: Color
+    get() = if (MaterialTheme.colorScheme.surface.luminance() > 0.5f) Color(0xFF9A6700) else Color(0xFFFFB300)
+
 val SkyBlueAccent = Color(0xFF0288D1)
 /** Muted text/icon color that adapts to the active (user-selectable) theme. */
 @get:Composable
