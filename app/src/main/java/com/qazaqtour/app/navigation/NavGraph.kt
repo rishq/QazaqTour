@@ -134,6 +134,7 @@ sealed class Screen(val route: String, @StringRes val titleRes: Int, val icon: I
 
 val BottomNavItems = listOf(
     Screen.Catalog,
+    Screen.Favorites,
     Screen.Map,
     Screen.Tracker,
     Screen.Profile
@@ -182,12 +183,22 @@ fun QazaqTourAppNavigation(
                     currentRouteBase = currentRouteBase,
                     onItemClick = { item ->
                         val targetRoute = if (item is Screen.Map) Screen.Map.createRoute() else item.route.substringBefore("?")
-                        navController.navigate(targetRoute) {
-                            popUpTo(navController.graph.findStartDestination().id) {
-                                saveState = true
+                        if (targetRoute != currentRouteBase) {
+                            if (targetRoute == Screen.Catalog.route) {
+                                if (!navController.popBackStack(Screen.Catalog.route, inclusive = false)) {
+                                    navController.navigate(Screen.Catalog.route) {
+                                        launchSingleTop = true
+                                    }
+                                }
+                            } else {
+                                navController.navigate(targetRoute) {
+                                    popUpTo(Screen.Catalog.route) {
+                                        saveState = true
+                                    }
+                                    launchSingleTop = true
+                                    restoreState = true
+                                }
                             }
-                            launchSingleTop = true
-                            restoreState = true
                         }
                     }
                 )
