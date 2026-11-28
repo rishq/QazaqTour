@@ -56,7 +56,7 @@ fun TrailListsContent(
     onCreateList: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    var showCreateDialog by remember { mutableStateOf(false) }
+    var showCreateDialog by rememberSaveable { mutableStateOf(false) }
 
     Column(
         modifier = modifier.fillMaxWidth(),
@@ -209,7 +209,7 @@ fun CreateListDialog(
     onConfirm: (String) -> Unit
 ) {
     var name by rememberSaveable { mutableStateOf("") }
-    val validation = remember(name) { ListNameValidator.validate(name, existingNames) }
+    val validation = remember(name, existingNames) { ListNameValidator.validate(name, existingNames) }
 
     val errorMessage = when (validation) {
         ListNameValidationResult.Empty -> stringResource(R.string.lists_validation_empty)

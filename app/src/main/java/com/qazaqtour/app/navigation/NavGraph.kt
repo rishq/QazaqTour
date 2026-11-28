@@ -1,5 +1,9 @@
 package com.qazaqtour.app.navigation
 
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.wrapContentWidth
+import androidx.compose.ui.unit.Dp
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
@@ -163,7 +167,7 @@ fun QazaqTourAppNavigation(
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
     val snackbarHostState = remember { SnackbarHostState() }
-    var showAiAdvisor by remember { mutableStateOf(false) }
+    var showAiAdvisor by rememberSaveable { mutableStateOf(false) }
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = navBackStackEntry?.destination?.route
     val currentRouteBase = currentRoute?.substringBefore("?")
@@ -185,6 +189,7 @@ fun QazaqTourAppNavigation(
         }
     }
 
+    val isMapRoute = currentRouteBase?.let { it == "map" || it.startsWith("navigation") } == true
     val showBottomBar = BottomNavItems.any { it.route.substringBefore("?") == currentRouteBase }
 
     Scaffold(
@@ -216,7 +221,13 @@ fun QazaqTourAppNavigation(
             navController = navController,
             startDestination = startDestination,
             // consume: inner Scaffolds and top bars must not pad for the system bars a second time
-            modifier = Modifier.padding(innerPadding).consumeWindowInsets(innerPadding)
+            modifier = Modifier
+                .padding(innerPadding)
+                .consumeWindowInsets(innerPadding)
+                // Wide windows: keep lists and forms readable; maps use the full width.
+                .fillMaxWidth()
+                .wrapContentWidth()
+                .widthIn(max = if (isMapRoute) Dp.Unspecified else 640.dp)
         ) {
             composable(Screen.Onboarding.route) {
                 OnboardingScreen(
@@ -474,7 +485,7 @@ private fun FloatingIslandBottomBar(
         contentAlignment = Alignment.Center
     ) {
         Surface(
-            modifier = Modifier.fillMaxWidth(),
+            modifier = Modifier.widthIn(max = 640.dp).fillMaxWidth(),
             shape = RoundedCornerShape(28.dp),
             color = MaterialTheme.colorScheme.surface.copy(alpha = 0.97f),
             shadowElevation = 10.dp,
@@ -534,6 +545,7 @@ private fun FloatingIslandBottomBar(
                         Box(
                             modifier = Modifier
                                 .height(30.dp)
+                                .widthIn(max = 84.dp)
                                 .fillMaxWidth(0.75f)
                                 .clip(RoundedCornerShape(15.dp))
                                 .background(pillColor),

@@ -1,5 +1,6 @@
 package com.qazaqtour.app
 
+import androidx.compose.runtime.SideEffect
 import android.os.Bundle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -30,7 +31,7 @@ class MainActivity : AppCompatActivity() {
             val prefs: UserPreferencesDataStore = koinInject()
             val onboardingSeen by prefs.onboardingSeenFlow.collectAsStateWithLifecycle(initialValue = null)
 
-            splashScreen.setKeepOnScreenCondition { onboardingSeen == null }
+            SideEffect { splashScreen.setKeepOnScreenCondition { onboardingSeen == null } }
 
             val themeMode by settingsRepository.themeMode.collectAsStateWithLifecycle(initialValue = "system")
             val unitSystem by settingsRepository.unitSystem.collectAsStateWithLifecycle(initialValue = UnitSystem.METRIC)

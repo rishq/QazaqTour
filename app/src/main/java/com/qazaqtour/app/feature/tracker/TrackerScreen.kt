@@ -1,5 +1,7 @@
 package com.qazaqtour.app.feature.tracker
 
+import androidx.lifecycle.SavedStateHandle
+import androidx.compose.foundation.layout.heightIn
 import android.widget.Toast
 import kotlinx.coroutines.CancellationException
 import com.qazaqtour.app.core.ui.components.formatDistanceKm
@@ -105,10 +107,11 @@ class TrackerViewModel(
     private val trackingRepository: TrackingRepository,
     private val trailRepository: TrailRepository,
     private val activityRepository: ActivityRepository,
-    private val appContext: Context
+    private val appContext: Context,
+    private val saved: SavedStateHandle = SavedStateHandle()
 ) : ViewModel() {
 
-    private val _uiState = MutableStateFlow(TrackerUiState())
+    private val _uiState = MutableStateFlow(TrackerUiState(activityType = saved["activityType"] ?: "HIKE"))
     val uiState: StateFlow<TrackerUiState> = _uiState.asStateFlow()
 
     private val calculator = TrackMetricsCalculator()
@@ -181,6 +184,7 @@ class TrackerViewModel(
 
     fun setActivityType(type: String) {
         if (!_uiState.value.isRecording) {
+            saved["activityType"] = type
             _uiState.update { it.copy(activityType = type) }
         }
     }
@@ -553,7 +557,7 @@ fun TrackerScreen(
                 onClick = viewModel::reportEcoIncident,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(48.dp),
+                    .heightIn(min = 48.dp),
                 shape = RoundedCornerShape(12.dp),
                 contentPadding = PaddingValues(horizontal = 8.dp),
                 colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error)
@@ -574,7 +578,7 @@ fun TrackerScreen(
                     onClick = { buzz(); startWithPermissionCheck() },
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(56.dp),
+                        .heightIn(min = 56.dp),
                     shape = RoundedCornerShape(16.dp),
                     colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
                 ) {
@@ -591,7 +595,7 @@ fun TrackerScreen(
                         onClick = { buzz(); viewModel.pauseTracking(context) },
                         modifier = Modifier
                             .weight(1f)
-                            .height(56.dp),
+                            .heightIn(min = 56.dp),
                         shape = RoundedCornerShape(16.dp),
                         colors = ButtonDefaults.buttonColors(
                             containerColor = if (state.isPaused) MountainGreenPrimary else Color(0xFFFFB300),
@@ -611,7 +615,7 @@ fun TrackerScreen(
                         },
                         modifier = Modifier
                             .weight(1f)
-                            .height(56.dp),
+                            .heightIn(min = 56.dp),
                         shape = RoundedCornerShape(16.dp),
                         colors = ButtonDefaults.buttonColors(containerColor = EcoRed, contentColor = Color.White)
                     ) {

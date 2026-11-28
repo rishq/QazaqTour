@@ -1,5 +1,8 @@
 package com.qazaqtour.app.feature.map
 
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.foundation.layout.offset
+import androidx.compose.ui.unit.IntOffset
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.gestures.awaitEachGesture
@@ -178,7 +181,7 @@ fun MapScreen(
     val mapView = remember { MapView(context) }
     var mapLibreMap by remember { mutableStateOf<MapLibreMap?>(null) }
     var styleReady by remember { mutableStateOf(false) }
-    var showLayers by remember { mutableStateOf(false) }
+    var showLayers by rememberSaveable { mutableStateOf(false) }
     var created by remember { mutableStateOf(false) }
     var destroyed by remember { mutableStateOf(false) }
 
@@ -428,8 +431,6 @@ fun MapScreen(
                 mapView.apply {
                     if (!created) {
                         onCreate(null)
-                        onStart()
-                        onResume()
                         created = true
                     }
                     getMapAsync { map ->
@@ -629,7 +630,8 @@ fun MapScreen(
         Column(
             modifier = Modifier
                 .align(Alignment.BottomEnd)
-                .padding(end = 14.dp, bottom = controlsBottomPadding),
+                .padding(end = 14.dp)
+                .offset { IntOffset(0, -controlsBottomPadding.roundToPx()) },
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             // The route card leaves no room for these on small screens.
@@ -662,7 +664,7 @@ fun MapScreen(
             hostState = snackbarHostState,
             modifier = Modifier
                 .align(Alignment.BottomCenter)
-                .padding(bottom = controlsBottomPadding)
+                .offset { IntOffset(0, -controlsBottomPadding.roundToPx()) }
         )
 
         val destination = state.routeDestination
@@ -724,7 +726,7 @@ private fun PlaceSheetContent(
     onOpenTrail: (String) -> Unit,
     onStartRoute: () -> Unit
 ) {
-    var expanded by remember(place.id) { mutableStateOf(false) }
+    var expanded by rememberSaveable(place.id) { mutableStateOf(false) }
     val distanceMeters = remember(userLat, userLon, place.latitude, place.longitude) {
         if (userLat != null && userLon != null) {
             haversineMeters(userLat, userLon, place.latitude, place.longitude)
@@ -899,7 +901,7 @@ private fun PlaceSheetContent(
                     },
                     modifier = Modifier
                         .weight(1f)
-                        .height(48.dp),
+                        .heightIn(min = 48.dp),
                     shape = RoundedCornerShape(14.dp)
                 ) {
                     Text(
@@ -918,7 +920,7 @@ private fun PlaceSheetContent(
                     onClick = onStartRoute,
                     modifier = Modifier
                         .weight(1.35f)
-                        .height(48.dp),
+                        .heightIn(min = 48.dp),
                     shape = RoundedCornerShape(14.dp)
                 ) {
                     Icon(
@@ -1095,7 +1097,7 @@ private fun RoutePreviewCard(
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 OutlinedButton(
                     onClick = onCancel,
-                    modifier = Modifier.height(48.dp),
+                    modifier = Modifier.heightIn(min = 48.dp),
                     shape = RoundedCornerShape(14.dp),
                     colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White),
                     border = androidx.compose.foundation.BorderStroke(
@@ -1108,7 +1110,7 @@ private fun RoutePreviewCard(
                 if (state.routeError == RouteError.FAILED) {
                     OutlinedButton(
                         onClick = onRetry,
-                        modifier = Modifier.height(48.dp),
+                        modifier = Modifier.heightIn(min = 48.dp),
                         shape = RoundedCornerShape(14.dp),
                         colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White),
                         border = androidx.compose.foundation.BorderStroke(
@@ -1124,7 +1126,7 @@ private fun RoutePreviewCard(
                     enabled = state.route != null,
                     modifier = Modifier
                         .weight(1f)
-                        .height(48.dp),
+                        .heightIn(min = 48.dp),
                     shape = RoundedCornerShape(14.dp),
                     colors = ButtonDefaults.buttonColors(
                         containerColor = MapGreen,

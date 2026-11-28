@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.detail
 
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.runtime.saveable.rememberSaveable
 import com.qazaqtour.app.core.ui.theme.StarAmber
 import androidx.compose.ui.text.style.TextAlign
@@ -313,12 +314,12 @@ fun TrailDetailScreen(
 
     var showListSheet by rememberSaveable { mutableStateOf(false) }
     var showDatePicker by rememberSaveable { mutableStateOf(false) }
-    var showCompletionMenu by remember { mutableStateOf(false) }
+    var showCompletionMenu by rememberSaveable { mutableStateOf(false) }
     var showCreateListDialog by rememberSaveable { mutableStateOf(false) }
     var newListNameInput by rememberSaveable { mutableStateOf("") }
     var newListNameValidation by remember { mutableStateOf<ListNameValidationResult>(ListNameValidationResult.Valid) }
     var showReviewEditor by rememberSaveable { mutableStateOf(false) }
-    var showDeleteReviewDialog by remember { mutableStateOf(false) }
+    var showDeleteReviewDialog by rememberSaveable { mutableStateOf(false) }
 
     val scrollState = rememberScrollState()
     val haptics = LocalHapticFeedback.current
@@ -339,20 +340,20 @@ fun TrailDetailScreen(
                     ) {
                         Button(
                             onClick = { onOpenOnMap(trail.id) },
-                            modifier = Modifier.weight(1f).height(48.dp),
+                            modifier = Modifier.weight(1f).heightIn(min = 48.dp),
                             shape = RoundedCornerShape(12.dp),
                             contentPadding = PaddingValues(horizontal = 8.dp)
                         ) {
                             Icon(Icons.Default.Map, contentDescription = null, modifier = Modifier.size(18.dp))
                             Spacer(modifier = Modifier.size(8.dp))
-                            Text(stringResource(R.string.trail_open_map), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            Text(stringResource(R.string.trail_open_map), maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
                         }
                         OutlinedButton(
                             onClick = {
                                 haptics.performHapticFeedback(HapticFeedbackType.LongPress)
                                 viewModel.toggleOfflineSaved(trail)
                             },
-                            modifier = Modifier.weight(1f).height(48.dp),
+                            modifier = Modifier.weight(1f).heightIn(min = 48.dp),
                             shape = RoundedCornerShape(12.dp),
                             contentPadding = PaddingValues(horizontal = 8.dp)
                         ) {
@@ -526,7 +527,7 @@ fun TrailDetailScreen(
                     Spacer(modifier = Modifier.height(16.dp))
 
                     // Elevation Profile
-                    val elevationProfile = if (trail.routePoints.size >= 2) {
+                    val elevationProfile = remember(trail) { if (trail.routePoints.size >= 2) {
                         val step = trail.distanceKm / (trail.routePoints.size - 1)
                         trail.routePoints.mapIndexed { idx, pt ->
                             ElevationPoint(distanceKm = step * idx, altitudeMeters = pt.ele)
@@ -537,7 +538,7 @@ fun TrailDetailScreen(
                             startAltitude = 1800.0,
                             elevationGainMeters = trail.elevationGainMeters
                         )
-                    }
+                    } }
                     ElevationProfileChart(elevationPoints = elevationProfile)
 
                     Spacer(modifier = Modifier.height(16.dp))
@@ -546,7 +547,7 @@ fun TrailDetailScreen(
                     WeatherWidget(
                         latitude = trail.startLat,
                         longitude = trail.startLon,
-                        elevationMeters = trail.routePoints.map { it.ele }.filter { it.isFinite() }.firstOrNull()?.toInt() ?: 1800,
+                        elevationMeters = remember(trail) { trail.routePoints.firstOrNull { it.ele.isFinite() }?.ele?.toInt() ?: 1800 },
                         regionName = stringResource(trail.region.labelRes)
                     )
 
@@ -584,7 +585,7 @@ fun TrailDetailScreen(
                         // Add to list button
                         OutlinedButton(
                             onClick = { showListSheet = true },
-                            modifier = Modifier.weight(1f).height(48.dp),
+                            modifier = Modifier.weight(1f).heightIn(min = 48.dp),
                             shape = RoundedCornerShape(12.dp)
                         ) {
                             Icon(Icons.Default.BookmarkBorder, contentDescription = null, modifier = Modifier.size(18.dp))
@@ -603,7 +604,7 @@ fun TrailDetailScreen(
 
                                 Button(
                                     onClick = { showCompletionMenu = true },
-                                    modifier = Modifier.fillMaxWidth().height(48.dp),
+                                    modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
                                     shape = RoundedCornerShape(12.dp),
                                     colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
                                 ) {
@@ -636,7 +637,7 @@ fun TrailDetailScreen(
                             } else {
                                 OutlinedButton(
                                     onClick = { showDatePicker = true },
-                                    modifier = Modifier.fillMaxWidth().height(48.dp),
+                                    modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
                                     shape = RoundedCornerShape(12.dp)
                                 ) {
                                     Icon(Icons.Default.CheckCircleOutline, contentDescription = null, modifier = Modifier.size(18.dp))
@@ -686,7 +687,7 @@ fun TrailDetailScreen(
                             }
                             context.startActivity(Intent.createChooser(intent, context.getString(R.string.common_share)))
                         },
-                        modifier = Modifier.fillMaxWidth().height(48.dp),
+                        modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
                         shape = RoundedCornerShape(12.dp)
                     ) {
                         Icon(Icons.Default.Share, contentDescription = null, modifier = Modifier.size(18.dp))
@@ -719,7 +720,7 @@ fun TrailDetailScreen(
                         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
                     ) {
                         Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                            val avg = if (reviews.isEmpty()) 0.0 else reviews.sumOf { it.rating }.toDouble() / reviews.size
+                            val avg = remember(reviews) { if (reviews.isEmpty()) 0.0 else reviews.sumOf { it.rating }.toDouble() / reviews.size }
                             Row(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -784,7 +785,7 @@ fun TrailDetailScreen(
                                         if (myReviewPhotos.isNotEmpty()) {
                                             Spacer(modifier = Modifier.height(8.dp))
                                             LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                                items(myReviewPhotos, key = { it.id }) { photo ->
+                                                items(myReviewPhotos, key = { it.id }, contentType = { "myReviewPhotos" }) { photo ->
                                                     val photoFile = remember(photo.fileName) {
                                                         File(context.filesDir, "photos/${photo.fileName}")
                                                     }
@@ -817,7 +818,7 @@ fun TrailDetailScreen(
                             Spacer(modifier = Modifier.height(8.dp))
 
                             // 2. Other reviews list
-                            val otherReviews = reviews.filter { it.id != userReview?.id }
+                            val otherReviews = remember(reviews, userReview?.id) { reviews.filter { it.id != userReview?.id } }
                             if (otherReviews.isEmpty() && userReview == null) {
                                 Text(
                                     text = stringResource(R.string.trail_no_reviews),

@@ -82,8 +82,8 @@ fun EditProfileScreen(
     val context = LocalContext.current
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
-    var showDiscardDialog by remember { mutableStateOf(false) }
-    var showAvatarSheet by remember { mutableStateOf(false) }
+    var showDiscardDialog by rememberSaveable { mutableStateOf(false) }
+    var showAvatarSheet by rememberSaveable { mutableStateOf(false) }
     var cameraPhotoUri by rememberSaveable { mutableStateOf<Uri?>(null) }
 
     LaunchedEffect(uiState.saveSuccess) {
@@ -173,6 +173,7 @@ fun EditProfileScreen(
             Box(
                 modifier = Modifier
                     .size(104.dp)
+                    .clip(CircleShape)
                     .clickable { showAvatarSheet = true },
                 contentAlignment = Alignment.Center
             ) {

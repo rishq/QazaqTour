@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.auth
 
+import androidx.compose.foundation.layout.heightIn
 import kotlinx.coroutines.Job
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -170,7 +171,7 @@ fun AuthScreen(
             enabled = nameValid,
             modifier = Modifier
                 .fillMaxWidth()
-                .height(52.dp),
+                .heightIn(min = 52.dp),
             shape = RoundedCornerShape(14.dp),
             colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
         ) {

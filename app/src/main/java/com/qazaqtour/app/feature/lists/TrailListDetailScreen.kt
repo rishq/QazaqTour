@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.lists
 
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -66,7 +67,7 @@ fun TrailListDetailScreen(
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
-    var showMenu by remember { mutableStateOf(false) }
+    var showMenu by rememberSaveable { mutableStateOf(false) }
 
     val listTitle = when (state.list?.type) {
         "FAVORITES" -> stringResource(R.string.lists_favorites)
@@ -174,7 +175,7 @@ fun TrailListDetailScreen(
                 contentPadding = PaddingValues(16.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                items(state.items, key = { it.trailId }) { item ->
+                items(state.items, key = { it.trailId }, contentType = { "trail" }) { item ->
                     if (item.trail != null) {
                         Box(modifier = Modifier.fillMaxWidth()) {
                             TrailCard(

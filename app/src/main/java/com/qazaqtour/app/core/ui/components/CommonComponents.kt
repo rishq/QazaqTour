@@ -1,5 +1,6 @@
 package com.qazaqtour.app.core.ui.components
 
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.material.icons.filled.DirectionsCar
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
@@ -140,7 +141,7 @@ fun TrailCard(
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(176.dp)
+                .height(176.dp * LocalDensity.current.fontScale.coerceIn(1f, 1.5f))
                 .background(MaterialTheme.colorScheme.surfaceVariant)
         ) {
             // Stays visible while the photo loads and when it fails (offline).

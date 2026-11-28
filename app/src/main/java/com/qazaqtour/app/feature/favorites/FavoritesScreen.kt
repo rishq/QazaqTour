@@ -132,7 +132,7 @@ fun FavoritesScreen(
                     contentPadding = PaddingValues(bottom = 16.dp),
                     verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
-                    items(savedTrails, key = { it.id }) { trail ->
+                    items(savedTrails, key = { it.id }, contentType = { "savedTrails" }) { trail ->
                         TrailCard(trail = trail, onClick = { onTrailClick(trail.id) })
                     }
                 }

@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.profile
 
+import androidx.compose.foundation.layout.heightIn
 import com.qazaqtour.app.core.ui.theme.StarAmber
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -139,7 +140,7 @@ fun ProfileScreen(
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
     var selectedTab by rememberSaveable { mutableIntStateOf(uiState.selectedTab) }
-    var isBioExpanded by remember { mutableStateOf(false) }
+    var isBioExpanded by rememberSaveable { mutableStateOf(false) }
 
     val unitFormatter = remember(unitSystem) { UnitFormatter(unitSystem, Locale.getDefault()) }
 
@@ -156,7 +157,7 @@ fun ProfileScreen(
             contentPadding = PaddingValues(bottom = 16.dp)
         ) {
             // 1. Header (SOS, Settings, Avatar, Name, Location, Bio, Edit Button)
-            item(key = "header") {
+            item(key = "header", contentType = "header") {
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -213,6 +214,7 @@ fun ProfileScreen(
                     Box(
                         modifier = Modifier
                             .size(94.dp)
+                            .clip(CircleShape)
                             .clickable { onNavigateToEditProfile() },
                         contentAlignment = Alignment.Center
                     ) {
@@ -223,8 +225,10 @@ fun ProfileScreen(
                                 .background(MaterialTheme.colorScheme.primaryContainer),
                             contentAlignment = Alignment.Center
                         ) {
-                            val avatarFile = profile.avatarFile?.let { File(File(context.filesDir, "avatars"), it) }
-                            if (avatarFile != null && avatarFile.exists()) {
+                            val avatarFile = remember(profile.avatarFile) {
+                                profile.avatarFile?.let { File(File(context.filesDir, "avatars"), it) }?.takeIf { it.exists() }
+                            }
+                            if (avatarFile != null) {
                                 AsyncImage(
                                     model = avatarFile,
                                     contentDescription = profile.displayName,
@@ -344,7 +348,7 @@ fun ProfileScreen(
 
             // 2. Complete Profile Card (if incomplete and not dismissed)
             if (isProfileIncomplete && !uiState.isFillCardDismissed) {
-                item(key = "fill_profile_card") {
+                item(key = "fill_profile_card", contentType = "fill_profile_card") {
                     Card(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -376,7 +380,7 @@ fun ProfileScreen(
                                 Button(
                                     onClick = onNavigateToEditProfile,
                                     contentPadding = PaddingValues(horizontal = 12.dp, vertical = 4.dp),
-                                    modifier = Modifier.height(32.dp)
+                                    modifier = Modifier.heightIn(min = 32.dp)
                                 ) {
                                     Text(text = stringResource(R.string.profile_edit_btn), fontSize = 12.sp)
                                 }
@@ -398,7 +402,7 @@ fun ProfileScreen(
             }
 
             // 3. Period selector chips
-            item(key = "period_selector") {
+            item(key = "period_selector", contentType = "period_selector") {
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -425,7 +429,7 @@ fun ProfileScreen(
             }
 
             // 4. Stats Grid 2x3
-            item(key = "stats_grid") {
+            item(key = "stats_grid", contentType = "stats_grid") {
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -483,7 +487,7 @@ fun ProfileScreen(
             }
 
             // 5. Achievements preview row
-            item(key = "achievements_preview") {
+            item(key = "achievements_preview", contentType = "achievements_preview") {
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -512,7 +516,7 @@ fun ProfileScreen(
                         horizontalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
                         val previewItems = achievements.take(6)
-                        items(previewItems, key = { it.id }) { item ->
+                        items(previewItems, key = { it.id }, contentType = { "previewItems" }) { item ->
                             Card(
                                 onClick = onNavigateToAchievements,
                                 shape = RoundedCornerShape(12.dp),
@@ -558,7 +562,7 @@ fun ProfileScreen(
             }
 
             // 6. Sticky Header: Tabs
-            stickyHeader(key = "profile_tabs") {
+            stickyHeader(key = "profile_tabs", contentType = "profile_tabs") {
                 Surface(
                     color = MaterialTheme.colorScheme.surface,
                     shadowElevation = 2.dp,
@@ -617,7 +621,7 @@ fun ProfileScreen(
             when (selectedTab) {
                 // Tab 0: Activities
                 0 -> {
-                    item(key = "activities_filters") {
+                    item(key = "activities_filters", contentType = "activities_filters") {
                         Column(
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -660,7 +664,7 @@ fun ProfileScreen(
                     }
 
                     if (activities.isEmpty()) {
-                        item(key = "activities_empty") {
+                        item(key = "activities_empty", contentType = "activities_empty") {
                             EmptyTabState(
                                 icon = "🥾",
                                 message = stringResource(R.string.profile_activities_empty),
@@ -669,7 +673,7 @@ fun ProfileScreen(
                             )
                         }
                     } else {
-                        items(activities, key = { it.id }) { summary ->
+                        items(activities, key = { it.id }, contentType = { "activities" }) { summary ->
                             ActivitySummaryCard(
                                 summary = summary,
                                 unitFormatter = unitFormatter,
@@ -697,7 +701,7 @@ fun ProfileScreen(
 
                 // Tab 1: Lists
                 1 -> {
-                    item(key = "tab_lists_content") {
+                    item(key = "tab_lists_content", contentType = "tab_lists_content") {
                         Box(modifier = Modifier.padding(16.dp)) {
                             TrailListsContent(
                                 lists = lists,
@@ -713,14 +717,14 @@ fun ProfileScreen(
                 // Tab 2: Completed
                 2 -> {
                     if (completions.isEmpty()) {
-                        item(key = "completed_empty") {
+                        item(key = "completed_empty", contentType = "completed_empty") {
                             EmptyTabState(
                                 icon = "🏔️",
                                 message = stringResource(R.string.profile_completed_empty)
                             )
                         }
                     } else {
-                        items(completions, key = { it.completion.id }) { item ->
+                        items(completions, key = { it.completion.id }, contentType = { "completion" }) { item ->
                             val trail = item.trail
                             val dateFormat = remember { SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()) }
                             val dateString = dateFormat.format(Date(item.completion.completedAtMillis))
@@ -771,14 +775,14 @@ fun ProfileScreen(
                 // Tab 3: Reviews
                 3 -> {
                     if (reviews.isEmpty()) {
-                        item(key = "reviews_empty") {
+                        item(key = "reviews_empty", contentType = "reviews_empty") {
                             EmptyTabState(
                                 icon = "✍️",
                                 message = stringResource(R.string.profile_reviews_empty)
                             )
                         }
                     } else {
-                        items(reviews, key = { it.review.id }) { item ->
+                        items(reviews, key = { it.review.id }, contentType = { "review" }) { item ->
                             val review = item.review
                             val trail = item.trail
                             val dateFormat = remember { SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()) }
@@ -863,14 +867,14 @@ fun ProfileScreen(
                 // Tab 4: Photos (Chunked by 3 for non-nested grid)
                 4 -> {
                     if (photos.isEmpty()) {
-                        item(key = "photos_empty") {
+                        item(key = "photos_empty", contentType = "photos_empty") {
                             EmptyTabState(
                                 icon = "📷",
                                 message = stringResource(R.string.profile_photos_empty)
                             )
                         }
                     } else {
-                        items(chunkedPhotos) { rowPhotos ->
+                        items(chunkedPhotos, key = { row -> row.first().id }, contentType = { "photo_row" }) { rowPhotos ->
                             Row(
                                 modifier = Modifier
                                     .fillMaxWidth()

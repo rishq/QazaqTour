@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.profile
 
+import androidx.lifecycle.SavedStateHandle
 import kotlinx.coroutines.CancellationException
 import android.content.Context
 import android.net.Uri
@@ -46,7 +47,8 @@ data class EditProfileUiState(
 }
 
 class EditProfileViewModel(
-    private val profileRepository: ProfileRepository
+    private val profileRepository: ProfileRepository,
+    private val saved: SavedStateHandle = SavedStateHandle()
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(EditProfileUiState())
@@ -58,9 +60,10 @@ class EditProfileViewModel(
             _uiState.update {
                 it.copy(
                     initialProfile = initial,
-                    displayName = initial.displayName,
-                    city = initial.city,
-                    bio = initial.bio,
+                    // unsaved edits from before process death win over the stored profile
+                    displayName = saved["name"] ?: initial.displayName,
+                    city = saved["city"] ?: initial.city,
+                    bio = saved["bio"] ?: initial.bio,
                     fitnessLevel = initial.fitnessLevel,
                     avatarFile = initial.avatarFile
                 )
@@ -69,14 +72,17 @@ class EditProfileViewModel(
     }
 
     fun onNameChange(name: String) {
+        saved["name"] = name
         _uiState.update { it.copy(displayName = name) }
     }
 
     fun onCityChange(city: String) {
+        saved["city"] = city
         _uiState.update { it.copy(city = city) }
     }
 
     fun onBioChange(bio: String) {
+        saved["bio"] = bio
         _uiState.update { it.copy(bio = bio) }
     }
 

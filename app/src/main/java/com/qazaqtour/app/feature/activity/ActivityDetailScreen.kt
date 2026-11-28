@@ -118,8 +118,8 @@ fun ActivityDetailScreen(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val snackbarHostState = remember { SnackbarHostState() }
-    var showMenu by remember { mutableStateOf(false) }
-    var showPhotoPickerSheet by remember { mutableStateOf(false) }
+    var showMenu by rememberSaveable { mutableStateOf(false) }
+    var showPhotoPickerSheet by rememberSaveable { mutableStateOf(false) }
     var selectedPhotoForViewer by remember { mutableStateOf<UserPhoto?>(null) }
     var tempCameraFile by rememberSaveable { mutableStateOf<File?>(null) }
 
@@ -432,7 +432,8 @@ fun ActivityDetailScreen(
                             color = MountainGreenPrimary.copy(alpha = 0.08f),
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .clickable { onNavigateToTrail(linkedTrail.id) }
+                                .clip(RoundedCornerShape(12.dp))
+.clickable { onNavigateToTrail(linkedTrail.id) }
                         ) {
                             Row(
                                 modifier = Modifier
@@ -479,7 +480,8 @@ fun ActivityDetailScreen(
                                 color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .clickable { viewModel.linkToTrail(suggested.id) }
+                                    .clip(RoundedCornerShape(12.dp))
+.clickable { viewModel.linkToTrail(suggested.id) }
                             ) {
                                 Row(
                                     modifier = Modifier
@@ -555,13 +557,14 @@ fun ActivityDetailScreen(
                         modifier = Modifier.fillMaxWidth()
                     ) {
                         // Add photo button card
-                        item {
+                        item(key = "add_photo", contentType = "add_photo") {
                             Surface(
                                 shape = RoundedCornerShape(12.dp),
                                 color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
                                 modifier = Modifier
                                     .size(80.dp)
-                                    .clickable { showPhotoPickerSheet = true }
+                                    .clip(RoundedCornerShape(12.dp))
+.clickable { showPhotoPickerSheet = true }
                             ) {
                                 Box(contentAlignment = Alignment.Center) {
                                     Icon(
@@ -598,7 +601,8 @@ fun ActivityDetailScreen(
                                         .align(Alignment.TopEnd)
                                         .minimumInteractiveComponentSize()
                                         .size(22.dp)
-                                        .clickable { viewModel.deletePhoto(photo.id) }
+                                        .clip(CircleShape)
+.clickable { viewModel.deletePhoto(photo.id) }
                                 ) {
                                     Icon(
                                         imageVector = Icons.Default.Close,
@@ -703,7 +707,8 @@ fun ActivityDetailScreen(
                                 modifier = Modifier
                                     .fillMaxWidth()
                                     .padding(vertical = 4.dp)
-                                    .clickable { viewModel.linkToTrail(trail.id) }
+                                    .clip(RoundedCornerShape(8.dp))
+.clickable { viewModel.linkToTrail(trail.id) }
                             ) {
                                 Row(
                                     modifier = Modifier.padding(10.dp),
@@ -742,7 +747,8 @@ fun ActivityDetailScreen(
                         color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
                         modifier = Modifier
                             .fillMaxWidth()
-                            .clickable {
+                            .clip(RoundedCornerShape(10.dp))
+.clickable {
                                 showPhotoPickerSheet = false
                                 galleryLauncher.launch(
                                     androidx.activity.result.PickVisualMediaRequest(
@@ -765,7 +771,8 @@ fun ActivityDetailScreen(
                         color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
                         modifier = Modifier
                             .fillMaxWidth()
-                            .clickable {
+                            .clip(RoundedCornerShape(10.dp))
+.clickable {
                                 showPhotoPickerSheet = false
                                 launchCamera()
                             }

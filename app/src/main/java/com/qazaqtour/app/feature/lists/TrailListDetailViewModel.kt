@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.lists
 
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.core.data.local.ListWithCount
@@ -35,10 +36,16 @@ data class TrailListDetailUiState(
 class TrailListDetailViewModel(
     val listId: String,
     private val listsRepository: ListsRepository,
-    private val trailRepository: TrailRepository
+    private val trailRepository: TrailRepository,
+    private val saved: SavedStateHandle = SavedStateHandle()
 ) : ViewModel() {
 
-    private val _uiState = MutableStateFlow(TrailListDetailUiState())
+    private val _uiState = MutableStateFlow(
+        TrailListDetailUiState(
+            showRenameDialog = saved.get<String>("rename") != null,
+            renameInput = saved["rename"] ?: ""
+        )
+    )
     val uiState: StateFlow<TrailListDetailUiState> = _uiState.asStateFlow()
 
     init {
@@ -79,6 +86,7 @@ class TrailListDetailViewModel(
 
     fun openRenameDialog() {
         val currentName = _uiState.value.list?.name.orEmpty()
+        saved["rename"] = currentName
         _uiState.update {
             it.copy(
                 showRenameDialog = true,
@@ -89,10 +97,12 @@ class TrailListDetailViewModel(
     }
 
     fun closeRenameDialog() {
+        saved.remove<String>("rename")
         _uiState.update { it.copy(showRenameDialog = false) }
     }
 
     fun onRenameInputChanged(newName: String) {
+        saved["rename"] = newName
         _uiState.update { it.copy(renameInput = newName, renameValidation = ListNameValidationResult.Valid) }
     }
 
@@ -108,6 +118,7 @@ class TrailListDetailViewModel(
                 return@launch
             }
             listsRepository.rename(listId, newName)
+            saved.remove<String>("rename")
             _uiState.update { it.copy(showRenameDialog = false) }
         }
     }

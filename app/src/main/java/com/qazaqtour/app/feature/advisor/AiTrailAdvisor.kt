@@ -1,5 +1,7 @@
 package com.qazaqtour.app.feature.advisor
 
+import androidx.lifecycle.SavedStateHandle
+import androidx.compose.runtime.remember
 import java.util.Locale
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.foundation.layout.imePadding
@@ -199,14 +201,16 @@ data class AiAdvisorUiState(
 
 class AiAdvisorViewModel(
     private val advisor: AiTrailAdvisor,
-    private val trailRepository: TrailRepository
+    private val trailRepository: TrailRepository,
+    private val saved: SavedStateHandle = SavedStateHandle()
 ) : ViewModel() {
 
-    private val _uiState = MutableStateFlow(AiAdvisorUiState())
+    private val _uiState = MutableStateFlow(AiAdvisorUiState(query = saved["query"] ?: ""))
     val uiState: StateFlow<AiAdvisorUiState> = _uiState.asStateFlow()
     private var askJob: Job? = null
 
     fun onQueryChanged(q: String) {
+        saved["query"] = q
         _uiState.update { it.copy(query = q) }
     }
 
@@ -356,7 +360,7 @@ fun AiAdvisorSheet(
                             }
                         }
                         Text(
-                            text = formatAdvisorText(state.recommendation.orEmpty()),
+                            text = remember(state.recommendation) { formatAdvisorText(state.recommendation.orEmpty()) },
                             fontSize = 13.sp,
                             lineHeight = 20.sp,
                             color = MaterialTheme.colorScheme.onSecondaryContainer,

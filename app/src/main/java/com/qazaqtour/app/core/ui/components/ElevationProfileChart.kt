@@ -1,5 +1,6 @@
 package com.qazaqtour.app.core.ui.components
 
+import androidx.compose.runtime.remember
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -40,9 +41,9 @@ fun ElevationProfileChart(
 ) {
     if (elevationPoints.size < 2) return
 
-    val minAlt = elevationPoints.minOf { it.altitudeMeters } - 50
-    val maxAlt = elevationPoints.maxOf { it.altitudeMeters } + 50
-    val maxDist = elevationPoints.maxOf { it.distanceKm }.coerceAtLeast(0.1)
+    val minAlt = remember(elevationPoints) { elevationPoints.minOf { it.altitudeMeters } - 50 }
+    val maxAlt = remember(elevationPoints) { elevationPoints.maxOf { it.altitudeMeters } + 50 }
+    val maxDist = remember(elevationPoints) { elevationPoints.maxOf { it.distanceKm }.coerceAtLeast(0.1) }
 
     Card(
         modifier = modifier.fillMaxWidth(),

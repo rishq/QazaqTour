@@ -1,5 +1,8 @@
 package com.qazaqtour.app.feature.detail
 
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.runtime.saveable.listSaver
+import androidx.compose.runtime.toMutableStateList
 import androidx.compose.runtime.saveable.rememberSaveable
 import com.qazaqtour.app.core.ui.theme.StarAmber
 import androidx.compose.material3.minimumInteractiveComponentSize
@@ -100,12 +103,18 @@ fun ReviewEditorSheet(
     var visitedAt by rememberSaveable { mutableStateOf(initialVisitedAt) }
     val dateFormat = remember { SimpleDateFormat("dd.MM.yyyy", Locale.getDefault()) }
 
-    val pendingUris = remember { mutableStateListOf<Uri>() }
-    val pendingFiles = remember { mutableStateListOf<File>() }
+    val pendingUris = rememberSaveable(saver = listSaver(
+        save = { list -> list.toList() },
+        restore = { it.toMutableStateList() }
+    )) { mutableStateListOf<Uri>() }
+    val pendingFiles = rememberSaveable(saver = listSaver(
+        save = { list -> list.toList() },
+        restore = { it.toMutableStateList() }
+    )) { mutableStateListOf<File>() }
     val existingPhotos = remember { mutableStateListOf<UserPhoto>().apply { addAll(initialPhotos) } }
 
-    var showDatePicker by remember { mutableStateOf(false) }
-    var showPhotoSourceDialog by remember { mutableStateOf(false) }
+    var showDatePicker by rememberSaveable { mutableStateOf(false) }
+    var showPhotoSourceDialog by rememberSaveable { mutableStateOf(false) }
     var tempCameraFile by rememberSaveable { mutableStateOf<File?>(null) }
 
     val maxPhotos = 5
@@ -116,7 +125,7 @@ fun ReviewEditorSheet(
     ) { uris ->
         val remaining = maxPhotos - (existingPhotos.size + pendingUris.size + pendingFiles.size)
         uris.take(remaining.coerceAtLeast(0)).forEach { uri ->
-            pendingUris.add(uri)
+            if (uri !in pendingUris) pendingUris.add(uri)
         }
     }
 
@@ -237,13 +246,14 @@ fun ReviewEditorSheet(
                 modifier = Modifier.fillMaxWidth()
             ) {
                 if (currentPhotosCount < maxPhotos) {
-                    item {
+                    item(key = "add_photo", contentType = "add_photo") {
                         Surface(
                             shape = RoundedCornerShape(12.dp),
                             color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
                             modifier = Modifier
                                 .size(72.dp)
-                                .clickable { showPhotoSourceDialog = true }
+                                .clip(RoundedCornerShape(12.dp))
+.clickable { showPhotoSourceDialog = true }
                         ) {
                             Box(contentAlignment = Alignment.Center) {
                                 Icon(
@@ -258,7 +268,7 @@ fun ReviewEditorSheet(
                 }
 
                 // Existing photos from DB
-                items(existingPhotos, key = { it.id }) { photo ->
+                items(existingPhotos, key = { it.id }, contentType = { "existingPhotos" }) { photo ->
                     val photoFile = remember(photo.fileName) {
                         File(context.filesDir, "photos/${photo.fileName}")
                     }
@@ -280,7 +290,8 @@ fun ReviewEditorSheet(
                                 .align(Alignment.TopEnd)
                                 .minimumInteractiveComponentSize()
                                 .size(20.dp)
-                                .clickable {
+                                .clip(CircleShape)
+.clickable {
                                     existingPhotos.remove(photo)
                                     onDeleteExistingPhoto(photo.id)
                                 }
@@ -296,7 +307,7 @@ fun ReviewEditorSheet(
                 }
 
                 // Newly picked URIs
-                items(pendingUris) { uri ->
+                items(pendingUris, key = { it.toString() }, contentType = { "picked" }) { uri ->
                     Box(
                         modifier = Modifier
                             .size(72.dp)
@@ -315,7 +326,8 @@ fun ReviewEditorSheet(
                                 .align(Alignment.TopEnd)
                                 .minimumInteractiveComponentSize()
                                 .size(20.dp)
-                                .clickable { pendingUris.remove(uri) }
+                                .clip(CircleShape)
+.clickable { pendingUris.remove(uri) }
                         ) {
                             Icon(
                                 imageVector = Icons.Default.Close,
@@ -328,7 +340,7 @@ fun ReviewEditorSheet(
                 }
 
                 // Newly captured files
-                items(pendingFiles) { file ->
+                items(pendingFiles, key = { it.path }, contentType = { "captured" }) { file ->
                     Box(
                         modifier = Modifier
                             .size(72.dp)
@@ -347,7 +359,8 @@ fun ReviewEditorSheet(
                                 .align(Alignment.TopEnd)
                                 .minimumInteractiveComponentSize()
                                 .size(20.dp)
-                                .clickable { pendingFiles.remove(file) }
+                                .clip(CircleShape)
+.clickable { pendingFiles.remove(file) }
                         ) {
                             Icon(
                                 imageVector = Icons.Default.Close,
@@ -369,7 +382,7 @@ fun ReviewEditorSheet(
                 },
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(50.dp),
+                    .heightIn(min = 50.dp),
                 shape = RoundedCornerShape(14.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
             ) {
@@ -429,7 +442,8 @@ fun ReviewEditorSheet(
                         color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
                         modifier = Modifier
                             .fillMaxWidth()
-                            .clickable {
+                            .clip(RoundedCornerShape(10.dp))
+.clickable {
                                 showPhotoSourceDialog = false
                                 galleryLauncher.launch(
                                     androidx.activity.result.PickVisualMediaRequest(
@@ -452,7 +466,8 @@ fun ReviewEditorSheet(
                         color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f),
                         modifier = Modifier
                             .fillMaxWidth()
-                            .clickable {
+                            .clip(RoundedCornerShape(10.dp))
+.clickable {
                                 showPhotoSourceDialog = false
                                 launchCamera()
                             }

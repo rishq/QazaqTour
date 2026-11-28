@@ -91,7 +91,7 @@ fun HelpScreen(onBackClick: () -> Unit) {
             contentPadding = PaddingValues(16.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            item {
+            item(key = "emergency", contentType = "emergency") {
                 Card(
                     shape = RoundedCornerShape(20.dp),
                     colors = CardDefaults.cardColors(containerColor = Color(0xFFB3402F))
@@ -126,11 +126,11 @@ fun HelpScreen(onBackClick: () -> Unit) {
                 }
             }
 
-            item {
+            item(key = "contacts_title", contentType = "contacts_title") {
                 Text(stringResource(R.string.help_emergency_title), fontSize = 16.sp, fontWeight = FontWeight.Bold)
             }
 
-            item {
+            item(key = "contacts", contentType = "contacts") {
                 Card(
                     shape = RoundedCornerShape(16.dp),
                     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
@@ -160,11 +160,11 @@ fun HelpScreen(onBackClick: () -> Unit) {
                 }
             }
 
-            item {
+            item(key = "rules_title", contentType = "rules_title") {
                 Text(stringResource(R.string.help_tips_title), fontSize = 16.sp, fontWeight = FontWeight.Bold)
             }
 
-            item {
+            item(key = "rules", contentType = "rules") {
                 Card(
                     shape = RoundedCornerShape(16.dp),
                     colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)

@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.catalog
 
+import androidx.lifecycle.SavedStateHandle
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.text.KeyboardActions
@@ -110,12 +111,13 @@ class CatalogViewModel(
     private val trailRepository: TrailRepository,
     private val listsRepository: ListsRepository,
     /** Localized region name, so searching "Алматы"/"Almaty" matches the region. */
-    private val regionLabel: (Region) -> String = { it.name }
+    private val regionLabel: (Region) -> String = { it.name },
+    private val saved: SavedStateHandle = SavedStateHandle()
 ) : ViewModel() {
 
-    private val _searchQuery = MutableStateFlow("")
-    private val _selectedRegion = MutableStateFlow<Region?>(null)
-    private val _selectedDifficulty = MutableStateFlow<Difficulty?>(null)
+    private val _searchQuery = saved.getStateFlow("query", "")
+    private val _selectedRegion = saved.getStateFlow<Region?>("region", null)
+    private val _selectedDifficulty = saved.getStateFlow<Difficulty?>("difficulty", null)
     private val _isDiscoveringOsm = MutableStateFlow(false)
     private val _discoveryEvent = MutableStateFlow<DiscoveryEvent?>(null)
     private val _uiState = MutableStateFlow(CatalogUiState())
@@ -123,7 +125,7 @@ class CatalogViewModel(
     private var observeJob: Job? = null
 
     /** What the text field shows. Filtering is debounced, typing must not be. */
-    val searchQuery: StateFlow<String> = _searchQuery.asStateFlow()
+    val searchQuery: StateFlow<String> = _searchQuery
 
     val favoriteIds: StateFlow<Set<String>> = listsRepository.listTrailIds("local:favorites")
         .map { it.toSet() }
@@ -208,15 +210,15 @@ class CatalogViewModel(
     }
 
     fun onSearchQueryChanged(query: String) {
-        _searchQuery.value = query
+        saved["query"] = query
     }
 
     fun onRegionSelected(region: Region?) {
-        _selectedRegion.value = if (_selectedRegion.value == region) null else region
+        saved["region"] = if (_selectedRegion.value == region) null else region
     }
 
     fun onDifficultySelected(diff: Difficulty?) {
-        _selectedDifficulty.value = if (_selectedDifficulty.value == diff) null else diff
+        saved["difficulty"] = if (_selectedDifficulty.value == diff) null else diff
     }
 
     fun retry() {
@@ -294,13 +296,13 @@ fun CatalogScreen(
             Spacer(modifier = Modifier.height(8.dp))
 
             Surface(
-                modifier = Modifier.fillMaxWidth().height(48.dp),
+                modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(12.dp),
                 color = MaterialTheme.colorScheme.surface,
                 border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
             ) {
                 Row(
-                    modifier = Modifier.fillMaxSize().padding(start = 12.dp),
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).padding(start = 12.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Icon(Icons.Default.Search, contentDescription = null, tint = TextMuted, modifier = Modifier.size(20.dp))
@@ -380,7 +382,7 @@ fun CatalogScreen(
                         contentPadding = PaddingValues(top = 4.dp, bottom = 16.dp),
                         verticalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
-                        item(key = "header_found_count") {
+                        item(key = "header_found_count", contentType = "header_found_count") {
                             Text(
                                 text = stringResource(R.string.catalog_found_count, result.data.size),
                                 style = MaterialTheme.typography.labelLarge,
@@ -399,7 +401,7 @@ fun CatalogScreen(
                                 onToggleFavorite = { viewModel.toggleFavorite(trail.id) }
                             )
                         }
-                        item {
+                        item(key = "osm_discovery", contentType = "osm_discovery") {
                             Column(
                                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
                                 verticalArrangement = Arrangement.spacedBy(8.dp)

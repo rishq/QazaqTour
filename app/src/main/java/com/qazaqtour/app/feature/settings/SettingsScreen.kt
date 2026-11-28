@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.settings
 
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.clickable
@@ -86,8 +87,8 @@ fun SettingsScreen(
     val exportResultRes by viewModel.exportResultRes.collectAsStateWithLifecycle()
     val isDeleting by viewModel.isDeleting.collectAsStateWithLifecycle()
 
-    var showFirstDeleteDialog by remember { mutableStateOf(false) }
-    var showSecondDeleteDialog by remember { mutableStateOf(false) }
+    var showFirstDeleteDialog by rememberSaveable { mutableStateOf(false) }
+    var showSecondDeleteDialog by rememberSaveable { mutableStateOf(false) }
 
     val exportLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.CreateDocument("application/zip")

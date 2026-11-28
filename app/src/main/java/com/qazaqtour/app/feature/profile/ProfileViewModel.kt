@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.profile
 
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.core.data.local.ActivitySummary
@@ -54,10 +55,16 @@ class ProfileViewModel(
     private val photosRepository: PhotosRepository,
     private val achievementsRepository: AchievementsRepository,
     private val settingsRepository: SettingsRepository,
-    private val trailRepository: TrailRepository
+    private val trailRepository: TrailRepository,
+    private val saved: SavedStateHandle = SavedStateHandle()
 ) : ViewModel() {
 
-    private val _uiState = MutableStateFlow(ProfileUiState())
+    private val _uiState = MutableStateFlow(
+        ProfileUiState(
+            selectedPeriod = saved["period"] ?: StatsPeriod.ALL_TIME,
+            activityTypeFilter = saved["activityFilter"]
+        )
+    )
     val uiState: StateFlow<ProfileUiState> = _uiState.asStateFlow()
 
     val profile: StateFlow<ProfileData> = profileRepository.profile
@@ -98,6 +105,7 @@ class ProfileViewModel(
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     fun selectPeriod(period: StatsPeriod) {
+        saved["period"] = period
         _uiState.update { it.copy(selectedPeriod = period) }
     }
 
@@ -106,6 +114,7 @@ class ProfileViewModel(
     }
 
     fun setActivityFilter(type: String?) {
+        saved["activityFilter"] = type
         _uiState.update { it.copy(activityTypeFilter = type) }
     }
 

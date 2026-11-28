@@ -177,10 +177,10 @@ val appModule = module {
     viewModel { AuthViewModel(get(), get()) }
     viewModel {
         val context = androidContext()
-        CatalogViewModel(get(), get()) { region -> context.getString(region.labelRes) }
+        CatalogViewModel(get(), get(), { region -> context.getString(region.labelRes) }, get())
     }
     viewModel { (trailId: String) -> TrailDetailViewModel(trailId, get(), get(), get(), get(), get()) }
-    viewModel { MapViewModel(get(), get(), get()) }
+    viewModel { MapViewModel(get(), get(), get(), get()) }
     viewModel { (args: com.qazaqtour.app.feature.navigation.NavigationArgs) ->
         com.qazaqtour.app.feature.navigation.NavigationViewModel(
             startLat = args.startLat,
@@ -193,7 +193,7 @@ val appModule = module {
             trackingRepository = get()
         )
     }
-    viewModel { TrackerViewModel(get(), get(), get(), androidContext()) }
+    viewModel { TrackerViewModel(get(), get(), get(), androidContext(), get()) }
     viewModel { (activityId: Long) ->
         com.qazaqtour.app.feature.activity.ActivityDetailViewModel(
             activityId = activityId,
@@ -209,7 +209,8 @@ val appModule = module {
         com.qazaqtour.app.feature.lists.TrailListDetailViewModel(
             listId = listId,
             listsRepository = get(),
-            trailRepository = get()
+            trailRepository = get(),
+            saved = get()
         )
     }
     viewModel {
@@ -223,12 +224,13 @@ val appModule = module {
             photosRepository = get(),
             achievementsRepository = get(),
             settingsRepository = get(),
-            trailRepository = get()
+            trailRepository = get(),
+            saved = get()
         )
     }
-    viewModel { com.qazaqtour.app.feature.profile.EditProfileViewModel(get()) }
+    viewModel { com.qazaqtour.app.feature.profile.EditProfileViewModel(get(), get()) }
     viewModel { com.qazaqtour.app.feature.achievements.AchievementsViewModel(get()) }
     viewModel { com.qazaqtour.app.feature.settings.SettingsViewModel(get()) }
-    viewModel { AiAdvisorViewModel(get(), get()) }
+    viewModel { AiAdvisorViewModel(get(), get(), get()) }
     viewModel { FavoritesViewModel(get(), get()) }
 }

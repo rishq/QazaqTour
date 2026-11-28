@@ -115,7 +115,7 @@ fun AchievementsScreen(
                 .padding(innerPadding)
         ) {
             // Header summary item spanning both columns
-            item(span = { GridItemSpan(2) }) {
+            item(key = "summary", contentType = "summary", span = { GridItemSpan(2) }) {
                 Card(
                     modifier = Modifier.fillMaxWidth(),
                     shape = RoundedCornerShape(16.dp),
@@ -148,7 +148,7 @@ fun AchievementsScreen(
             }
 
             // Achievement Cards
-            items(achievements, key = { it.id }) { item ->
+            items(achievements, key = { it.id }, contentType = { "achievements" }) { item ->
                 AchievementGridCard(item = item)
             }
         }

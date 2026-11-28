@@ -70,7 +70,7 @@ fun WeatherWidget(
         stringResource(R.string.weather_wind, weather.windKmH)
     }
 
-    LaunchedEffect(latitude, longitude) {
+    LaunchedEffect(latitude, longitude, elevationMeters) {
         val dto = try {
             weatherApi.getCurrentWeather(latitude, longitude).current
         } catch (exception: CancellationException) {

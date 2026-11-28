@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.navigation
 
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.runtime.saveable.rememberSaveable
 import android.Manifest
 import android.content.pm.PackageManager
@@ -311,8 +312,6 @@ fun NavigationScreen(
                 mapView.apply {
                     if (!created) {
                         onCreate(null)
-                        onStart()
-                        onResume()
                         created = true
                     }
                     getMapAsync { map ->
@@ -592,7 +591,7 @@ fun NavigationScreen(
                             onClick = viewModel::togglePause,
                             modifier = Modifier
                                 .weight(1f)
-                                .height(46.dp),
+                                .heightIn(min = 46.dp),
                             shape = RoundedCornerShape(14.dp),
                             colors = ButtonDefaults.buttonColors(
                                 containerColor = NavGreen,
@@ -615,7 +614,7 @@ fun NavigationScreen(
                         }
                         OutlinedButton(
                             onClick = viewModel::finish,
-                            modifier = Modifier.height(46.dp),
+                            modifier = Modifier.heightIn(min = 46.dp),
                             shape = RoundedCornerShape(14.dp),
                             colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White),
                             border = BorderStroke(1.dp, Color.White.copy(alpha = 0.3f))

@@ -1,5 +1,6 @@
 package com.qazaqtour.app.feature.map
 
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.R
@@ -50,10 +51,11 @@ data class MapUiState(
 class MapViewModel(
     private val trailRepository: TrailRepository,
     private val overpassApi: OverpassApi,
-    private val routingRepository: RoutingRepository
+    private val routingRepository: RoutingRepository,
+    private val saved: SavedStateHandle = SavedStateHandle()
 ) : ViewModel() {
 
-    private val _uiState = MutableStateFlow(MapUiState())
+    private val _uiState = MutableStateFlow(MapUiState(category = saved["category"]))
     val uiState: StateFlow<MapUiState> = _uiState.asStateFlow()
 
     private var localPlaces: List<MapPlace> = emptyList()
@@ -148,6 +150,7 @@ class MapViewModel(
     }
 
     fun setCategory(category: PlaceCategory?) {
+        saved["category"] = category
         _uiState.update { it.copy(category = category) }
         refreshPlaces()
     }
