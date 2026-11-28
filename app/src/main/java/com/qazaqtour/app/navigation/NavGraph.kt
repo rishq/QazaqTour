@@ -12,7 +12,6 @@ import androidx.compose.animation.core.spring
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.interaction.MutableInteractionSource
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.ui.semantics.Role
@@ -470,12 +469,12 @@ private fun FloatingIslandBottomBar(
         modifier = Modifier
             .fillMaxWidth()
             .navigationBarsPadding()
-            .padding(start = 16.dp, end = 16.dp, bottom = 12.dp),
+            .padding(start = 16.dp, end = 16.dp, bottom = 12.dp, top = 8.dp),
         contentAlignment = Alignment.Center
     ) {
         Surface(
             modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(32.dp),
+            shape = RoundedCornerShape(28.dp),
             color = MaterialTheme.colorScheme.surface.copy(alpha = 0.97f),
             shadowElevation = 10.dp,
             border = BorderStroke(0.5.dp, MaterialTheme.colorScheme.outlineVariant)
@@ -484,7 +483,7 @@ private fun FloatingIslandBottomBar(
                 modifier = Modifier
                     .fillMaxWidth()
                     .selectableGroup()
-                    .padding(horizontal = 6.dp, vertical = 8.dp),
+                    .padding(horizontal = 8.dp, vertical = 6.dp),
                 horizontalArrangement = Arrangement.SpaceEvenly,
                 verticalAlignment = Alignment.CenterVertically
             ) {
@@ -527,15 +526,15 @@ private fun FloatingIslandBottomBar(
                                 if (!selected) haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                                 onItemClick(item)
                             }
-                            .heightIn(min = 48.dp)
-                            .padding(bottom = 4.dp),
+                            .padding(vertical = 4.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.Center
                     ) {
                         Box(
                             modifier = Modifier
-                                .size(width = 52.dp, height = 32.dp)
-                                .clip(RoundedCornerShape(16.dp))
+                                .height(30.dp)
+                                .fillMaxWidth(0.75f)
+                                .clip(RoundedCornerShape(15.dp))
                                 .background(pillColor),
                             contentAlignment = Alignment.Center
                         ) {
@@ -551,7 +550,7 @@ private fun FloatingIslandBottomBar(
                                     )
                             }
                         }
-                        Spacer(modifier = Modifier.height(3.dp))
+                        Spacer(modifier = Modifier.height(2.dp))
                         Text(
                             text = title,
                             fontSize = 10.sp,
