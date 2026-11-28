@@ -62,6 +62,12 @@ class TrailRepository(
         }.getOrDefault(emptyMap())
     }
 
+    /** Warm the translations asset from the app's background scope so the first
+     * trail list collection never pays the file read + JSON parse on its own thread. */
+    fun preloadI18n() {
+        i18nMap
+    }
+
     private fun Trail.localize(langCode: String): Trail {
         val effectiveLang = when (langCode.lowercase()) {
             "kk" -> "kk"

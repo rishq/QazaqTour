@@ -36,6 +36,8 @@ class QazaqTourApp : Application(), ImageLoaderFactory {
         }
         appScope.launch {
             // An uncaught failure here would crash the whole process on startup.
+            runCatching { trailRepository.preloadI18n() }
+                .onFailure { Log.e("QazaqTourApp", "i18n preload failed", it) }
             runCatching { trailRepository.seedDatabaseIfEmpty() }
                 .onFailure { Log.e("QazaqTourApp", "Trail seeding failed", it) }
             runCatching { appInitializer.initialize() }

@@ -578,4 +578,8 @@ QazaqTour қолданбасын жүктеп алыңыз!</string>
         <item quantity="one">%1$d маршрут</item>
         <item quantity="other">%1$d маршрут</item>
     </plurals>
+    <string name="permission_rationale_title">Бұл рұқсат не үшін қажет</string>
+    <string name="permission_continue">Жалғастыру</string>
+    <string name="permission_permanently_denied">Рұқсат біржола өшірілген. Қолданба параметрлерінде қосыңыз.</string>
+    <string name="permission_settings">Параметрлер</string>
 </resources>

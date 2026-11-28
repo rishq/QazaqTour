@@ -13,6 +13,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import android.Manifest
+import android.app.Activity
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -53,7 +54,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -64,7 +67,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
+import com.qazaqtour.app.core.ui.components.PermissionPermanentlyDeniedDialog
+import com.qazaqtour.app.core.ui.components.PermissionRationaleDialog
+import com.qazaqtour.app.core.ui.components.openAppSettings
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qazaqtour.app.R
@@ -342,9 +349,21 @@ fun TrackerScreen(
         onDispose { voiceGuide.shutdown() }
     }
 
+    fun shouldShowRationale(permission: String): Boolean =
+        context is Activity && ActivityCompat.shouldShowRequestPermissionRationale(context, permission)
+
+    var pendingLocationPermissions by remember { mutableStateOf<Array<String>?>(null) }
+    var showLocationRationale by remember { mutableStateOf(false) }
+    var showNotificationRationale by remember { mutableStateOf(false) }
+    var showPermanentlyDenied by remember { mutableStateOf(false) }
+
     val notificationPermissionLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.RequestPermission()
-    ) { /* Tracking still works; the notification simply may not be visible. */ }
+    ) { granted ->
+        if (!granted && !shouldShowRationale(Manifest.permission.POST_NOTIFICATIONS)) {
+            showPermanentlyDenied = true
+        }
+    }
     val permissionLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.RequestMultiplePermissions()
     ) { grants ->
@@ -352,14 +371,39 @@ fun TrackerScreen(
         val fineGranted = grants[Manifest.permission.ACCESS_FINE_LOCATION] == true
         if (!fineGranted && grants.containsKey(Manifest.permission.ACCESS_FINE_LOCATION)) {
             Toast.makeText(context, R.string.tracker_need_precise, Toast.LENGTH_LONG).show()
+            if (!shouldShowRationale(Manifest.permission.ACCESS_FINE_LOCATION)) {
+                showPermanentlyDenied = true
+            }
         }
         if (fineGranted) {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
                 ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
             ) {
-                notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                if (shouldShowRationale(Manifest.permission.POST_NOTIFICATIONS)) {
+                    showNotificationRationale = true
+                } else {
+                    notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                }
             }
+            voiceGuide.speak(context.getString(R.string.tracker_voice_start))
             viewModel.startTracking(context)
+        }
+    }
+
+    fun requestNotificationPermission() {
+        if (shouldShowRationale(Manifest.permission.POST_NOTIFICATIONS)) {
+            showNotificationRationale = true
+        } else {
+            notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+        }
+    }
+
+    fun requestLocationPermissions(perms: Array<String>) {
+        if (perms.any(::shouldShowRationale)) {
+            pendingLocationPermissions = perms
+            showLocationRationale = true
+        } else {
+            permissionLauncher.launch(perms)
         }
     }
 
@@ -373,7 +417,7 @@ fun TrackerScreen(
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
                 ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
             ) {
-                notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                requestNotificationPermission()
             }
             voiceGuide.speak(context.getString(R.string.tracker_voice_start))
             viewModel.startTracking(context)
@@ -385,7 +429,7 @@ fun TrackerScreen(
                     add(Manifest.permission.POST_NOTIFICATIONS)
                 }
             }.toTypedArray()
-            permissionLauncher.launch(perms)
+            requestLocationPermissions(perms)
         }
     }
 
@@ -630,5 +674,36 @@ fun TrackerScreen(
 
         // Lets the last button scroll clear of the floating bar.
         Spacer(modifier = Modifier.height(LocalBottomBarPadding.current))
+    }
+
+    if (showLocationRationale) {
+        PermissionRationaleDialog(
+            message = stringResource(R.string.tracker_permission_location),
+            onDismiss = { showLocationRationale = false },
+            onContinue = {
+                showLocationRationale = false
+                pendingLocationPermissions?.let { permissionLauncher.launch(it) }
+                pendingLocationPermissions = null
+            },
+        )
+    }
+    if (showNotificationRationale) {
+        PermissionRationaleDialog(
+            message = stringResource(R.string.tracker_permission_notification),
+            onDismiss = { showNotificationRationale = false },
+            onContinue = {
+                showNotificationRationale = false
+                notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+            },
+        )
+    }
+    if (showPermanentlyDenied) {
+        PermissionPermanentlyDeniedDialog(
+            onDismiss = { showPermanentlyDenied = false },
+            onOpenSettings = {
+                showPermanentlyDenied = false
+                context.openAppSettings()
+            },
+        )
     }
 }

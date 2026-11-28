@@ -3,6 +3,7 @@ package com.qazaqtour.app.feature.navigation
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.runtime.saveable.rememberSaveable
 import android.Manifest
+import android.app.Activity
 import android.content.pm.PackageManager
 import android.graphics.Color as AndroidColor
 import android.os.Looper
@@ -78,7 +79,11 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
+import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
+import com.qazaqtour.app.core.ui.components.PermissionPermanentlyDeniedDialog
+import com.qazaqtour.app.core.ui.components.PermissionRationaleDialog
+import com.qazaqtour.app.core.ui.components.openAppSettings
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -122,6 +127,12 @@ fun NavigationScreen(
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val lifecycleOwner = LocalLifecycleOwner.current
+
+    fun shouldShowRationale(permission: String): Boolean =
+        context is Activity && ActivityCompat.shouldShowRequestPermissionRationale(context, permission)
+
+    var showLocationRationale by remember { mutableStateOf(false) }
+    var showPermanentlyDenied by remember { mutableStateOf(false) }
     val view = LocalView.current
     val snackbarHostState = remember { SnackbarHostState() }
 
@@ -164,18 +175,28 @@ fun NavigationScreen(
     val permissionLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
     ) { permissions ->
-        hasLocationPermission = permissions[Manifest.permission.ACCESS_FINE_LOCATION] == true ||
+        val granted = permissions[Manifest.permission.ACCESS_FINE_LOCATION] == true ||
             permissions[Manifest.permission.ACCESS_COARSE_LOCATION] == true
+        hasLocationPermission = granted
+        if (!granted && !shouldShowRationale(Manifest.permission.ACCESS_FINE_LOCATION)) {
+            showPermanentlyDenied = true
+        }
     }
 
     LaunchedEffect(Unit) {
         if (!hasLocationPermission) {
-            permissionLauncher.launch(
-                arrayOf(
-                    Manifest.permission.ACCESS_FINE_LOCATION,
-                    Manifest.permission.ACCESS_COARSE_LOCATION
+            if (shouldShowRationale(Manifest.permission.ACCESS_FINE_LOCATION) ||
+                shouldShowRationale(Manifest.permission.ACCESS_COARSE_LOCATION)
+            ) {
+                showLocationRationale = true
+            } else {
+                permissionLauncher.launch(
+                    arrayOf(
+                        Manifest.permission.ACCESS_FINE_LOCATION,
+                        Manifest.permission.ACCESS_COARSE_LOCATION
+                    )
                 )
-            )
+            }
         }
     }
 
@@ -205,7 +226,12 @@ fun NavigationScreen(
         val observer = LifecycleEventObserver { _, event ->
             when (event) {
                 Lifecycle.Event.ON_START -> mapView.onStart()
-                Lifecycle.Event.ON_RESUME -> mapView.onResume()
+                Lifecycle.Event.ON_RESUME -> {
+                    mapView.onResume()
+                    hasLocationPermission =
+                        ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED ||
+                        ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
+                }
                 Lifecycle.Event.ON_PAUSE -> mapView.onPause()
                 Lifecycle.Event.ON_STOP -> mapView.onStop()
                 Lifecycle.Event.ON_DESTROY -> {
@@ -734,6 +760,31 @@ fun NavigationScreen(
                     Text(stringResource(R.string.navigation_finish_done))
                 }
             }
+        )
+    }
+
+    if (showLocationRationale) {
+        PermissionRationaleDialog(
+            message = stringResource(R.string.map_location_permission),
+            onDismiss = { showLocationRationale = false },
+            onContinue = {
+                showLocationRationale = false
+                permissionLauncher.launch(
+                    arrayOf(
+                        Manifest.permission.ACCESS_FINE_LOCATION,
+                        Manifest.permission.ACCESS_COARSE_LOCATION
+                    )
+                )
+            },
+        )
+    }
+    if (showPermanentlyDenied) {
+        PermissionPermanentlyDeniedDialog(
+            onDismiss = { showPermanentlyDenied = false },
+            onOpenSettings = {
+                showPermanentlyDenied = false
+                context.openAppSettings()
+            },
         )
     }
 }
