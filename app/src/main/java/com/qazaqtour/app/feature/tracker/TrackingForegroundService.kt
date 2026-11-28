@@ -7,7 +7,6 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
 import com.qazaqtour.app.R
-import android.annotation.SuppressLint
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
@@ -18,35 +17,26 @@ import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.os.Build
 import android.os.IBinder
-import android.os.Looper
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
-import com.google.android.gms.location.FusedLocationProviderClient
-import com.google.android.gms.location.LocationCallback
-import com.google.android.gms.location.LocationRequest
-import com.google.android.gms.location.LocationResult
-import com.google.android.gms.location.LocationServices
-import com.google.android.gms.location.Priority
 import com.qazaqtour.app.core.domain.model.GeoPoint
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 
 /**
- * Foreground Service that records real mountain GPS fixes via FusedLocationProviderClient
+ * Foreground Service that records real mountain GPS fixes via [requestDeviceLocation]
  * even when the device screen is locked in a backpack.
  */
 class TrackingForegroundService : Service() {
 
-    private lateinit var fusedLocationClient: FusedLocationProviderClient
-    private var locationCallback: LocationCallback? = null
+    private var stopUpdates: (() -> Unit)? = null
     private val serviceScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private lateinit var restore: Job
     private var latestStartId = 0
 
     override fun onCreate() {
         super.onCreate()
-        fusedLocationClient = LocationServices.getFusedLocationProviderClient(this)
         createNotificationChannel()
         // The disk read runs on IO; every command waits for it before touching the session.
         restore = serviceScope.launch { restoreSession(applicationContext) }
@@ -66,6 +56,7 @@ class TrackingForegroundService : Service() {
                 serviceScope.launch {
                     restore.join()
                     _sessionPaused.value = false
+                    clock = clock.paused(System.currentTimeMillis())
                     persist().join()
                     if (latestStartId != startId) return@launch
                     stopForeground(STOP_FOREGROUND_REMOVE)
@@ -83,6 +74,7 @@ class TrackingForegroundService : Service() {
                     restore.join()
                     if (latestStartId != startId) return@launch
                     _sessionPaused.value = true
+                    clock = clock.paused(System.currentTimeMillis())
                     persist().join()
                     if (!inForeground) stopSelf(startId)
                 }
@@ -102,7 +94,9 @@ class TrackingForegroundService : Service() {
                         enterForeground(pausedText, title)
                     } else {
                         _sessionPaused.value = false
+                        markRunning()
                         startLocationUpdates()
+                        persist()
                     }
                 }
                 return START_STICKY
@@ -110,46 +104,28 @@ class TrackingForegroundService : Service() {
         }
     }
 
-    private fun persist(): Job =
-        TrackingSessionStore.save(this) { _recordedPoints.value to _sessionPaused.value }
+    private fun persist(): Job = TrackingSessionStore.save(this) {
+        TrackingSession(_recordedPoints.value, _sessionPaused.value, clock, breaks, activityType)
+    }
 
-    @SuppressLint("MissingPermission")
     private fun startLocationUpdates() {
-        if (locationCallback != null) return
-
-        val request = LocationRequest.Builder(Priority.PRIORITY_HIGH_ACCURACY, 3000L)
-            .setMinUpdateIntervalMillis(2000L)
-            .setMinUpdateDistanceMeters(2f)
-            .build()
-
-        val callback = object : LocationCallback() {
-            override fun onLocationResult(result: LocationResult) {
-                val now = System.currentTimeMillis()
-                for (location in result.locations) {
-                    // Cached fixes from FusedLocationProvider must not anchor a new track.
-                    if (location.time <= 0L || now - location.time > 10_000L) continue
-                    if (!location.hasAltitude()) continue
-                    val lat = location.latitude
-                    val lon = location.longitude
-                    val alt = location.altitude
-                    if (!lat.isFinite() || !lon.isFinite() || !alt.isFinite()) continue
-                    val point = GeoPoint(
-                        latitude = lat,
-                        longitude = lon,
-                        altitudeMeters = alt,
-                        accuracyMeters = location.accuracy,
-                        timestampMillis = location.time
-                    )
-                    addFix(point)
-                }
-            }
-        }
-        locationCallback = callback
-        runCatching {
-            fusedLocationClient.requestLocationUpdates(
-                request,
-                callback,
-                Looper.getMainLooper()
+        if (stopUpdates != null) return
+        stopUpdates = requestDeviceLocation(this, 3000L, 2000L, 2f) { location ->
+            // Cached fixes must not anchor a new track.
+            if (location.time <= 0L || System.currentTimeMillis() - location.time > 10_000L) return@requestDeviceLocation
+            if (!location.hasAltitude()) return@requestDeviceLocation
+            val lat = location.latitude
+            val lon = location.longitude
+            val alt = location.altitude
+            if (!lat.isFinite() || !lon.isFinite() || !alt.isFinite()) return@requestDeviceLocation
+            addFix(
+                GeoPoint(
+                    latitude = lat,
+                    longitude = lon,
+                    altitudeMeters = alt,
+                    accuracyMeters = location.accuracy,
+                    timestampMillis = location.time
+                )
             )
         }
     }
@@ -160,10 +136,8 @@ class TrackingForegroundService : Service() {
     }
 
     private fun stopLocationUpdates() {
-        locationCallback?.let {
-            fusedLocationClient.removeLocationUpdates(it)
-        }
-        locationCallback = null
+        stopUpdates?.invoke()
+        stopUpdates = null
     }
 
     override fun onBind(intent: Intent?): IBinder? = null
@@ -235,18 +209,39 @@ class TrackingForegroundService : Service() {
         /** Bumped by [clearPoints] so a read that started earlier cannot bring old points back. */
         private var generation = 0
 
+        var clock = SessionClock()
+            private set
+        var breaks: List<Int> = emptyList()
+            private set
+        var activityType = "HIKE"
+
+        private fun markRunning() {
+            if (clock.runningSinceMillis > 0) return
+            val resumed = clock.startedAtMillis > 0
+            val size = _recordedPoints.value.size
+            if (resumed && size > 0 && breaks.lastOrNull() != size) breaks = breaks + size
+            clock = clock.running(System.currentTimeMillis())
+        }
+
+        private fun hasSession() = _recordedPoints.value.isNotEmpty() || clock.startedAtMillis > 0
+
         /** Reloads a session persisted before process death; no-op if one is already in memory. */
         suspend fun restoreSession(context: Context) {
-            if (_recordedPoints.value.isNotEmpty()) return
+            if (hasSession()) return
             val before = generation
-            val (points, paused) = TrackingSessionStore.load(context) ?: return
-            if (generation != before || _recordedPoints.value.isNotEmpty()) return
-            _recordedPoints.value = points
-            _sessionPaused.value = paused
+            val session = TrackingSessionStore.load(context) ?: return
+            if (generation != before || hasSession()) return
+            clock = session.clock
+            breaks = session.breaks
+            activityType = session.activityType
+            _sessionPaused.value = session.paused
+            _recordedPoints.value = session.points
         }
 
         fun clearPoints(context: Context? = null) {
             generation++
+            clock = SessionClock()
+            breaks = emptyList()
             _recordedPoints.value = emptyList()
             _sessionPaused.value = false
             if (context != null) TrackingSessionStore.clear(context)

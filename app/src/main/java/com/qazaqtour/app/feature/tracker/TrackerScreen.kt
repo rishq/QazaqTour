@@ -1,5 +1,29 @@
 package com.qazaqtour.app.feature.tracker
 
+import android.location.Location
+import androidx.compose.animation.animateContentSize
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Menu
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.FilledTonalIconButton
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalView
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleResumeEffect
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
+import com.qazaqtour.app.core.domain.model.TravelMode
+import com.qazaqtour.app.core.ui.theme.QazaqTourTheme
+import kotlinx.coroutines.channels.awaitClose
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.callbackFlow
 import com.qazaqtour.app.core.ui.components.LocalBottomBarPadding
 import androidx.lifecycle.SavedStateHandle
 import androidx.compose.foundation.layout.heightIn
@@ -7,9 +31,6 @@ import android.widget.Toast
 import kotlinx.coroutines.CancellationException
 import com.qazaqtour.app.core.ui.components.formatDistanceKm
 import com.qazaqtour.app.core.ui.components.formatElevationGain
-import androidx.compose.foundation.horizontalScroll
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import android.Manifest
@@ -21,7 +42,6 @@ import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.StringRes
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -29,26 +49,14 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.OpenInNew
-import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
-import androidx.compose.material.icons.filled.ReportProblem
-import androidx.compose.material.icons.filled.Stop
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -62,9 +70,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.app.ActivityCompat
@@ -87,7 +93,6 @@ import com.qazaqtour.app.core.domain.util.TrackMetricsCalculator
 import com.qazaqtour.app.core.domain.util.VoiceGuide
 import com.qazaqtour.app.core.ui.theme.EcoRed
 import com.qazaqtour.app.core.ui.theme.MountainGreenPrimary
-import com.qazaqtour.app.core.ui.theme.TextMuted
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -132,19 +137,30 @@ class TrackerViewModel(
         viewModelScope.launch {
             TrackingForegroundService.restoreSession(appContext)
             val restored = TrackingForegroundService.snapshotPoints()
-            if (restored.isEmpty() || _uiState.value.isRecording) return@launch
+            val clock = TrackingForegroundService.clock
+            if ((restored.isEmpty() && clock.startedAtMillis == 0L) || _uiState.value.isRecording) return@launch
             val paused = TrackingForegroundService.sessionPaused.value
+            val breaks = TrackingForegroundService.breaks.toSet()
             var restoredMetrics = TrackMetrics()
-            restored.forEach { restoredMetrics = calculator.processPoint(it) }
+            restored.forEachIndexed { index, point ->
+                if (index in breaks) calculator.breakSegment()
+                restoredMetrics = calculator.processPoint(point)
+            }
             processedPointCount = restored.size
-            startedAtMillis = restored.first().timestampMillis
+            // Sessions saved by older versions have no clock; fall back to the span of the fixes.
+            startedAtMillis = clock.startedAtMillis.takeIf { it > 0 } ?: restored.first().timestampMillis
+            val elapsedMillis = if (clock.startedAtMillis > 0) {
+                clock.elapsedMillis(System.currentTimeMillis())
+            } else {
+                restored.last().timestampMillis - startedAtMillis
+            }
             _uiState.update {
                 it.copy(
                     isRecording = true,
                     isPaused = paused,
-                    // Approximation: wall-clock span of the recorded fixes.
-                    elapsedSeconds = (restored.last().timestampMillis - startedAtMillis) / 1000,
-                    lastPoint = restored.last(),
+                    activityType = TrackingForegroundService.activityType,
+                    elapsedSeconds = elapsedMillis / 1000,
+                    lastPoint = restored.lastOrNull(),
                     metrics = restoredMetrics
                 )
             }
@@ -184,7 +200,17 @@ class TrackerViewModel(
             while (true) {
                 delay(1000)
                 if (_uiState.value.isRecording && !_uiState.value.isPaused) {
-                    _uiState.update { it.copy(elapsedSeconds = it.elapsedSeconds + 1) }
+                    val clock = TrackingForegroundService.clock
+                    _uiState.update {
+                        // The service starts the clock asynchronously; count locally until it has.
+                        it.copy(
+                            elapsedSeconds = if (clock.runningSinceMillis > 0) {
+                                clock.elapsedMillis(System.currentTimeMillis()) / 1000
+                            } else {
+                                it.elapsedSeconds + 1
+                            }
+                        )
+                    }
                 }
             }
         }
@@ -203,6 +229,7 @@ class TrackerViewModel(
         startedAtMillis = System.currentTimeMillis()
 
         TrackingForegroundService.clearPoints(context)
+        TrackingForegroundService.activityType = _uiState.value.activityType
         sendServiceCommand(context, TrackingForegroundService.ACTION_START)
 
         _uiState.update {
@@ -226,6 +253,10 @@ class TrackerViewModel(
             if (nextPaused) TrackingForegroundService.ACTION_PAUSE else TrackingForegroundService.ACTION_START
         )
         _uiState.update { it.copy(isPaused = nextPaused) }
+    }
+
+    fun clearSaveMessage() {
+        _uiState.update { it.copy(saveMessageRes = null, savedActivityId = null) }
     }
 
     private fun sendServiceCommand(context: Context, action: String) {
@@ -313,9 +344,8 @@ class TrackerViewModel(
             ?.region ?: Region.ALMATY
     }
 
-    fun reportEcoIncident() {
-        val pt = _uiState.value.lastPoint
-        if (pt == null) {
+    fun reportEcoIncident(latitude: Double?, longitude: Double?) {
+        if (latitude == null || longitude == null) {
             _uiState.update {
                 it.copy(saveMessageRes = R.string.tracker_eco_report_no_gps)
             }
@@ -323,8 +353,8 @@ class TrackerViewModel(
         }
         viewModelScope.launch {
             trackingRepository.submitEcoReport(
-                latitude = pt.latitude,
-                longitude = pt.longitude,
+                latitude = latitude,
+                longitude = longitude,
                 category = "LITTER",
                 note = ""
             )
@@ -336,6 +366,7 @@ class TrackerViewModel(
 @Composable
 fun TrackerScreen(
     viewModel: TrackerViewModel,
+    liveViewModel: LiveNavViewModel,
     onNavigateToActivityDetail: (Long) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
@@ -433,247 +464,247 @@ fun TrackerScreen(
         }
     }
 
-    Column(
-        modifier = modifier
-            .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background)
-            .verticalScroll(rememberScrollState())
-            .padding(16.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+    val live by liveViewModel.state.collectAsStateWithLifecycle()
+    val recorded by TrackingForegroundService.recordedPoints.collectAsStateWithLifecycle()
+    val lifecycleOwner = LocalLifecycleOwner.current
+
+    fun hasFineLocation() =
+        ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED
+
+    // Re-checked on every resume: the user can change the permission in system settings.
+    var locationGranted by remember { mutableStateOf(hasFineLocation()) }
+    LifecycleResumeEffect(Unit) {
+        locationGranted = hasFineLocation()
+        onPauseOrDispose { }
+    }
+    val viewLocationLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.RequestMultiplePermissions()
     ) {
-        // Top status row
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Text(
-                text = stringResource(R.string.tracker_title),
-                fontSize = 20.sp,
-                fontWeight = FontWeight.Bold
-            )
-            val statusText = when {
-                !state.isRecording -> stringResource(R.string.tracker_status_ready)
-                state.accuracyMeters != null -> stringResource(R.string.tracker_status_accuracy, state.accuracyMeters?.toInt() ?: 0)
-                else -> stringResource(R.string.tracker_status_searching)
-            }
-            Surface(
-                color = if (state.isRecording) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceVariant,
-                shape = RoundedCornerShape(10.dp)
-            ) {
-                Text(
-                    text = statusText,
-                    fontSize = 11.sp,
-                    color = if (state.isRecording) MaterialTheme.colorScheme.onSecondaryContainer else MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
-                )
-            }
+        locationGranted = hasFineLocation()
+        if (!locationGranted && !shouldShowRationale(Manifest.permission.ACCESS_FINE_LOCATION)) showPermanentlyDenied = true
+    }
+
+    // High-rate updates only while this screen is visible; recording has its own service.
+    LaunchedEffect(locationGranted, lifecycleOwner) {
+        if (!locationGranted) return@LaunchedEffect
+        lifecycleOwner.lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+            screenLocationUpdates(context).collect(liveViewModel::onLocation)
         }
+    }
 
-        // Timer and metrics card
-        Card(
-            modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(24.dp),
-            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-            elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
-        ) {
+    val view = LocalView.current
+    DisposableEffect(live.destination != null) {
+        view.keepScreenOn = live.destination != null
+        onDispose { view.keepScreenOn = false }
+    }
+
+    // One announcement per maneuver, close enough to act on it.
+    var announcedStep by remember(live.route) { mutableStateOf(-1) }
+    val progress = live.progress
+    val spokenDistance = progress?.let { formatDistanceKm(it.distanceToNextMeters / 1000.0) }.orEmpty()
+    LaunchedEffect(progress?.nextStepIndex, progress?.arrived, progress?.distanceToNextMeters) {
+        val current = progress ?: return@LaunchedEffect
+        if (!live.voice) return@LaunchedEffect
+        val reach = if (live.travelMode == TravelMode.CAR) 300.0 else 80.0
+        if (current.arrived) {
+            if (announcedStep != Int.MAX_VALUE) {
+                announcedStep = Int.MAX_VALUE
+                voiceGuide.speak(context.getString(R.string.livenav_arrived))
+            }
+        } else if (current.nextStep != null && current.distanceToNextMeters <= reach && announcedStep != current.nextStepIndex) {
+            announcedStep = current.nextStepIndex
+            val maneuver = context.getString(maneuverTextRes(current.nextStep), current.nextStep.exit ?: 0)
+            voiceGuide.speak(context.getString(R.string.livenav_voice_in, spokenDistance, maneuver))
+        }
+    }
+
+    val controller = remember { NavMapController() }
+    var following by rememberSaveable { mutableStateOf(true) }
+    var showSearch by rememberSaveable { mutableStateOf(false) }
+    var showSettings by rememberSaveable { mutableStateOf(false) }
+    var panelHeightPx by remember { mutableStateOf(0) }
+    val barPadding = LocalBottomBarPadding.current
+    val barPaddingPx = with(LocalDensity.current) { barPadding.roundToPx() }
+    val droppedPin = stringResource(R.string.livenav_dropped_pin)
+
+    fun startNavigation(destination: Destination) {
+        showSearch = false
+        following = true
+        liveViewModel.navigateTo(destination)
+    }
+
+    Box(modifier = modifier.fillMaxSize()) {
+        NavigationMapView(
+            controller = controller,
+            location = live.location,
+            route = live.route?.points.orEmpty(),
+            destination = live.destination,
+            track = if (state.isRecording) recorded else emptyList(),
+            following = following,
+            northUp = live.northUp,
+            tilted = live.tilted,
+            buildings3d = live.buildings3d,
+            terrain = live.terrain,
+            bottomInsetPx = panelHeightPx + barPaddingPx,
+            onFollowingLost = { following = false },
+            onLongPress = { lat, lon -> startNavigation(Destination(lat, lon, droppedPin)) },
+            modifier = Modifier.fillMaxSize()
+        )
+
+        // The map is always dark, so the controls over it are too.
+        QazaqTourTheme(darkTheme = true) {
             Column(
-                modifier = Modifier.padding(16.dp),
-                horizontalAlignment = Alignment.CenterHorizontally
+                modifier = Modifier
+                    .fillMaxSize()
+                    .statusBarsPadding()
+                    .padding(start = 12.dp, end = 12.dp, top = 8.dp, bottom = barPadding + 8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                val hours = state.elapsedSeconds / 3600
-                val minutes = (state.elapsedSeconds % 3600) / 60
-                val seconds = state.elapsedSeconds % 60
-                val timeFormatted = String.format(Locale.US, "%02d:%02d:%02d", hours, minutes, seconds)
-
-                Text(
-                    text = timeFormatted,
-                    fontSize = 44.sp,
-                    fontFamily = FontFamily.Monospace,
-                    fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.onSurface
-                )
-
-                Text(stringResource(R.string.tracker_time_elapsed), fontSize = 11.sp, color = TextMuted, letterSpacing = 1.sp)
-
-                Spacer(modifier = Modifier.height(16.dp))
-
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceAround
-                ) {
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(
-                            text = formatDistanceKm(state.metrics.distanceMeters / 1000.0),
-                            fontSize = 28.sp,
-                            fontWeight = FontWeight.Bold,
-                            color = MountainGreenPrimary
+                if (live.destination != null) {
+                    InstructionCard(
+                        state = live,
+                        onRetry = { live.destination?.let(liveViewModel::navigateTo) },
+                        onStop = liveViewModel::stopNavigation
+                    )
+                }
+                when {
+                    !locationGranted -> Button(onClick = {
+                        viewLocationLauncher.launch(
+                            arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION)
                         )
-                        Text(stringResource(R.string.activity_metrics_distance), fontSize = 11.sp, color = TextMuted)
-                    }
-
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(
-                            text = formatElevationGain(state.metrics.elevationGainMeters.toInt()),
-                            fontSize = 28.sp,
-                            fontWeight = FontWeight.Bold,
-                            color = MountainGreenPrimary
-                        )
-                        Text(stringResource(R.string.trail_elevation_gain_label), fontSize = 11.sp, color = TextMuted)
+                    }) { Text(stringResource(R.string.navigation_allow_location)) }
+                    live.gpsLost -> StatusChip(stringResource(R.string.livenav_gps_lost), warning = true)
+                    live.location == null -> StatusChip(stringResource(R.string.tracker_status_searching))
+                    // While navigating the card needs the room; accuracy stays in the menu.
+                    live.destination == null ->
+                        StatusChip(stringResource(R.string.tracker_status_accuracy, live.location?.accuracy?.toInt() ?: 0))
+                }
+                state.saveMessageRes?.let { message ->
+                    Panel(Modifier.fillMaxWidth()) {
+                        Row(Modifier.padding(start = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text(stringResource(message), fontSize = 13.sp, modifier = Modifier.weight(1f))
+                            state.savedActivityId?.let { id ->
+                                TextButton(onClick = { onNavigateToActivityDetail(id) }) {
+                                    Text(stringResource(R.string.tracker_save_open))
+                                }
+                            }
+                            IconButton(onClick = viewModel::clearSaveMessage) {
+                                Icon(Icons.Default.Close, contentDescription = stringResource(R.string.common_close))
+                            }
+                        }
                     }
                 }
-            }
-        }
 
-        // Saved Notification Banner / Snackbar
-        if (state.saveMessageRes != null) {
-            Surface(
-                color = MaterialTheme.colorScheme.secondaryContainer,
-                shape = RoundedCornerShape(12.dp),
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Row(
-                    modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    state.saveMessageRes?.let { msgRes ->
-                        Text(
-                            text = stringResource(msgRes),
-                            fontSize = 13.sp,
-                            color = MaterialTheme.colorScheme.onSecondaryContainer,
-                            modifier = Modifier.weight(1f)
-                        )
-                    }
-                    state.savedActivityId?.let { activityId ->
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Button(
-                            onClick = { onNavigateToActivityDetail(activityId) },
-                            shape = RoundedCornerShape(8.dp),
-                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
-                            colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
-                        ) {
-                            Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = null, modifier = Modifier.size(16.dp))
-                            Spacer(modifier = Modifier.width(4.dp))
-                            Text(stringResource(R.string.tracker_save_open), fontSize = 12.sp)
+                Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
+                    SpeedReadout(live, Modifier.align(Alignment.BottomStart).padding(bottom = 24.dp))
+                    SideControls(
+                        state = live,
+                        controller = controller,
+                        following = following,
+                        // After a manual pan the compass first brings the camera back.
+                        onCompass = { if (following) liveViewModel.toggleNorthUp() else following = true },
+                        onTilt = liveViewModel::toggleTilt,
+                        onRecenter = { following = true },
+                        onReport = {
+                            viewModel.reportEcoIncident(
+                                live.location?.latitude ?: state.lastPoint?.latitude,
+                                live.location?.longitude ?: state.lastPoint?.longitude
+                            )
+                        },
+                        modifier = Modifier.align(Alignment.CenterEnd)
+                    )
+                }
+
+                Panel(Modifier.fillMaxWidth().animateContentSize().onSizeChanged { panelHeightPx = it.height }) {
+                    Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        live.progress?.let { NavigationStats(it) }
+                        if (state.isRecording) {
+                            Row(Modifier.fillMaxWidth()) {
+                                val seconds = state.elapsedSeconds
+                                Stat(
+                                    stringResource(R.string.tracker_time_elapsed),
+                                    String.format(Locale.US, "%02d:%02d:%02d", seconds / 3600, seconds % 3600 / 60, seconds % 60),
+                                    Modifier.weight(1f)
+                                )
+                                Stat(
+                                    stringResource(R.string.activity_metrics_distance),
+                                    formatDistanceKm(state.metrics.distanceMeters / 1000.0),
+                                    Modifier.weight(1f)
+                                )
+                                Stat(
+                                    stringResource(R.string.trail_elevation_gain_label),
+                                    formatElevationGain(state.metrics.elevationGainMeters.toInt()),
+                                    Modifier.weight(1f)
+                                )
+                            }
+                        }
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            FilledTonalIconButton(onClick = { showSearch = true }, modifier = Modifier.size(48.dp)) {
+                                Icon(Icons.Default.Search, contentDescription = stringResource(R.string.livenav_search))
+                            }
+                            val buttonModifier = Modifier.weight(1f).heightIn(min = 52.dp)
+                            if (!state.isRecording) {
+                                Button(onClick = { buzz(); startWithPermissionCheck() }, modifier = buttonModifier) {
+                                    Icon(Icons.Default.PlayArrow, contentDescription = null)
+                                    Spacer(modifier = Modifier.size(6.dp))
+                                    Text(stringResource(R.string.tracker_start), fontWeight = FontWeight.Bold, maxLines = 1)
+                                }
+                            } else {
+                                Button(
+                                    onClick = { buzz(); viewModel.pauseTracking(context) },
+                                    modifier = buttonModifier,
+                                    contentPadding = PaddingValues(horizontal = 4.dp),
+                                    colors = ButtonDefaults.buttonColors(
+                                        containerColor = if (state.isPaused) MountainGreenPrimary else Color(0xFFFFB300),
+                                        contentColor = if (state.isPaused) MaterialTheme.colorScheme.onPrimary else Color.Black
+                                    )
+                                ) {
+                                    Text(
+                                        stringResource(if (state.isPaused) R.string.tracker_resume else R.string.tracker_pause),
+                                        fontSize = 13.sp,
+                                        maxLines = 1
+                                    )
+                                }
+                                Button(
+                                    onClick = {
+                                        buzz()
+                                        voiceGuide.speak(context.getString(R.string.tracker_voice_finish))
+                                        viewModel.stopAndSaveTracking(context, publishToCatalog = false)
+                                    },
+                                    modifier = buttonModifier,
+                                    contentPadding = PaddingValues(horizontal = 4.dp),
+                                    colors = ButtonDefaults.buttonColors(containerColor = EcoRed, contentColor = Color.White)
+                                ) {
+                                    Text(stringResource(R.string.tracker_finish), fontSize = 13.sp, maxLines = 1)
+                                }
+                            }
+                            FilledTonalIconButton(onClick = { showSettings = true }, modifier = Modifier.size(48.dp)) {
+                                Icon(Icons.Default.Menu, contentDescription = stringResource(R.string.livenav_menu))
+                            }
                         }
                     }
                 }
             }
-        }
 
-        // Activity type selector when not recording
-        if (!state.isRecording) {
-            Column(modifier = Modifier.fillMaxWidth()) {
-                Text(
-                    text = stringResource(R.string.tracker_select_activity_type),
-                    style = MaterialTheme.typography.labelMedium,
-                    color = TextMuted
-                )
-                Spacer(modifier = Modifier.height(6.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    val types = listOf(
-                        "HIKE" to R.string.activity_type_hike,
-                        "WALK" to R.string.activity_type_walk,
-                        "RUN" to R.string.activity_type_run,
-                        "BIKE" to R.string.activity_type_bike
-                    )
-                    types.forEach { (typeKey, labelRes) ->
-                        FilterChip(
-                            selected = state.activityType == typeKey,
-                            onClick = { tick(); viewModel.setActivityType(typeKey) },
-                            label = { Text(stringResource(labelRes), fontSize = 12.sp) }
-                        )
-                    }
-                }
-            }
-        }
-
-        // Bottom action controls
-        Column(
-            modifier = Modifier.fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
-        ) {
-            OutlinedButton(
-                onClick = viewModel::reportEcoIncident,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .heightIn(min = 48.dp),
-                shape = RoundedCornerShape(12.dp),
-                contentPadding = PaddingValues(horizontal = 8.dp),
-                colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error)
-            ) {
-                Icon(Icons.Default.ReportProblem, contentDescription = null, modifier = Modifier.size(16.dp))
-                Spacer(modifier = Modifier.size(6.dp))
-                Text(
-                    text = stringResource(R.string.tracker_eco_report_btn),
-                    fontSize = 12.sp,
-                    fontWeight = FontWeight.SemiBold,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
+            if (showSearch) {
+                SearchSheet(
+                    state = live,
+                    onSearch = liveViewModel::search,
+                    onMode = liveViewModel::setTravelMode,
+                    onPick = ::startNavigation,
+                    onDismiss = { showSearch = false }
                 )
             }
-
-            if (!state.isRecording) {
-                Button(
-                    onClick = { buzz(); startWithPermissionCheck() },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(min = 56.dp),
-                    shape = RoundedCornerShape(16.dp),
-                    colors = ButtonDefaults.buttonColors(containerColor = MountainGreenPrimary)
-                ) {
-                    Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(24.dp))
-                    Spacer(modifier = Modifier.size(8.dp))
-                    Text(stringResource(R.string.tracker_start), fontSize = 16.sp, fontWeight = FontWeight.Bold)
-                }
-            } else {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    Button(
-                        onClick = { buzz(); viewModel.pauseTracking(context) },
-                        modifier = Modifier
-                            .weight(1f)
-                            .heightIn(min = 56.dp),
-                        shape = RoundedCornerShape(16.dp),
-                        colors = ButtonDefaults.buttonColors(
-                            containerColor = if (state.isPaused) MountainGreenPrimary else Color(0xFFFFB300),
-                            contentColor = if (state.isPaused) MaterialTheme.colorScheme.onPrimary else Color.Black
-                        )
-                    ) {
-                        Icon(if (state.isPaused) Icons.Default.PlayArrow else Icons.Default.Pause, contentDescription = null)
-                        Spacer(modifier = Modifier.size(6.dp))
-                        Text(stringResource(if (state.isPaused) R.string.tracker_resume else R.string.tracker_pause), maxLines = 1)
-                    }
-
-                    Button(
-                        onClick = {
-                            buzz()
-                            voiceGuide.speak(context.getString(R.string.tracker_voice_finish))
-                            viewModel.stopAndSaveTracking(context, publishToCatalog = false)
-                        },
-                        modifier = Modifier
-                            .weight(1f)
-                            .heightIn(min = 56.dp),
-                        shape = RoundedCornerShape(16.dp),
-                        colors = ButtonDefaults.buttonColors(containerColor = EcoRed, contentColor = Color.White)
-                    ) {
-                        Icon(Icons.Default.Stop, contentDescription = null)
-                        Spacer(modifier = Modifier.size(6.dp))
-                        Text(stringResource(R.string.tracker_finish), maxLines = 1)
-                    }
-                }
+            if (showSettings) {
+                SettingsSheet(
+                    state = live,
+                    tracker = state,
+                    viewModel = liveViewModel,
+                    onActivityType = { tick(); viewModel.setActivityType(it) },
+                    onDismiss = { showSettings = false }
+                )
             }
         }
-
-        // Lets the last button scroll clear of the floating bar.
-        Spacer(modifier = Modifier.height(LocalBottomBarPadding.current))
     }
 
     if (showLocationRationale) {
@@ -706,4 +737,10 @@ fun TrackerScreen(
             },
         )
     }
+}
+
+/** One-second GPS fixes for the on-screen puck, speed and guidance. Removed when collection stops. */
+private fun screenLocationUpdates(context: Context): Flow<Location> = callbackFlow {
+    val stop = requestDeviceLocation(context, 1000L, 500L, 0f) { trySend(it) }
+    awaitClose { stop() }
 }

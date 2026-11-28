@@ -21,8 +21,34 @@ import java.nio.file.Files
 import java.nio.file.StandardCopyOption
 import java.util.concurrent.atomic.AtomicBoolean
 
+/** Everything needed to resume a recording. Defaults keep files from older versions readable. */
 @Serializable
-private data class TrackingSessionDto(val points: List<GeoPoint>, val paused: Boolean)
+data class TrackingSession(
+    val points: List<GeoPoint>,
+    val paused: Boolean,
+    val clock: SessionClock = SessionClock(),
+    /** Indices in [points] where recording resumed after a pause. */
+    val breaks: List<Int> = emptyList(),
+    val activityType: String = "HIKE"
+)
+
+/** Wall-clock based so elapsed time survives process death and excludes pauses. */
+@Serializable
+data class SessionClock(
+    val startedAtMillis: Long = 0,
+    val activeMillis: Long = 0,
+    val runningSinceMillis: Long = 0
+) {
+    fun elapsedMillis(now: Long): Long =
+        activeMillis + if (runningSinceMillis > 0) (now - runningSinceMillis).coerceAtLeast(0) else 0
+
+    fun running(now: Long): SessionClock = if (runningSinceMillis > 0) this else copy(
+        startedAtMillis = if (startedAtMillis > 0) startedAtMillis else now,
+        runningSinceMillis = now
+    )
+
+    fun paused(now: Long): SessionClock = copy(activeMillis = elapsedMillis(now), runningSinceMillis = 0)
+}
 
 /**
  * Durable session snapshot so a killed foreground service does not lose recorded fixes.
@@ -47,26 +73,24 @@ internal object TrackingSessionStore {
     }
 
     /** Non-blocking. [snapshot] is read when the write starts, so merged requests stay current. */
-    fun save(context: Context, snapshot: () -> Pair<List<GeoPoint>, Boolean>): Job {
+    fun save(context: Context, snapshot: () -> TrackingSession): Job {
         queuedSave?.let { (job, started) -> if (!started.get()) return job }
         val app = context.applicationContext
         val started = AtomicBoolean(false)
         val job = enqueue {
             started.set(true)
-            val (points, paused) = snapshot()
-            write(app, points, paused)
+            write(app, snapshot())
         }
         queuedSave = job to started
         return job
     }
 
-    suspend fun load(context: Context): Pair<List<GeoPoint>, Boolean>? {
+    suspend fun load(context: Context): TrackingSession? {
         val app = context.applicationContext
         return enqueue {
             runCatching {
                 file(app).takeIf { it.exists() }?.let {
-                    val dto = json.decodeFromString<TrackingSessionDto>(it.readText(Charsets.UTF_8))
-                    dto.points to dto.paused
+                    json.decodeFromString<TrackingSession>(it.readText(Charsets.UTF_8))
                 }
             }.getOrNull()
         }.await()
@@ -79,16 +103,16 @@ internal object TrackingSessionStore {
         return enqueue<Unit> { runCatching { file(app).delete() } }
     }
 
-    private fun write(context: Context, points: List<GeoPoint>, paused: Boolean) {
+    private fun write(context: Context, session: TrackingSession) {
         val target = file(context)
         // An empty session has nothing to recover; never leave a stale file behind.
-        if (points.isEmpty()) {
+        if (session.points.isEmpty() && session.clock.startedAtMillis == 0L) {
             runCatching { target.delete() }
             return
         }
         val temp = File(context.filesDir, "$FILE_NAME.tmp")
         runCatching {
-            temp.writeText(json.encodeToString(TrackingSessionDto(points, paused)), Charsets.UTF_8)
+            temp.writeText(json.encodeToString(session), Charsets.UTF_8)
             try {
                 Files.move(
                     temp.toPath(),

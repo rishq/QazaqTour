@@ -3,6 +3,7 @@ package com.qazaqtour.app.core.data.repository
 import com.qazaqtour.app.core.data.remote.RoutingApi
 import com.qazaqtour.app.core.domain.model.RoutePlan
 import com.qazaqtour.app.core.domain.model.RoutePoint
+import com.qazaqtour.app.core.domain.model.RouteStep
 import com.qazaqtour.app.core.domain.model.TravelMode
 import com.qazaqtour.app.core.domain.util.RouteGeometry
 import kotlinx.coroutines.CancellationException
@@ -21,8 +22,8 @@ class RoutingRepository(
         mode: TravelMode
     ): Result<RoutePlan> = withContext(Dispatchers.IO) {
         try {
-            val profile = when (mode) {
-                TravelMode.CAR -> "driving"
+            val server = when (mode) {
+                TravelMode.CAR -> "car"
                 TravelMode.WALK -> "foot"
                 TravelMode.BIKE -> "bike"
             }
@@ -34,7 +35,7 @@ class RoutingRepository(
                 toLon,
                 toLat
             )
-            val response = routingApi.route(profile = profile, coordinates = coordinates)
+            val response = routingApi.route(server = server, coordinates = coordinates)
             val route = response.routes.firstOrNull()
             if (response.code != "Ok" || route == null) {
                 return@withContext Result.failure(
@@ -53,7 +54,10 @@ class RoutingRepository(
                     points = points,
                     distanceMeters = route.distance,
                     durationSeconds = route.duration,
-                    mode = mode
+                    mode = mode,
+                    steps = route.legs.flatMap { it.steps }.map {
+                        RouteStep(it.maneuver.type, it.maneuver.modifier, it.name, it.distance, it.maneuver.exit)
+                    }
                 )
             )
         } catch (exception: CancellationException) {

@@ -199,7 +199,7 @@ fun QazaqTourAppNavigation(
         }
     }
 
-    val isMapRoute = currentRouteBase?.let { it == "map" || it.startsWith("navigation") } == true
+    val isMapRoute = currentRouteBase?.let { it == "map" || it == "tracker" || it.startsWith("navigation") } == true
     val showBottomBar = BottomNavItems.any { it.route.substringBefore("?") == currentRouteBase }
 
     val barScroll = remember(scope) { HideOnScrollState(scope) }
@@ -357,6 +357,7 @@ fun QazaqTourAppNavigation(
                 val trackerViewModel: TrackerViewModel = koinViewModel()
                 TrackerScreen(
                     viewModel = trackerViewModel,
+                    liveViewModel = koinViewModel(),
                     onNavigateToActivityDetail = { activityId ->
                         navController.navigate(Screen.ActivityDetail.createRoute(activityId)) { launchSingleTop = true }
                     }

@@ -157,7 +157,7 @@ val appModule = module {
     single {
         val json: Json = get()
         Retrofit.Builder()
-            .baseUrl("https://router.project-osrm.org/")
+            .baseUrl("https://routing.openstreetmap.de/")
             .client(get())
             .addConverterFactory(json.asConverterFactory("application/json".toMediaType()))
             .build()
@@ -194,6 +194,7 @@ val appModule = module {
         )
     }
     viewModel { TrackerViewModel(get(), get(), get(), androidContext(), get()) }
+    viewModel { com.qazaqtour.app.feature.tracker.LiveNavViewModel(get(), get(), get()) }
     viewModel { (activityId: Long) ->
         com.qazaqtour.app.feature.activity.ActivityDetailViewModel(
             activityId = activityId,

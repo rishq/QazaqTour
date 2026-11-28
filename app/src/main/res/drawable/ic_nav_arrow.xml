@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Navigation arrow; the two faces are shaded differently so it reads as raised when tilted. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="52dp"
+    android:height="52dp"
+    android:viewportWidth="52"
+    android:viewportHeight="52">
+    <path
+        android:fillColor="#66000000"
+        android:pathData="M26,9 L44,47 L26,38 L8,47 Z" />
+    <path
+        android:fillColor="#3DDC84"
+        android:pathData="M26,4 L26,34 L8,43 Z" />
+    <path
+        android:fillColor="#1E8F55"
+        android:pathData="M26,4 L44,43 L26,34 Z" />
+    <path
+        android:pathData="M26,4 L44,43 L26,34 L8,43 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5" />
+</vector>

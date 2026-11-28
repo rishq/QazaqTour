@@ -17,5 +17,15 @@ data class RoutePlan(
     val distanceMeters: Double,
     val durationSeconds: Double,
     val mode: TravelMode,
-    val elevations: List<Double> = emptyList()
+    val elevations: List<Double> = emptyList(),
+    val steps: List<RouteStep> = emptyList()
+)
+
+/** One OSRM leg step: the maneuver at its start and the road followed for [distanceMeters]. */
+data class RouteStep(
+    val type: String,
+    val modifier: String?,
+    val name: String,
+    val distanceMeters: Double,
+    val exit: Int? = null
 )
