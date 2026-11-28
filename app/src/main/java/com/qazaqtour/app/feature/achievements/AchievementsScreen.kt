@@ -303,6 +303,7 @@ private fun achievementIcon(id: String): ImageVector = when (id) {
     else -> Icons.Default.EmojiEvents
 }
 
+@Composable
 private fun achievementTint(id: String, isUnlocked: Boolean): Color {
     if (!isUnlocked) return Color.Gray
     return when (id) {

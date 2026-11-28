@@ -254,7 +254,7 @@
     <string name="nav_onboarding">Қош келдіңіз</string>
     <string name="nav_profile">Профиль</string>
     <string name="nav_settings">Баптаулар</string>
-    <string name="nav_tracker">Маршруттар</string>
+    <string name="nav_tracker">Трекер</string>
     <string name="onboarding_desc_1">Тексерілген жаяу маршруттар: Іле Алатауы, Көлсай, Бурабай, Маңғыстау және Алтай.</string>
     <string name="onboarding_desc_2">Ұялы интернетсіз карталар, биіктік профильдері және трекер.</string>
     <string name="onboarding_desc_3">Соқпақтардың жағдайын, экотөлемдерді белгілеп, қоқыс туралы хабарлаңыз.</string>
@@ -416,7 +416,7 @@
     <string name="tracker_status_ready">GPS дайын</string>
     <string name="tracker_status_searching">Спутниктерді іздеу...</string>
     <string name="tracker_time_elapsed">ҚОЗҒАЛЫС УАҚЫТЫ</string>
-    <string name="tracker_title">GPS Трекер 📡</string>
+    <string name="tracker_title">GPS Трекер</string>
     <string name="tracker_voice_finish">Маршрутты жазу аяқталды және сақталды.</string>
     <string name="tracker_voice_start">Маршрутты жазу басталды. Сәтті сапар!</string>
     <string name="trail_add_another_completion">Тағы бір өтуді қосу</string>
@@ -440,13 +440,13 @@
     <string name="trail_favorite_remove">Таңдаулыда</string>
     <string name="trail_infrastructure">Инфрақұрылым және байланыс</string>
     <string name="trail_mark_completed">Өтілді деп белгілеу</string>
-    <string name="trail_no_cell_warning">⚠️ Назар аударыңыз: маршрутта мобильді байланыс жоқ. Картаны офлайн сақтау ұсынылады.</string>
+    <string name="trail_no_cell_warning">Назар аударыңыз: маршрутта мобильді байланыс жоқ. Картаны офлайн сақтау ұсынылады.</string>
     <string name="trail_no_reviews">Әзірше пікірлер жоқ. Бірінші болыңыз!</string>
     <string name="trail_not_found">Маршрут табылмады</string>
     <string name="trail_open_2gis">2GIS</string>
     <string name="trail_open_google">Google Карталары</string>
     <string name="trail_open_in_external">Басталу нүктесіне навигация</string>
-    <string name="trail_open_map">Картада ашу</string>
+    <string name="trail_open_map">Картада</string>
     <string name="trail_open_yandex">Яндекс Карталары</string>
     <string name="trail_overview">Сипаттамасы</string>
     <string name="trail_remove_completion">Белгіні алып тастау</string>
@@ -511,9 +511,9 @@ QazaqTour қолданбасын жүктеп алыңыз!</string>
     <string name="weather_offline_estimate">Офлайн бағалау</string>
     <string name="weather_temp">%1$d°C</string>
     <string name="weather_title">Маршруттағы ауа райы</string>
-    <string name="weather_warning_altitude">⚠️ Биік тау: тау ауруы болуы мүмкін. Бейімделу міндетті.</string>
-    <string name="weather_warning_cold">⚠️ Аяз! Жылы киім, термос және қосалқы батарея алыңыз.</string>
-    <string name="weather_warning_wind">⚠️ Жотада қатты жел. Ашық қырларға шығу ұсынылмайды.</string>
+    <string name="weather_warning_altitude">Биік тау: тау ауруы болуы мүмкін. Бейімделу міндетті.</string>
+    <string name="weather_warning_cold">Аяз! Жылы киім, термос және қосалқы батарея алыңыз.</string>
+    <string name="weather_warning_wind">Жотада қатты жел. Ашық қырларға шығу ұсынылмайды.</string>
     <string name="weather_wind">💨 %1$d км/сағ</string>
     <string name="weather_wind_mph">💨 %1$d миль/сағ</string>
     <string name="weather_temp_f">%1$d°F</string>

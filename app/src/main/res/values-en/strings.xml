@@ -254,7 +254,7 @@ Recommended: \"%1$s\" (%2$s).
     <string name="nav_onboarding">Welcome</string>
     <string name="nav_profile">Profile</string>
     <string name="nav_settings">Settings</string>
-    <string name="nav_tracker">Routes</string>
+    <string name="nav_tracker">Tracker</string>
     <string name="onboarding_desc_1">Verified hiking trails: Ile Alatau, Kolsay, Burabay, Mangystau, and Altai.</string>
     <string name="onboarding_desc_2">Maps, elevation profiles, and GPS tracking without mobile data.</string>
     <string name="onboarding_desc_3">Track trail conditions, eco-fees, and report litter.</string>
@@ -416,7 +416,7 @@ Recommended: \"%1$s\" (%2$s).
     <string name="tracker_status_ready">GPS Ready</string>
     <string name="tracker_status_searching">Searching for satellites...</string>
     <string name="tracker_time_elapsed">TIME ELAPSED</string>
-    <string name="tracker_title">GPS Tracker 📡</string>
+    <string name="tracker_title">GPS Tracker</string>
     <string name="tracker_voice_finish">Route recording finished and saved.</string>
     <string name="tracker_voice_start">Route recording started. Have a great hike!</string>
     <string name="trail_add_another_completion">Add another completion</string>
@@ -440,13 +440,13 @@ Recommended: \"%1$s\" (%2$s).
     <string name="trail_favorite_remove">In favorites</string>
     <string name="trail_infrastructure">Infrastructure &amp; Connectivity</string>
     <string name="trail_mark_completed">Mark as completed</string>
-    <string name="trail_no_cell_warning">⚠️ Warning: No mobile signal on the trail. It is recommended to save the map offline.</string>
+    <string name="trail_no_cell_warning">Warning: No mobile signal on the trail. It is recommended to save the map offline.</string>
     <string name="trail_no_reviews">No reviews yet. Be the first!</string>
     <string name="trail_not_found">Trail not found</string>
     <string name="trail_open_2gis">2GIS</string>
     <string name="trail_open_google">Google Maps</string>
     <string name="trail_open_in_external">Navigation to trailhead</string>
-    <string name="trail_open_map">Open on map</string>
+    <string name="trail_open_map">View on map</string>
     <string name="trail_open_yandex">Yandex Maps</string>
     <string name="trail_overview">Overview</string>
     <string name="trail_remove_completion">Remove completion mark</string>
@@ -511,9 +511,9 @@ Download QazaqTour - Kazakhstan offline hiking guide!</string>
     <string name="weather_offline_estimate">Offline Estimate</string>
     <string name="weather_temp">%1$d°C</string>
     <string name="weather_title">Trail Weather</string>
-    <string name="weather_warning_altitude">⚠️ High altitude: mountain sickness possible. Acclimatization required.</string>
-    <string name="weather_warning_cold">⚠️ Freezing! Bring warm layers, a thermos, and spare batteries.</string>
-    <string name="weather_warning_wind">⚠️ Strong wind on the ridge. Avoid exposed ridges.</string>
+    <string name="weather_warning_altitude">High altitude: mountain sickness possible. Acclimatization required.</string>
+    <string name="weather_warning_cold">Freezing! Bring warm layers, a thermos, and spare batteries.</string>
+    <string name="weather_warning_wind">Strong wind on the ridge. Avoid exposed ridges.</string>
     <string name="weather_wind">💨 %1$d km/h</string>
     <string name="weather_wind_mph">💨 %1$d mph</string>
     <string name="weather_temp_f">%1$d°F</string>

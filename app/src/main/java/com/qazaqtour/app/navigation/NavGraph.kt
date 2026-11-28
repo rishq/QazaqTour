@@ -1,5 +1,10 @@
 package com.qazaqtour.app.navigation
 
+import androidx.compose.foundation.interaction.collectIsPressedAsState
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
@@ -143,6 +148,13 @@ val BottomNavItems = listOf(
     Screen.Profile
 )
 
+/** The only way to switch tabs; a plain navigate() would stack one tab inside another's saved state. */
+private fun NavHostController.navigateToTab(route: String) = navigate(route) {
+    popUpTo(Screen.Catalog.route) { saveState = true }
+    launchSingleTop = true
+    restoreState = true
+}
+
 @Composable
 fun QazaqTourAppNavigation(
     navController: NavHostController = rememberNavController(),
@@ -194,13 +206,7 @@ fun QazaqTourAppNavigation(
                                     }
                                 }
                             } else {
-                                navController.navigate(targetRoute) {
-                                    popUpTo(Screen.Catalog.route) {
-                                        saveState = true
-                                    }
-                                    launchSingleTop = true
-                                    restoreState = true
-                                }
+                                navController.navigateToTab(targetRoute)
                             }
                         }
                     }
@@ -211,7 +217,8 @@ fun QazaqTourAppNavigation(
         NavHost(
             navController = navController,
             startDestination = startDestination,
-            modifier = Modifier.padding(innerPadding)
+            // consume: inner Scaffolds and top bars must not pad for the system bars a second time
+            modifier = Modifier.padding(innerPadding).consumeWindowInsets(innerPadding)
         ) {
             composable(Screen.Onboarding.route) {
                 OnboardingScreen(
@@ -353,8 +360,8 @@ fun QazaqTourAppNavigation(
                     onNavigateToActivityDetail = { activityId -> navController.navigate(Screen.ActivityDetail.createRoute(activityId)) },
                     onNavigateToTrailDetail = { trailId -> navController.navigate(Screen.Detail.createRoute(trailId)) },
                     onNavigateToListDetail = { listId -> navController.navigate(Screen.TrailListDetail.createRoute(listId)) },
-                    onNavigateToTracker = { navController.navigate(Screen.Tracker.route) },
-                    onNavigateToSaved = { navController.navigate(Screen.Favorites.route) },
+                    onNavigateToTracker = { navController.navigateToTab(Screen.Tracker.route) },
+                    onNavigateToSaved = { navController.navigateToTab(Screen.Favorites.route) },
                     onNavigateToOfflineTrails = { navController.navigate("${Screen.Favorites.route}?offline=true") }
                 )
             }
@@ -458,11 +465,12 @@ private fun FloatingIslandBottomBar(
     currentRouteBase: String?,
     onItemClick: (Screen) -> Unit
 ) {
+    val haptics = LocalHapticFeedback.current
     Box(
         modifier = Modifier
             .fillMaxWidth()
             .navigationBarsPadding()
-            .padding(horizontal = 14.dp, vertical = 10.dp),
+            .padding(horizontal = 8.dp, vertical = 8.dp),
         contentAlignment = Alignment.Center
     ) {
         Surface(
@@ -476,7 +484,7 @@ private fun FloatingIslandBottomBar(
                 modifier = Modifier
                     .fillMaxWidth()
                     .selectableGroup()
-                    .padding(horizontal = 6.dp, vertical = 6.dp),
+                    .padding(horizontal = 2.dp, vertical = 6.dp),
                 horizontalArrangement = Arrangement.SpaceEvenly,
                 verticalAlignment = Alignment.CenterVertically
             ) {
@@ -496,8 +504,10 @@ private fun FloatingIslandBottomBar(
                         },
                         label = "contentColor"
                     )
+                    val interaction = remember { MutableInteractionSource() }
+                    val pressed by interaction.collectIsPressedAsState()
                     val scale by animateFloatAsState(
-                        targetValue = if (selected) 1.05f else 1f,
+                        targetValue = if (pressed) 0.88f else if (selected) 1.05f else 1f,
                         animationSpec = spring(
                             dampingRatio = Spring.DampingRatioMediumBouncy,
                             stiffness = Spring.StiffnessMedium
@@ -507,13 +517,17 @@ private fun FloatingIslandBottomBar(
 
                     Column(
                         modifier = Modifier
-                            .weight(1f)
+                            // Contiguous tabs (no dead gaps), wider for longer labels.
+                            .weight(title.length.coerceAtLeast(6).toFloat())
                             .selectable(
                                 selected = selected,
                                 role = Role.Tab,
-                                interactionSource = remember { MutableInteractionSource() },
+                                interactionSource = interaction,
                                 indication = null
-                            ) { onItemClick(item) }
+                            ) {
+                                if (!selected) haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                onItemClick(item)
+                            }
                             .heightIn(min = 48.dp)
                             .padding(vertical = 3.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
@@ -545,7 +559,8 @@ private fun FloatingIslandBottomBar(
                             fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
                             color = contentColor,
                             maxLines = 1,
-                            softWrap = false
+                            softWrap = false,
+                            overflow = TextOverflow.Ellipsis
                         )
                     }
                 }

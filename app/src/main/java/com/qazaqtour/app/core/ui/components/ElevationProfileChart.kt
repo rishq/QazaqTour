@@ -73,6 +73,7 @@ fun ElevationProfileChart(
 
             Spacer(modifier = Modifier.height(4.dp))
 
+            val green = MountainGreenPrimary
             Canvas(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -111,15 +112,15 @@ fun ElevationProfileChart(
                     path = fillPath,
                     brush = Brush.verticalGradient(
                         colors = listOf(
-                            MountainGreenPrimary.copy(alpha = 0.3f),
-                            MountainGreenPrimary.copy(alpha = 0.05f)
+                            green.copy(alpha = 0.3f),
+                            green.copy(alpha = 0.05f)
                         )
                     )
                 )
 
                 drawPath(
                     path = linePath,
-                    color = MountainGreenPrimary,
+                    color = green,
                     style = Stroke(
                         width = 3f,
                         cap = StrokeCap.Round,

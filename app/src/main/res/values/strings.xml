@@ -254,7 +254,7 @@
     <string name="nav_onboarding">Добро пожаловать</string>
     <string name="nav_profile">Профиль</string>
     <string name="nav_settings">Настройки</string>
-    <string name="nav_tracker">Маршруты</string>
+    <string name="nav_tracker">Трекер</string>
     <string name="onboarding_desc_1">Проверенные пешие маршруты: Заилийский Алатау, Кольсай, Бурабай, Мангистау и Алтай.</string>
     <string name="onboarding_desc_2">Карты, высотные профили и трекер без мобильного интернета.</string>
     <string name="onboarding_desc_3">Фиксируйте состояние троп, эко-сборы и сообщайте о мусоре.</string>
@@ -416,7 +416,7 @@
     <string name="tracker_status_ready">GPS готов</string>
     <string name="tracker_status_searching">Поиск спутников...</string>
     <string name="tracker_time_elapsed">ВРЕМЯ В ПУТИ</string>
-    <string name="tracker_title">GPS Трекер 📡</string>
+    <string name="tracker_title">GPS Трекер</string>
     <string name="tracker_voice_finish">Запись маршрута завершена и сохранена.</string>
     <string name="tracker_voice_start">Запись маршрута начата. Удачного похода!</string>
     <string name="trail_add_another_completion">Добавить еще одно прохождение</string>
@@ -440,13 +440,13 @@
     <string name="trail_favorite_remove">В избранном</string>
     <string name="trail_infrastructure">Инфраструктура и связь</string>
     <string name="trail_mark_completed">Отметить пройденным</string>
-    <string name="trail_no_cell_warning">⚠️ Внимание: на маршруте отсутствует мобильная связь. Рекомендуется сохранить карту офлайн.</string>
+    <string name="trail_no_cell_warning">Внимание: на маршруте отсутствует мобильная связь. Рекомендуется сохранить карту офлайн.</string>
     <string name="trail_no_reviews">Отзывов пока нет. Будьте первыми!</string>
     <string name="trail_not_found">Маршрут не найден</string>
     <string name="trail_open_2gis">2GIS</string>
     <string name="trail_open_google">Google Карты</string>
     <string name="trail_open_in_external">Навигация к началу</string>
-    <string name="trail_open_map">Открыть на карте</string>
+    <string name="trail_open_map">На карте</string>
     <string name="trail_open_yandex">Яндекс Карты</string>
     <string name="trail_overview">Описание</string>
     <string name="trail_remove_completion">Убрать отметку</string>
@@ -511,9 +511,9 @@
     <string name="weather_offline_estimate">Офлайн-оценка</string>
     <string name="weather_temp">%1$d°C</string>
     <string name="weather_title">Погода на маршруте</string>
-    <string name="weather_warning_altitude">⚠️ Высокогорье: возможна горная болезнь. Акклиматизация обязательна.</string>
-    <string name="weather_warning_cold">⚠️ Мороз! Возьмите теплую одежду, термос и запасные батарейки.</string>
-    <string name="weather_warning_wind">⚠️ Сильный ветер на хребте. Не рекомендуется выходить на открытые гребни.</string>
+    <string name="weather_warning_altitude">Высокогорье: возможна горная болезнь. Акклиматизация обязательна.</string>
+    <string name="weather_warning_cold">Мороз! Возьмите теплую одежду, термос и запасные батарейки.</string>
+    <string name="weather_warning_wind">Сильный ветер на хребте. Не рекомендуется выходить на открытые гребни.</string>
     <string name="weather_wind">💨 %1$d км/ч</string>
     <string name="weather_wind_mph">💨 %1$d миль/ч</string>
     <string name="weather_temp_f">%1$d°F</string>
