@@ -668,10 +668,11 @@ class AchievementsRepositoryImpl(
         val maxAltitudeMeters = trackDao.maxAltitudeMeters().firstOrNull()
 
         val completions = trailCompletionDao.getAllCompletions().firstOrNull() ?: emptyList()
-        val uniqueTrailIds = completions.map { it.trailId }.distinct()
+        val uniqueTrailIds = completions.mapTo(HashSet()) { it.trailId }
 
-        val trails = trailDao.getAllTrails().firstOrNull() ?: emptyList()
-        val completedTrailObjects = trails.filter { it.id in uniqueTrailIds }
+        val completedTrailObjects = if (uniqueTrailIds.isEmpty()) emptyList() else {
+            trailDao.getAchievementInfo().filter { it.id in uniqueTrailIds }
+        }
 
         val completedRegions = completedTrailObjects.map {
             runCatching { com.qazaqtour.app.core.domain.model.Region.valueOf(it.region) }.getOrDefault(com.qazaqtour.app.core.domain.model.Region.ALMATY)

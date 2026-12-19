@@ -21,7 +21,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.sync.Mutex
@@ -73,8 +73,7 @@ class TrailRepository(
      * single source of truth here rather than the stored preference — the language can also be
      * changed from the OS per-app language screen, which never touches the preference.
      */
-    private fun Trail.localize(): Trail {
-        val langCode = AppLanguage.current().code
+    private fun Trail.localize(langCode: String = AppLanguage.current().code): Trail {
         // Discovered and recorded trails have no curated translation: their text is generated,
         // so rebuild it from resources instead of keeping the wording captured at insert time.
         generatedDescription()?.let { return copy(description = it) }
@@ -111,22 +110,23 @@ class TrailRepository(
         trailDao.getAllTrails(),
         userPreferencesDataStore.languageFlow
     ) { list, _ ->
-        // The preference is only a re-emission trigger; the locale itself is resolved per item.
-        list.map { it.toDomain().localize() }.sortedBy { trail ->
+        val language = AppLanguage.current().code
+        list.map { it.toDomain().localize(language) }.sortedBy { trail ->
             when {
                 trail.id.startsWith("osm-") -> 1
                 trail.id.startsWith("user-") -> 2
                 else -> 0
             }
         }
-    }
+    }.flowOn(Dispatchers.Default)
 
     val savedTrails: Flow<List<Trail>> = combine(
         trailDao.getSavedTrails(),
         userPreferencesDataStore.languageFlow
     ) { list, _ ->
-        list.map { it.toDomain().localize() }
-    }
+        val language = AppLanguage.current().code
+        list.map { it.toDomain().localize(language) }
+    }.flowOn(Dispatchers.Default)
 
     suspend fun getTrailById(id: String): Trail? = withContext(Dispatchers.IO) {
         trailDao.getTrailById(id)?.toDomain()?.localize()
@@ -138,8 +138,7 @@ class TrailRepository(
 
     suspend fun seedDatabaseIfEmpty() = withContext(Dispatchers.IO) {
         seedMutex.withLock {
-            val existing = trailDao.getAllTrails().first()
-            if (existing.isEmpty()) {
+            if (!trailDao.hasTrails()) {
                 val jsonString = context.assets.open("data/trails_seed.json")
                     .bufferedReader()
                     .use { it.readText() }
@@ -170,7 +169,7 @@ class TrailRepository(
                 Region.SOUTH_KZ -> context.getString(R.string.osm_query_south_kz)
             }
             val places = overpassApi.searchPlaces(query = searchQuery, limit = 6)
-            val existingNames = trailDao.getAllTrails().first().map { it.name.lowercase() }.toSet()
+            val existingNames = trailDao.getTrailNames().mapTo(HashSet()) { it.lowercase() }
 
             val discovered = places.mapNotNull { place ->
                 val rawName = place.name.ifBlank { place.displayName.substringBefore(",") }.trim()

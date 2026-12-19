@@ -26,7 +26,9 @@ import com.qazaqtour.app.core.domain.model.GeoPoint
 import com.qazaqtour.app.core.domain.model.RoutePoint
 import com.qazaqtour.app.core.domain.util.TrackSimplifier
 import com.qazaqtour.app.core.ui.theme.MapStyles
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
 import org.maplibre.android.MapLibre
 import org.maplibre.android.camera.CameraPosition
 import org.maplibre.android.camera.CameraUpdateFactory
@@ -171,9 +173,16 @@ fun NavigationMapView(
         style?.getSourceAs<GeoJsonSource>(SOURCE_ROUTE)?.setGeoJson(line(route.map { Point.fromLngLat(it.lon, it.lat) }))
     }
     LaunchedEffect(style, track) {
-        val shown = if (track.size > 1500) TrackSimplifier.simplify(track, toleranceMeters = 5.0, maxPoints = 1500) else track
-        style?.getSourceAs<GeoJsonSource>(SOURCE_TRACK)
-            ?.setGeoJson(line(shown.map { Point.fromLngLat(it.longitude, it.latitude) }))
+        val source = style?.getSourceAs<GeoJsonSource>(SOURCE_TRACK) ?: return@LaunchedEffect
+        val geometry = if (track.size > 1500) {
+            withContext(Dispatchers.Default) {
+                val shown = TrackSimplifier.simplify(track, toleranceMeters = 5.0, maxPoints = 1500)
+                line(shown.map { Point.fromLngLat(it.longitude, it.latitude) })
+            }
+        } else {
+            line(track.map { Point.fromLngLat(it.longitude, it.latitude) })
+        }
+        source.setGeoJson(geometry)
     }
     LaunchedEffect(style, destination) {
         val features = listOfNotNull(destination?.let {

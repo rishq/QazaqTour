@@ -27,10 +27,12 @@ object TrackSimplifier {
         pending.addLast(0 to points.lastIndex)
         while (pending.isNotEmpty()) {
             val (start, end) = pending.removeLast()
+            if (end - start < 2) continue
+            val segment = ProjectedSegment(points[start], points[end])
             var maxDist = 0.0
             var splitIndex = -1
             for (i in start + 1 until end) {
-                val dist = perpendicularDistance(points[i], points[start], points[end])
+                val dist = segment.distanceTo(points[i])
                 if (dist > maxDist) {
                     maxDist = dist
                     splitIndex = i
@@ -45,26 +47,23 @@ object TrackSimplifier {
         return points.filterIndexed { index, _ -> keep[index] }
     }
 
-    private fun perpendicularDistance(p: GeoPoint, a: GeoPoint, b: GeoPoint): Double {
-        val latRad = Math.toRadians((a.latitude + b.latitude) / 2.0)
-        val ax = a.longitude * 111320.0 * cos(latRad)
-        val ay = a.latitude * 110540.0
-        val bx = b.longitude * 111320.0 * cos(latRad)
-        val by = b.latitude * 110540.0
-        val px = p.longitude * 111320.0 * cos(latRad)
-        val py = p.latitude * 110540.0
+    // Project each segment once. Keep the multiplication order for points near the tolerance.
+    private class ProjectedSegment(a: GeoPoint, b: GeoPoint) {
+        private val longitudeFactor = cos(Math.toRadians((a.latitude + b.latitude) / 2.0))
+        private val ax = a.longitude * 111320.0 * longitudeFactor
+        private val ay = a.latitude * 110540.0
+        private val dx = b.longitude * 111320.0 * longitudeFactor - ax
+        private val dy = b.latitude * 110540.0 - ay
+        private val lengthSq = dx * dx + dy * dy
 
-        val dx = bx - ax
-        val dy = by - ay
-        val lengthSq = dx * dx + dy * dy
-        if (lengthSq == 0.0) {
-            return hypot(px - ax, py - ay)
+        fun distanceTo(p: GeoPoint): Double {
+            val px = p.longitude * 111320.0 * longitudeFactor
+            val py = p.latitude * 110540.0
+            if (lengthSq == 0.0) return hypot(px - ax, py - ay)
+
+            val t = ((px - ax) * dx + (py - ay) * dy) / lengthSq
+            val clampedT = t.coerceIn(0.0, 1.0)
+            return hypot(px - (ax + clampedT * dx), py - (ay + clampedT * dy))
         }
-
-        val t = ((px - ax) * dx + (py - ay) * dy) / lengthSq
-        val clampedT = t.coerceIn(0.0, 1.0)
-        val projX = ax + clampedT * dx
-        val projY = ay + clampedT * dy
-        return hypot(px - projX, py - projY)
     }
 }

@@ -7,8 +7,19 @@ import androidx.room.Query
 import androidx.room.Update
 import kotlinx.coroutines.flow.Flow
 
+data class TrailAchievementInfo(val id: String, val region: String, val difficulty: String)
+
 @Dao
 interface TrailDao {
+    @Query("SELECT EXISTS(SELECT 1 FROM trails)")
+    suspend fun hasTrails(): Boolean
+
+    @Query("SELECT name FROM trails")
+    suspend fun getTrailNames(): List<String>
+
+    @Query("SELECT id, region, difficulty FROM trails")
+    suspend fun getAchievementInfo(): List<TrailAchievementInfo>
+
     @Query("SELECT * FROM trails")
     fun getAllTrails(): Flow<List<TrailEntity>>
 
