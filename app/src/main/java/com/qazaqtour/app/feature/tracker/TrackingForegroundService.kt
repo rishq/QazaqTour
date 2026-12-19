@@ -15,7 +15,8 @@ import android.app.Service
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
-import android.os.Build
+import kotlinx.collections.immutable.persistentListOf
+import kotlinx.collections.immutable.toPersistentList
 import android.os.IBinder
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
@@ -159,17 +160,15 @@ class TrackingForegroundService : Service() {
     }
 
     private fun createNotificationChannel() {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            val channel = NotificationChannel(
-                CHANNEL_ID,
-                getString(R.string.tracker_service_channel_name),
-                NotificationManager.IMPORTANCE_LOW
-            ).apply {
-                description = getString(R.string.tracker_service_channel_desc)
-            }
-            val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-            manager.createNotificationChannel(channel)
+        val channel = NotificationChannel(
+            CHANNEL_ID,
+            getString(R.string.tracker_service_channel_name),
+            NotificationManager.IMPORTANCE_LOW
+        ).apply {
+            description = getString(R.string.tracker_service_channel_desc)
         }
+        val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        manager.createNotificationChannel(channel)
     }
 
     private fun enterForeground(text: String, title: String): Boolean = runCatching {
@@ -203,11 +202,11 @@ class TrackingForegroundService : Service() {
         const val EXTRA_TEXT = "extra_text"
         const val EXTRA_PAUSED_TEXT = "extra_paused_text"
 
-        private val _recordedPoints = MutableStateFlow<List<GeoPoint>>(emptyList())
+        private val _recordedPoints = MutableStateFlow(persistentListOf<GeoPoint>())
         val recordedPoints: StateFlow<List<GeoPoint>> = _recordedPoints.asStateFlow()
 
         fun addPoint(point: GeoPoint) {
-            _recordedPoints.value = _recordedPoints.value + point
+            _recordedPoints.value = _recordedPoints.value.add(point)
         }
 
         private val _sessionPaused = MutableStateFlow(false)
@@ -245,14 +244,14 @@ class TrackingForegroundService : Service() {
             breaks = session.breaks
             activityType = session.activityType
             _sessionPaused.value = session.paused
-            _recordedPoints.value = session.points
+            _recordedPoints.value = session.points.toPersistentList()
         }
 
         fun clearPoints(context: Context? = null) {
             generation++
             clock = SessionClock()
             breaks = emptyList()
-            _recordedPoints.value = emptyList()
+            _recordedPoints.value = persistentListOf()
             _sessionPaused.value = false
             if (context != null) TrackingSessionStore.clear(context)
         }

@@ -62,6 +62,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.structuralEqualityPolicy
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -215,6 +218,7 @@ class TrackerViewModel(
 
         viewModelScope.launch {
             while (true) {
+                _uiState.first { it.isRecording && !it.isPaused }
                 delay(1000)
                 if (_uiState.value.isRecording && !_uiState.value.isPaused) {
                     val clock = TrackingForegroundService.clock
@@ -386,10 +390,14 @@ class TrackerViewModel(
 fun TrackerScreen(
     viewModel: TrackerViewModel,
     liveViewModel: LiveNavViewModel,
-    onNavigateToActivityDetail: (Long) -> Unit = {},
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    onNavigateToActivityDetail: (Long) -> Unit = {}
 ) {
-    val state by viewModel.uiState.collectAsStateWithLifecycle()
+    val snapshot = viewModel.uiState.collectAsStateWithLifecycle()
+    // A timer tick should only invalidate the elapsed-time label, not the map and controls.
+    val state by remember(snapshot) {
+        derivedStateOf(structuralEqualityPolicy()) { snapshot.value.copy(elapsedSeconds = 0) }
+    }
     val context = LocalContext.current
     val haptics = LocalHapticFeedback.current
     val tick = { haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove) }
@@ -518,7 +526,7 @@ fun TrackerScreen(
     }
 
     // One announcement per maneuver, close enough to act on it.
-    var announcedStep by remember(live.route) { mutableStateOf(-1) }
+    var announcedStep by remember(live.route) { mutableIntStateOf(-1) }
     val progress = live.progress
     val spokenDistance = progress?.let { formatDistanceKm(it.distanceToNextMeters / 1000.0) }.orEmpty()
     LaunchedEffect(progress?.nextStepIndex, progress?.arrived, progress?.distanceToNextMeters) {
@@ -541,7 +549,7 @@ fun TrackerScreen(
     var following by rememberSaveable { mutableStateOf(true) }
     var showSearch by rememberSaveable { mutableStateOf(false) }
     var showSettings by rememberSaveable { mutableStateOf(false) }
-    var panelHeightPx by remember { mutableStateOf(0) }
+    var panelHeightPx by remember { mutableIntStateOf(0) }
     val barPadding = LocalBottomBarPadding.current
     val barPaddingPx = with(LocalDensity.current) { barPadding.roundToPx() }
     val droppedPin = stringResource(R.string.livenav_dropped_pin)
@@ -639,12 +647,7 @@ fun TrackerScreen(
                         live.progress?.let { NavigationStats(it) }
                         if (state.isRecording) {
                             Row(Modifier.fillMaxWidth()) {
-                                val seconds = state.elapsedSeconds
-                                Stat(
-                                    stringResource(R.string.tracker_time_elapsed),
-                                    String.format(Locale.US, "%02d:%02d:%02d", seconds / 3600, seconds % 3600 / 60, seconds % 60),
-                                    Modifier.weight(1f)
-                                )
+                                ElapsedTimeStat(snapshot, Modifier.weight(1f))
                                 Stat(
                                     stringResource(R.string.activity_metrics_distance),
                                     formatDistanceKm(state.metrics.distanceMeters / 1000.0),
@@ -762,4 +765,14 @@ fun TrackerScreen(
 private fun screenLocationUpdates(context: Context): Flow<Location> = callbackFlow {
     val stop = requestDeviceLocation(context, 1000L, 500L, 0f) { trySend(it) }
     awaitClose { stop() }
+}
+
+@Composable
+private fun ElapsedTimeStat(snapshot: androidx.compose.runtime.State<TrackerUiState>, modifier: Modifier) {
+    val seconds = snapshot.value.elapsedSeconds
+    Stat(
+        stringResource(R.string.tracker_time_elapsed),
+        String.format(Locale.US, "%02d:%02d:%02d", seconds / 3600, seconds % 3600 / 60, seconds % 60),
+        modifier
+    )
 }

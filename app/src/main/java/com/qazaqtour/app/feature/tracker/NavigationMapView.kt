@@ -9,6 +9,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
@@ -71,7 +72,7 @@ private const val CAMERA_TRANSITION_MS = 750L
 /** Handle for the on-screen zoom buttons and compass. */
 class NavMapController {
     internal var map: MapLibreMap? = null
-    var bearing by mutableStateOf(0f)
+    var bearing by mutableFloatStateOf(0f)
         internal set
 
     fun zoomBy(delta: Double) {
@@ -124,7 +125,7 @@ fun NavigationMapView(
     var map by remember { mutableStateOf<MapLibreMap?>(null) }
     var style by remember { mutableStateOf<Style?>(null) }
     var online by remember { mutableStateOf(isOnline(context)) }
-    var lastBearing by remember { mutableStateOf(0f) }
+    var lastBearing by remember { mutableFloatStateOf(0f) }
 
     DisposableEffect(lifecycleOwner, mapView) {
         val observer = LifecycleEventObserver { _, event ->

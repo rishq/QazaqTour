@@ -70,10 +70,10 @@ class FavoritesViewModel(
 fun FavoritesScreen(
     viewModel: FavoritesViewModel,
     onTrailClick: (String) -> Unit,
+    modifier: Modifier = Modifier,
     onNavigateToList: (String) -> Unit = {},
     startOfflineOnly: Boolean = false,
-    onBackClick: () -> Unit = {},
-    modifier: Modifier = Modifier
+    onBackClick: () -> Unit = {}
 ) {
     val lists by viewModel.lists.collectAsStateWithLifecycle()
     val savedTrails by viewModel.savedTrails.collectAsStateWithLifecycle()

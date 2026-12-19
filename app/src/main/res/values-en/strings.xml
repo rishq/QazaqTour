@@ -34,7 +34,6 @@
     <string name="achievements_title">Achievements</string>
     <string name="achievements_trails_5_desc">Complete 5 unique trails</string>
     <string name="achievements_trails_5_title">Five Trails</string>
-    <string name="achievements_unlocked_on">Unlocked %1$s</string>
     <string name="achievements_new_title">New achievement!</string>
     <string name="achievements_view_btn">View</string>
     <string name="activity_add_photo">Add Photo</string>
@@ -57,7 +56,6 @@
     <string name="activity_metrics_max_elevation">Max Elevation</string>
     <string name="activity_metrics_moving_time">Moving Time</string>
     <string name="activity_metrics_pace">Avg Pace</string>
-    <string name="activity_metrics_speed">Avg Speed</string>
     <string name="activity_metrics_total_time">Total Time</string>
     <string name="activity_no_gps_points">Not enough GPS data to render map</string>
     <string name="activity_not_found">Activity not found</string>
@@ -66,9 +64,6 @@
     <string name="activity_photos">Photos</string>
     <string name="activity_rating">Your Rating</string>
     <string name="activity_search_trail">Search trail</string>
-    <string name="activity_sort_distance">By distance</string>
-    <string name="activity_sort_duration">By duration</string>
-    <string name="activity_sort_newest">Newest first</string>
     <string name="activity_type_bike">Bike</string>
     <string name="activity_type_hike">Hike</string>
     <string name="activity_type_run">Run</string>
@@ -83,7 +78,6 @@
     <string name="advisor_error_network">Failed to get recommendation. Check your network.</string>
     <string name="advisor_hint">Ask: \"Where to go with kids for half a day?\" or \"Tough 10 km hike\"...</string>
     <string name="advisor_no_match">No trails found for your query. Try adjusting your search or region.</string>
-    <string name="advisor_offline_mode">(Offline Database Mode)</string>
     <string name="advisor_offline_recommendation">\"%1$s\" (%2$s)
 • Difficulty: %3$s
 • Distance: %4$s
@@ -98,18 +92,13 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="auth_fitness_level">Fitness Level</string>
     <string name="auth_guest_btn">Continue as Guest</string>
     <string name="auth_name_hint">Your Name</string>
-    <string name="auth_title">Sign in to QazaqTour</string>
     <string name="catalog_ai_guide">AI Guide</string>
     <string name="catalog_clear_search">Clear search</string>
     <string name="catalog_discover_more">Discover more trails</string>
     <string name="catalog_empty_desc">Try changing filters or search query</string>
-    <string name="catalog_empty_title">No trails found</string>
-    <string name="catalog_filter_all">All</string>
-    <string name="catalog_filter_toggle">Filters</string>
     <string name="catalog_osm_added">Added %1$d trails (%2$s)</string>
     <string name="catalog_osm_error">Failed to discover trails</string>
     <string name="catalog_osm_not_found">No new trails found in %1$s</string>
-    <string name="catalog_reset_filters">Reset filters</string>
     <string name="catalog_search_hint">Search trail, lake, canyon...</string>
     <string name="catalog_title">Trails</string>
     <string name="common_back">Back</string>
@@ -117,12 +106,9 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="common_close">Close</string>
     <string name="common_confirm">Confirm</string>
     <string name="common_delete">Delete</string>
-    <string name="common_done">Done</string>
-    <string name="common_edit">Edit</string>
     <string name="common_error">An error occurred</string>
     <string name="common_less">Less</string>
     <string name="common_loading">Loading...</string>
-    <string name="common_more">More</string>
     <string name="common_retry">Retry</string>
     <string name="common_save">Save</string>
     <string name="common_share">Share</string>
@@ -140,7 +126,6 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="help_service_forest">Forest Protection (Ile-Alatau)</string>
     <string name="help_service_police">Police (102)</string>
     <string name="help_service_roso">ROSO Mountain Rescue</string>
-    <string name="help_service_tau">Almaty Rescue Service (109)</string>
     <string name="help_tip_1">Always notify relatives about your route and expected return time.</string>
     <string name="help_tip_2">Download offline maps and tracks in advance; mountain cell coverage is limited.</string>
     <string name="help_tip_3">Carry extra water, snacks, headlamp, first aid kit, and warm windproof layers.</string>
@@ -169,12 +154,6 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="lists_validation_length">List name must be 1 to 40 characters</string>
     <string name="lists_want_to_do">Want to Go</string>
     <string name="map_location_permission">Grant location permission to display your position on the map</string>
-    <string name="map_offline_mode">Offline Map Mode</string>
-    <string name="map_online_mode">Online Map (OpenFreeMap)</string>
-    <string name="map_select_trail">Select a Trail</string>
-    <string name="map_title">Map</string>
-    <string name="map_toggle_offline">Offline Map</string>
-    <string name="map_trail_info">Trail</string>
     <string name="map_search_hint">Search places, mountains, lakes...</string>
     <string name="map_search_clear">Clear search</string>
     <string name="map_cat_all">All</string>
@@ -270,12 +249,9 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="photo_add_title">Add Photo</string>
     <string name="photo_camera">Take Photo</string>
     <string name="photo_delete">Delete Photo</string>
-    <string name="photo_delete_confirm">Delete this photo?</string>
     <string name="photo_deleted_snackbar">Photo deleted</string>
     <string name="photo_failed_snackbar">Failed to add photo</string>
     <string name="photo_gallery">Choose from Gallery</string>
-    <string name="photo_viewer_to_activity">View Activity</string>
-    <string name="photo_viewer_to_trail">View Trail</string>
     <string name="profile_achievements_all">All →</string>
     <string name="profile_achievements_summary">Achievements %1$d of %2$d</string>
     <string name="profile_activities_empty">Record your first hike in the tracker</string>
@@ -296,8 +272,6 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="profile_edit_discard_dialog_title">Discard Changes?</string>
     <string name="profile_edit_fitness">Fitness Level</string>
     <string name="profile_edit_name">Name</string>
-    <string name="profile_edit_title">Edit Profile</string>
-    <string name="profile_feed_empty">Your views, saves, reviews and eco-reports will appear here.</string>
     <string name="profile_member_since">Member since %1$s</string>
     <string name="month_genitive_1">January</string>
     <string name="month_genitive_2">February</string>
@@ -311,7 +285,6 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="month_genitive_10">October</string>
     <string name="month_genitive_11">November</string>
     <string name="month_genitive_12">December</string>
-    <string name="profile_passport_title">RK Mountain Hiker Passport</string>
     <string name="profile_photos_empty">Add photos to your activities and reviews</string>
     <string name="profile_reviews_empty">You have not written any reviews yet</string>
     <string name="profile_sos_btn">SOS</string>
@@ -326,13 +299,9 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="profile_stats_this_year">This Year</string>
     <string name="profile_tab_activities">Activities (%1$d)</string>
     <string name="profile_tab_completed">Completed (%1$d)</string>
-    <string name="profile_tab_feed">Feed</string>
     <string name="profile_tab_lists">Lists (%1$d)</string>
-    <string name="profile_tab_offline">Offline</string>
     <string name="profile_tab_photos">Photos (%1$d)</string>
     <string name="profile_tab_reviews">Reviews (%1$d)</string>
-    <string name="profile_tab_tracks">Tracks</string>
-    <string name="profile_title">Profile</string>
     <string name="profile_validation_bio_length">Bio must not exceed 200 characters</string>
     <string name="profile_validation_city_length">City must not exceed 60 characters</string>
     <string name="profile_validation_name_length">Name must be 2 to 40 characters</string>
@@ -350,8 +319,6 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="review_select_date">Select Date</string>
     <string name="review_submit">Submit</string>
     <string name="review_text_hint">Share your experience about trail conditions, footing, and water sources...</string>
-    <string name="review_validation_rating">Please provide a rating between 1 and 5 stars</string>
-    <string name="review_validation_text_length">Review text must not exceed 1000 characters</string>
     <string name="review_visited_date">Date Visited</string>
     <string name="review_write_title">Write a Review</string>
     <string name="settings_app_version">Version %1$s</string>
@@ -381,23 +348,15 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="settings_title">Settings</string>
     <string name="settings_units_imperial">Imperial (mi, ft)</string>
     <string name="settings_units_metric">Metric (km, m)</string>
-    <string name="tagline">Eco-tourism and Mountain Trails of Kazakhstan</string>
-    <string name="tracker_default_hike_prefix">Hike</string>
-    <string name="tracker_distance_label">DISTANCE</string>
     <string name="tracker_eco_report_btn">Report litter / damage</string>
     <string name="tracker_eco_report_no_gps">No GPS fix: start tracker or wait for satellite signal</string>
     <string name="tracker_eco_report_success">Eco-report recorded at your GPS coordinates!</string>
-    <string name="tracker_eco_report_title">Trail eco-report</string>
-    <string name="tracker_elevation_label">ELEVATION GAIN (M)</string>
     <string name="tracker_finish">Finish</string>
     <string name="tracker_need_precise">Precise location is needed to record a track</string>
     <string name="tracker_pause">Pause</string>
     <string name="tracker_permission_location">Precise location permission is required to record trails</string>
     <string name="tracker_permission_notification">Enable notifications for background tracking</string>
     <string name="tracker_resume">Resume</string>
-    <string name="tracker_save_and_publish">Save &amp; Publish to Catalog</string>
-    <string name="tracker_save_dialog_title">Finish Hike?</string>
-    <string name="tracker_save_only">Save to Profile</string>
     <string name="tracker_save_open">Open</string>
     <string name="tracker_saved_published">Track saved and published to Catalog!</string>
     <string name="tracker_saved_success">Track successfully saved to profile!</string>
@@ -405,17 +364,12 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="tracker_service_active">Mountain track recording active...</string>
     <string name="tracker_service_channel_desc">Notifications for continuous mountain route recording</string>
     <string name="tracker_service_channel_name">Background Trail Tracking</string>
-    <string name="tracker_service_pause_action">Pause</string>
     <string name="tracker_service_paused">Track recording paused</string>
-    <string name="tracker_service_resume_action">Resume</string>
-    <string name="tracker_service_stop_action">Stop</string>
     <string name="tracker_service_title">QazaqTour Tracker</string>
     <string name="tracker_start">Start Recording</string>
     <string name="tracker_status_accuracy">GPS: ±%1$dm</string>
-    <string name="tracker_status_ready">GPS Ready</string>
     <string name="tracker_status_searching">Searching for satellites...</string>
     <string name="tracker_time_elapsed">TIME ELAPSED</string>
-    <string name="tracker_title">GPS Tracker</string>
     <string name="tracker_voice_finish">Route recording finished and saved.</string>
     <string name="tracker_voice_start">Route recording started. Have a great hike!</string>
     <string name="trail_add_another_completion">Add another completion</string>
@@ -423,20 +377,15 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="trail_build_route_to_start">Get directions to trailhead:</string>
     <string name="trail_cell_no">No cell coverage (offline)</string>
     <string name="trail_cell_yes">Cell coverage available</string>
-    <string name="trail_completed_badge">Completed</string>
     <string name="trail_completed_date">Completed on %1$s</string>
     <string name="trail_default_osm_desc">Nature location and hiking trail (%1$s).</string>
     <string name="trail_default_user_desc">User trail recorded with QazaqTour GPS tracker.</string>
     <string name="trail_default_user_name">My Mountain Trail</string>
     <string name="trail_description_title">Trail description</string>
-    <string name="trail_details">Trail Details</string>
     <string name="trail_download_gpx">Download</string>
     <string name="trail_ecofee_format">Eco-fee: %1$d ₸</string>
-    <string name="trail_ecofee_free">Free entry</string>
     <string name="trail_elevation_gain_label">Elevation gain</string>
     <string name="trail_elevation_profile">Elevation Profile</string>
-    <string name="trail_favorite_add">Add to favorites</string>
-    <string name="trail_favorite_remove">In favorites</string>
     <string name="trail_infrastructure">Infrastructure &amp; Connectivity</string>
     <string name="trail_mark_completed">Mark as completed</string>
     <string name="trail_no_cell_warning">Warning: No mobile signal on the trail. It is recommended to save the map offline.</string>
@@ -444,45 +393,27 @@ Tip: Carry water and wear comfortable trekking shoes.</string>
     <string name="trail_not_found">Trail not found</string>
     <string name="trail_open_2gis">2GIS</string>
     <string name="trail_open_google">Google Maps</string>
-    <string name="trail_open_in_external">Navigation to trailhead</string>
     <string name="trail_open_map">View on map</string>
     <string name="trail_open_yandex">Yandex Maps</string>
-    <string name="trail_overview">Overview</string>
     <string name="trail_remove_completion">Remove completion mark</string>
     <string name="trail_removed_from_offline">Removed from offline storage</string>
-    <string name="trail_restrooms_no">No restrooms</string>
     <string name="trail_restrooms_yes">Restrooms available</string>
     <string name="trail_reviews_title">Hiker Reviews</string>
-    <string name="trail_save_offline">Save offline</string>
     <string name="trail_saved_btn">Saved</string>
     <string name="trail_saved_offline">Saved offline</string>
     <string name="trail_share_format">🏔️ QazaqTour Trail: %1$s
 📍 Region: %2$s
 📏 Distance: %3$.1f km • +%4$d m
 📶 Signal: %5$s</string>
-    <string name="trail_share_subject">Mountain trail: %1$s</string>
-    <string name="trail_share_text">Check out the trail \"%1$s\" on QazaqTour!
-📍 Region: %2$s
-📏 Distance: %3$s
-
-Download QazaqTour - Kazakhstan offline hiking guide!</string>
     <string name="trail_time_label">Trail time</string>
     <string name="trail_unavailable">Trail unavailable</string>
-    <string name="trail_water_no">No water source</string>
     <string name="trail_water_yes">Water source available</string>
-    <string name="trail_weather">Trail Weather</string>
     <string name="trail_write_review">Write a review</string>
     <string name="trail_your_review">Your review</string>
     <string name="unit_format_distance_km">%1$.1f km</string>
-    <string name="unit_format_distance_m">%1$d m</string>
-    <string name="unit_format_distance_mi">%1$.1f mi</string>
     <string name="unit_format_duration_h_min">%1$d h %2$02d min</string>
     <string name="unit_format_duration_min">%1$d min</string>
     <string name="unit_format_duration_sec">%1$d s</string>
-    <string name="unit_format_elevation_ft">%1$d ft</string>
-    <string name="unit_format_elevation_gain_ft">+%1$d ft</string>
-    <string name="unit_format_elevation_gain_m">+%1$d m</string>
-    <string name="unit_format_elevation_m">%1$d m</string>
     <string name="unit_ft">ft</string>
     <string name="unit_h">h</string>
     <string name="unit_km">km</string>
@@ -494,7 +425,6 @@ Download QazaqTour - Kazakhstan offline hiking guide!</string>
     <string name="unit_min_per_mi">min/mi</string>
     <string name="unit_mph">mph</string>
     <string name="unit_sec">s</string>
-    <string name="weather_app_not_found">Maps application not found</string>
     <string name="maps_app_not_found">Unable to open a maps application</string>
     <string name="weather_condition_clear">Clear</string>
     <string name="weather_condition_cloudy">Cloudy</string>
@@ -506,9 +436,7 @@ Download QazaqTour - Kazakhstan offline hiking guide!</string>
     <string name="weather_condition_variable">Variable</string>
     <string name="weather_feels_like">Feels like %1$d°C</string>
     <string name="weather_live_source">Open-Meteo Live</string>
-    <string name="weather_offline">Weather updates when online</string>
     <string name="weather_offline_estimate">Offline Estimate</string>
-    <string name="weather_temp">%1$d°C</string>
     <string name="weather_title">Trail Weather</string>
     <string name="weather_warning_altitude">High altitude: mountain sickness possible. Acclimatization required.</string>
     <string name="weather_warning_cold">Freezing! Bring warm layers, a thermos, and spare batteries.</string>
@@ -526,10 +454,7 @@ Download QazaqTour - Kazakhstan offline hiking guide!</string>
     <string name="advisor_offline_mode_badge">Offline mode</string>
     <string name="trail_point_of_interest">Point of interest</string>
     <string name="location_unavailable">Location unavailable. Please enable GPS.</string>
-    <string name="map_style_online">Online</string>
-    <string name="map_style_offline">Offline</string>
     <string name="catalog_found_count">Found: %1$d</string>
-    <string name="trail_details_btn">Details →</string>
     <string name="trail_drive_time_hours_from_city">%1$d h from %2$s</string>
     <string name="trail_drive_time_range_from_city">%1$d–%2$d h from %3$s</string>
     <string name="trail_drive_time_minutes_from_city">%1$d min from %2$s</string>
@@ -542,7 +467,6 @@ Download QazaqTour - Kazakhstan offline hiking guide!</string>
     <string name="category_history">History</string>
     <string name="tag_trekking">Trekking</string>
     <string name="tag_family">Family</string>
-    <string name="tag_easy_walk">Easy walk</string>
     <string name="tag_hard_hike">Challenging hike</string>
     <string name="area_almaty_region">Almaty Region</string>
     <string name="area_akmola_region">Akmola Region</string>
@@ -550,29 +474,9 @@ Download QazaqTour - Kazakhstan offline hiking guide!</string>
     <string name="area_east_kz_region">East Kazakhstan Region</string>
     <string name="area_turkestan_region">Turkestan Region</string>
     <string name="osm_query_south_kz">Aksu-Zhabagly reserve canyon</string>
-    <plurals name="plurals_activities_count">
-        <item quantity="one">%1$d activity</item>
-        <item quantity="other">%1$d activities</item>
-    </plurals>
-    <plurals name="plurals_completions_count">
-        <item quantity="one">%1$d time completed</item>
-        <item quantity="other">%1$d times completed</item>
-    </plurals>
-    <plurals name="plurals_hours">
-        <item quantity="one">%1$d hour</item>
-        <item quantity="other">%1$d hours</item>
-    </plurals>
-    <plurals name="plurals_minutes">
-        <item quantity="one">%1$d minute</item>
-        <item quantity="other">%1$d minutes</item>
-    </plurals>
     <plurals name="plurals_photos_count">
         <item quantity="one">%1$d photo</item>
         <item quantity="other">%1$d photos</item>
-    </plurals>
-    <plurals name="plurals_reviews_count">
-        <item quantity="one">%1$d review</item>
-        <item quantity="other">%1$d reviews</item>
     </plurals>
     <plurals name="plurals_trails_count">
         <item quantity="one">%1$d trail</item>
@@ -622,7 +526,6 @@ Download QazaqTour - Kazakhstan offline hiking guide!</string>
     <string name="livenav_accuracy">Accuracy</string>
     <string name="livenav_altitude">Altitude</string>
     <string name="livenav_heading">Heading</string>
-    <string name="livenav_travel_mode">Travel mode</string>
     <string name="livenav_mode_walk">Walk</string>
     <string name="livenav_mode_bike">Bike</string>
     <string name="livenav_mode_car">Car</string>

@@ -106,12 +106,13 @@ class TrailRepository(
         return legacyArea.ifBlank { text }.ifBlank { name }
     }
 
+    // Keep the latest decoded snapshot per collector. Locale updates only relocalize it.
     val allTrails: Flow<List<Trail>> = combine(
-        trailDao.getAllTrails(),
+        trailDao.getAllTrails().map { rows -> rows.map(TrailEntity::toDomain) },
         userPreferencesDataStore.languageFlow
     ) { list, _ ->
         val language = AppLanguage.current().code
-        list.map { it.toDomain().localize(language) }.sortedBy { trail ->
+        list.map { it.localize(language) }.sortedBy { trail ->
             when {
                 trail.id.startsWith("osm-") -> 1
                 trail.id.startsWith("user-") -> 2
@@ -121,11 +122,11 @@ class TrailRepository(
     }.flowOn(Dispatchers.Default)
 
     val savedTrails: Flow<List<Trail>> = combine(
-        trailDao.getSavedTrails(),
+        trailDao.getSavedTrails().map { rows -> rows.map(TrailEntity::toDomain) },
         userPreferencesDataStore.languageFlow
     ) { list, _ ->
         val language = AppLanguage.current().code
-        list.map { it.toDomain().localize(language) }
+        list.map { it.localize(language) }
     }.flowOn(Dispatchers.Default)
 
     suspend fun getTrailById(id: String): Trail? = withContext(Dispatchers.IO) {

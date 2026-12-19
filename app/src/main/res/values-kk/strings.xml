@@ -34,7 +34,6 @@
     <string name="achievements_title">Жетістіктер</string>
     <string name="achievements_trails_5_desc">5 түрлі маршруттан өтіңіз</string>
     <string name="achievements_trails_5_title">Бес маршрут</string>
-    <string name="achievements_unlocked_on">%1$s алынды</string>
     <string name="achievements_new_title">Жаңа жетістік!</string>
     <string name="achievements_view_btn">Қарау</string>
     <string name="activity_add_photo">Фото қосу</string>
@@ -57,7 +56,6 @@
     <string name="activity_metrics_max_elevation">Ең жоғары биіктік</string>
     <string name="activity_metrics_moving_time">Қозғалыс уақыты</string>
     <string name="activity_metrics_pace">Орташа қарқын</string>
-    <string name="activity_metrics_speed">Орташа жылдамдық</string>
     <string name="activity_metrics_total_time">Жалпы уақыт</string>
     <string name="activity_no_gps_points">Карта сызу үшін GPS деректері жеткіліксіз</string>
     <string name="activity_not_found">Белсенділік табылмады</string>
@@ -66,9 +64,6 @@
     <string name="activity_photos">Фотосуреттер</string>
     <string name="activity_rating">Сіздің бағаңыз</string>
     <string name="activity_search_trail">Маршрут іздеу</string>
-    <string name="activity_sort_distance">Қашықтығы бойынша</string>
-    <string name="activity_sort_duration">Уақыты бойынша</string>
-    <string name="activity_sort_newest">Алдымен жаңалары</string>
     <string name="activity_type_bike">Велосипед</string>
     <string name="activity_type_hike">Жорық</string>
     <string name="activity_type_run">Жүгіру</string>
@@ -83,7 +78,6 @@
     <string name="advisor_error_network">Ұсыныс алу мүмкін болмады. Желіні тексеріңіз.</string>
     <string name="advisor_hint">Сұраңыз: «Балалармен жарты күнге қайда баруға болады?»...</string>
     <string name="advisor_no_match">Сұранысыңыз бойынша маршрут табылмады. Іздеу параметрлерін өзгертіп көріңіз.</string>
-    <string name="advisor_offline_mode">(Дерекқордың офлайн режимі)</string>
     <string name="advisor_offline_recommendation">«%1$s» (%2$s)
 • Қиындығы: %3$s
 • Қашықтығы: %4$s
@@ -98,18 +92,13 @@
     <string name="auth_fitness_level">Физикалық дайындық деңгейі</string>
     <string name="auth_guest_btn">Қонақ ретінде жалғастыру</string>
     <string name="auth_name_hint">Атыңыз</string>
-    <string name="auth_title">QazaqTour жүйесіне кіру</string>
     <string name="catalog_ai_guide">AI Гид</string>
     <string name="catalog_clear_search">Іздеуді тазалау</string>
     <string name="catalog_discover_more">Тағы соқпақтар табу</string>
     <string name="catalog_empty_desc">Сүзгілерді немесе іздеу жолын өзгертіп көріңіз</string>
-    <string name="catalog_empty_title">Маршруттар табылмады</string>
-    <string name="catalog_filter_all">Барлығы</string>
-    <string name="catalog_filter_toggle">Сүзгілер</string>
     <string name="catalog_osm_added">%1$d маршрут қосылды (%2$s)</string>
     <string name="catalog_osm_error">Маршруттарды жүктеу мүмкін болмады</string>
     <string name="catalog_osm_not_found">%1$s өңірінде жаңа соқпақтар табылмады</string>
-    <string name="catalog_reset_filters">Сүзгілерді тастау</string>
     <string name="catalog_search_hint">Соқпақ, көл, шатқал іздеу...</string>
     <string name="catalog_title">Маршруттар</string>
     <string name="common_back">Артқа</string>
@@ -117,12 +106,9 @@
     <string name="common_close">Жабу</string>
     <string name="common_confirm">Растау</string>
     <string name="common_delete">Жою</string>
-    <string name="common_done">Дайын</string>
-    <string name="common_edit">Өңдеу</string>
     <string name="common_error">Қате орын алды</string>
     <string name="common_less">Жию</string>
     <string name="common_loading">Жүктелуде...</string>
-    <string name="common_more">Тағы</string>
     <string name="common_retry">Қайталау</string>
     <string name="common_save">Сақтау</string>
     <string name="common_share">Бөлісу</string>
@@ -140,7 +126,6 @@
     <string name="help_service_forest">Орман күзеті (Іле-Алатау)</string>
     <string name="help_service_police">Полиция (102)</string>
     <string name="help_service_roso">ТЖМ РОСО (тау құтқарушылары)</string>
-    <string name="help_service_tau">Алматы құтқару қызметі (109)</string>
     <string name="help_tip_1">Жоспарланған маршрут пен қайту уақыты туралы жақындарыңызға әрдайым ескертіңіз.</string>
     <string name="help_tip_2">Офлайн карта мен тректі алдын ала жүктеп алыңыз, тауда байланыс жиі болмайды.</string>
     <string name="help_tip_3">Өзіңізбен бірге су қоры, тағам, шам, дәрі-дәрмек және жылы желден қорғайтын киім алыңыз.</string>
@@ -169,12 +154,6 @@
     <string name="lists_validation_length">Тізім атауы 1-ден 40 таңбаға дейін болуы керек</string>
     <string name="lists_want_to_do">Өткім келеді</string>
     <string name="map_location_permission">Картада орныңызды көрсету үшін геопозицияға рұқсат беріңіз</string>
-    <string name="map_offline_mode">Офлайн карта режимі</string>
-    <string name="map_online_mode">Онлайн карта (OpenFreeMap)</string>
-    <string name="map_select_trail">Маршрутты таңдаңыз</string>
-    <string name="map_title">Карта</string>
-    <string name="map_toggle_offline">Офлайн карта</string>
-    <string name="map_trail_info">Маршрут</string>
     <string name="map_search_hint">Орындар, таулар, көлдерді іздеу...</string>
     <string name="map_search_clear">Іздеуді тазалау</string>
     <string name="map_cat_all">Барлығы</string>
@@ -270,12 +249,9 @@
     <string name="photo_add_title">Фото қосу</string>
     <string name="photo_camera">Фотоға түсіру</string>
     <string name="photo_delete">Фотоны жою</string>
-    <string name="photo_delete_confirm">Бұл фотоны жою керек пе?</string>
     <string name="photo_deleted_snackbar">Фото жойылды</string>
     <string name="photo_failed_snackbar">Фото қосу мүмкін болмады</string>
     <string name="photo_gallery">Галереядан таңдау</string>
-    <string name="photo_viewer_to_activity">Белсенділікке</string>
-    <string name="photo_viewer_to_trail">Маршрутқа</string>
     <string name="profile_achievements_all">Барлығы →</string>
     <string name="profile_achievements_summary">Жетістіктер %1$d / %2$d</string>
     <string name="profile_activities_empty">Трекерде алғашқы жорықты жазыңыз</string>
@@ -296,8 +272,6 @@
     <string name="profile_edit_discard_dialog_title">Өзгерістерден бас тарту ма?</string>
     <string name="profile_edit_fitness">Дайындық деңгейі</string>
     <string name="profile_edit_name">Аты-жөні</string>
-    <string name="profile_edit_title">Профильді өңдеу</string>
-    <string name="profile_feed_empty">Мұнда қарауларыңыз, сақтауларыңыз, пікірлеріңіз бен эко-сигналдарыңыз көрсетіледі.</string>
     <string name="profile_member_since">Бізбен бірге: %1$s</string>
     <string name="month_genitive_1">қаңтар</string>
     <string name="month_genitive_2">ақпан</string>
@@ -311,7 +285,6 @@
     <string name="month_genitive_10">қазан</string>
     <string name="month_genitive_11">қараша</string>
     <string name="month_genitive_12">желтоқсан</string>
-    <string name="profile_passport_title">ҚР тау туристінің паспорты</string>
     <string name="profile_photos_empty">Белсенділіктер мен пікірлерге фото қосыңыз</string>
     <string name="profile_reviews_empty">Сіз әлі пікір жазбадыңыз</string>
     <string name="profile_sos_btn">SOS</string>
@@ -326,13 +299,9 @@
     <string name="profile_stats_this_year">Биыл</string>
     <string name="profile_tab_activities">Белсенділіктер (%1$d)</string>
     <string name="profile_tab_completed">Өтілгендер (%1$d)</string>
-    <string name="profile_tab_feed">Таспа</string>
     <string name="profile_tab_lists">Тізімдер (%1$d)</string>
-    <string name="profile_tab_offline">Офлайн</string>
     <string name="profile_tab_photos">Фото (%1$d)</string>
     <string name="profile_tab_reviews">Пікірлер (%1$d)</string>
-    <string name="profile_tab_tracks">Тректер</string>
-    <string name="profile_title">Профиль</string>
     <string name="profile_validation_bio_length">Өзі туралы 200 таңбадан аспауы керек</string>
     <string name="profile_validation_city_length">Қала 60 таңбадан аспауы керек</string>
     <string name="profile_validation_name_length">Аты 2-ден 40 таңбаға дейін болуы керек</string>
@@ -350,8 +319,6 @@
     <string name="review_select_date">Күнді таңдау</string>
     <string name="review_submit">Жіберу</string>
     <string name="review_text_hint">Соқпақ, жол жағдайы және су көздері туралы әсерлеріңізбен бөлісіңіз...</string>
-    <string name="review_validation_rating">1-ден 5-ке дейін баға қойыңыз</string>
-    <string name="review_validation_text_length">Пікір мәтіні 1000 таңбадан аспауы керек</string>
     <string name="review_visited_date">Жорық күні</string>
     <string name="review_write_title">Пікір жазу</string>
     <string name="settings_app_version">Нұсқасы %1$s</string>
@@ -381,23 +348,15 @@
     <string name="settings_title">Баптаулар</string>
     <string name="settings_units_imperial">Империялық (миль, фут)</string>
     <string name="settings_units_metric">Метрикалық (км, м)</string>
-    <string name="tagline">Қазақстанның экотуризмі және тау маршруттары</string>
-    <string name="tracker_default_hike_prefix">Жорық</string>
-    <string name="tracker_distance_label">ҚАШЫҚТЫҚ</string>
     <string name="tracker_eco_report_btn">Қоқыс / ақау туралы хабарлау</string>
     <string name="tracker_eco_report_no_gps">GPS-координаталар жоқ: трекерді іске қосыңыз немесе күтіңіз</string>
     <string name="tracker_eco_report_success">Эко-сигнал сіздің GPS-координаталарыңыз бойынша тіркелді!</string>
-    <string name="tracker_eco_report_title">Маршруттан эко-сигнал</string>
-    <string name="tracker_elevation_label">КӨТЕРІЛУ БИІКТІГІ (М)</string>
     <string name="tracker_finish">Аяқтау</string>
     <string name="tracker_need_precise">Трек жазу үшін дәл геолокация қажет</string>
     <string name="tracker_pause">Кідірту</string>
     <string name="tracker_permission_location">Маршрутты жазу үшін нақты орынға рұқсат қажет</string>
     <string name="tracker_permission_notification">Үздіксіз фондық жазу үшін хабарландыруларды қосыңыз</string>
     <string name="tracker_resume">Жалғастыру</string>
-    <string name="tracker_save_and_publish">Сақтау және Каталогқа жариялау</string>
-    <string name="tracker_save_dialog_title">Жорықты аяқтау ма?</string>
-    <string name="tracker_save_only">Профильге сақтау</string>
     <string name="tracker_save_open">Ашу</string>
     <string name="tracker_saved_published">Трек сақталды және Каталогқа жарияланды!</string>
     <string name="tracker_saved_success">Трек профильге сәтті сақталды!</string>
@@ -405,17 +364,12 @@
     <string name="tracker_service_active">Тау трегін жазу белсенді...</string>
     <string name="tracker_service_channel_desc">Тау маршрутын үздіксіз фондық жазу туралы хабарландырулар</string>
     <string name="tracker_service_channel_name">Фондық маршрут жазу</string>
-    <string name="tracker_service_pause_action">Кідірту</string>
     <string name="tracker_service_paused">Тректі жазу кідіртілді</string>
-    <string name="tracker_service_resume_action">Жалғастыру</string>
-    <string name="tracker_service_stop_action">Тоқтату</string>
     <string name="tracker_service_title">QazaqTour Трекер</string>
     <string name="tracker_start">Жорықты жазуды бастау</string>
     <string name="tracker_status_accuracy">GPS: ±%1$dм</string>
-    <string name="tracker_status_ready">GPS дайын</string>
     <string name="tracker_status_searching">Спутниктерді іздеу...</string>
     <string name="tracker_time_elapsed">ҚОЗҒАЛЫС УАҚЫТЫ</string>
-    <string name="tracker_title">GPS Трекер</string>
     <string name="tracker_voice_finish">Маршрутты жазу аяқталды және сақталды.</string>
     <string name="tracker_voice_start">Маршрутты жазу басталды. Сәтті сапар!</string>
     <string name="trail_add_another_completion">Тағы бір өтуді қосу</string>
@@ -423,20 +377,15 @@
     <string name="trail_build_route_to_start">Басталу нүктесіне дейін маршрут құру:</string>
     <string name="trail_cell_no">Байланыс жоқ (офлайн)</string>
     <string name="trail_cell_yes">Байланыс бар</string>
-    <string name="trail_completed_badge">Өтілді</string>
     <string name="trail_completed_date">%1$s өтілді</string>
     <string name="trail_default_osm_desc">Табиғи орын және жаяу маршрут (%1$s).</string>
     <string name="trail_default_user_desc">QazaqTour GPS трекерімен жазылған пайдаланушы маршруты.</string>
     <string name="trail_default_user_name">Менің тау маршрутым</string>
     <string name="trail_description_title">Маршрут сипаттамасы</string>
-    <string name="trail_details">Маршрут мәліметтері</string>
     <string name="trail_download_gpx">Жүктеу</string>
     <string name="trail_ecofee_format">Экотөлем: %1$d ₸</string>
-    <string name="trail_ecofee_free">Кіру тегін</string>
     <string name="trail_elevation_gain_label">Биіктік жинау</string>
     <string name="trail_elevation_profile">Биіктік профилі</string>
-    <string name="trail_favorite_add">Таңдаулыға</string>
-    <string name="trail_favorite_remove">Таңдаулыда</string>
     <string name="trail_infrastructure">Инфрақұрылым және байланыс</string>
     <string name="trail_mark_completed">Өтілді деп белгілеу</string>
     <string name="trail_no_cell_warning">Назар аударыңыз: маршрутта мобильді байланыс жоқ. Картаны офлайн сақтау ұсынылады.</string>
@@ -444,45 +393,27 @@
     <string name="trail_not_found">Маршрут табылмады</string>
     <string name="trail_open_2gis">2GIS</string>
     <string name="trail_open_google">Google Карталары</string>
-    <string name="trail_open_in_external">Басталу нүктесіне навигация</string>
     <string name="trail_open_map">Картада</string>
     <string name="trail_open_yandex">Яндекс Карталары</string>
-    <string name="trail_overview">Сипаттамасы</string>
     <string name="trail_remove_completion">Белгіні алып тастау</string>
     <string name="trail_removed_from_offline">Офлайн базадан өшірілді</string>
-    <string name="trail_restrooms_no">Дәретхана жоқ</string>
     <string name="trail_restrooms_yes">Дәретхана бар</string>
     <string name="trail_reviews_title">Туристер пікірлері</string>
-    <string name="trail_save_offline">Офлайн сақтау</string>
     <string name="trail_saved_btn">Сақталды</string>
     <string name="trail_saved_offline">Офлайн сақталды</string>
     <string name="trail_share_format">🏔️ QazaqTour маршруты: %1$s
 📍 Аймақ: %2$s
 📏 Қашықтық: %3$.1f км • +%4$d м
 📶 Байланыс: %5$s</string>
-    <string name="trail_share_subject">Тау маршруты: %1$s</string>
-    <string name="trail_share_text">QazaqTour қолданбасында «%1$s» маршрутын қараңыз!
-📍 Өңір: %2$s
-📏 Қашықтық: %3$s
-
-QazaqTour қолданбасын жүктеп алыңыз!</string>
     <string name="trail_time_label">Жол уақыты</string>
     <string name="trail_unavailable">Маршрут қолжетімсіз</string>
-    <string name="trail_water_no">Су көзі жоқ</string>
     <string name="trail_water_yes">Су көзі бар</string>
-    <string name="trail_weather">Маршруттағы ауа райы</string>
     <string name="trail_write_review">Пікір жазу</string>
     <string name="trail_your_review">Сіздің пікіріңіз</string>
     <string name="unit_format_distance_km">%1$.1f км</string>
-    <string name="unit_format_distance_m">%1$d м</string>
-    <string name="unit_format_distance_mi">%1$.1f миль</string>
     <string name="unit_format_duration_h_min">%1$d сағ %2$02d мин</string>
     <string name="unit_format_duration_min">%1$d мин</string>
     <string name="unit_format_duration_sec">%1$d сек</string>
-    <string name="unit_format_elevation_ft">%1$d фут</string>
-    <string name="unit_format_elevation_gain_ft">+%1$d фут</string>
-    <string name="unit_format_elevation_gain_m">+%1$d м</string>
-    <string name="unit_format_elevation_m">%1$d м</string>
     <string name="unit_ft">фут</string>
     <string name="unit_h">сағ</string>
     <string name="unit_km">км</string>
@@ -494,7 +425,6 @@ QazaqTour қолданбасын жүктеп алыңыз!</string>
     <string name="unit_min_per_mi">мин/миль</string>
     <string name="unit_mph">миль/сағ</string>
     <string name="unit_sec">сек</string>
-    <string name="weather_app_not_found">Карта қолданбасы табылмады</string>
     <string name="maps_app_not_found">Карта қолданбасын ашу мүмкін болмады</string>
     <string name="weather_condition_clear">Ашық</string>
     <string name="weather_condition_cloudy">Бұлтты</string>
@@ -506,9 +436,7 @@ QazaqTour қолданбасын жүктеп алыңыз!</string>
     <string name="weather_condition_variable">Ауыспалы бұлтты</string>
     <string name="weather_feels_like">Сезілуі %1$d°C</string>
     <string name="weather_live_source">Open-Meteo Live</string>
-    <string name="weather_offline">Ауа райы желі болғанда жаңартылады</string>
     <string name="weather_offline_estimate">Офлайн бағалау</string>
-    <string name="weather_temp">%1$d°C</string>
     <string name="weather_title">Маршруттағы ауа райы</string>
     <string name="weather_warning_altitude">Биік тау: тау ауруы болуы мүмкін. Бейімделу міндетті.</string>
     <string name="weather_warning_cold">Аяз! Жылы киім, термос және қосалқы батарея алыңыз.</string>
@@ -526,10 +454,7 @@ QazaqTour қолданбасын жүктеп алыңыз!</string>
     <string name="advisor_offline_mode_badge">Офлайн режимі</string>
     <string name="trail_point_of_interest">Қызықты орын</string>
     <string name="location_unavailable">Орналасқан жер қолжетімсіз. GPS қосыңыз.</string>
-    <string name="map_style_online">Онлайн</string>
-    <string name="map_style_offline">Офлайн</string>
     <string name="catalog_found_count">Табылды: %1$d</string>
-    <string name="trail_details_btn">Толығырақ →</string>
     <string name="trail_drive_time_hours_from_city">%2$s қаласынан %1$d сағ</string>
     <string name="trail_drive_time_range_from_city">%3$s қаласынан %1$d–%2$d сағ</string>
     <string name="trail_drive_time_minutes_from_city">%2$s қаласынан %1$d мин</string>
@@ -542,7 +467,6 @@ QazaqTour қолданбасын жүктеп алыңыз!</string>
     <string name="category_history">Тарих</string>
     <string name="tag_trekking">Треккинг</string>
     <string name="tag_family">Отбасылық демалыс</string>
-    <string name="tag_easy_walk">Жеңіл серуен</string>
     <string name="tag_hard_hike">Күрделі жорық</string>
     <string name="area_almaty_region">Алматы облысы</string>
     <string name="area_akmola_region">Ақмола облысы</string>
@@ -550,29 +474,9 @@ QazaqTour қолданбасын жүктеп алыңыз!</string>
     <string name="area_east_kz_region">Шығыс Қазақстан облысы</string>
     <string name="area_turkestan_region">Түркістан облысы</string>
     <string name="osm_query_south_kz">Ақсу-Жабағылы қорығы</string>
-    <plurals name="plurals_activities_count">
-        <item quantity="one">%1$d белсенділік</item>
-        <item quantity="other">%1$d белсенділік</item>
-    </plurals>
-    <plurals name="plurals_completions_count">
-        <item quantity="one">%1$d рет өтілді</item>
-        <item quantity="other">%1$d рет өтілді</item>
-    </plurals>
-    <plurals name="plurals_hours">
-        <item quantity="one">%1$d сағат</item>
-        <item quantity="other">%1$d сағат</item>
-    </plurals>
-    <plurals name="plurals_minutes">
-        <item quantity="one">%1$d минут</item>
-        <item quantity="other">%1$d минут</item>
-    </plurals>
     <plurals name="plurals_photos_count">
         <item quantity="one">%1$d фото</item>
         <item quantity="other">%1$d фото</item>
-    </plurals>
-    <plurals name="plurals_reviews_count">
-        <item quantity="one">%1$d пікір</item>
-        <item quantity="other">%1$d пікір</item>
     </plurals>
     <plurals name="plurals_trails_count">
         <item quantity="one">%1$d маршрут</item>
@@ -622,7 +526,6 @@ QazaqTour қолданбасын жүктеп алыңыз!</string>
     <string name="livenav_accuracy">Дәлдік</string>
     <string name="livenav_altitude">Биіктік</string>
     <string name="livenav_heading">Бағыт</string>
-    <string name="livenav_travel_mode">Қозғалыс тәсілі</string>
     <string name="livenav_mode_walk">Жаяу</string>
     <string name="livenav_mode_bike">Велосипед</string>
     <string name="livenav_mode_car">Көлік</string>

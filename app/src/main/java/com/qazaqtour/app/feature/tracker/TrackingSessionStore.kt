@@ -13,7 +13,8 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
-import kotlinx.serialization.encodeToString
+import kotlinx.serialization.ExperimentalSerializationApi
+import kotlinx.serialization.json.encodeToStream
 import kotlinx.serialization.json.Json
 import java.io.File
 import java.nio.file.AtomicMoveNotSupportedException
@@ -107,6 +108,7 @@ internal object TrackingSessionStore {
         }
     }
 
+    @OptIn(ExperimentalSerializationApi::class)
     private fun write(context: Context, session: TrackingSession) {
         val target = file(context)
         // An empty session has nothing to recover; never leave a stale file behind.
@@ -116,7 +118,7 @@ internal object TrackingSessionStore {
         }
         val temp = File(context.filesDir, "$FILE_NAME.tmp")
         runCatching {
-            temp.writeText(json.encodeToString(session), Charsets.UTF_8)
+            temp.outputStream().buffered().use { json.encodeToStream(session, it) }
             try {
                 Files.move(
                     temp.toPath(),

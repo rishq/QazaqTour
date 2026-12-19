@@ -286,7 +286,7 @@ fun MapScreen(
         }
     }
 
-    DisposableEffect(hasLocationPermission) {
+    androidx.lifecycle.compose.LifecycleStartEffect(hasLocationPermission) {
         if (hasLocationPermission) {
             try {
                 fusedLocationClient.requestLocationUpdates(
@@ -298,7 +298,7 @@ fun MapScreen(
                 Unit
             }
         }
-        onDispose {
+        onStopOrDispose {
             fusedLocationClient.removeLocationUpdates(locationCallback)
         }
     }
@@ -346,10 +346,10 @@ fun MapScreen(
     val styleUri = MapStyles.uri(dark = darkMap, online = state.isOnlineStyle)
     val styleKey = "$styleUri|${state.isTerrainEnabled}"
 
-    LaunchedEffect(mapLibreMap) {
-        val map = mapLibreMap ?: return@LaunchedEffect
+    DisposableEffect(mapLibreMap) {
+        val map = mapLibreMap ?: return@DisposableEffect onDispose { }
         map.uiSettings.isCompassEnabled = false
-        map.addOnCameraIdleListener {
+        val idleListener = MapLibreMap.OnCameraIdleListener {
             val bounds = map.projection.visibleRegion.latLngBounds
             viewModel.onViewportChanged(
                 Viewport(
@@ -361,7 +361,7 @@ fun MapScreen(
                 )
             )
         }
-        map.addOnMapClickListener { latLng ->
+        val clickListener = MapLibreMap.OnMapClickListener { latLng ->
             val point = map.projection.toScreenLocation(latLng)
             val features = map.queryRenderedFeatures(
                 PointF(point.x, point.y),
@@ -384,6 +384,12 @@ fun MapScreen(
                 }
                 true
             }
+        }
+        map.addOnCameraIdleListener(idleListener)
+        map.addOnMapClickListener(clickListener)
+        onDispose {
+            map.removeOnCameraIdleListener(idleListener)
+            map.removeOnMapClickListener(clickListener)
         }
     }
 

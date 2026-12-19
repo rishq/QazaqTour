@@ -34,7 +34,6 @@
     <string name="achievements_title">Достижения</string>
     <string name="achievements_trails_5_desc">Пройдите 5 уникальных маршрутов</string>
     <string name="achievements_trails_5_title">Пятёрка маршрутов</string>
-    <string name="achievements_unlocked_on">Получено %1$s</string>
     <string name="achievements_new_title">Новое достижение!</string>
     <string name="achievements_view_btn">Смотреть</string>
     <string name="activity_add_photo">Добавить фото</string>
@@ -57,7 +56,6 @@
     <string name="activity_metrics_max_elevation">Макс. высота</string>
     <string name="activity_metrics_moving_time">Время в движении</string>
     <string name="activity_metrics_pace">Средний темп</string>
-    <string name="activity_metrics_speed">Средняя скорость</string>
     <string name="activity_metrics_total_time">Общее время</string>
     <string name="activity_no_gps_points">Недостаточно данных GPS для построения карты</string>
     <string name="activity_not_found">Активность не найдена</string>
@@ -66,9 +64,6 @@
     <string name="activity_photos">Фотографии</string>
     <string name="activity_rating">Ваша оценка</string>
     <string name="activity_search_trail">Поиск маршрута</string>
-    <string name="activity_sort_distance">По дистанции</string>
-    <string name="activity_sort_duration">По времени</string>
-    <string name="activity_sort_newest">Сначала новые</string>
     <string name="activity_type_bike">Велосипед</string>
     <string name="activity_type_hike">Поход</string>
     <string name="activity_type_run">Бег</string>
@@ -83,7 +78,6 @@
     <string name="advisor_error_network">Не удалось получить рекомендацию. Проверьте сеть.</string>
     <string name="advisor_hint">Спросите: «Куда пойти с детьми на полдня?» или «Сложный хайкинг на 10 км»...</string>
     <string name="advisor_no_match">По вашему запросу маршрутов не найдено. Попробуйте изменить фильтры или регион.</string>
-    <string name="advisor_offline_mode">(Офлайн-режим базы данных)</string>
     <string name="advisor_offline_recommendation">«%1$s» (%2$s)
 • Сложность: %3$s
 • Дистанция: %4$s
@@ -98,18 +92,13 @@
     <string name="auth_fitness_level">Уровень физической подготовки</string>
     <string name="auth_guest_btn">Продолжить как Гость</string>
     <string name="auth_name_hint">Ваше имя</string>
-    <string name="auth_title">Вход в QazaqTour</string>
     <string name="catalog_ai_guide">AI Гид</string>
     <string name="catalog_clear_search">Очистить поиск</string>
     <string name="catalog_discover_more">Найти еще тропы</string>
     <string name="catalog_empty_desc">Попробуйте изменить фильтры или строку поиска</string>
-    <string name="catalog_empty_title">Маршруты не найдены</string>
-    <string name="catalog_filter_all">Все</string>
-    <string name="catalog_filter_toggle">Фильтры</string>
     <string name="catalog_osm_added">Добавлено %1$d маршрутов (%2$s)</string>
     <string name="catalog_osm_error">Не удалось загрузить маршруты</string>
     <string name="catalog_osm_not_found">Новых троп в регионе %1$s не найдено</string>
-    <string name="catalog_reset_filters">Сбросить фильтры</string>
     <string name="catalog_search_hint">Поиск тропы, озера, каньона...</string>
     <string name="catalog_title">Маршруты</string>
     <string name="common_back">Назад</string>
@@ -117,12 +106,9 @@
     <string name="common_close">Закрыть</string>
     <string name="common_confirm">Подтвердить</string>
     <string name="common_delete">Удалить</string>
-    <string name="common_done">Готово</string>
-    <string name="common_edit">Редактировать</string>
     <string name="common_error">Произошла ошибка</string>
     <string name="common_less">Свернуть</string>
     <string name="common_loading">Загрузка...</string>
-    <string name="common_more">Ещё</string>
     <string name="common_retry">Повторить</string>
     <string name="common_save">Сохранить</string>
     <string name="common_share">Поделиться</string>
@@ -140,7 +126,6 @@
     <string name="help_service_forest">Лесная охрана (Иле-Алатау)</string>
     <string name="help_service_police">Полиция (102)</string>
     <string name="help_service_roso">РОСО МЧС (горноспасатели)</string>
-    <string name="help_service_tau">Служба спасения Алматы (109)</string>
     <string name="help_tip_1">Всегда сообщайте близким о планируемом маршруте и контрольном времени возвращения.</string>
     <string name="help_tip_2">Заранее скачивайте офлайн-карту и трек, в горах часто отсутствует сотовая связь.</string>
     <string name="help_tip_3">Имейте с собой запас воды, перекус, фонарик, аптечку и теплую ветрозащитную одежду.</string>
@@ -169,12 +154,6 @@
     <string name="lists_validation_length">Название списка должно быть от 1 до 40 символов</string>
     <string name="lists_want_to_do">Хочу пройти</string>
     <string name="map_location_permission">Разрешите доступ к геопозиции для показа вашего положения на карте</string>
-    <string name="map_offline_mode">Офлайн-режим карты</string>
-    <string name="map_online_mode">Онлайн карта (OpenFreeMap)</string>
-    <string name="map_select_trail">Выберите маршрут</string>
-    <string name="map_title">Карта</string>
-    <string name="map_toggle_offline">Офлайн карта</string>
-    <string name="map_trail_info">Маршрут</string>
     <string name="map_search_hint">Поиск мест, гор, озёр...</string>
     <string name="map_search_clear">Очистить поиск</string>
     <string name="map_cat_all">Все</string>
@@ -270,12 +249,9 @@
     <string name="photo_add_title">Добавить фото</string>
     <string name="photo_camera">Сделать снимок</string>
     <string name="photo_delete">Удалить фото</string>
-    <string name="photo_delete_confirm">Удалить это фото?</string>
     <string name="photo_deleted_snackbar">Фото удалено</string>
     <string name="photo_failed_snackbar">Не удалось добавить фото</string>
     <string name="photo_gallery">Выбрать из галереи</string>
-    <string name="photo_viewer_to_activity">К активности</string>
-    <string name="photo_viewer_to_trail">К маршруту</string>
     <string name="profile_achievements_all">Все →</string>
     <string name="profile_achievements_summary">Достижения %1$d из %2$d</string>
     <string name="profile_activities_empty">Запишите первый поход в трекере</string>
@@ -296,8 +272,6 @@
     <string name="profile_edit_discard_dialog_title">Отменить изменения?</string>
     <string name="profile_edit_fitness">Уровень подготовки</string>
     <string name="profile_edit_name">Имя</string>
-    <string name="profile_edit_title">Редактирование профиля</string>
-    <string name="profile_feed_empty">Здесь появятся ваши просмотры, сохранения, отзывы и эко-сигналы.</string>
     <string name="profile_member_since">С нами с %1$s</string>
     <string name="month_genitive_1">января</string>
     <string name="month_genitive_2">февраля</string>
@@ -311,7 +285,6 @@
     <string name="month_genitive_10">октября</string>
     <string name="month_genitive_11">ноября</string>
     <string name="month_genitive_12">декабря</string>
-    <string name="profile_passport_title">Паспорт горного туриста РК</string>
     <string name="profile_photos_empty">Добавляйте фото к активностям и отзывам</string>
     <string name="profile_reviews_empty">Вы ещё не писали отзывов</string>
     <string name="profile_sos_btn">SOS</string>
@@ -326,13 +299,9 @@
     <string name="profile_stats_this_year">Год</string>
     <string name="profile_tab_activities">Активности (%1$d)</string>
     <string name="profile_tab_completed">Пройденные (%1$d)</string>
-    <string name="profile_tab_feed">Лента</string>
     <string name="profile_tab_lists">Списки (%1$d)</string>
-    <string name="profile_tab_offline">Оффлайн</string>
     <string name="profile_tab_photos">Фото (%1$d)</string>
     <string name="profile_tab_reviews">Отзывы (%1$d)</string>
-    <string name="profile_tab_tracks">Треки</string>
-    <string name="profile_title">Профиль</string>
     <string name="profile_validation_bio_length">О себе не должно превышать 200 символов</string>
     <string name="profile_validation_city_length">Город не должен превышать 60 символов</string>
     <string name="profile_validation_name_length">Имя должно содержать от 2 до 40 символов</string>
@@ -350,8 +319,6 @@
     <string name="review_select_date">Выбрать дату</string>
     <string name="review_submit">Отправить</string>
     <string name="review_text_hint">Поделитесь впечатлениями о тропе, состоянии покрытия и источниках воды...</string>
-    <string name="review_validation_rating">Поставьте оценку от 1 до 5 звезд</string>
-    <string name="review_validation_text_length">Текст отзыва не должен превышать 1000 символов</string>
     <string name="review_visited_date">Дата похода</string>
     <string name="review_write_title">Написать отзыв</string>
     <string name="settings_app_version">Версия %1$s</string>
@@ -381,23 +348,15 @@
     <string name="settings_title">Настройки</string>
     <string name="settings_units_imperial">Имперские (мили, футы)</string>
     <string name="settings_units_metric">Метрические (км, м)</string>
-    <string name="tagline">Экотуризм и горные маршруты Казахстана</string>
-    <string name="tracker_default_hike_prefix">Поход</string>
-    <string name="tracker_distance_label">КИЛОМЕТРЫ</string>
     <string name="tracker_eco_report_btn">Сообщить о мусоре / поломке</string>
     <string name="tracker_eco_report_no_gps">Нет GPS-координат: запустите трекер или дождитесь сигнала спутников</string>
     <string name="tracker_eco_report_success">Эко-сигнал зафиксирован по вашим GPS-координатам!</string>
-    <string name="tracker_eco_report_title">Эко-сигнал с маршрута</string>
-    <string name="tracker_elevation_label">НАБОР ВЫСОТЫ (М)</string>
     <string name="tracker_finish">Завершить</string>
     <string name="tracker_need_precise">Для записи трека нужна точная геолокация</string>
     <string name="tracker_pause">Пауза</string>
     <string name="tracker_permission_location">Для записи маршрута требуется доступ к точному местоположению</string>
     <string name="tracker_permission_notification">Включите уведомления для непрерывной фоновой записи</string>
     <string name="tracker_resume">Продолжить</string>
-    <string name="tracker_save_and_publish">Сохранить и опубликовать в Каталог</string>
-    <string name="tracker_save_dialog_title">Завершить поход?</string>
-    <string name="tracker_save_only">Сохранить в профиль</string>
     <string name="tracker_save_open">Открыть</string>
     <string name="tracker_saved_published">Трек сохранен и опубликован в Каталог!</string>
     <string name="tracker_saved_success">Трек успешно сохранен в профиль!</string>
@@ -405,17 +364,12 @@
     <string name="tracker_service_active">Запись горного трека активна...</string>
     <string name="tracker_service_channel_desc">Уведомления о непрерывной фоновой записи горного маршрута</string>
     <string name="tracker_service_channel_name">Фоновая запись маршрута</string>
-    <string name="tracker_service_pause_action">Пауза</string>
     <string name="tracker_service_paused">Запись трека на паузе</string>
-    <string name="tracker_service_resume_action">Продолжить</string>
-    <string name="tracker_service_stop_action">Стоп</string>
     <string name="tracker_service_title">QazaqTour Трекер</string>
     <string name="tracker_start">Начать запись похода</string>
     <string name="tracker_status_accuracy">GPS: ±%1$dм</string>
-    <string name="tracker_status_ready">GPS готов</string>
     <string name="tracker_status_searching">Поиск спутников...</string>
     <string name="tracker_time_elapsed">ВРЕМЯ В ПУТИ</string>
-    <string name="tracker_title">GPS Трекер</string>
     <string name="tracker_voice_finish">Запись маршрута завершена и сохранена.</string>
     <string name="tracker_voice_start">Запись маршрута начата. Удачного похода!</string>
     <string name="trail_add_another_completion">Добавить еще одно прохождение</string>
@@ -423,20 +377,15 @@
     <string name="trail_build_route_to_start">Построить маршрут до старта:</string>
     <string name="trail_cell_no">Нет связи (офлайн)</string>
     <string name="trail_cell_yes">Связь есть</string>
-    <string name="trail_completed_badge">Пройден</string>
     <string name="trail_completed_date">Пройден %1$s</string>
     <string name="trail_default_osm_desc">Природная локация и пеший маршрут (%1$s).</string>
     <string name="trail_default_user_desc">Пользовательский маршрут, записанный с помощью GPS-трекера QazaqTour.</string>
     <string name="trail_default_user_name">Мой горный маршрут</string>
     <string name="trail_description_title">Описание маршрута</string>
-    <string name="trail_details">Детали маршрута</string>
     <string name="trail_download_gpx">Скачать</string>
     <string name="trail_ecofee_format">Экосбор: %1$d ₸</string>
-    <string name="trail_ecofee_free">Вход бесплатный</string>
     <string name="trail_elevation_gain_label">Набор высоты</string>
     <string name="trail_elevation_profile">Профиль высоты</string>
-    <string name="trail_favorite_add">В избранное</string>
-    <string name="trail_favorite_remove">В избранном</string>
     <string name="trail_infrastructure">Инфраструктура и связь</string>
     <string name="trail_mark_completed">В пройденные</string>
     <string name="trail_no_cell_warning">Внимание: на маршруте отсутствует мобильная связь. Рекомендуется сохранить карту офлайн.</string>
@@ -444,45 +393,27 @@
     <string name="trail_not_found">Маршрут не найден</string>
     <string name="trail_open_2gis">2GIS</string>
     <string name="trail_open_google">Google Карты</string>
-    <string name="trail_open_in_external">Навигация к началу</string>
     <string name="trail_open_map">На карте</string>
     <string name="trail_open_yandex">Яндекс Карты</string>
-    <string name="trail_overview">Описание</string>
     <string name="trail_remove_completion">Убрать отметку</string>
     <string name="trail_removed_from_offline">Удален из офлайн-базы</string>
-    <string name="trail_restrooms_no">Без санузлов</string>
     <string name="trail_restrooms_yes">Санитарная зона</string>
     <string name="trail_reviews_title">Отзывы туристов</string>
-    <string name="trail_save_offline">Сохранить оффлайн</string>
     <string name="trail_saved_btn">Сохранено</string>
     <string name="trail_saved_offline">Сохранено оффлайн</string>
     <string name="trail_share_format">🏔️ Маршрут QazaqTour: %1$s
 📍 Регион: %2$s
 📏 Дистанция: %3$.1f км • +%4$d м
 📶 Связь: %5$s</string>
-    <string name="trail_share_subject">Горный маршрут: %1$s</string>
-    <string name="trail_share_text">Посмотри маршрут «%1$s» в приложении QazaqTour!
-📍 Регион: %2$s
-📏 Дистанция: %3$s
-
-Скачай QazaqTour — офлайн-гид по горам Казахстана!</string>
     <string name="trail_time_label">Время пути</string>
     <string name="trail_unavailable">Маршрут недоступен</string>
-    <string name="trail_water_no">Нет источника воды</string>
     <string name="trail_water_yes">Источник воды</string>
-    <string name="trail_weather">Погода на маршруте</string>
     <string name="trail_write_review">Написать отзыв</string>
     <string name="trail_your_review">Ваш отзыв</string>
     <string name="unit_format_distance_km">%1$.1f км</string>
-    <string name="unit_format_distance_m">%1$d м</string>
-    <string name="unit_format_distance_mi">%1$.1f мили</string>
     <string name="unit_format_duration_h_min">%1$d ч %2$02d мин</string>
     <string name="unit_format_duration_min">%1$d мин</string>
     <string name="unit_format_duration_sec">%1$d сек</string>
-    <string name="unit_format_elevation_ft">%1$d фут</string>
-    <string name="unit_format_elevation_gain_ft">+%1$d фут</string>
-    <string name="unit_format_elevation_gain_m">+%1$d м</string>
-    <string name="unit_format_elevation_m">%1$d м</string>
     <string name="unit_ft">фут</string>
     <string name="unit_h">ч</string>
     <string name="unit_km">км</string>
@@ -494,7 +425,6 @@
     <string name="unit_min_per_mi">мин/миля</string>
     <string name="unit_mph">миль/ч</string>
     <string name="unit_sec">сек</string>
-    <string name="weather_app_not_found">Не найдено приложение карт</string>
     <string name="maps_app_not_found">Не удалось открыть приложение карт</string>
     <string name="weather_condition_clear">Ясно</string>
     <string name="weather_condition_cloudy">Облачно</string>
@@ -506,9 +436,7 @@
     <string name="weather_condition_variable">Переменная облачность</string>
     <string name="weather_feels_like">Ощущается %1$d°C</string>
     <string name="weather_live_source">Open-Meteo Live</string>
-    <string name="weather_offline">Погода обновляется при наличии сети</string>
     <string name="weather_offline_estimate">Офлайн-оценка</string>
-    <string name="weather_temp">%1$d°C</string>
     <string name="weather_title">Погода на маршруте</string>
     <string name="weather_warning_altitude">Высокогорье: возможна горная болезнь. Акклиматизация обязательна.</string>
     <string name="weather_warning_cold">Мороз! Возьмите теплую одежду, термос и запасные батарейки.</string>
@@ -526,10 +454,7 @@
     <string name="advisor_offline_mode_badge">Офлайн-режим</string>
     <string name="trail_point_of_interest">Точка интереса</string>
     <string name="location_unavailable">Местоположение недоступно. Включите GPS.</string>
-    <string name="map_style_online">Онлайн</string>
-    <string name="map_style_offline">Офлайн</string>
     <string name="catalog_found_count">Найдено: %1$d</string>
-    <string name="trail_details_btn">Подробнее →</string>
     <string name="trail_drive_time_hours_from_city">%1$d ч из %2$s</string>
     <string name="trail_drive_time_range_from_city">%1$d–%2$d ч из %3$s</string>
     <string name="trail_drive_time_minutes_from_city">%1$d мин из %2$s</string>
@@ -542,7 +467,6 @@
     <string name="category_history">История</string>
     <string name="tag_trekking">Трекинг</string>
     <string name="tag_family">Семейный отдых</string>
-    <string name="tag_easy_walk">Лёгкая прогулка</string>
     <string name="tag_hard_hike">Сложный поход</string>
     <string name="area_almaty_region">Алматинская область</string>
     <string name="area_akmola_region">Акмолинская область</string>
@@ -550,41 +474,11 @@
     <string name="area_east_kz_region">Восточно-Казахстанская область</string>
     <string name="area_turkestan_region">Туркестанская область</string>
     <string name="osm_query_south_kz">заповедник Аксу-Жабаглы</string>
-    <plurals name="plurals_activities_count">
-        <item quantity="few">%1$d активности</item>
-        <item quantity="many">%1$d активностей</item>
-        <item quantity="one">%1$d активность</item>
-        <item quantity="other">%1$d активности</item>
-    </plurals>
-    <plurals name="plurals_completions_count">
-        <item quantity="few">%1$d прохождения</item>
-        <item quantity="many">%1$d прохождений</item>
-        <item quantity="one">%1$d прохождение</item>
-        <item quantity="other">%1$d прохождения</item>
-    </plurals>
-    <plurals name="plurals_hours">
-        <item quantity="few">%1$d часа</item>
-        <item quantity="many">%1$d часов</item>
-        <item quantity="one">%1$d час</item>
-        <item quantity="other">%1$d часа</item>
-    </plurals>
-    <plurals name="plurals_minutes">
-        <item quantity="few">%1$d минуты</item>
-        <item quantity="many">%1$d минут</item>
-        <item quantity="one">%1$d минута</item>
-        <item quantity="other">%1$d минуты</item>
-    </plurals>
     <plurals name="plurals_photos_count">
         <item quantity="few">%1$d фото</item>
         <item quantity="many">%1$d фото</item>
         <item quantity="one">%1$d фото</item>
         <item quantity="other">%1$d фото</item>
-    </plurals>
-    <plurals name="plurals_reviews_count">
-        <item quantity="few">%1$d отзыва</item>
-        <item quantity="many">%1$d отзывов</item>
-        <item quantity="one">%1$d отзыв</item>
-        <item quantity="other">%1$d отзыва</item>
     </plurals>
     <plurals name="plurals_trails_count">
         <item quantity="few">%1$d маршрута</item>
@@ -636,7 +530,6 @@
     <string name="livenav_accuracy">Точность</string>
     <string name="livenav_altitude">Высота</string>
     <string name="livenav_heading">Направление</string>
-    <string name="livenav_travel_mode">Способ передвижения</string>
     <string name="livenav_mode_walk">Пешком</string>
     <string name="livenav_mode_bike">Велосипед</string>
     <string name="livenav_mode_car">Авто</string>

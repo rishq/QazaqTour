@@ -1,0 +1,12 @@
+# Startup path shared by onboarding and the main application.
+Lcom/qazaqtour/app/QazaqTourApp;
+HSPLcom/qazaqtour/app/QazaqTourApp;->onCreate()V
+Lcom/qazaqtour/app/MainActivity;
+HSPLcom/qazaqtour/app/MainActivity;->onCreate(Landroid/os/Bundle;)V
+Lcom/qazaqtour/app/core/di/AppModuleKt;
+Lcom/qazaqtour/app/core/data/local/UserPreferencesDataStore;
+Lcom/qazaqtour/app/core/data/repository/TrailRepository;
+Lcom/qazaqtour/app/core/domain/util/AppInitializer;
+Lcom/qazaqtour/app/core/ui/theme/ThemeKt;
+Lcom/qazaqtour/app/navigation/NavGraphKt;
+Lcom/qazaqtour/app/feature/catalog/CatalogScreenKt;
