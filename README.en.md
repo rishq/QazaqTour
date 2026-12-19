@@ -63,7 +63,7 @@ Tests: `./gradlew testDebugUnitTest`.
 |---|---|---|
 | `GEMINI_API_KEY` | no | AI guide answers through Google Gemini |
 
-The key is built into the APK, so anyone with the team's APK gets a working AI guide with no setup.
+The guide works offline by default. For private debugging only, run `./gradlew assembleDebug -PlocalGemini=true`. Keep that APK private because it contains the key. Release builds omit the key.
 
 All variables are listed in `.env.example` without real values. The `.env` file with keys is not committed: it is in `.gitignore`.
 

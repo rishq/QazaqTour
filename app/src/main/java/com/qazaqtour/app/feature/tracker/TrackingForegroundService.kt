@@ -20,6 +20,8 @@ import android.os.IBinder
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
 import com.qazaqtour.app.core.domain.model.GeoPoint
+import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -55,7 +57,9 @@ class TrackingForegroundService : Service() {
                 stopLocationUpdates()
                 serviceScope.launch {
                     restore.join()
-                    _sessionPaused.value = false
+                    if (latestStartId != startId) return@launch
+                    // Until the database commit clears the snapshot, recover as paused.
+                    _sessionPaused.value = true
                     clock = clock.paused(System.currentTimeMillis())
                     persist().join()
                     if (latestStartId != startId) return@launch
@@ -110,7 +114,10 @@ class TrackingForegroundService : Service() {
 
     private fun startLocationUpdates() {
         if (stopUpdates != null) return
+        val recording = generation
+        val subscription = ++subscriptionId
         stopUpdates = requestDeviceLocation(this, 3000L, 2000L, 2f) { location ->
+            if (recording != generation || subscription != subscriptionId) return@requestDeviceLocation
             // Cached fixes must not anchor a new track.
             if (location.time <= 0L || System.currentTimeMillis() - location.time > 10_000L) return@requestDeviceLocation
             if (!location.hasAltitude()) return@requestDeviceLocation
@@ -135,7 +142,10 @@ class TrackingForegroundService : Service() {
         if (_recordedPoints.value.size % 5 == 0) persist()
     }
 
+    private var subscriptionId = 0L
+
     private fun stopLocationUpdates() {
+        subscriptionId++
         stopUpdates?.invoke()
         stopUpdates = null
     }
@@ -247,14 +257,14 @@ class TrackingForegroundService : Service() {
             if (context != null) TrackingSessionStore.clear(context)
         }
 
-        fun stopService(context: Context) {
-            clearPoints(context)
-            runCatching {
-                val stopIntent = Intent(context, TrackingForegroundService::class.java).apply {
-                    action = ACTION_STOP
-                }
-                context.stopService(stopIntent)
-            }
+        private val _erased = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+        val erased = _erased.asSharedFlow()
+
+        suspend fun stopAndEraseSession(context: Context) {
+            context.stopService(Intent(context, TrackingForegroundService::class.java))
+            clearPoints()
+            _erased.tryEmit(Unit)
+            TrackingSessionStore.clear(context).await()
         }
     }
 }

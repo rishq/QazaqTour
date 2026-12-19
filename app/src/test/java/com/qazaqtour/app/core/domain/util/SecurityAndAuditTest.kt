@@ -3,11 +3,23 @@ package com.qazaqtour.app.core.domain.util
 import com.qazaqtour.app.core.data.local.ReviewSeed
 import com.qazaqtour.app.core.domain.model.GeoPoint
 import com.qazaqtour.app.feature.tracker.TrackingForegroundService
+import com.qazaqtour.app.feature.tracker.TrackerUiState
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class SecurityAndAuditTest {
+
+    @Test
+    fun newTrackRequiresFinishedRestoreAndNoExistingRecording() {
+        val restoring = TrackerUiState()
+        assertFalse(restoring.canStart)
+        val ready = restoring.copy(isRestoring = false)
+        assertTrue(ready.canStart)
+        assertFalse(ready.copy(isRecording = true).canStart)
+        assertFalse(ready.copy(isRecording = true, isPaused = true).canStart)
+    }
 
     @Test
     fun `TrackingForegroundService clearPoints resets in-memory points state`() {

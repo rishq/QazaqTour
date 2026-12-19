@@ -96,11 +96,15 @@ internal object TrackingSessionStore {
         }.await()
     }
 
-    fun clear(context: Context): Job {
+    fun clear(context: Context): Deferred<Unit> {
         val app = context.applicationContext
         // A save requested after this clear must not merge into one queued before it.
         queuedSave = null
-        return enqueue<Unit> { runCatching { file(app).delete() } }
+        return enqueue {
+            Files.deleteIfExists(file(app).toPath())
+            Files.deleteIfExists(File(app.filesDir, "$FILE_NAME.tmp").toPath())
+            Unit
+        }
     }
 
     private fun write(context: Context, session: TrackingSession) {

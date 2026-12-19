@@ -104,6 +104,7 @@ import java.text.SimpleDateFormat
 import java.util.Locale
 
 data class TrackerUiState(
+    val isRestoring: Boolean = true,
     val isRecording: Boolean = false,
     val isPaused: Boolean = false,
     val elapsedSeconds: Long = 0,
@@ -114,7 +115,9 @@ data class TrackerUiState(
     val activityType: String = "HIKE",
     val savedActivityId: Long? = null,
     @StringRes val saveMessageRes: Int? = null
-)
+) {
+    val canStart: Boolean get() = !isRestoring && !isRecording
+}
 
 class TrackerViewModel(
     private val trackingRepository: TrackingRepository,
@@ -133,12 +136,25 @@ class TrackerViewModel(
     private var isSaving = false
 
     init {
+        // The tracker tab can remain alive while Settings deletes the profile.
+        viewModelScope.launch {
+            TrackingForegroundService.erased.collect {
+                calculator.reset()
+                processedPointCount = 0
+                startedAtMillis = 0
+                _uiState.value = TrackerUiState(isRestoring = false)
+            }
+        }
+
         // Recover an in-progress session after process death / configuration change.
         viewModelScope.launch {
             TrackingForegroundService.restoreSession(appContext)
             val restored = TrackingForegroundService.snapshotPoints()
             val clock = TrackingForegroundService.clock
-            if ((restored.isEmpty() && clock.startedAtMillis == 0L) || _uiState.value.isRecording) return@launch
+            if (restored.isEmpty() && clock.startedAtMillis == 0L) {
+                _uiState.update { it.copy(isRestoring = false) }
+                return@launch
+            }
             val paused = TrackingForegroundService.sessionPaused.value
             val breaks = TrackingForegroundService.breaks.toSet()
             var restoredMetrics = TrackMetrics()
@@ -156,6 +172,7 @@ class TrackerViewModel(
             }
             _uiState.update {
                 it.copy(
+                    isRestoring = false,
                     isRecording = true,
                     isPaused = paused,
                     activityType = TrackingForegroundService.activityType,
@@ -224,6 +241,7 @@ class TrackerViewModel(
     }
 
     fun startTracking(context: Context) {
+        if (!_uiState.value.canStart) return
         calculator.reset()
         processedPointCount = 0
         startedAtMillis = System.currentTimeMillis()
@@ -245,6 +263,7 @@ class TrackerViewModel(
     }
 
     fun pauseTracking(context: Context) {
+        if (isSaving || !_uiState.value.isRecording) return
         val nextPaused = !_uiState.value.isPaused
         // Movement while paused must not be bridged into one straight-line step on resume.
         if (!nextPaused) calculator.breakSegment()
@@ -644,7 +663,7 @@ fun TrackerScreen(
                             }
                             val buttonModifier = Modifier.weight(1f).heightIn(min = 52.dp)
                             if (!state.isRecording) {
-                                Button(onClick = { buzz(); startWithPermissionCheck() }, modifier = buttonModifier) {
+                                Button(onClick = { buzz(); startWithPermissionCheck() }, enabled = state.canStart, modifier = buttonModifier) {
                                     Icon(Icons.Default.PlayArrow, contentDescription = null)
                                     Spacer(modifier = Modifier.size(6.dp))
                                     Text(stringResource(R.string.tracker_start), fontWeight = FontWeight.Bold, maxLines = 1)

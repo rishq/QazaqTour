@@ -35,7 +35,10 @@ android {
                 if (f.exists()) f.inputStream().use { load(it) }
             }.getProperty("GEMINI_API_KEY")?.trim()
             ?: ""
-        buildConfigField("String", "GEMINI_API_KEY", "\"${geminiKey}\"")
+        buildConfigField("String", "GEMINI_API_KEY", "\"\"")
+        if (providers.gradleProperty("localGemini").orNull == "true") {
+            buildTypes.getByName("debug").buildConfigField("String", "GEMINI_API_KEY", "\"${geminiKey}\"")
+        }
     }
 
     buildTypes {
